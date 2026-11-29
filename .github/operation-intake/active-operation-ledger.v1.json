@@ -5895,67 +5895,6 @@
       "scopeHash": "26a170fff6651c3fdfe56ca2d95114a3f0b168dfd8cf361da6f856f5032b72d2",
       "state": "ADMITTED_LOCKED"
     },
-    "2745f7f327657d32c93608dbe7248770ce817ad232a48fbedc620542b8373ca7": {
-      "authorityProvenance": {
-        "authorityIdentity": {
-          "governingHead": "69a7bffdfd74db9a70c7a8993e1a6755bf41f984",
-          "lockGeneration": 3505,
-          "lockScope": "NINE_SUMMITS:GENEROSITY_HARVEST:FIRST_PARTY:BIOLOGICAL_LIVING_REST",
-          "operationId": "DGB_HARVEST_BIOLOGICAL_LIVING_REST_20261129_001",
-          "procedureLocatorDigest": "8c628045e318456b2c0ced392ef00d7ecf4dfab23c00a90b4d3aa76e33f97fe9",
-          "requestDigest": "1d670f84be195514178fac601af7ad565f4ec1ea62eb7afbd6623045b9f235a2",
-          "scopeHash": "2745f7f327657d32c93608dbe7248770ce817ad232a48fbedc620542b8373ca7"
-        },
-        "bindingDigest": "8d92ba56f1f2b7b1a38f0f5ddc14d73d181f75d59f6babe5d3c0e72415f4e1b7",
-        "invocation": {
-          "commentAuthorAssociation": "OWNER",
-          "commentAuthorLogin": "smansfield635-create",
-          "commentBodySha256": "de50feb391c794b659a828fe9aadabb2b0b5a13d883581fdb64d7cc8d0b819ae",
-          "commentId": 7260483840,
-          "eventAction": "created",
-          "eventName": "issue_comment",
-          "issueNumber": 7163,
-          "marker": "REMOTE_OPERATION_SUCCESSOR_REQUEST_V1",
-          "repository": "smansfield635-create/smansfield635-create.github.io",
-          "schema": "REPOSITORY_OPERATION_AUTHORITY_INVOCATION_v1",
-          "workflowRef": "smansfield635-create/smansfield635-create.github.io/.github/workflows/remote-operation-successor-v1.yml@refs/heads/main",
-          "workflowRunAttempt": 1,
-          "workflowRunId": 46295236116,
-          "workflowSha": "69a7bffdfd74db9a70c7a8993e1a6755bf41f984"
-        },
-        "lineageAnchorCommitSha": "4d42320ca00f411c33805b8cd395a524227115d5",
-        "origin": "CANONICAL_SUCCESSOR",
-        "schema": "REPOSITORY_OPERATION_AUTHORITY_PROVENANCE_v1"
-      },
-      "governingHead": "69a7bffdfd74db9a70c7a8993e1a6755bf41f984",
-      "lockGeneration": 3505,
-      "lockScope": "NINE_SUMMITS:GENEROSITY_HARVEST:FIRST_PARTY:BIOLOGICAL_LIVING_REST",
-      "operationId": "DGB_HARVEST_BIOLOGICAL_LIVING_REST_20261129_001",
-      "predecessor": {
-        "authorityInherited": false,
-        "exactHeadRevalidationRequired": true,
-        "governingHead": "be748a1ac9ac65932929d3b1621bcea9554dd20d",
-        "lockGeneration": 3504,
-        "lockScope": "NINE_SUMMITS:GENEROSITY_HARVEST:FIRST_PARTY:REST_PREPARE_HOP_SETTLE",
-        "operationId": "DGB_HARVEST_REST_PREPARE_HOP_SETTLE_20261129_001",
-        "preservedEvidenceRefs": [
-          "https://github.com/smansfield635-create/smansfield635-create.github.io/issues/7163#issuecomment-7260165770",
-          "https://github.com/smansfield635-create/smansfield635-create.github.io/issues/7163#issuecomment-7260247111",
-          "https://github.com/smansfield635-create/smansfield635-create.github.io/issues/7163#issuecomment-7260357817",
-          "https://github.com/smansfield635-create/smansfield635-create.github.io/pull/7686#issuecomment-7258750747",
-          "https://github.com/smansfield635-create/smansfield635-create.github.io/pull/7686#issuecomment-7258858220"
-        ],
-        "schema": "REPOSITORY_OPERATION_PREDECESSOR_LINK_v1",
-        "terminalDisposition": "SUPERSEDED",
-        "transitionId": "HARVEST_GEN3504_TO_BIOLOGICAL_LIVING_REST_20261129_001"
-      },
-      "procedureLocatorDigest": "8c628045e318456b2c0ced392ef00d7ecf4dfab23c00a90b4d3aa76e33f97fe9",
-      "released": false,
-      "requestDigest": "1d670f84be195514178fac601af7ad565f4ec1ea62eb7afbd6623045b9f235a2",
-      "schema": "REPOSITORY_OPERATION_LOCK_v1",
-      "scopeHash": "2745f7f327657d32c93608dbe7248770ce817ad232a48fbedc620542b8373ca7",
-      "state": "ADMITTED_LOCKED"
-    },
     "277545396a2ab7b90319e1833167e8e8bdf2130a226079fc6437cf10a533ff25": {
       "authorityProvenance": {
         "authorityIdentity": {
@@ -30870,6 +30809,71 @@
       "scopeHash": "bf7503f65660de95e6d18a151ff8bd7008f82e46fdcd7a534adb7e31e99c9637",
       "state": "ADMITTED_LOCKED"
     },
+    "bf8bf67083bb21abda3c1901ad6733d2719295f6d1166c221d4607d267feb5cc": {
+      "authorityProvenance": {
+        "authorityIdentity": {
+          "governingHead": "6b3df1b967127cd06d001b471c14cfd5fca82779",
+          "lockGeneration": 3506,
+          "lockScope": "NINE_SUMMITS:GENEROSITY_HARVEST:FIRST_PARTY:BIOLOGICAL_BEHAVIOR_PROGRAM_V1",
+          "operationId": "DGB_HARVEST_BIOLOGICAL_BEHAVIOR_PROGRAM_V1_20261129_001",
+          "procedureLocatorDigest": "39ff9ab35fa7d43de37ded3eb977f3fbe2e9c81dab05ad178c731ea534345938",
+          "requestDigest": "2becd3ea98b35de66a50014483df343a6e5dd1fe04d23571dd5253a47e72f295",
+          "scopeHash": "bf8bf67083bb21abda3c1901ad6733d2719295f6d1166c221d4607d267feb5cc"
+        },
+        "bindingDigest": "ef84556d73357c6a43b597d26fdc4a5146ba50ca756349b2a05d3d32fc86cd06",
+        "invocation": {
+          "commentAuthorAssociation": "OWNER",
+          "commentAuthorLogin": "smansfield635-create",
+          "commentBodySha256": "f6fae39e6aabd3b363f3974a59ee5b21c8abe47f346d97bd65a42473ab885f81",
+          "commentId": 7260894686,
+          "eventAction": "created",
+          "eventName": "issue_comment",
+          "issueNumber": 7163,
+          "marker": "REMOTE_OPERATION_SUCCESSOR_REQUEST_V1",
+          "repository": "smansfield635-create/smansfield635-create.github.io",
+          "schema": "REPOSITORY_OPERATION_AUTHORITY_INVOCATION_v1",
+          "workflowRef": "smansfield635-create/smansfield635-create.github.io/.github/workflows/remote-operation-successor-v1.yml@refs/heads/main",
+          "workflowRunAttempt": 1,
+          "workflowRunId": 46298145443,
+          "workflowSha": "6b3df1b967127cd06d001b471c14cfd5fca82779"
+        },
+        "lineageAnchorCommitSha": "e69e77f25f7b7d31937f9d5ccece1f7bdb3bbf85",
+        "origin": "CANONICAL_SUCCESSOR",
+        "schema": "REPOSITORY_OPERATION_AUTHORITY_PROVENANCE_v1"
+      },
+      "governingHead": "6b3df1b967127cd06d001b471c14cfd5fca82779",
+      "lockGeneration": 3506,
+      "lockScope": "NINE_SUMMITS:GENEROSITY_HARVEST:FIRST_PARTY:BIOLOGICAL_BEHAVIOR_PROGRAM_V1",
+      "operationId": "DGB_HARVEST_BIOLOGICAL_BEHAVIOR_PROGRAM_V1_20261129_001",
+      "predecessor": {
+        "authorityInherited": false,
+        "exactHeadRevalidationRequired": true,
+        "governingHead": "69a7bffdfd74db9a70c7a8993e1a6755bf41f984",
+        "lockGeneration": 3505,
+        "lockScope": "NINE_SUMMITS:GENEROSITY_HARVEST:FIRST_PARTY:BIOLOGICAL_LIVING_REST",
+        "operationId": "DGB_HARVEST_BIOLOGICAL_LIVING_REST_20261129_001",
+        "preservedEvidenceRefs": [
+          "https://github.com/smansfield635-create/smansfield635-create.github.io/issues/7163#issuecomment-7260490584",
+          "https://github.com/smansfield635-create/smansfield635-create.github.io/issues/7163#issuecomment-7260589386",
+          "https://github.com/smansfield635-create/smansfield635-create.github.io/issues/7163#issuecomment-7260880308",
+          "https://github.com/smansfield635-create/smansfield635-create.github.io/issues/7163#issuecomment-7260737449",
+          "https://github.com/smansfield635-create/smansfield635-create.github.io/issues/7163#issuecomment-7260165770",
+          "https://github.com/smansfield635-create/smansfield635-create.github.io/issues/7163#issuecomment-7260247111",
+          "https://github.com/smansfield635-create/smansfield635-create.github.io/issues/7163#issuecomment-7260357817",
+          "https://github.com/smansfield635-create/smansfield635-create.github.io/pull/7686#issuecomment-7258750747",
+          "https://github.com/smansfield635-create/smansfield635-create.github.io/pull/7686#issuecomment-7258858220"
+        ],
+        "schema": "REPOSITORY_OPERATION_PREDECESSOR_LINK_v1",
+        "terminalDisposition": "SUPERSEDED",
+        "transitionId": "HARVEST_GEN3505_TO_BIOLOGICAL_BEHAVIOR_PROGRAM_V1_20261129_001"
+      },
+      "procedureLocatorDigest": "39ff9ab35fa7d43de37ded3eb977f3fbe2e9c81dab05ad178c731ea534345938",
+      "released": false,
+      "requestDigest": "2becd3ea98b35de66a50014483df343a6e5dd1fe04d23571dd5253a47e72f295",
+      "schema": "REPOSITORY_OPERATION_LOCK_v1",
+      "scopeHash": "bf8bf67083bb21abda3c1901ad6733d2719295f6d1166c221d4607d267feb5cc",
+      "state": "ADMITTED_LOCKED"
+    },
     "bff990966812501788779ee7fc922254b30fde80758264054a865e9f80490d3e": {
       "authorityProvenance": {
         "authorityIdentity": {
@@ -41307,7 +41311,7 @@
   "allowedChangedPaths": [
     ".github/operation-intake/active-operation-ledger.v1.json"
   ],
-  "lockGeneration": 3505,
+  "lockGeneration": 3506,
   "lockRef": "refs/heads/operation-locks/repository-operation-intake-v1",
   "schema": "REPOSITORY_ACTIVE_OPERATION_LEDGER_v1",
   "terminalHistory": [
@@ -115781,6 +115785,90 @@
         "successorLockScope": "NINE_SUMMITS:GENEROSITY_HARVEST:FIRST_PARTY:BIOLOGICAL_LIVING_REST",
         "successorOperationId": "DGB_HARVEST_BIOLOGICAL_LIVING_REST_20261129_001",
         "transitionId": "HARVEST_GEN3504_TO_BIOLOGICAL_LIVING_REST_20261129_001"
+      },
+      "terminalDisposition": "SUPERSEDED"
+    },
+    {
+      "authorityProvenance": {
+        "authorityIdentity": {
+          "governingHead": "69a7bffdfd74db9a70c7a8993e1a6755bf41f984",
+          "lockGeneration": 3505,
+          "lockScope": "NINE_SUMMITS:GENEROSITY_HARVEST:FIRST_PARTY:BIOLOGICAL_LIVING_REST",
+          "operationId": "DGB_HARVEST_BIOLOGICAL_LIVING_REST_20261129_001",
+          "procedureLocatorDigest": "8c628045e318456b2c0ced392ef00d7ecf4dfab23c00a90b4d3aa76e33f97fe9",
+          "requestDigest": "1d670f84be195514178fac601af7ad565f4ec1ea62eb7afbd6623045b9f235a2",
+          "scopeHash": "2745f7f327657d32c93608dbe7248770ce817ad232a48fbedc620542b8373ca7"
+        },
+        "bindingDigest": "8d92ba56f1f2b7b1a38f0f5ddc14d73d181f75d59f6babe5d3c0e72415f4e1b7",
+        "invocation": {
+          "commentAuthorAssociation": "OWNER",
+          "commentAuthorLogin": "smansfield635-create",
+          "commentBodySha256": "de50feb391c794b659a828fe9aadabb2b0b5a13d883581fdb64d7cc8d0b819ae",
+          "commentId": 7260483840,
+          "eventAction": "created",
+          "eventName": "issue_comment",
+          "issueNumber": 7163,
+          "marker": "REMOTE_OPERATION_SUCCESSOR_REQUEST_V1",
+          "repository": "smansfield635-create/smansfield635-create.github.io",
+          "schema": "REPOSITORY_OPERATION_AUTHORITY_INVOCATION_v1",
+          "workflowRef": "smansfield635-create/smansfield635-create.github.io/.github/workflows/remote-operation-successor-v1.yml@refs/heads/main",
+          "workflowRunAttempt": 1,
+          "workflowRunId": 46295236116,
+          "workflowSha": "69a7bffdfd74db9a70c7a8993e1a6755bf41f984"
+        },
+        "lineageAnchorCommitSha": "4d42320ca00f411c33805b8cd395a524227115d5",
+        "origin": "CANONICAL_SUCCESSOR",
+        "schema": "REPOSITORY_OPERATION_AUTHORITY_PROVENANCE_v1"
+      },
+      "governingHead": "69a7bffdfd74db9a70c7a8993e1a6755bf41f984",
+      "lockGeneration": 3505,
+      "lockScope": "NINE_SUMMITS:GENEROSITY_HARVEST:FIRST_PARTY:BIOLOGICAL_LIVING_REST",
+      "operationId": "DGB_HARVEST_BIOLOGICAL_LIVING_REST_20261129_001",
+      "predecessor": {
+        "authorityInherited": false,
+        "exactHeadRevalidationRequired": true,
+        "governingHead": "be748a1ac9ac65932929d3b1621bcea9554dd20d",
+        "lockGeneration": 3504,
+        "lockScope": "NINE_SUMMITS:GENEROSITY_HARVEST:FIRST_PARTY:REST_PREPARE_HOP_SETTLE",
+        "operationId": "DGB_HARVEST_REST_PREPARE_HOP_SETTLE_20261129_001",
+        "preservedEvidenceRefs": [
+          "https://github.com/smansfield635-create/smansfield635-create.github.io/issues/7163#issuecomment-7260165770",
+          "https://github.com/smansfield635-create/smansfield635-create.github.io/issues/7163#issuecomment-7260247111",
+          "https://github.com/smansfield635-create/smansfield635-create.github.io/issues/7163#issuecomment-7260357817",
+          "https://github.com/smansfield635-create/smansfield635-create.github.io/pull/7686#issuecomment-7258750747",
+          "https://github.com/smansfield635-create/smansfield635-create.github.io/pull/7686#issuecomment-7258858220"
+        ],
+        "schema": "REPOSITORY_OPERATION_PREDECESSOR_LINK_v1",
+        "terminalDisposition": "SUPERSEDED",
+        "transitionId": "HARVEST_GEN3504_TO_BIOLOGICAL_LIVING_REST_20261129_001"
+      },
+      "procedureLocatorDigest": "8c628045e318456b2c0ced392ef00d7ecf4dfab23c00a90b4d3aa76e33f97fe9",
+      "released": true,
+      "requestDigest": "1d670f84be195514178fac601af7ad565f4ec1ea62eb7afbd6623045b9f235a2",
+      "schema": "REPOSITORY_OPERATION_LOCK_v1",
+      "scopeHash": "2745f7f327657d32c93608dbe7248770ce817ad232a48fbedc620542b8373ca7",
+      "state": "TERMINAL",
+      "supersession": {
+        "authorityInherited": false,
+        "exactHeadRevalidationRequired": true,
+        "preservedEvidenceRefs": [
+          "https://github.com/smansfield635-create/smansfield635-create.github.io/issues/7163#issuecomment-7260490584",
+          "https://github.com/smansfield635-create/smansfield635-create.github.io/issues/7163#issuecomment-7260589386",
+          "https://github.com/smansfield635-create/smansfield635-create.github.io/issues/7163#issuecomment-7260880308",
+          "https://github.com/smansfield635-create/smansfield635-create.github.io/issues/7163#issuecomment-7260737449",
+          "https://github.com/smansfield635-create/smansfield635-create.github.io/issues/7163#issuecomment-7260165770",
+          "https://github.com/smansfield635-create/smansfield635-create.github.io/issues/7163#issuecomment-7260247111",
+          "https://github.com/smansfield635-create/smansfield635-create.github.io/issues/7163#issuecomment-7260357817",
+          "https://github.com/smansfield635-create/smansfield635-create.github.io/pull/7686#issuecomment-7258750747",
+          "https://github.com/smansfield635-create/smansfield635-create.github.io/pull/7686#issuecomment-7258858220"
+        ],
+        "reasonCode": "GOVERNING_HEAD_ADVANCED",
+        "schema": "REPOSITORY_OPERATION_SUPERSESSION_LINK_v1",
+        "successorGoverningHead": "6b3df1b967127cd06d001b471c14cfd5fca82779",
+        "successorLockGeneration": 3506,
+        "successorLockScope": "NINE_SUMMITS:GENEROSITY_HARVEST:FIRST_PARTY:BIOLOGICAL_BEHAVIOR_PROGRAM_V1",
+        "successorOperationId": "DGB_HARVEST_BIOLOGICAL_BEHAVIOR_PROGRAM_V1_20261129_001",
+        "transitionId": "HARVEST_GEN3505_TO_BIOLOGICAL_BEHAVIOR_PROGRAM_V1_20261129_001"
       },
       "terminalDisposition": "SUPERSEDED"
     }

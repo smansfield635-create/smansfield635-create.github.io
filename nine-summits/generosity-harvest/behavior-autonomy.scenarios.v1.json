@@ -1,0 +1,12 @@
+{
+  "schema":"GEN3506_P3_FROZEN_SCENARIO_INSTANTIATIONS_V1",
+  "source":"#7260737449 / P0-SCENARIO-SET-1; no change to scenario intent or frozen seed IDs",
+  "scenarios":[
+    {"id":"S02_LONG_REST","seed":350603,"durationMs":36000,"events":[{"at":0,"type":"opportunity","action":"INVESTIGATE","strength":0.08},{"at":12000,"type":"opportunity","action":"ROUTE","strength":0.12},{"at":24000,"type":"opportunity","action":"INVESTIGATE","strength":0.10}]},
+    {"id":"S04_UNREACHABLE","seed":350603,"durationMs":18000,"events":[{"at":0,"type":"constraints","reachable":false},{"at":0,"type":"opportunity","action":"INVESTIGATE","strength":1}]},
+    {"id":"S05_NO_ELIGIBLE","seed":350604,"durationMs":18000,"events":[{"at":0,"type":"constraints","reachable":false,"corridor":false,"support":false},{"at":0,"type":"opportunity","action":"INVESTIGATE","strength":1},{"at":0,"type":"opportunity","action":"ROUTE","strength":1},{"at":8000,"type":"constraints","reachable":true,"corridor":true,"support":true}]},
+    {"id":"S06_REPLAY_CADENCE","seed":350603,"durationMs":72000,"events":[{"at":0,"type":"opportunity","action":"INVESTIGATE","strength":0.95},{"at":14500,"type":"opportunity","action":"INVESTIGATE","strength":0.95},{"at":27000,"type":"opportunity","action":"ROUTE","strength":0.98},{"at":61500,"type":"opportunity","action":"INVESTIGATE","strength":0.96}]},
+    {"id":"S07_INTERRUPTION","seed":350604,"durationMs":48000,"events":[{"at":0,"type":"opportunity","action":"ROUTE","strength":1},{"at":9500,"type":"interrupt"},{"at":34400,"type":"interrupt"}]}
+  ],
+  "interpretation":"Authored opportunity/constraint events, not sensed food, physiology or a reconstructed environment. Support gate blocks new action admission; the existing qualified home support remains available as safe continuation. Frozen before executing fixtures. No timer-forced movement. S07 exits only at closed HOME phrase boundary, not at intermediate incompatible postures."
+}

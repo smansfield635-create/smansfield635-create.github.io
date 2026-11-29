@@ -1,0 +1,2683 @@
+{
+  "schema": "HARVEST_BIOLOGICAL_BEHAVIOR_PROGRAM_v1",
+  "version": "1.0",
+  "generation": 3506,
+  "programSpec": {
+    "receipt": "https://github.com/smansfield635-create/smansfield635-create.github.io/issues/7163#issuecomment-7260737449",
+    "sha256": "71de62a48c02d80cb8e6925a081aa56891f241ac1e6242e2d3af153ee9cf2811"
+  },
+  "admission": {
+    "receipt": "https://github.com/smansfield635-create/smansfield635-create.github.io/issues/7163#issuecomment-7260901377",
+    "lockCommit": "c0c0f355654768210e444bae3ce90f0376a64c4c",
+    "governingHead": "6b3df1b967127cd06d001b471c14cfd5fca82779"
+  },
+  "baseline": {
+    "releasedCommit": "6b3df1b967127cd06d001b471c14cfd5fca82779",
+    "acceptedCandidate": "0a63e30aa118d96d1d4fd142fcb16b908c12c9af",
+    "identity": "A7/R8b/C13m2-GH1-RS1-LR1/M8-L5S1-P4c-C1",
+    "manifestGitBlob": "a218d02f66ecc3681a49be43c752861bd26b58cf",
+    "manifestSHA256": "8b373bd4b7b12ad348d02855b3303721d08cecf5a6252f6cb0d0f51727009866",
+    "motionModuleSHA256": "e6268466d484b860c2dde24c1e4d951b6931cea5166cc9d72e3572f5fedaca0a",
+    "rendererSHA256": "e353c25d89aabcddc8adeb715ac0846d88df92621b31a769d7d5c35d924dee8b",
+    "bodySHA256": "471888f019742222a60da7bf7b762d13b6b776431ea3aebf642844012b142367",
+    "materialSHA256": "f5e537860ec62abc6c4a449187a8f6eeb3d898c8e60f1ff15d95da8bc2dab72d",
+    "artSHA256": "781e76003713549ab63a91e5afbd09fbed5d0fddb13ac6f359b413eadcdcc2e5",
+    "referenceDuration": 30.8,
+    "placement": {
+      "x": 7.5,
+      "z": 6.6,
+      "clearanceOffset": -0.025639505594445198
+    },
+    "hopTiming": {
+      "compression": 0.18,
+      "airborne": 0.25,
+      "recovery": 0.37,
+      "total": 0.8
+    },
+    "releaseReceipt": "https://github.com/smansfield635-create/smansfield635-create.github.io/issues/7163#issuecomment-7260880308",
+    "liveRuns": {
+      "harvest": 46297643894,
+      "universe": 46297692490
+    },
+    "rollback": "69a7bffdfd74db9a70c7a8993e1a6755bf41f984",
+    "livingRestEvidence": {
+      "receipt": "https://github.com/smansfield635-create/smansfield635-create.github.io/issues/7163#issuecomment-7260589386",
+      "archive": "https://drive.google.com/file/d/14kJZNGu6gBAHIR7PRm7c-pAS2OX0DfYR/view",
+      "archiveSHA256": "df8d08c9c77b9c7403ddeaefe9c065aa004dc6cbd9fab7f5707d1bbc8c0e747f",
+      "footageIDs": [
+        "GEN3505_NATIVE_8S_REST_EXCERPTS_24FPS",
+        "GEN3505_NATIVE_4P5S_MAGNIFIED_COMPARISON_24FPS"
+      ],
+      "qualification": "576 stationary geometry and 340 native rendering samples; 191/192 WebGL2 cached rest-pose reuse",
+      "softwareTiming": {
+        "method": "sequential draw plus gl.finish, baseline/candidate/baseline",
+        "medianMs": [
+          0.3,
+          4,
+          0.2
+        ],
+        "p95Ms": [
+          0.5,
+          7.4,
+          0.3
+        ],
+        "notHardwareOrRaf": true
+      }
+    },
+    "negativeEvidence": {
+      "idleExperiment": "https://github.com/smansfield635-create/smansfield635-create.github.io/pull/7686#issuecomment-7258750747",
+      "adverseReceipt": "https://github.com/smansfield635-create/smansfield635-create.github.io/pull/7686#issuecomment-7258858220",
+      "cacheEligibilitySeconds": [
+        14.7,
+        2
+      ],
+      "softwareRafMedianMs": [
+        100,
+        116.6
+      ],
+      "softwareRafP95Ms": [
+        116.7,
+        166.7
+      ],
+      "comparisonCaveat": "Different workloads and metrics; no direct speedup claim. Physical-device performance remains unverified."
+    }
+  },
+  "ethogram": {
+    "status": "FROZEN_QUALITATIVE_ARTISTIC_REFERENCE_NOT_BIOLOGICAL_FREQUENCY_MODEL",
+    "references": [
+      {
+        "id": "E_VARGA_FORAGE_SCAN",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7158370/"
+      },
+      {
+        "id": "E_EFSA_CONTEXT",
+        "url": "https://doi.org/10.2903/j.efsa.2020.5944"
+      },
+      {
+        "id": "E_OUTDOOR_BEHAVIOR",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12729517/"
+      },
+      {
+        "id": "E_RSPCA_REST_GROOM",
+        "url": "https://www.rspca.org.uk/en/adviceandwelfare/pets/rabbits/behaviour"
+      },
+      {
+        "id": "E_NASAL_VARIABILITY",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7150213/"
+      }
+    ],
+    "behaviors": [
+      {
+        "id": "REST",
+        "observable": "Supported seated posture, quiet dwell, intermittent breath/nose/ears; no compulsory constant motion",
+        "support": "Four paws at accepted anchors",
+        "transition": "Existing preparation or qualified local attention; return to supported rest",
+        "status": "BASELINE_ACCEPTED"
+      },
+      {
+        "id": "MOVE",
+        "observable": "Existing preparation, grounded hop, absorption, settling, stepping turn",
+        "support": "Existing phase-specific planted/swing schedule",
+        "transition": "Only accepted entry/exit and heading-compatible endpoints",
+        "status": "BASELINE_ACCEPTED"
+      },
+      {
+        "id": "ATTEND",
+        "observable": "Asymmetric ear orientation then head orientation toward bounded distant direction; ease back",
+        "support": "Four planted paws",
+        "transition": "Rest -> attend -> rest or investigate",
+        "status": "PROPOSED_DISABLED"
+      },
+      {
+        "id": "INVESTIGATE",
+        "observable": "Lower nose toward one reachable proxy, sniff, occasional head raise and return; chewing optional only if convincing",
+        "support": "Four planted paws; no unsupported bite or consumption claim",
+        "transition": "Attend -> investigate -> vigilance -> rest",
+        "status": "PROPOSED_DISABLED"
+      },
+      {
+        "id": "LOW_REST",
+        "observable": "Supported tucked/lowered relaxation; occasional rather than compulsory",
+        "support": "Explicit paw and if applicable body support",
+        "transition": "Existing rest -> qualified low rest -> existing rest",
+        "status": "PROPOSED_DISABLED"
+      },
+      {
+        "id": "GROOM_ONE_PAW",
+        "observable": "Support transfer, one forepaw reaches head/coat, then returns to support",
+        "support": "Remaining paws and qualified support geometry; intentional contact distinguished from penetration",
+        "transition": "Rest -> support transfer -> grooming -> paw replant -> rest",
+        "status": "PROPOSED_DISABLED"
+      }
+    ],
+    "priority": "Calm rests, foraging/investigation and periodic scanning dominate; occasional grooming and deeper relaxation; no rigid frequency targets.",
+    "sourceBasis": "Audited specification section 6; references inherited, not a new independent literature review."
+  },
+  "frozenScenarios": {
+    "version": "P0-SCENARIO-SET-1",
+    "seeds": {
+      "development": [
+        350601,
+        350602
+      ],
+      "evaluation": [
+        350603,
+        350604
+      ],
+      "note": "Authored reproducibility identifiers, not empirical frequencies. Evaluation seeds held out from tuning."
+    },
+    "scenarios": [
+      {
+        "id": "S00_BASELINE_REPLAY",
+        "phase": "P1",
+        "input": "One complete Gen3505 fixed 30.8s reference cycle including all 17 phase intervals and both endpoints",
+        "expectation": "Same source-sampled root, joint/mesh, contact and micro-motion semantics; no new behavior"
+      },
+      {
+        "id": "S01_SHORT_VISIT",
+        "phase": "P5",
+        "input": "First 15s of fresh seeded encounter",
+        "expectation": "Believable calm presence without rushed choreography"
+      },
+      {
+        "id": "S02_LONG_REST",
+        "phase": "P3/P5",
+        "input": "Qualified quiet dwell and repeated rest eligibility",
+        "expectation": "Rest remains valid; no timer-forced hop; intermittent life"
+      },
+      {
+        "id": "S03_VERTICAL_SLICE",
+        "phase": "P2",
+        "input": "Forced rest -> attention -> investigation -> vigilance -> rest",
+        "expectation": "Continuous support, reachable target, natural transitions, actual normal-speed review"
+      },
+      {
+        "id": "S04_UNREACHABLE",
+        "phase": "P3/P5",
+        "input": "Grazing target outside qualified reach",
+        "expectation": "Reject before scoring; safe rest or qualified recovery, trace reason"
+      },
+      {
+        "id": "S05_NO_ELIGIBLE",
+        "phase": "P3/P5",
+        "input": "Incompatible target/support/cooldown; no eligible action",
+        "expectation": "Safe continuation or qualified recovery; no arbitrary teleport"
+      },
+      {
+        "id": "S06_REPLAY_CADENCE",
+        "phase": "P3/P5",
+        "input": "Same seed/events at 24,30,60 fps and jittered sampling",
+        "expectation": "Identical decision trace, simulation time and IDs; no display-cadence randomness"
+      },
+      {
+        "id": "S07_INTERRUPTION",
+        "phase": "P3/P5",
+        "input": "Interruption request within committed movement versus declared exit window",
+        "expectation": "Complete or qualified recovery before new action"
+      },
+      {
+        "id": "S08_LIFECYCLE",
+        "phase": "P5",
+        "input": "Hidden/visible, parent inactive/active, reduced-motion, resize/orientation, paused redraw",
+        "expectation": "No hidden advancement, no catch-up jump, unchanged embed messaging"
+      },
+      {
+        "id": "S09_CONTACT_EXPANSION",
+        "phase": "P4",
+        "input": "Low rest and one-paw grooming independently",
+        "expectation": "Only qualified actions and edges enter graph; retain failed actions disabled"
+      },
+      {
+        "id": "S10_MULTIMINUTE",
+        "phase": "P5",
+        "input": "Each frozen evaluation seed for 300–600s, alongside matched repeated Gen3505 reference",
+        "expectation": "Review natural dwell, action occupancy, repeated sequences, transition/support violations, recovery, intentionality; not absolute no-repeat rule"
+      },
+      {
+        "id": "S11_BACKEND_COST",
+        "phase": "P5",
+        "input": "Matched viewport/DPR/quality and active state, counterbalanced single-context warmup/repeats on WebGL2 P4, WebGL1 P4 and forced P3s; actual devices separately when available",
+        "expectation": "Record cache hits, solves, normal/shadow updates, uploads, draw calls, CPU submission, median/tail rAF/stalls; do not conflate software with hardware"
+      }
+    ],
+    "interpretation": "Zero illegal graph edges, unsupported target choices or unintended contact discontinuities in tested scenarios; evidence is bounded. Exact baseline comparison before autonomy. No invented numerical performance gate; isolate measured adverse cost and disable offending actions where needed. Perceptual superiority judged on actual native evidence and owner KEEP, not numeric novelty."
+  },
+  "contractFields": [
+    "id",
+    "version",
+    "entryPosture",
+    "exitPosture",
+    "support",
+    "headingCompatibility",
+    "durationRange",
+    "interruptMarkers",
+    "rootTrajectory",
+    "endpointTransform",
+    "jointControlsAndLimits",
+    "contactSchedule",
+    "requiredProxyAndReachability",
+    "microMotionMasks",
+    "cacheClass",
+    "fallbackExit",
+    "reference",
+    "qualificationReceipt"
+  ],
+  "preservation": [
+    "Original artwork/camera/coat/anatomy and native engine",
+    "Accepted rest/preparation/hop/settling/turns and LR1 micro-motion",
+    "Fixed timeline fallback, P4/P3s, embed contract, hidden/inactive/reduced motion",
+    "Prior negative evidence; no new engine, dependencies, rig extension, terrain reconstruction or interim release"
+  ],
+  "checkpoint": {
+    "completed": "P5_INTEGRATED_NATIVE_COMPARISONS_STAGED_PREFLIGHTS_S08_BOUNDED_AND_PORTABLE_PREVIEW",
+    "current": "P5_BOUNDED_SOFTWARE_QUALIFICATION_COMPLETE_OWNER_PHYSICAL_DISPOSITION_PENDING",
+    "next": "Owner physically review exact product 477130a5 in supplied local previews, including playback cadence and lifecycle. If acceptable, fresh KEEP for this product identity and evidence-only successor head; otherwise identify specific defect for bounded repair. No merge or deployment before KEEP.",
+    "qualification": "P0–P4 and P5 frozen decision evidence preserved. Both exact staged preflights PASS. All six native backend/seed pairs and 48 active rAF windows complete; 126 sampled HOME boundaries closed, zero GL/page errors; S08 bounded controller pass with synthetic visibility witness; owner-accessible exact product preview and normal-speed clips verified. Software WebGL2 rAF disadvantage and clamped clock slowdown preserved; physical performance and owner artistic acceptance pending. Product bytes unchanged; no speculative repair, KEEP or publication.",
+    "programRelease": "HOLD_UNTIL_OWNER_FRESH_KEEP"
+  },
+  "p1": {
+    "status": "P1_REPLAY_EQUIVALENCE_AND_PROXIES_PASS_BOUNDED",
+    "referenceActionCount": 17,
+    "referenceEdgeCount": 17,
+    "sourceIdentities": {
+      "programGitBlob": "5ecdb9ccbe6f4934bda76bd83428051b60d037a2",
+      "testGitBlob": "0b02002926c88c6b681723783eef7096c328fb07",
+      "rendererGitBlob": "e3ee926f897e9cd4efe26eed1b15c72be3e0d6f5",
+      "programSHA256": "c5801046c22ea1260e9f7f5936f5c32cf194c3ccbc9eea81d93ae39fb115d045",
+      "rendererSHA256": "3a0b343c556eed521212f21dc6b3f5b290a6a25dd86921bf6bfe60915a9f27a0"
+    },
+    "numerical": {
+      "testsPassed": 4,
+      "matchedSamples": 334,
+      "meshDelta": 0,
+      "localTimeMeshDelta": 0,
+      "cacheKeysMatched": 334,
+      "maxBoundaryDelta": 4.354848929593182e-14,
+      "seam": 3.434752482434078e-16,
+      "sniffReachError": 0,
+      "sniffSupportResidual": 0.000008362532057185577,
+      "sniffMinClearance": -0.000008362532056875593
+    },
+    "native": {
+      "matchedPairs": 24,
+      "framebufferComparison": "matching FNV-1a hashes and runtime reports; not cryptographic pixel equality proof",
+      "configurations": [
+        "1280x720 WebGL2 P4",
+        "768x1024 WebGL1 P4",
+        "540x960 forced WebGL1 P3s"
+      ],
+      "errors": 0,
+      "proxyTargetAndGroundVisible": true,
+      "allAnchorsVisible": true,
+      "receiptDigests": {
+        "webgl2": "6f9128f70e016c672b43e8e61143dddafad6cfb483698f70180fe1ca093b8ed8",
+        "webgl1": "7eff9623e7985a302589027e3319e3df7b427fef065b6b1c0cacd830fa194a5c",
+        "p3s": "ecf6cd31bc7f619d1d9e299027bdf9786dffe160f6ebbcbfbaf35e1c356e6c7b"
+      },
+      "caveat": "Native software Chromium, original art and production responsive CSS; local module transport rewrites and boot bypass; physical hardware and integrated final authenticated startup not asserted."
+    },
+    "correction": "P0 reference interval count corrected from 14 to 17 by exact source inspection; scenario intent unchanged.",
+    "environment": "Two accepted sites with existing turn offsets, exact renderer world mapping, static reachable low sniff proxy and authored distant direction. No actual grass consumption or terrain reconstruction; dynamic reach path remains P2.",
+    "manifestBinding": "Final candidate version, hashes, runtime dependency and publication assertions to be rebound at P5; no interim release."
+  },
+  "p2": {
+    "status": "P2_REVISED_FORWARD_INVESTIGATION_NATIVE_ARTISTIC_PASS_BOUNDED",
+    "admittedActions": [],
+    "preservedP1Head": "38756011c6d4b8a1ddfac2a4d3c8dfd95e5a4c18",
+    "referenceReceipt": 7261117527,
+    "prototype": "Forced attention → investigation/sniff → vigilance → relax, all paws planted; existing rig; chewing explicitly deferred.",
+    "mechanical": {
+      "samples": 409,
+      "strictIKFailures": 0,
+      "degenerateFaces": 0,
+      "maxSupportResidual": 0.000009964133673940855,
+      "minClearance": -0.000009906074426795086,
+      "maxBoundaryDelta": 3.096487449419435e-14,
+      "closure": 0,
+      "targetReachError": 0,
+      "minRelativeTriangleArea": 0.005206117315600523
+    },
+    "native": {
+      "samples": 260,
+      "webgl2": 240,
+      "webgl1": 10,
+      "forcedP3s": 10,
+      "errors": 0,
+      "normalSpeedSeconds": 10,
+      "frameRate": 24,
+      "physicalHardware": false
+    },
+    "failure": {
+      "diagnostic": "Noncoplanar segment/triangle crossings of nonadjacent faces; excludes faces sharing vertices, not exhaustive collision proof.",
+      "criticalTimes": [
+        0,
+        2.8,
+        3.5,
+        4.5,
+        6.3,
+        7.4,
+        8.8
+      ],
+      "intersectionPairs": [
+        0,
+        0,
+        0,
+        111,
+        1,
+        0,
+        0
+      ],
+      "localization": "Chest and foreleg/adjacent torso deformation in low sniff pose; not accepted locomotion.",
+      "alternativeStaticContactAndTargetCompatible": 25,
+      "alternativeInspectedForCrossing": 16,
+      "alternativeCrossingRange": [
+        77,
+        115
+      ],
+      "rootShiftCompatibleAndInspected": 17,
+      "rootShiftCrossingRange": [
+        65,
+        140
+      ],
+      "claimCeiling": "Tested path and variants rejected; not proof all possible poses fail. P1 proxy static contact reach witness was not collision-qualified; no dynamic target admission."
+    },
+    "repair": "Identified and corrected a micro-motion boundary discontinuity with zero-slope action-local envelope before final prototype captures; negative initial capture retained. Bounded pose and root-shift remedies failed mesh crossing checks. No further blind tuning.",
+    "evidence": {
+      "archive": "https://drive.google.com/file/d/1MhYq-u7njjHYxVq9hNF6Arxz-joVNXZK/view",
+      "bytes": 10794123,
+      "sha256": "413a0462d67259e2b1efb48d527fa44e19fe7bea82446d0bf328a026df38912e",
+      "rejectedSourceSHA256": {
+        "module": "0b934e293cfd5b2b3dc5031b98c69a60605c23fedf97499b2b685b2deb2ff507",
+        "program": "122ba0b506aeeb180bafe9eb75c78c72337f664da795c276156b9dc80d6ce4c7",
+        "renderer": "44cf0b01bab27f1ebb8d1cae2c10fb8ed926f165fa355d41a083fadac3427f9d",
+        "preview": "1cb203a188e24735dbf2e9829f91d022c92184a8ac8fb833c0f4777749fd3670"
+      }
+    },
+    "next": "STOP_AT_P2; P3 not started and requires separate owner continuation.",
+    "coupledRepair": {
+      "status": "ONE_BOUNDED_COUPLED_POSE_REPAIR_REJECTED",
+      "ownerResumeReceipt": 7261239730,
+      "exactParent": "95d5961131dd603ae07673de6606c8122e8200e9",
+      "preservedArchiveSHA256": "413a0462d67259e2b1efb48d527fa44e19fe7bea82446d0bf328a026df38912e",
+      "sourceExecution": "Exact parent rabbit, renderer cached skin and unchanged native character JS modules loaded through connected GitHub and executed in V8. Imports/exports adapted in memory; no runtime source mutation. Original archive downloaded and SHA256 matched.",
+      "controls": [
+        "pelvis pitch",
+        "spine inclination",
+        "chest inclination",
+        "neck pitch",
+        "head pitch",
+        "rootY",
+        "rootZ"
+      ],
+      "frozenTarget": {
+        "id": "HOME_LOW_SNIFF",
+        "position": [
+          0.009885732698187107,
+          0.251185170589525,
+          0.7598955508539212
+        ],
+        "radius": 0.06
+      },
+      "method": {
+        "sequence": "Halton indices 1–2048 bases 2,3,5,7,11,13,17",
+        "jointRanges": [
+          [
+            -0.26,
+            0.26
+          ],
+          [
+            -0.1,
+            0.35
+          ],
+          [
+            -0.1,
+            0.3
+          ],
+          [
+            0.15,
+            0.45
+          ],
+          [
+            0.65,
+            1.5
+          ]
+        ],
+        "rootCoupling": "Compute nose centroid using existing cached skin at root origin; rootY and rootZ equal target-minus-predicted centroid on each axis plus Halton jitter (u-0.5)*0.065. rootX fixed at zero.",
+        "rootBounds": {
+          "y": [
+            -0.27,
+            -0.075
+          ],
+          "z": [
+            -0.16,
+            0.16
+          ]
+        },
+        "ranking": "abs(pelvis+spine+chest-.13)+.3*abs(pelvis+.16)+.25*abs(rootY+.165)+.25*abs(rootZ); stable ascending; first 80",
+        "earControls": "Prior rejected low pose: earL pitch -.7 yaw .07; earR pitch -.6 yaw -.06; tips .04/.03; tail -.035.",
+        "contact": "Same four STANCE anchors from cycle.sample(0), exact sole adapter 18 iterations, no solver weakening.",
+        "feasibility": "Reach <= .06, support residual <1e-5, min clearance >= -1e-5, then zero nonadjacent noncoplanar triangle crossings.",
+        "collision": "All 19108 triangles; .08-unit spatial grid AABB broad phase; shared vertex excluded; all six directed edges tested against triangle interior, det tolerance 1e-12 and barycentric/segment strict interior 1e-7; diagnostic not exhaustive."
+      },
+      "controlsReproduced": {
+        "vertices": 9556,
+        "triangles": 19108,
+        "restCrossings": 0,
+        "originalLowCrossings": 111,
+        "originalLowReach": 0
+      },
+      "counts": {
+        "jointProposals": 2048,
+        "rootBoundCompatible": 194,
+        "fullSoleEvaluations": 80,
+        "strictExceptions": 0,
+        "reachContactGroundCompatible": 1,
+        "zeroCrossingCompatible": 0
+      },
+      "onlyCompatible": {
+        "pelvis": -0.021074218750000012,
+        "spine": 0.29958847736625516,
+        "chest": 0.23049600000000006,
+        "neck": 0.3901499375260308,
+        "head": 0.8052421282699269,
+        "rootY": -0.1798179921576584,
+        "rootZ": -0.019640492222446612,
+        "reach": 0.02550580111886328,
+        "minClearance": -0.000005318242869672973,
+        "supportResidual": 0.000005318242869863129,
+        "crossings": 138
+      },
+      "transitionQualification": "NOT_RUN_NO_VALID_ENDPOINT; no normal-speed or native rendering PASS claimed. Existing P1 and previous P2 native evidence preserved; no new executable source.",
+      "claimCeiling": "One bounded coupled search rejected. Only 80 of 194 root-bound compatible proposals evaluated by full sole adapter; not exhaustive and does not establish universal infeasibility. No additional blind search authorized in this instruction.",
+      "next": "Stop at P2 HOLD; no P3, rig extension, target relocation or publication."
+    },
+    "targetRevision": {
+      "status": "P2_REVISED_FORWARD_INVESTIGATION_NATIVE_ARTISTIC_PASS_BOUNDED",
+      "parent": "dd39aea829ac620f4f41c9f8576c135395c56e54",
+      "authorization": "Owner instruction: one bounded investigation-target revision; retain prior failures",
+      "priorTarget": {
+        "id": "HOME_LOW_SNIFF",
+        "anchor": "A",
+        "position": [
+          0.009885732698187107,
+          0.251185170589525,
+          0.7598955508539212
+        ],
+        "radius": 0.06,
+        "kind": "AIR_NEAR_GRASS_NOSE_TARGET",
+        "status": "STATIC_REACH_WITNESS_ONLY",
+        "witness": {
+          "pelvis": 0,
+          "spine": 0.3,
+          "chest": 0.25,
+          "neck": 0.4,
+          "head": 0.8,
+          "rootY": -0.165
+        },
+        "note": "Not a blade of grass or a consumption target; action path not qualified until P2."
+      },
+      "refrozenTarget": {
+        "id": "HOME_FORWARD_AIR_SNIFF_V2",
+        "anchor": "A",
+        "position": [
+          0.009885732698187107,
+          0.8498051816466676,
+          0.9709446685600176
+        ],
+        "radius": 0.06,
+        "kind": "AUTHORED_FORWARD_AIR_INVESTIGATION",
+        "supersedes": "HOME_LOW_SNIFF",
+        "scope": "P2_FORCED_ONLY",
+        "note": "Derived from planted, collision-screened posture; not grass, bite or consumption."
+      },
+      "method": "One ordered posture-amplitude ladder with constant accepted pelvis, torso and root, neck/head inclination and ear counterrotation; choose deepest evaluated collision-free endpoint, not target fitting.",
+      "ladder": [
+        {
+          "amplitude": 0.35,
+          "noseY": 1.0874376843649143,
+          "crossings": 0
+        },
+        {
+          "amplitude": 0.6,
+          "noseY": 0.9769805654697368,
+          "crossings": 0
+        },
+        {
+          "amplitude": 0.85,
+          "noseY": 0.8895661355209581,
+          "crossings": 0
+        },
+        {
+          "amplitude": 1,
+          "noseY": 0.8498051816466676,
+          "crossings": 0
+        }
+      ],
+      "pose": {
+        "pelvis": -0.16,
+        "spine": 0.1,
+        "chest": 0.055,
+        "neck": 0.33,
+        "head": 0.775,
+        "rootY": -0.165,
+        "rootZ": 0,
+        "earL": -0.43,
+        "earR": -0.38
+      },
+      "evidence": {
+        "mechanicalSamples": 409,
+        "collisionSamples": 97,
+        "triangles": 19108,
+        "maxErr": 0.0000024441419596171887,
+        "minY": -1.1102230246251565e-16,
+        "degenerate": 0,
+        "minRelativeArea": 0.16524184457773505,
+        "reach": 0.00659431350133483,
+        "pawDrift": 0,
+        "boundary": 1.3761392409913291e-14,
+        "closure": 0,
+        "endpointNose": [
+          0.009885732698187107,
+          0.8498051816466676,
+          0.9709446685600176
+        ],
+        "baselineNose": [
+          0.009885732698187107,
+          1.2710415323584328,
+          1.2903905078149798
+        ],
+        "target": [
+          0.009885732698187107,
+          0.8498051816466676,
+          0.9709446685600176
+        ],
+        "exceptions": [],
+        "maxCross": 0,
+        "crossingFrames": []
+      },
+      "methodCaveat": "Exact parent source executed in V8 with imports/exports adapted in memory; existing CPU LR1 surface basis and actual sampled skeletal geometry; finite sampled nonadjacent noncoplanar segment/triangle crossing test, not exhaustive collision proof or native WebGL/hardware/artistic acceptance.",
+      "sourceBlobsBefore": {
+        "skinning": "d4eaa35746f3b5e8bd9e8f4c0d8df8a195150e35",
+        "clips": "e003d31d0a6ae158e37fc2a6678c427c01098b03",
+        "pose-composer": "fb6963182c877f539443ff1970cd7cfdec59e7ff",
+        "ik-contact": "e808fa433f13d75c3e88c7c43ca862367867d9b3",
+        "gait-coordinator": "0dddde2580350abc8d880e70a1ca30a90c8e867b",
+        "skeleton": "937fa563cf59c2a83c89df1c99d48c4f29651092",
+        "program": "5ecdb9ccbe6f4934bda76bd83428051b60d037a2",
+        "rabbit": "5b8300ff50216506fe7df4692e505e02fea57e9d",
+        "renderer": "e3ee926f897e9cd4efe26eed1b15c72be3e0d6f5",
+        "test": "0b02002926c88c6b681723783eef7096c328fb07",
+        "meta": "9e36742a8868a3ae6d2d929bbdbc6bf5b27b5501"
+      },
+      "nativeReview": "P2_PASS_BOUNDED_FORCED_NATIVE_SOFTWARE_ARTISTIC_REVIEW; see p2.nativeArtisticQualification",
+      "admittedAutonomousActions": [],
+      "scope": "P2 forced sampler only; no default renderer or preview mutation, no P3, no chewing, no publication."
+    },
+    "preRevisionHoldStatus": "HELD_NONADJACENT_MESH_CROSSINGS",
+    "nativeArtisticQualification": {
+      "schema": "HARVEST_GEN3506_P2_NATIVE_ARTISTIC_QUALIFICATION_v1",
+      "parent": "d16f5e65951c6365792a1bf35f68b6b1a85e410b",
+      "disposition": "P2_PASS_BOUNDED_FORCED_NATIVE_SOFTWARE_ARTISTIC_REVIEW",
+      "archive": {
+        "url": "https://drive.google.com/file/d/1IXrRjToDlISRQFJVWhuDvAyxd6dym--X/view?usp=drivesdk",
+        "fileId": "1IXrRjToDlISRQFJVWhuDvAyxd6dym--X",
+        "bytes": 7449200,
+        "sha256": "e37ab6892d7825426ad76fd85a05b3c05db3741adc94988c1098b2d7aa5d6402",
+        "verifiedMembers": 47,
+        "qualificationSHA256": "6e975de6be9fa560ec2f54e546da420a04033459aeeb139e6cfef58fad818ed9",
+        "driveSizeAndParentReadback": true
+      },
+      "video": {
+        "filename": "Harvest-P2-revised-normal-speed.mp4",
+        "sha256": "5f8c0c03f509732195ee6d747d7884011e41aeceb036b0713dd1164cbb3d46ea",
+        "bytes": 324727,
+        "width": 540,
+        "height": 960,
+        "durationSeconds": 10,
+        "fps": 24,
+        "frames": 240
+      },
+      "reviewSheet": {
+        "filename": "Harvest-P2-revised-artistic-review.jpg",
+        "sha256": "b42647f17d20e919a1194c87ad059f388ae12660a10bb88ca9b0841de6151d2b",
+        "frames": 20
+      },
+      "directBinding": {
+        "sampler": "createVerticalProgram(referenceCycle,b.skeleton,sole)",
+        "samplerGitBlob": "cd76792ef3542c2c43cb6a7169ea679f99cf314e",
+        "rendererGitBlob": "a80af9d8e739f1f56cf49a641a42996669c93c28",
+        "previewGitBlob": "7a77114f1830d2e86e61a8b0e223660141f38d54",
+        "artSHA256": "781e76003713549ab63a91e5afbd09fbed5d0fddb13ac6f359b413eadcdcc2e5",
+        "target": "HOME_FORWARD_AIR_SNIFF_V2",
+        "world": [
+          8.386616061642673,
+          0.8227992599932029,
+          6.590983878879916
+        ],
+        "default": "Gen3505 reference cycle remains default; explicit P2_FORCED opt-in; no production release or autonomous admission.",
+        "sourceTransportDoc": "https://docs.google.com/document/d/17Q8sOaod2WhBgGmA723Kql-GvYJzLiPJOxCrHpIwWTU/edit",
+        "all16OriginalSourceBlobsVerified": true
+      },
+      "native": {
+        "samples": 260,
+        "webgl2": {
+          "implementation": "P4",
+          "samples": 240,
+          "receiptSHA256": "bdd5c081b3c474318ae9fc96cc91b65e3b8970937a6248ad0f4e3e3cb57512f3"
+        },
+        "webgl1": {
+          "implementation": "P4",
+          "samples": 10,
+          "receiptSHA256": "f669c8bcf6351474d46ce0d6629d64f3b5e10383cf2f06b4749797f860a2dd1b"
+        },
+        "forcedFallback": {
+          "implementation": "P3s",
+          "samples": 10,
+          "receiptSHA256": "007d2f8c71e67f233fa51fd663e4472e74733d9130e27ecc8a3e2bbd4e4fe036"
+        },
+        "glErrors": 0,
+        "pageErrors": 0,
+        "allEightPhasesObserved": true,
+        "rootAndPawXZDrift": 0
+      },
+      "review": {
+        "anatomicalContinuity": "PASS: reviewed native frames show no visible collapse, splitting or abrupt silhouette changes in chest/foreleg; four planted paws and compact torso retained.",
+        "naturalness": "PASS_BOUNDED: asymmetric ear orientation, modest coordinated head lowering, quiet investigation hold, head/ear lift and resurvey, return to rest. Stationary torso is appropriate to seated air investigation.",
+        "behavioralCredibility": "PASS_BOUNDED: attention, investigation, vigilance and relaxation are legible; no ground grazing, bite or consumption claimed.",
+        "transitions": "PASS_BOUNDED: 20 temporally ordered actual native crops plus 10 supplementary backend crops reviewed; normal-speed 240-frame sequence preserved for independent playback. No continuous real-time playback perception claim by assistant."
+      },
+      "limitations": [
+        "Headless Chromium initially failed WebGL2 initialization; headed Xvfb software Chromium with SwiftShader completed.",
+        "Local import-URL and boot bypass are preview transport only; P5 final manifest/hash/dependency and authenticated startup rebind remain pending.",
+        "No physical hardware or runtime playback performance proof; no independent human KEEP.",
+        "Completed mechanical tests and prior negative evidence preserved, not repeated; no rig or target mutation."
+      ],
+      "admittedAutonomousActions": [],
+      "scope": "P2 only"
+    }
+  },
+  "p3": {
+    "schema": "HARVEST_GEN3506_P3_BOUNDED_AUTONOMY_QUALIFICATION_v1",
+    "status": "P3_PASS_BOUNDED_FROZEN_EVENT_STREAM_NATIVE_SOFTWARE",
+    "parent": "a5b86832a1a7b0f917cd7b088176e60ee668d4c1",
+    "specReceipt": 7260737449,
+    "priorP2Receipt": 7261788371,
+    "source": {
+      "behavior-autonomy.v1.mjs": {
+        "gitBlob": "09019320d4ef883950d7dd012705eba834418184",
+        "sha256": "9f92ff786d82e7eb2e3a4c1da713849eeb3327ceb372f9b308a0a509ed5ece18"
+      },
+      "behavior-autonomy.scenarios.v1.json": {
+        "gitBlob": "9ac6dfeb547ec8dd42daa10e008b29e7ba32d269",
+        "sha256": "6ddcb95e5c52f2dd53c258a026ea45fe412cdbcbd0a53cbf686fbe788ab5f4e7"
+      },
+      "behavior-autonomy.v1.test.mjs": {
+        "gitBlob": "98d488dcfe9f82baaadffcc3dce9c1128d86f829",
+        "sha256": "7ff8f00188a8bfbe30e18eb11edd25eea799bf6ee83421563a5fbed80f47aceb"
+      },
+      "harvest.motion.js": {
+        "gitBlob": "f22c0a0e4548d577a696aa0f92d19689cd3a571b",
+        "sha256": "d6d5e7c793c9918460acf1e64abba9fe875a57e45ad849785f78589372822981"
+      },
+      "preview.mjs": {
+        "gitBlob": "bf71f57616173b13604ee287ff6cbd03903cf49e",
+        "sha256": "fc9d4e939025f268fb8d940c4bf0b054a98da4cc32503efb31f0e28576af4bba"
+      }
+    },
+    "binding": {
+      "mode": "P3_AUTONOMY",
+      "sampler": "createAutonomousProgram",
+      "version": "P3-home-graph-v1",
+      "default": "Existing accepted Gen3505 reference cycle unchanged and remains default/fallback; P2_FORCED unchanged; P3 explicit qualification opt-in only",
+      "sourceCustody": "https://drive.google.com/file/d/1NnNgnHNmsicPyb3R7tWUiNSaaqFB-Qsu/view",
+      "preservedSamplerGitBlob": "cd76792ef3542c2c43cb6a7169ea679f99cf314e",
+      "artGitBlob": "7fa299dfe4977fea9ca5def66db8aa791eb4e64c",
+      "artSHA256": "781e76003713549ab63a91e5afbd09fbed5d0fddb13ac6f359b413eadcdcc2e5"
+    },
+    "decisionContract": {
+      "scheduler": "Integer-ms authored-event stream with seeded dwell, cooldowns, recent history, attention, relaxation, pre-score vetoes and stable tie break. Immutable trace and pure render-time seek; no per-frame randomness or timer-forced action.",
+      "graph": "Conservative closed HOME phrases REST, qualified P2 investigation, and accepted 30.8s reference out-and-back route including FAR site. Only five exercised edges (REST->REST, REST->INVESTIGATE, INVESTIGATE->REST, REST->ROUTE, ROUTE->REST); direct non-rest reselection prevented by positive dwell. No new internal motion or transition.",
+      "interruption": "Requests mid-route deferred to qualified HOME rest exit; not an interruption at arbitrary intermediate pose.",
+      "clock": "P3 preview clamped finite schedule, no modulo wrap, bounded frame delta; existing lifecycle/boot preserved; not final integrated lifecycle qualification."
+    },
+    "scenarios": [
+      {
+        "id": "S02_LONG_REST",
+        "seed": 350603,
+        "status": "PASS",
+        "occupancyMs": {
+          "REST": 36000
+        },
+        "decisions": 3,
+        "traceSHA256": "b6c3306308bc4d0886ebee757605e2f0c6c5e09870a70a93bdd2a837ffcd8996"
+      },
+      {
+        "id": "S04_UNREACHABLE",
+        "seed": 350603,
+        "status": "PASS",
+        "occupancyMs": {
+          "REST": 18000
+        },
+        "decisions": 1,
+        "traceSHA256": "e82b890534856254baed532dd021e13dff3e59f6266c7d103b5629a490f3bf20"
+      },
+      {
+        "id": "S05_NO_ELIGIBLE",
+        "seed": 350604,
+        "status": "PASS",
+        "occupancyMs": {
+          "REST": 18000
+        },
+        "decisions": 2,
+        "traceSHA256": "bbb62df30736de6480f99dd26ea58d70b4e8b2a2fea1fbdc79487eeffc14e457"
+      },
+      {
+        "id": "S06_REPLAY_CADENCE",
+        "seed": 350603,
+        "status": "PASS",
+        "occupancyMs": {
+          "REST": 31200,
+          "INVESTIGATE": 10000,
+          "ROUTE": 30800
+        },
+        "decisions": 4,
+        "traceSHA256": "7f6fc0077220319803f2b322560c71b53e9ae217eca045082c269d5a26bc8e0e",
+        "cadences": [
+          {
+            "fps": 24,
+            "samples": 1729
+          },
+          {
+            "fps": 30,
+            "samples": 2161
+          },
+          {
+            "fps": 60,
+            "samples": 4321
+          },
+          {
+            "fps": "jittered",
+            "samples": 2223
+          }
+        ],
+        "identicalTrace": true,
+        "cooldownVeto": true
+      },
+      {
+        "id": "S07_INTERRUPTION",
+        "seed": 350604,
+        "status": "PASS",
+        "occupancyMs": {
+          "REST": 17200,
+          "ROUTE": 30800
+        },
+        "decisions": 2,
+        "traceSHA256": "2cbb8edb5fa4457585dcc589e251e149bcb4f1a579a09f62a12933dfb7806821",
+        "routeStartMs": 3600,
+        "midHopRequestMs": 9500,
+        "qualifiedExitMs": 34400,
+        "exitAction": "REST"
+      }
+    ],
+    "newCompositionJoins": {
+      "count": 6,
+      "maxMeshDelta": 3.434752482434078e-16,
+      "maxRootDelta": 0,
+      "maxHeadingDelta": 2.4492935982947064e-16,
+      "maxPawDelta": 0,
+      "allFourStance": true
+    },
+    "native": {
+      "webgl2P4": {
+        "scenarios": 5,
+        "stillSamples": 113,
+        "normalSpeedClipFrames": 180,
+        "total": 293
+      },
+      "forcedWebgl1P3s": {
+        "scenarios": 2,
+        "samples": 18
+      },
+      "total": 311,
+      "glErrors": 0,
+      "pageErrors": 0,
+      "exactRenderedPlanMatchesDecisionTrace": true,
+      "review": "18 selected actual native crops, original full scene screenshots, normal-speed selected-action excerpts; no continuous real-time human playback or hardware performance claim."
+    },
+    "archive": {
+      "url": "https://drive.google.com/file/d/18DwqW5Rd7bZvq9QopbA8IrxcZT7GzbeQ/view?usp=drivesdk",
+      "fileId": "18DwqW5Rd7bZvq9QopbA8IrxcZT7GzbeQ",
+      "bytes": 22354868,
+      "sha256": "083ec07c44a8eb443f3a98aea0e46e21117031bdd4221ff26bab0ae06322cfc6",
+      "verifiedMembers": 157,
+      "qualificationSHA256": "9d78a1c9fa675b9c60231b53cf8efc55070cb8c5e23be6c0e21d8b1ee29e2d4d",
+      "driveSizeAndParentReadback": true
+    },
+    "visual": {
+      "investigation": {
+        "filename": "Harvest-P3-autonomous-investigation.mp4",
+        "frames": 120,
+        "fps": 12,
+        "durationSeconds": 10,
+        "sha256": "a5a9bad27f20b6396167a924a316c5b81bfcadda29e090f2fa6c0b3d6b4b32ee"
+      },
+      "interruption": {
+        "filename": "Harvest-P3-committed-hop.mp4",
+        "frames": 60,
+        "fps": 12,
+        "durationSeconds": 5,
+        "sha256": "6242d4768c0fd833dad4f314dc2cbd62fcd57b45e37868939906fd7592807f1d"
+      },
+      "review": {
+        "filename": "Harvest-P3-native-review.jpg",
+        "sha256": "7e9a312fa3f0f45e68e0e85096a765f6d5e2d9b7c651f4d328ce9a1dcdef221e"
+      }
+    },
+    "negativeEvidence": "P0–P2 receipts untouched. P3 pre-fix terminal rest classification inherited ATTEND at exact 1.2s endpoint despite preserved rest geometry. Original source, native trace and representative endpoint frames retained; exact REST classification corrected and five native scenarios rerun.",
+    "limitations": [
+      "Finite authored event stream, not continuous live sensor ingestion; closed phrase decisions, not independent selection of intermediate P2 poses.",
+      "Native software Chromium/SwiftShader, local preview import transport and boot bypass; hardware, production authenticated manifest/startup, long-horizon unseen replay and integrated lifecycle remain later gates.",
+      "No new dependencies, geometry or engine mutation; no P4 repertoire, publication, or repetition of completed P0–P2 qualification."
+    ],
+    "next": "STOP_AT_P3; P4 repertoire expansion requires separate owner-directed continuation. P5 integration/release held."
+  },
+  "p4": {
+    "schema": "GEN3506_P4_S09_BOUNDED_REPERTOIRE_QUALIFICATION_V1",
+    "parent": "cb295aabe69688afcfc9c0e7eafce16b0d5d231f",
+    "disposition": "P4_CLOSED_BOUNDED_DEEP_REST_ADMITTED_GROOMING_REJECTED_DISABLED",
+    "specReceipt": 7260737449,
+    "p3Receipt": 7261992889,
+    "source": {
+      "behavior-repertoire.v1.mjs": {
+        "sha": "cd457e12e108e60582e06ebf4219e4d1e79b923f",
+        "sha256": "c5be52d640bf3503673806f94315db1c509dc83fad23e92054870c574a14c45a"
+      },
+      "behavior-repertoire.scenario.v1.json": {
+        "sha": "fbb039e7c3a4a3fdb71e649a1d5a07ffd6ab50bd",
+        "sha256": "2a2e75323aa524c66e8db32ac2d44bd467b7261293cac7b7b25798755885333c"
+      },
+      "behavior-repertoire.v1.test.mjs": {
+        "sha": "0e0c3add76d299bd8d6b8ebcc1256b4f03495e56",
+        "sha256": "8672adf4cc43332ff6450a4f1520e41e0b24f0024999e74416bf46d2ecb29066"
+      },
+      "behavior-autonomy.v1.mjs": {
+        "sha": "560ab757edcd3d4294aa8853411488a767eac73b",
+        "sha256": "b31f326e0b26b8e8496ca1934a40e15fea428d111498bf1cd9226eec25c5de3f"
+      },
+      "harvest.motion.js": {
+        "sha": "efb48ca90e1448d1fc396d2e05e3b7c54bb5672f",
+        "sha256": "6fa518fe24543eb3da9e17abd45f8adacb28e9f1c4ff065451ce92377a9b9bd8"
+      },
+      "preview.mjs": {
+        "sha": "0a5e177711bc05d69e49257a5e0508d59d26f169",
+        "sha256": "3f331d4d05042906f904bf433c2a34790c9bbb82248aac0ca9ddb288c7cb7e96"
+      }
+    },
+    "preserved": {
+      "artSHA256": "781e76003713549ab63a91e5afbd09fbed5d0fddb13ac6f359b413eadcdcc2e5",
+      "rabbitGitBlob": "5b8300ff50216506fe7df4692e505e02fea57e9d",
+      "P2SamplerGitBlob": "cd76792ef3542c2c43cb6a7169ea679f99cf314e",
+      "engineUnchanged": true,
+      "default": "Gen3505 reference default/fallback unchanged; P3 graph remains default for P3_AUTONOMY; P4 graph explicit P4_AUTONOMY opt-in"
+    },
+    "behaviors": {
+      "DEEP_REST": {
+        "mechanical": {
+          "id": "DEEP_REST",
+          "samples": 321,
+          "failures": [],
+          "maxError": 0.0000026125717030317436,
+          "minY": -2.498001805406602e-16,
+          "minRatio": 0.48816438239203236,
+          "minMargin": 0.30693211656938557,
+          "minFaceGap": 0.7780846593311678,
+          "noseAtRest": [
+            0.009885732698187107,
+            1.2710415323584328,
+            1.2903905078149798
+          ],
+          "noseAtDwell": [
+            0.009885732698187107,
+            0.9960215268184774,
+            1.2247457094319438
+          ],
+          "closure": 0
+        },
+        "collisionScreen": {
+          "poses": 41,
+          "maxNonadjacentCrossings": 0,
+          "maxNewVsRest": 0,
+          "method": "Noncoplanar interior segment-triangle intersection, adjacent faces excluded; sampled not exhaustive."
+        },
+        "native": {
+          "frames": 96,
+          "fps": 12,
+          "durationSeconds": 8,
+          "backend": "P4",
+          "retainedResumedAndBoundaryRecords": 34,
+          "retainedErrors": 0
+        },
+        "disposition": "PASS_BOUNDED_SUPPORTED_SEATED_LOWERING"
+      },
+      "GROOM": {
+        "mechanical": {
+          "id": "GROOM",
+          "samples": 321,
+          "failures": [],
+          "maxError": 0.0000029789417651838627,
+          "minY": -2.7755575615628914e-16,
+          "minRatio": 0.010107398963703804,
+          "minMargin": 0.156234913892201,
+          "minFaceGap": 0.09905275069982478,
+          "noseAtRest": [
+            0.009885732698187107,
+            1.2710415323584328,
+            1.2903905078149798
+          ],
+          "noseAtDwell": [
+            0.027790408494958938,
+            0.875411426476837,
+            1.0117526279907945
+          ],
+          "closure": 0
+        },
+        "collisionScreen": {
+          "poses": 43,
+          "maxNonadjacentCrossings": 366,
+          "maxNewVsRest": 366,
+          "method": "Noncoplanar interior segment-triangle intersection, adjacent faces excluded; sampled not exhaustive."
+        },
+        "native": {
+          "frames": 96,
+          "fps": 12,
+          "durationSeconds": 8,
+          "backend": "P4",
+          "retainedResumedAndBoundaryRecords": 46,
+          "retainedErrors": 0
+        },
+        "disposition": "REJECTED_DISABLED_NONADJACENT_CROSSINGS_AND_UNQUALIFIED_CONTACT"
+      }
+    },
+    "s09": {
+      "disposition": "PASS_BOUNDED_ADMISSION_AND_NEGATIVE_CUSTODY",
+      "planSHA256": "1ddf964f496c3028f6c4b34bd9f6ca0b254b30b453a57d950ad4f7160ddea2ea",
+      "qualifiedEdges": [
+        "REST->DEEP_REST",
+        "DEEP_REST->REST"
+      ],
+      "admittedActions": [
+        "DEEP_REST"
+      ],
+      "disabled": [
+        "GROOM"
+      ],
+      "joins": [
+        {
+          "t": 0,
+          "mesh": 2.920540795418237e-15,
+          "paw": 5.79553433516819e-16,
+          "rootY": 4.163336342344337e-16,
+          "stance": true
+        },
+        {
+          "t": 1.8,
+          "mesh": 2.808666774861361e-15,
+          "paw": 4.1261629522333654e-16,
+          "rootY": 4.440892098500626e-16,
+          "stance": true
+        },
+        {
+          "t": 6,
+          "mesh": 2.010699415441723e-15,
+          "paw": 1.0448048107080504e-15,
+          "rootY": 3.608224830031759e-16,
+          "stance": true
+        },
+        {
+          "t": 8,
+          "mesh": 2.2644195468014707e-15,
+          "paw": 2.482534153247273e-16,
+          "rootY": 3.3306690738754696e-16,
+          "stance": true
+        },
+        {
+          "timeMs": 3600,
+          "mesh": 0,
+          "paw": 0
+        },
+        {
+          "timeMs": 11600,
+          "mesh": 2.2644195468014707e-15,
+          "paw": 2.482534153247273e-16
+        }
+      ],
+      "exactForcedSourceMatches": 7,
+      "native": {
+        "WEBGL2": {
+          "samples": 11,
+          "implementation": "P4",
+          "errors": 0,
+          "exactPlanEquality": true
+        },
+        "P3s": {
+          "samples": 11,
+          "implementation": "P3s",
+          "errors": 0,
+          "exactPlanEquality": true
+        }
+      },
+      "testOutputSHA256": "abd7ac902b26f25a59c252213a3f29e61620a07645886f6f6fc66fac5823bb44"
+    },
+    "visual": {
+      "Harvest-P4-deeper-relaxation.mp4": {
+        "bytes": 281777,
+        "sha256": "d7d31606b379c2ec60551d1c3a21f1f57dd992690e186c0b2b31bee21526e36b",
+        "width": 540,
+        "height": 960,
+        "r_frame_rate": "12/1",
+        "duration": "8.000000",
+        "nb_frames": "96",
+        "side_data_list": [
+          {}
+        ]
+      },
+      "Harvest-P4-grooming-rejected.mp4": {
+        "bytes": 312384,
+        "sha256": "2a39d8450574e9a2f5211a9c4e8daf22835e3d63d642f5b9125851e486b5f6b7",
+        "width": 540,
+        "height": 960,
+        "r_frame_rate": "12/1",
+        "duration": "8.000000",
+        "nb_frames": "96",
+        "side_data_list": [
+          {}
+        ]
+      },
+      "Harvest-P4-native-review.jpg": {
+        "bytes": 365287,
+        "sha256": "3118990ddbfbceefd7b772ae0788b867f6a5df5c2179488e2b1f88eec545ebf7"
+      }
+    },
+    "review": "Reviewed ordered actual native crops at rest, entry, dwell/contact attempt and return. Modest lowered seated posture reads as a supported quiet rest; not a prone tuck, sleep, or eyelid movement. Grooming paw approaches muzzle but cannot establish credible intended contact and has 366 nonadjacent triangle crossings. Do not admit. Full 8-second normal-speed videos at 12 fps are for independent playback; assistant reviewed ordered frames, not continuous human playback.",
+    "limitations": [
+      "Finite bounded authored attempts, not proof grooming impossible under all existing-rig poses; rejected rather than expand rig or search indefinitely.",
+      "Uniform surface vertex centroid projection and paw center polygon are support proxies, not mass/force or animal physiology. Face-gap measured on selected vertices, not proof of surface contact.",
+      "Native software Chromium/SwiftShader and original art; local module import transport and boot bypass, not hardware or final authenticated production startup.",
+      "Initial parallel capture timed out after 69 relaxation and 57 grooming screenshots; resumed missing frames sequentially, checked seven boundary/dwell times per behavior, retained complete normal-speed frames and resumed/boundary records; earlier in-memory per-frame logs lost on timeout.",
+      "No new micro deformation: existing micro-motion system remains preserved, masked off during new dynamic specimen to avoid unqualified layering.",
+      "Only qualified closed HOME phrase and two edges admitted. No P5 execution, merge or publication."
+    ],
+    "status": "P4_CLOSED_BOUNDED_DEEP_REST_ADMITTED_GROOMING_REJECTED_DISABLED",
+    "archive": {
+      "url": "https://drive.google.com/file/d/1qsaNMzlUaY7OfAB6mVg3bLq1vmr2ZMxb/view",
+      "fileId": "1qsaNMzlUaY7OfAB6mVg3bLq1vmr2ZMxb",
+      "bytes": 29811077,
+      "sha256": "f031653cf2f8ab33b085037ac6712f7224ae2291f807afe24e5c708d23c500d0",
+      "verifiedMembers": 83,
+      "qualificationSHA256": "9b0adc1b9c72ebbef95582bec9c679d41f87708d3f2ae359ed5b2dc07ba30e63",
+      "driveSizeAndParentReadback": true
+    },
+    "sourceCustody": "https://drive.google.com/file/d/1ny7U7tgCKZSTfXn66e22oNdHZh-2Ao43/view",
+    "qualificationRecord": "https://drive.google.com/file/d/1XeZOMvJ0thH238jq_3yKAXkmdC1mKLyn/view",
+    "next": "STOP_AT_P4. P5 integrated qualification requires separate owner-directed continuation; do not reopen rejected grooming absent explicit authority/evidence. Final authenticated manifest and exact candidate binding pending; no publication without fresh KEEP."
+  },
+  "p5": {
+    "schema": "GEN3506_P5_INTEGRATION_CHECKPOINT_v1",
+    "parent": "32e9059ff5b8f6fcff5c0565379f6ef6b265478e",
+    "disposition": "P5_INTEGRATED_DECISION_PASS_NATIVE_PARTIAL_HOLD",
+    "source": {
+      "asset-manifest.json": {
+        "sha": "a2270e14ae3e2ba6e7091aa4cbea3f833448954b",
+        "sha256": "50dfc1113e42613fc45895347e23ba62496c61ba22196fc1528b8a76a9498a7a"
+      },
+      "boot.mjs": {
+        "sha": "4c4ee6ac11d2d9b460349e23b61a0469334c6f35",
+        "sha256": "7d763a472b7ce344626d92f201944ddf56363090bf88283a8e6f59884ad17ed3"
+      },
+      "index.html": {
+        "sha": "5b85c95365606cb3d305fbaecf8994b2dc43a97e",
+        "sha256": "857d281bdf9d340737a7550a98ccb19fe2eed09e4c10414af8d5241080e1035f"
+      },
+      "integrity.mjs": {
+        "sha": "d72206e52a9c9cb724582c66aa8414944c9943cd",
+        "sha256": "1325f7c3b85cbd2c9f4a6e60d45d142376c25f263bc1304aff71bdb9856779b4"
+      },
+      "preview.mjs": {
+        "sha": "84da5c1598927805c93836d8d0e338a0556eefb9",
+        "sha256": "1916ba391bab32f70c01c5c3851763121d31e242e56339ed21cb75cff3044e31"
+      },
+      "behavior-encounter.v1.mjs": {
+        "sha": "d9522a7a3d923b536940de7e422ecc6f0f048e26",
+        "sha256": "9fc0759012b51b6b75f241bdfb73841d3b21b7aa6a0f3ace552ccad92b290f16"
+      },
+      "behavior-encounter.v1.test.mjs": {
+        "sha": "a40c9dba44caa1cae956b8c55508bbccaf1085ce",
+        "sha256": "98260f4885add54aecd1c1cebdb84914e4efdfdf28b94062fc032db7aace9b47"
+      }
+    },
+    "manifestSHA256": "50dfc1113e42613fc45895347e23ba62496c61ba22196fc1528b8a76a9498a7a",
+    "rendererSHA256": "6fa518fe24543eb3da9e17abd45f8adacb28e9f1c4ff065451ce92377a9b9bd8",
+    "decisionEvidenceSHA256": "c05bd0d215a1f587b0fe577db8db5c9c6330d9feb24bb1d8d2e450bdfdc90e0e",
+    "decisionScenarios": [
+      {
+        "id": "S02_LONG_REST",
+        "seed": 350603,
+        "durationMs": 36000,
+        "occupancy": {
+          "REST": 36000
+        },
+        "counts": {
+          "REST": 30
+        },
+        "decisions": 3,
+        "cadences": {
+          "24": {
+            "samples": 864,
+            "trace": "79c751af0f57ae27a85c96b9a9611bc1ec8ea4e5785f1bafe21c2e67eb269e46"
+          },
+          "30": {
+            "samples": 1080,
+            "trace": "79c751af0f57ae27a85c96b9a9611bc1ec8ea4e5785f1bafe21c2e67eb269e46"
+          },
+          "60": {
+            "samples": 2161,
+            "trace": "79c751af0f57ae27a85c96b9a9611bc1ec8ea4e5785f1bafe21c2e67eb269e46"
+          },
+          "jitter": {
+            "samples": 1112,
+            "trace": "79c751af0f57ae27a85c96b9a9611bc1ec8ea4e5785f1bafe21c2e67eb269e46"
+          }
+        },
+        "traceSHA256": "79c751af0f57ae27a85c96b9a9611bc1ec8ea4e5785f1bafe21c2e67eb269e46"
+      },
+      {
+        "id": "S04_UNREACHABLE",
+        "seed": 350603,
+        "durationMs": 18000,
+        "occupancy": {
+          "REST": 18000
+        },
+        "counts": {
+          "REST": 15
+        },
+        "decisions": 1,
+        "cadences": {
+          "24": {
+            "samples": 433,
+            "trace": "fba30df64ce8f9e8fd83ff0b85bbe01836b497408b16ab58eda2f1aab935e1c3"
+          },
+          "30": {
+            "samples": 540,
+            "trace": "fba30df64ce8f9e8fd83ff0b85bbe01836b497408b16ab58eda2f1aab935e1c3"
+          },
+          "60": {
+            "samples": 1080,
+            "trace": "fba30df64ce8f9e8fd83ff0b85bbe01836b497408b16ab58eda2f1aab935e1c3"
+          },
+          "jitter": {
+            "samples": 557,
+            "trace": "fba30df64ce8f9e8fd83ff0b85bbe01836b497408b16ab58eda2f1aab935e1c3"
+          }
+        },
+        "traceSHA256": "fba30df64ce8f9e8fd83ff0b85bbe01836b497408b16ab58eda2f1aab935e1c3"
+      },
+      {
+        "id": "S05_NO_ELIGIBLE",
+        "seed": 350604,
+        "durationMs": 18000,
+        "occupancy": {
+          "REST": 18000
+        },
+        "counts": {
+          "REST": 15
+        },
+        "decisions": 2,
+        "cadences": {
+          "24": {
+            "samples": 433,
+            "trace": "c482f4b6de73dd058cfbd4aa01ac4631bf6a32ea5ab2dc9f9504ec12c7f97987"
+          },
+          "30": {
+            "samples": 540,
+            "trace": "c482f4b6de73dd058cfbd4aa01ac4631bf6a32ea5ab2dc9f9504ec12c7f97987"
+          },
+          "60": {
+            "samples": 1080,
+            "trace": "c482f4b6de73dd058cfbd4aa01ac4631bf6a32ea5ab2dc9f9504ec12c7f97987"
+          },
+          "jitter": {
+            "samples": 557,
+            "trace": "c482f4b6de73dd058cfbd4aa01ac4631bf6a32ea5ab2dc9f9504ec12c7f97987"
+          }
+        },
+        "traceSHA256": "c482f4b6de73dd058cfbd4aa01ac4631bf6a32ea5ab2dc9f9504ec12c7f97987"
+      },
+      {
+        "id": "S06_REPLAY_CADENCE",
+        "seed": 350603,
+        "durationMs": 72000,
+        "occupancy": {
+          "REST": 31200,
+          "INVESTIGATE": 10000,
+          "ROUTE": 30800
+        },
+        "counts": {
+          "REST": 26,
+          "INVESTIGATE": 1,
+          "ROUTE": 1
+        },
+        "decisions": 4,
+        "cadences": {
+          "24": {
+            "samples": 1729,
+            "trace": "0d214c3d48b97d5e4c4cec57e950b9b819d97559ce148dc5b621185872a3d889"
+          },
+          "30": {
+            "samples": 2161,
+            "trace": "0d214c3d48b97d5e4c4cec57e950b9b819d97559ce148dc5b621185872a3d889"
+          },
+          "60": {
+            "samples": 4321,
+            "trace": "0d214c3d48b97d5e4c4cec57e950b9b819d97559ce148dc5b621185872a3d889"
+          },
+          "jitter": {
+            "samples": 2223,
+            "trace": "0d214c3d48b97d5e4c4cec57e950b9b819d97559ce148dc5b621185872a3d889"
+          }
+        },
+        "traceSHA256": "0d214c3d48b97d5e4c4cec57e950b9b819d97559ce148dc5b621185872a3d889"
+      },
+      {
+        "id": "S07_INTERRUPTION",
+        "seed": 350604,
+        "durationMs": 48000,
+        "occupancy": {
+          "REST": 17200,
+          "ROUTE": 30800
+        },
+        "counts": {
+          "REST": 15,
+          "ROUTE": 1
+        },
+        "decisions": 2,
+        "cadences": {
+          "24": {
+            "samples": 1153,
+            "trace": "c6bba4bea579b1796648fb669b5116fb0323052175af23cbe60457eeaac8dbaf"
+          },
+          "30": {
+            "samples": 1441,
+            "trace": "c6bba4bea579b1796648fb669b5116fb0323052175af23cbe60457eeaac8dbaf"
+          },
+          "60": {
+            "samples": 2881,
+            "trace": "c6bba4bea579b1796648fb669b5116fb0323052175af23cbe60457eeaac8dbaf"
+          },
+          "jitter": {
+            "samples": 1482,
+            "trace": "c6bba4bea579b1796648fb669b5116fb0323052175af23cbe60457eeaac8dbaf"
+          }
+        },
+        "traceSHA256": "c6bba4bea579b1796648fb669b5116fb0323052175af23cbe60457eeaac8dbaf"
+      },
+      {
+        "id": "S10_MULTIMINUTE",
+        "seed": 350603,
+        "durationMs": 300000,
+        "occupancy": {
+          "REST": 235200,
+          "INVESTIGATE": 10000,
+          "ROUTE": 30800,
+          "DEEP_REST": 24000
+        },
+        "counts": {
+          "REST": 196,
+          "INVESTIGATE": 1,
+          "ROUTE": 1,
+          "DEEP_REST": 3
+        },
+        "decisions": 9,
+        "cadences": {
+          "24": {
+            "samples": 7201,
+            "trace": "9b3fcac1431199d6e7999662548da0a732f8c06fbb4487341a286c1817316f56"
+          },
+          "30": {
+            "samples": 9000,
+            "trace": "9b3fcac1431199d6e7999662548da0a732f8c06fbb4487341a286c1817316f56"
+          },
+          "60": {
+            "samples": 18000,
+            "trace": "9b3fcac1431199d6e7999662548da0a732f8c06fbb4487341a286c1817316f56"
+          },
+          "jitter": {
+            "samples": 9259,
+            "trace": "9b3fcac1431199d6e7999662548da0a732f8c06fbb4487341a286c1817316f56"
+          }
+        },
+        "traceSHA256": "9b3fcac1431199d6e7999662548da0a732f8c06fbb4487341a286c1817316f56"
+      },
+      {
+        "id": "S10_MULTIMINUTE",
+        "seed": 350603,
+        "durationMs": 600000,
+        "occupancy": {
+          "REST": 464400,
+          "INVESTIGATE": 50000,
+          "ROUTE": 61600,
+          "DEEP_REST": 24000
+        },
+        "counts": {
+          "REST": 387,
+          "INVESTIGATE": 5,
+          "ROUTE": 2,
+          "DEEP_REST": 3
+        },
+        "decisions": 18,
+        "cadences": {
+          "24": {
+            "samples": 14400,
+            "trace": "3a2489187a5fe0c50e0ba097c48a380a9f354ff4bf84de667563b676575946b6"
+          },
+          "30": {
+            "samples": 18000,
+            "trace": "3a2489187a5fe0c50e0ba097c48a380a9f354ff4bf84de667563b676575946b6"
+          },
+          "60": {
+            "samples": 36001,
+            "trace": "3a2489187a5fe0c50e0ba097c48a380a9f354ff4bf84de667563b676575946b6"
+          },
+          "jitter": {
+            "samples": 18519,
+            "trace": "3a2489187a5fe0c50e0ba097c48a380a9f354ff4bf84de667563b676575946b6"
+          }
+        },
+        "traceSHA256": "3a2489187a5fe0c50e0ba097c48a380a9f354ff4bf84de667563b676575946b6"
+      },
+      {
+        "id": "S01_SHORT_VISIT",
+        "seed": 350603,
+        "first15s": [
+          {
+            "id": "REST",
+            "start": 0,
+            "end": 1200,
+            "edge": "REST->REST"
+          },
+          {
+            "id": "REST",
+            "start": 1200,
+            "end": 2400,
+            "edge": "REST->REST"
+          },
+          {
+            "id": "REST",
+            "start": 2400,
+            "end": 3600,
+            "edge": "REST->REST"
+          },
+          {
+            "id": "REST",
+            "start": 3600,
+            "end": 4800,
+            "edge": "REST->REST"
+          },
+          {
+            "id": "REST",
+            "start": 4800,
+            "end": 6000,
+            "edge": "REST->REST"
+          },
+          {
+            "id": "REST",
+            "start": 6000,
+            "end": 7200,
+            "edge": "REST->REST"
+          },
+          {
+            "id": "REST",
+            "start": 7200,
+            "end": 8400,
+            "edge": "REST->REST"
+          },
+          {
+            "id": "REST",
+            "start": 8400,
+            "end": 9600,
+            "edge": "REST->REST"
+          },
+          {
+            "id": "REST",
+            "start": 9600,
+            "end": 10800,
+            "edge": "REST->REST"
+          },
+          {
+            "id": "REST",
+            "start": 10800,
+            "end": 12000,
+            "edge": "REST->REST"
+          },
+          {
+            "id": "REST",
+            "start": 12000,
+            "end": 13200,
+            "edge": "REST->REST"
+          },
+          {
+            "id": "REST",
+            "start": 13200,
+            "end": 14400,
+            "edge": "REST->REST"
+          },
+          {
+            "id": "REST",
+            "start": 14400,
+            "end": 15600,
+            "edge": "REST->REST"
+          }
+        ]
+      },
+      {
+        "id": "S10_MULTIMINUTE",
+        "seed": 350604,
+        "durationMs": 300000,
+        "occupancy": {
+          "REST": 215200,
+          "INVESTIGATE": 30000,
+          "DEEP_REST": 24000,
+          "ROUTE": 30800
+        },
+        "counts": {
+          "REST": 180,
+          "INVESTIGATE": 3,
+          "DEEP_REST": 3,
+          "ROUTE": 1
+        },
+        "decisions": 9,
+        "cadences": {
+          "24": {
+            "samples": 7201,
+            "trace": "669a254d48c85bde2f9c948c5070ff0d747a6717a2b734fa26c9c6d57db9ebc0"
+          },
+          "30": {
+            "samples": 9000,
+            "trace": "669a254d48c85bde2f9c948c5070ff0d747a6717a2b734fa26c9c6d57db9ebc0"
+          },
+          "60": {
+            "samples": 18000,
+            "trace": "669a254d48c85bde2f9c948c5070ff0d747a6717a2b734fa26c9c6d57db9ebc0"
+          },
+          "jitter": {
+            "samples": 9259,
+            "trace": "669a254d48c85bde2f9c948c5070ff0d747a6717a2b734fa26c9c6d57db9ebc0"
+          }
+        },
+        "traceSHA256": "669a254d48c85bde2f9c948c5070ff0d747a6717a2b734fa26c9c6d57db9ebc0"
+      },
+      {
+        "id": "S10_MULTIMINUTE",
+        "seed": 350604,
+        "durationMs": 600000,
+        "occupancy": {
+          "REST": 435600,
+          "INVESTIGATE": 40000,
+          "DEEP_REST": 32000,
+          "ROUTE": 92400
+        },
+        "counts": {
+          "REST": 363,
+          "INVESTIGATE": 4,
+          "DEEP_REST": 4,
+          "ROUTE": 3
+        },
+        "decisions": 18,
+        "cadences": {
+          "24": {
+            "samples": 14400,
+            "trace": "caffcdb503f2acdce4b92891ff7abc2185f1ed9fa7d604b7ce60a0ebcdc77968"
+          },
+          "30": {
+            "samples": 18000,
+            "trace": "caffcdb503f2acdce4b92891ff7abc2185f1ed9fa7d604b7ce60a0ebcdc77968"
+          },
+          "60": {
+            "samples": 36001,
+            "trace": "caffcdb503f2acdce4b92891ff7abc2185f1ed9fa7d604b7ce60a0ebcdc77968"
+          },
+          "jitter": {
+            "samples": 18519,
+            "trace": "caffcdb503f2acdce4b92891ff7abc2185f1ed9fa7d604b7ce60a0ebcdc77968"
+          }
+        },
+        "traceSHA256": "caffcdb503f2acdce4b92891ff7abc2185f1ed9fa7d604b7ce60a0ebcdc77968"
+      },
+      {
+        "id": "S01_SHORT_VISIT",
+        "seed": 350604,
+        "first15s": [
+          {
+            "id": "REST",
+            "start": 0,
+            "end": 1200,
+            "edge": "REST->REST"
+          },
+          {
+            "id": "REST",
+            "start": 1200,
+            "end": 2400,
+            "edge": "REST->REST"
+          },
+          {
+            "id": "REST",
+            "start": 2400,
+            "end": 3600,
+            "edge": "REST->REST"
+          },
+          {
+            "id": "INVESTIGATE",
+            "start": 3600,
+            "end": 13600,
+            "edge": "REST->INVESTIGATE"
+          },
+          {
+            "id": "REST",
+            "start": 13600,
+            "end": 14800,
+            "edge": "INVESTIGATE->REST"
+          },
+          {
+            "id": "REST",
+            "start": 14800,
+            "end": 16000,
+            "edge": "REST->REST"
+          }
+        ]
+      }
+    ],
+    "nativeSoftwareWebgl2": [
+      {
+        "label": "baseline",
+        "seed": 350603,
+        "nativeSamples": 29,
+        "commonSamples": 29,
+        "implementation": "P4",
+        "errorCount": 0,
+        "medianSubmissionMs": 77.29999999981374,
+        "maxSubmissionMs": 128.8999999994412,
+        "medianUploadBytes": 276240,
+        "drawCalls": [
+          6,
+          6
+        ],
+        "lifecycle": null
+      },
+      {
+        "label": "candidate",
+        "seed": 350603,
+        "nativeSamples": 59,
+        "commonSamples": 29,
+        "implementation": "P4",
+        "errorCount": 0,
+        "medianSubmissionMs": 8.600000000558794,
+        "maxSubmissionMs": 174.70000000018626,
+        "medianUploadBytes": 235536,
+        "drawCalls": [
+          6,
+          6
+        ],
+        "lifecycle": {
+          "a": {
+            "time": 5.016699999999999,
+            "playing": false,
+            "frame": 602,
+            "backend": "WEBGL2",
+            "scene": {
+              "backend": "WEBGL2",
+              "playing": false,
+              "frames": 70,
+              "privateRabbitAttached": true,
+              "artisticAcceptance": "REFINEMENT_CANDIDATE_OWNER_REVIEW_PENDING",
+              "candidate": "A7/R8b/C13m2-GH1-RS1-LR1/M8-L5S1-P4c-C1",
+              "sceneType": "SOURCE_ART_HYBRID_NATIVE_CHARACTER_V10",
+              "publicationAuthorized": false
+            },
+            "reduced": false,
+            "canvas": [
+              1672,
+              941
+            ],
+            "art": [
+              1672,
+              941
+            ],
+            "glError": 0
+          },
+          "b": {
+            "time": 5.016699999999999,
+            "playing": false,
+            "frame": 602,
+            "backend": "WEBGL2",
+            "scene": {
+              "backend": "WEBGL2",
+              "playing": false,
+              "frames": 70,
+              "privateRabbitAttached": true,
+              "artisticAcceptance": "REFINEMENT_CANDIDATE_OWNER_REVIEW_PENDING",
+              "candidate": "A7/R8b/C13m2-GH1-RS1-LR1/M8-L5S1-P4c-C1",
+              "sceneType": "SOURCE_ART_HYBRID_NATIVE_CHARACTER_V10",
+              "publicationAuthorized": false
+            },
+            "reduced": false,
+            "canvas": [
+              1672,
+              941
+            ],
+            "art": [
+              1672,
+              941
+            ],
+            "glError": 0
+          },
+          "c": {
+            "time": 5.016699999999999,
+            "playing": false,
+            "frame": 602,
+            "backend": "WEBGL2",
+            "scene": {
+              "backend": "WEBGL2",
+              "playing": false,
+              "frames": 71,
+              "privateRabbitAttached": true,
+              "artisticAcceptance": "REFINEMENT_CANDIDATE_OWNER_REVIEW_PENDING",
+              "candidate": "A7/R8b/C13m2-GH1-RS1-LR1/M8-L5S1-P4c-C1",
+              "sceneType": "SOURCE_ART_HYBRID_NATIVE_CHARACTER_V10",
+              "publicationAuthorized": false
+            },
+            "reduced": false,
+            "canvas": [
+              1672,
+              941
+            ],
+            "art": [
+              1672,
+              941
+            ],
+            "glError": 0
+          },
+          "d": {
+            "time": 5.0333999999999985,
+            "playing": false,
+            "frame": 604,
+            "backend": "WEBGL2",
+            "scene": {
+              "backend": "WEBGL2",
+              "playing": false,
+              "frames": 73,
+              "privateRabbitAttached": true,
+              "artisticAcceptance": "REFINEMENT_CANDIDATE_OWNER_REVIEW_PENDING",
+              "candidate": "A7/R8b/C13m2-GH1-RS1-LR1/M8-L5S1-P4c-C1",
+              "sceneType": "SOURCE_ART_HYBRID_NATIVE_CHARACTER_V10",
+              "publicationAuthorized": false
+            },
+            "reduced": false,
+            "canvas": [
+              1672,
+              941
+            ],
+            "art": [
+              1672,
+              941
+            ],
+            "glError": 0
+          }
+        }
+      }
+    ],
+    "nativeTraceEvidenceSHA256": "5ee258451b86f58f125140d0501d06b0af9cac5dfa3322cace18e918b984f38c",
+    "integration": {
+      "default": "P4_AUTONOMY through actual boot and authenticated manifest",
+      "session": "600 seconds; qualified terminal HOME rest hold; seeded authored proxy opportunities, not actual sensors",
+      "fallback": "Gen3505 reference cycle retained; invalid encounter plan before attachment chooses reference; exact released baseline retained as rollback",
+      "dependencyClosure": 17,
+      "noNewBehavior": true,
+      "groomingDisabled": true
+    },
+    "limitations": [
+      "Actual HTTPS startup blocked before execution by runtime access policy; no startup pass claimed.",
+      "Native software WebGL2 comparison complete for first seed only, seek-based not wall-clock 600s; no hardware or full S08/S11 claim. Sequential run timed out before second pair.",
+      "Production preflights, all-backend matched comparison, owner accessible preview and fresh KEEP pending.",
+      "No publication."
+    ],
+    "next": "Owner physically review exact product 477130a5 in supplied local previews, including playback cadence and lifecycle. If acceptable, fresh KEEP for this product identity and evidence-only successor head; otherwise identify specific defect for bounded repair. No merge or deployment before KEEP.",
+    "status": "P5_BOUNDED_SOFTWARE_QUALIFICATION_COMPLETE_OWNER_PHYSICAL_DISPOSITION_PENDING",
+    "archive": {
+      "url": "https://drive.google.com/file/d/1ILD3tvLh-MaG_VDTjJC8JK4ttZdkhmm7/view?usp=drivesdk",
+      "bytes": 2916184,
+      "sha256": "3440bc9961e67bfbdd9559713e585d8fc251a652a69689658c2482f1e2641630",
+      "members": 26
+    },
+    "sourceCustody": "https://drive.google.com/file/d/1ll-HIRJlV8yv8I3ZR9ZG5lHbuVXowhzY/view",
+    "qualificationRecord": "https://drive.google.com/file/d/1MILWqR_fh9wimyCBviZ4dzJaanFURNgL/view",
+    "finalQualification": {
+      "schema": "GEN3506_P5_FINAL_BOUNDED_QUALIFICATION_V1",
+      "exactProductCandidate": "477130a537c8f3eab11c7c64090f3b087123b3e2",
+      "baseline": "6b3df1b967127cd06d001b471c14cfd5fca82779",
+      "disposition": "P5_BOUNDED_SOFTWARE_QUALIFICATION_COMPLETE_OWNER_PHYSICAL_DISPOSITION_PENDING",
+      "source": {
+        "index.html": {
+          "gitBlob": "5b85c95365606cb3d305fbaecf8994b2dc43a97e",
+          "sha256": "857d281bdf9d340737a7550a98ccb19fe2eed09e4c10414af8d5241080e1035f"
+        },
+        "boot.mjs": {
+          "gitBlob": "4c4ee6ac11d2d9b460349e23b61a0469334c6f35",
+          "sha256": "7d763a472b7ce344626d92f201944ddf56363090bf88283a8e6f59884ad17ed3"
+        },
+        "integrity.mjs": {
+          "gitBlob": "d72206e52a9c9cb724582c66aa8414944c9943cd",
+          "sha256": "1325f7c3b85cbd2c9f4a6e60d45d142376c25f263bc1304aff71bdb9856779b4"
+        },
+        "asset-manifest.json": {
+          "gitBlob": "a2270e14ae3e2ba6e7091aa4cbea3f833448954b",
+          "sha256": "50dfc1113e42613fc45895347e23ba62496c61ba22196fc1528b8a76a9498a7a"
+        },
+        "art.png": {
+          "gitBlob": "7fa299dfe4977fea9ca5def66db8aa791eb4e64c",
+          "sha256": "781e76003713549ab63a91e5afbd09fbed5d0fddb13ac6f359b413eadcdcc2e5"
+        },
+        "first-party-rabbit.c12.mjs": {
+          "gitBlob": "5b8300ff50216506fe7df4692e505e02fea57e9d",
+          "sha256": "e6268466d484b860c2dde24c1e4d951b6931cea5166cc9d72e3572f5fedaca0a"
+        },
+        "preview.mjs": {
+          "gitBlob": "84da5c1598927805c93836d8d0e338a0556eefb9",
+          "sha256": "1916ba391bab32f70c01c5c3851763121d31e242e56339ed21cb75cff3044e31"
+        },
+        "harvest.motion.js": {
+          "gitBlob": "efb48ca90e1448d1fc396d2e05e3b7c54bb5672f",
+          "sha256": "6fa518fe24543eb3da9e17abd45f8adacb28e9f1c4ff065451ce92377a9b9bd8"
+        },
+        "behavior-program.v1.mjs": {
+          "gitBlob": "cd76792ef3542c2c43cb6a7169ea679f99cf314e",
+          "sha256": "2cf3f8aa3a3b94514ea43c471d7a98d10587fa5d64e201909c3c925d5980ec75"
+        },
+        "behavior-autonomy.v1.mjs": {
+          "gitBlob": "560ab757edcd3d4294aa8853411488a767eac73b",
+          "sha256": "b31f326e0b26b8e8496ca1934a40e15fea428d111498bf1cd9226eec25c5de3f"
+        },
+        "behavior-repertoire.v1.mjs": {
+          "gitBlob": "cd457e12e108e60582e06ebf4219e4d1e79b923f",
+          "sha256": "c5be52d640bf3503673806f94315db1c509dc83fad23e92054870c574a14c45a"
+        },
+        "behavior-encounter.v1.mjs": {
+          "gitBlob": "d9522a7a3d923b536940de7e422ecc6f0f048e26",
+          "sha256": "9fc0759012b51b6b75f241bdfb73841d3b21b7aa6a0f3ace552ccad92b290f16"
+        },
+        "articulated284-adapter.refined.private.mjs": {
+          "gitBlob": "51ef9416a19267777391df94f716a61798e8ed72",
+          "sha256": "26e23e24a029d0b9cfb4dd5c4a39d1a162e42ee48f3a2c290530a0950ee7fdb1"
+        },
+        "../../assets/engine/dgb.native-character-clips.v1.mjs": {
+          "gitBlob": "e003d31d0a6ae158e37fc2a6678c427c01098b03",
+          "sha256": "c5c03fa6c782148e3dca28bfbef3f2bf612280a4f4775ff4198dad11112b556e"
+        },
+        "../../assets/engine/dgb.native-character-gait-coordinator.v1.mjs": {
+          "gitBlob": "0dddde2580350abc8d880e70a1ca30a90c8e867b",
+          "sha256": "a371dcc36933b4e3673da30ef58f2a5e939e5468862986d0c32dd19369975789"
+        },
+        "../../assets/engine/dgb.native-character-ik-contact.v1.mjs": {
+          "gitBlob": "e808fa433f13d75c3e88c7c43ca862367867d9b3",
+          "sha256": "9ab794565d706c76937a6b20cb08e49bab7ac4c9e9fe30ce2422f020e966e1c4"
+        },
+        "../../assets/engine/dgb.native-character-pose-composer.v1.mjs": {
+          "gitBlob": "fb6963182c877f539443ff1970cd7cfdec59e7ff",
+          "sha256": "dc3c5aa92425b9693a0845c074765973929e4ef97285a9465589e8da9bc2f4c7"
+        },
+        "../../assets/engine/dgb.native-character-skeleton.v1.mjs": {
+          "gitBlob": "937fa563cf59c2a83c89df1c99d48c4f29651092",
+          "sha256": "a716d510411bdd493cc968f0d0af07d4cfb064c1e62bf93281a7d16e99097175"
+        },
+        "../../assets/engine/dgb.native-character-skinning.v1.mjs": {
+          "gitBlob": "d4eaa35746f3b5e8bd9e8f4c0d8df8a195150e35",
+          "sha256": "77f485507d3739feb070e3ee9ac7f039567c214ad7e61c332f0259686d47a871"
+        },
+        "../../assets/engine/dgb.native-frame-pipeline.v1.mjs": {
+          "gitBlob": "c6a5d4081193d27cb364b1d1507218e7227a19ee",
+          "sha256": "cdf85836f922bff873d141ce662c8e9e2fdfc3d865df886eeb8830ef5a09e2bb"
+        },
+        "../../assets/engine/dgb.native-material-light.v1.mjs": {
+          "gitBlob": "bd7b29bd5ff2f008c41deaf9630d19f2a82e9c68",
+          "sha256": "3d871aababf1282c337308f61fa0e2a08231341f9c03938c59e150d8320c04f0"
+        },
+        "../../assets/engine/dgb.native-scene-spatial.v1.mjs": {
+          "gitBlob": "483736aaf4448e36bc3412c0fc8671f9556539c5",
+          "sha256": "ca734fb46168d3c4872bfe5839618282347005147119163136859cd393270708"
+        },
+        "../../assets/engine/dgb.native-webgl-device.v1.mjs": {
+          "gitBlob": "044fc3b67468072ce2574e324c371bb18f4fecc8",
+          "sha256": "fb278e1c7a3145a9a01051845b76d291e4b0f514b091c9b9d1b12c77e3c0f800"
+        },
+        "baseline-renderer": {
+          "gitBlob": "2c0e595624408685a74b539b5de9418154e2046d",
+          "sha256": "e353c25d89aabcddc8adeb715ac0846d88df92621b31a769d7d5c35d924dee8b"
+        },
+        "baseline-preview": {
+          "gitBlob": "1b15e685e4bfb204e85c1e866ee32fda7ec0f8e0",
+          "sha256": "a2e3f748a2c7a653802e14184591a94a7c428f04750e3ba4c7ddf33810066ff2"
+        }
+      },
+      "preflights": {
+        "generosity-harvest": {
+          "run": 46309184971,
+          "artifact": 15329376263,
+          "sha256": "ff9f87bb66d1d8f00af0e19c27322d2043444c9f1d30a7b86a5aaecabd231ce0",
+          "receipt": {
+            "schema": "PUBLICATION_FAST_PREFLIGHT_RECEIPT_v1",
+            "targetSha": "477130a537c8f3eab11c7c64090f3b087123b3e2",
+            "surfaceId": "generosity-harvest",
+            "result": "PREFLIGHT_PASS",
+            "checks": {
+              "authorizedRuntimeDependencyClosure": "PASS",
+              "diffScope": "BOUNDED_PAYLOAD",
+              "environmentBinding": "PASS",
+              "exactSha": "PASS",
+              "payloadBuild": "PASS",
+              "requiredAssets": "PASS",
+              "runtimeReadiness": "PASS",
+              "staticChecks": "PASS",
+              "surfaceManifest": "PASS"
+            },
+            "deploymentPerformed": false,
+            "manifestSha256": "1f35d7503dc780be74c784e863ac394141cdaabf7617c6fe1a801ac305d5cefe",
+            "payloadDigest": "0381df7701bb25499fac7d51af39b3242a4a0c661215816bcc951e6d40e10449"
+          },
+          "consumedExisting": true
+        },
+        "nine-summits-universe": {
+          "run": 46309460535,
+          "artifact": 15329730116,
+          "sha256": "b0cddf1e06709e338579029f5856cde0d1a46fc9a60d373c55a91856e3f36479",
+          "receipt": {
+            "schema": "PUBLICATION_FAST_PREFLIGHT_RECEIPT_v1",
+            "targetSha": "477130a537c8f3eab11c7c64090f3b087123b3e2",
+            "surfaceId": "nine-summits-universe",
+            "result": "PREFLIGHT_PASS",
+            "checks": {
+              "authorizedRuntimeDependencyClosure": "PASS",
+              "diffScope": "BOUNDED_PAYLOAD",
+              "environmentBinding": "PASS",
+              "exactSha": "PASS",
+              "payloadBuild": "PASS",
+              "requiredAssets": "PASS",
+              "runtimeReadiness": "PASS",
+              "staticChecks": "PASS",
+              "surfaceManifest": "PASS"
+            },
+            "deploymentPerformed": false,
+            "manifestSha256": "1756638931e8a734944d3c03860f6d9211df94a43edabb4f5e62837948078dda",
+            "payloadDigest": "e7e3d8472a1494ebf6e5841eb07b6becb2aebfc2d1a3781155c94fff2c417388"
+          },
+          "consumedExisting": false
+        }
+      },
+      "startup": {
+        "disposition": "PASS_EXACT_STAGED_HTTPS_AUTHENTICATED_BOOT",
+        "reason": "Direct registered runtime readiness requires assets-ready and playing, which are set only after exact manifest SHA256, artwork, rabbit and all 17 dependency hashes, authenticated in-memory imports, and successful mountPreview. Universe registered runtime verifies embedded arrival/playing and return. No production deployment/live claim. Seed and fallback identity separately verified in exact frozen candidate native comparisons and portable preview; the preflight ready selector by itself does not assert the random production seed or backend. No further redundant startup run."
+      },
+      "native": {
+        "method": "Sequential software Chromium/SwiftShader, 540x960 CSS viewport DPR1, native 1672x941 canvas, counterbalanced ABBA across two evaluation seeds, five warmup seeks; common 29 time points plus each candidate action entry/midpoint/exit; separate active rAF windows at encounter times 0,4,27,140 seconds, four windows at >=1200ms per case. Native renderer source exact, local verified in-memory module transport; no hardware claim. Normal/shadow update counts derived from instrumented buffer uploads and exact source update branches, not engine-internal counters. Prior WebGL2 seed350603 pair unchanged. Mixed behavioral workload, not iso-action cost or proof of speedup.",
+        "samples": 537,
+        "priorSamplesRetained": 88,
+        "newSamples": 449,
+        "configurations": [
+          {
+            "backend": "WEBGL2",
+            "implementation": "P4",
+            "seed": 350603,
+            "label": "baseline",
+            "samples": 29,
+            "commonSamples": 29,
+            "submissionMs": {
+              "median": 77.29999999981374,
+              "p95": 125,
+              "max": 128.8999999994412
+            },
+            "finishMs": {
+              "median": 77.29999999981374,
+              "p95": 125,
+              "max": 128.8999999994412
+            },
+            "uploadBytes": {
+              "median": 276240,
+              "p95": 276240,
+              "max": 276240
+            },
+            "drawCalls": {
+              "median": 6,
+              "p95": 6,
+              "max": 6
+            },
+            "uploads": 138,
+            "poseSampleCacheHits": 12,
+            "poseSampleMisses": 17,
+            "staticReuse": 0,
+            "normalBufferUpdatesDerived": 80,
+            "shadowBufferUpdatesDerived": 58,
+            "rafIntervals": 44,
+            "rafMs": {
+              "median": 83.39999999999964,
+              "p95": 200,
+              "max": 516.6999999999989
+            },
+            "rafStallsOver100ms": 13,
+            "simSecondsPerWallSecond": 0.8876506083299336,
+            "glErrors": 0,
+            "pageErrors": 0
+          },
+          {
+            "backend": "WEBGL2",
+            "implementation": "P4",
+            "seed": 350603,
+            "label": "candidate",
+            "samples": 59,
+            "commonSamples": 29,
+            "submissionMs": {
+              "median": 8.600000000558794,
+              "p95": 146.79999999981374,
+              "max": 174.70000000018626
+            },
+            "finishMs": {
+              "median": 8.600000000558794,
+              "p95": 146.79999999981374,
+              "max": 174.70000000018626
+            },
+            "uploadBytes": {
+              "median": 235536,
+              "p95": 276240,
+              "max": 276240
+            },
+            "drawCalls": {
+              "median": 6,
+              "p95": 6,
+              "max": 6
+            },
+            "uploads": 87,
+            "poseSampleCacheHits": 26,
+            "poseSampleMisses": 3,
+            "staticReuse": 3,
+            "normalBufferUpdatesDerived": 35,
+            "shadowBufferUpdatesDerived": 52,
+            "rafIntervals": 21,
+            "rafMs": {
+              "median": 166.60000000000036,
+              "p95": 283.3000000000011,
+              "max": 333.39999999999964
+            },
+            "rafStallsOver100ms": 16,
+            "simSecondsPerWallSecond": 0.32453997098567516,
+            "glErrors": 0,
+            "pageErrors": 0
+          },
+          {
+            "backend": "WEBGL2",
+            "implementation": "P4",
+            "seed": 350604,
+            "label": "candidate",
+            "samples": 62,
+            "commonSamples": 29,
+            "submissionMs": {
+              "median": 25.800000000745058,
+              "p95": 126,
+              "max": 141
+            },
+            "finishMs": {
+              "median": 25.800000000745058,
+              "p95": 126.09999999962747,
+              "max": 141.20000000018626
+            },
+            "uploadBytes": {
+              "median": 235536,
+              "p95": 276240,
+              "max": 276240
+            },
+            "drawCalls": {
+              "median": 6,
+              "p95": 6,
+              "max": 6
+            },
+            "uploads": 114,
+            "poseSampleCacheHits": 18,
+            "poseSampleMisses": 11,
+            "staticReuse": 2,
+            "normalBufferUpdatesDerived": 60,
+            "shadowBufferUpdatesDerived": 54,
+            "rafIntervals": 19,
+            "rafMs": {
+              "median": 183.3000000000029,
+              "p95": 266.6999999999971,
+              "max": 266.6999999999971
+            },
+            "rafStallsOver100ms": 17,
+            "simSecondsPerWallSecond": 0.3372504766721946,
+            "glErrors": 0,
+            "pageErrors": 0
+          },
+          {
+            "backend": "WEBGL2",
+            "implementation": "P4",
+            "seed": 350604,
+            "label": "baseline",
+            "samples": 29,
+            "commonSamples": 29,
+            "submissionMs": {
+              "median": 77.09999999962747,
+              "p95": 138,
+              "max": 196.40000000037253
+            },
+            "finishMs": {
+              "median": 77.20000000018626,
+              "p95": 138,
+              "max": 196.40000000037253
+            },
+            "uploadBytes": {
+              "median": 276240,
+              "p95": 276240,
+              "max": 276240
+            },
+            "drawCalls": {
+              "median": 6,
+              "p95": 6,
+              "max": 6
+            },
+            "uploads": 138,
+            "poseSampleCacheHits": 12,
+            "poseSampleMisses": 17,
+            "staticReuse": 0,
+            "normalBufferUpdatesDerived": 80,
+            "shadowBufferUpdatesDerived": 58,
+            "rafIntervals": 25,
+            "rafMs": {
+              "median": 116.60000000000218,
+              "p95": 216.6999999999989,
+              "max": 216.70000000000073
+            },
+            "rafStallsOver100ms": 15,
+            "simSecondsPerWallSecond": 0.743100232212547,
+            "glErrors": 0,
+            "pageErrors": 0
+          },
+          {
+            "backend": "WEBGL1",
+            "implementation": "P4",
+            "seed": 350603,
+            "label": "baseline",
+            "samples": 29,
+            "commonSamples": 29,
+            "submissionMs": {
+              "median": 71.3999999994412,
+              "p95": 136,
+              "max": 136
+            },
+            "finishMs": {
+              "median": 71.3999999994412,
+              "p95": 136,
+              "max": 136
+            },
+            "uploadBytes": {
+              "median": 276240,
+              "p95": 276240,
+              "max": 276240
+            },
+            "drawCalls": {
+              "median": 6,
+              "p95": 6,
+              "max": 6
+            },
+            "uploads": 138,
+            "poseSampleCacheHits": 12,
+            "poseSampleMisses": 17,
+            "staticReuse": 0,
+            "normalBufferUpdatesDerived": 80,
+            "shadowBufferUpdatesDerived": 58,
+            "rafIntervals": 19,
+            "rafMs": {
+              "median": 183.3000000000011,
+              "p95": 316.60000000000036,
+              "max": 316.60000000000036
+            },
+            "rafStallsOver100ms": 16,
+            "simSecondsPerWallSecond": 0.8159356782347015,
+            "glErrors": 0,
+            "pageErrors": 0
+          },
+          {
+            "backend": "WEBGL1",
+            "implementation": "P4",
+            "seed": 350603,
+            "label": "candidate",
+            "samples": 59,
+            "commonSamples": 29,
+            "submissionMs": {
+              "median": 12.799999999813735,
+              "p95": 181.20000000018626,
+              "max": 204.3999999994412
+            },
+            "finishMs": {
+              "median": 12.799999999813735,
+              "p95": 181.20000000018626,
+              "max": 204.5
+            },
+            "uploadBytes": {
+              "median": 235536,
+              "p95": 276240,
+              "max": 276240
+            },
+            "drawCalls": {
+              "median": 6,
+              "p95": 6,
+              "max": 6
+            },
+            "uploads": 87,
+            "poseSampleCacheHits": 26,
+            "poseSampleMisses": 3,
+            "staticReuse": 3,
+            "normalBufferUpdatesDerived": 35,
+            "shadowBufferUpdatesDerived": 52,
+            "rafIntervals": 46,
+            "rafMs": {
+              "median": 83.29999999999927,
+              "p95": 183.40000000000146,
+              "max": 300
+            },
+            "rafStallsOver100ms": 10,
+            "simSecondsPerWallSecond": 0.6845587218831837,
+            "glErrors": 0,
+            "pageErrors": 0
+          },
+          {
+            "backend": "WEBGL1",
+            "implementation": "P4",
+            "seed": 350604,
+            "label": "candidate",
+            "samples": 62,
+            "commonSamples": 29,
+            "submissionMs": {
+              "median": 12,
+              "p95": 146.29999999981374,
+              "max": 189.80000000074506
+            },
+            "finishMs": {
+              "median": 12,
+              "p95": 146.29999999981374,
+              "max": 189.80000000074506
+            },
+            "uploadBytes": {
+              "median": 235536,
+              "p95": 276240,
+              "max": 276240
+            },
+            "drawCalls": {
+              "median": 6,
+              "p95": 6,
+              "max": 6
+            },
+            "uploads": 114,
+            "poseSampleCacheHits": 18,
+            "poseSampleMisses": 11,
+            "staticReuse": 2,
+            "normalBufferUpdatesDerived": 60,
+            "shadowBufferUpdatesDerived": 54,
+            "rafIntervals": 56,
+            "rafMs": {
+              "median": 83.29999999999927,
+              "p95": 100.10000000000036,
+              "max": 133.29999999999927
+            },
+            "rafStallsOver100ms": 4,
+            "simSecondsPerWallSecond": 0.8628414860181254,
+            "glErrors": 0,
+            "pageErrors": 0
+          },
+          {
+            "backend": "WEBGL1",
+            "implementation": "P4",
+            "seed": 350604,
+            "label": "baseline",
+            "samples": 29,
+            "commonSamples": 29,
+            "submissionMs": {
+              "median": 95.70000000018626,
+              "p95": 410.79999999981374,
+              "max": 439.6000000005588
+            },
+            "finishMs": {
+              "median": 95.70000000018626,
+              "p95": 410.79999999981374,
+              "max": 439.6000000005588
+            },
+            "uploadBytes": {
+              "median": 276240,
+              "p95": 276240,
+              "max": 276240
+            },
+            "drawCalls": {
+              "median": 6,
+              "p95": 6,
+              "max": 6
+            },
+            "uploads": 138,
+            "poseSampleCacheHits": 12,
+            "poseSampleMisses": 17,
+            "staticReuse": 0,
+            "normalBufferUpdatesDerived": 80,
+            "shadowBufferUpdatesDerived": 58,
+            "rafIntervals": 50,
+            "rafMs": {
+              "median": 83.29999999999927,
+              "p95": 133.39999999999964,
+              "max": 266.60000000000036
+            },
+            "rafStallsOver100ms": 5,
+            "simSecondsPerWallSecond": 0.8746861585809278,
+            "glErrors": 0,
+            "pageErrors": 0
+          },
+          {
+            "backend": "P3s",
+            "implementation": "P3s",
+            "seed": 350603,
+            "label": "baseline",
+            "samples": 29,
+            "commonSamples": 29,
+            "submissionMs": {
+              "median": 67.20000000018626,
+              "p95": 128.40000000037253,
+              "max": 140.80000000074506
+            },
+            "finishMs": {
+              "median": 67.20000000018626,
+              "p95": 129,
+              "max": 140.80000000074506
+            },
+            "uploadBytes": {
+              "median": 1626240,
+              "p95": 1626240,
+              "max": 1626240
+            },
+            "drawCalls": {
+              "median": 6,
+              "p95": 6,
+              "max": 6
+            },
+            "uploads": 218,
+            "poseSampleCacheHits": 12,
+            "poseSampleMisses": 17,
+            "staticReuse": 0,
+            "normalBufferUpdatesDerived": 80,
+            "shadowBufferUpdatesDerived": 58,
+            "rafIntervals": 58,
+            "rafMs": {
+              "median": 66.80000000000109,
+              "p95": 100,
+              "max": 116.80000000000109
+            },
+            "rafStallsOver100ms": 2,
+            "simSecondsPerWallSecond": 0.911144638905823,
+            "glErrors": 0,
+            "pageErrors": 0
+          },
+          {
+            "backend": "P3s",
+            "implementation": "P3s",
+            "seed": 350603,
+            "label": "candidate",
+            "samples": 59,
+            "commonSamples": 29,
+            "submissionMs": {
+              "median": 12.400000000372529,
+              "p95": 124.90000000037253,
+              "max": 140.59999999962747
+            },
+            "finishMs": {
+              "median": 12.400000000372529,
+              "p95": 124.90000000037253,
+              "max": 140.59999999962747
+            },
+            "uploadBytes": {
+              "median": 1382016,
+              "p95": 1626240,
+              "max": 1626240
+            },
+            "drawCalls": {
+              "median": 6,
+              "p95": 6,
+              "max": 6
+            },
+            "uploads": 122,
+            "poseSampleCacheHits": 26,
+            "poseSampleMisses": 3,
+            "staticReuse": 3,
+            "normalBufferUpdatesDerived": 35,
+            "shadowBufferUpdatesDerived": 52,
+            "rafIntervals": 54,
+            "rafMs": {
+              "median": 66.70000000000073,
+              "p95": 183.39999999999964,
+              "max": 316.60000000000036
+            },
+            "rafStallsOver100ms": 4,
+            "simSecondsPerWallSecond": 0.7787292277614789,
+            "glErrors": 0,
+            "pageErrors": 0
+          },
+          {
+            "backend": "P3s",
+            "implementation": "P3s",
+            "seed": 350604,
+            "label": "candidate",
+            "samples": 62,
+            "commonSamples": 29,
+            "submissionMs": {
+              "median": 65.79999999981374,
+              "p95": 119.20000000018626,
+              "max": 171.6000000005588
+            },
+            "finishMs": {
+              "median": 65.79999999981374,
+              "p95": 119.20000000018626,
+              "max": 171.6000000005588
+            },
+            "uploadBytes": {
+              "median": 1382016,
+              "p95": 1626240,
+              "max": 1626240
+            },
+            "drawCalls": {
+              "median": 6,
+              "p95": 6,
+              "max": 6
+            },
+            "uploads": 174,
+            "poseSampleCacheHits": 18,
+            "poseSampleMisses": 11,
+            "staticReuse": 2,
+            "normalBufferUpdatesDerived": 60,
+            "shadowBufferUpdatesDerived": 54,
+            "rafIntervals": 56,
+            "rafMs": {
+              "median": 74.99999999999909,
+              "p95": 100,
+              "max": 100.10000000000036
+            },
+            "rafStallsOver100ms": 2,
+            "simSecondsPerWallSecond": 0.8239980782319171,
+            "glErrors": 0,
+            "pageErrors": 0
+          },
+          {
+            "backend": "P3s",
+            "implementation": "P3s",
+            "seed": 350604,
+            "label": "baseline",
+            "samples": 29,
+            "commonSamples": 29,
+            "submissionMs": {
+              "median": 77.29999999981374,
+              "p95": 121,
+              "max": 162.09999999962747
+            },
+            "finishMs": {
+              "median": 77.29999999981374,
+              "p95": 121,
+              "max": 162.09999999962747
+            },
+            "uploadBytes": {
+              "median": 1626240,
+              "p95": 1626240,
+              "max": 1626240
+            },
+            "drawCalls": {
+              "median": 6,
+              "p95": 6,
+              "max": 6
+            },
+            "uploads": 218,
+            "poseSampleCacheHits": 12,
+            "poseSampleMisses": 17,
+            "staticReuse": 0,
+            "normalBufferUpdatesDerived": 80,
+            "shadowBufferUpdatesDerived": 58,
+            "rafIntervals": 56,
+            "rafMs": {
+              "median": 66.75,
+              "p95": 100.10000000000036,
+              "max": 266.60000000000036
+            },
+            "rafStallsOver100ms": 3,
+            "simSecondsPerWallSecond": 0.8918058220711852,
+            "glErrors": 0,
+            "pageErrors": 0
+          }
+        ],
+        "boundaryWitnesses": [
+          {
+            "backend": "WEBGL2",
+            "seed": 350603,
+            "count": 20,
+            "rootDelta": 0,
+            "pawXZDelta": 0,
+            "allFourStance": true
+          },
+          {
+            "backend": "WEBGL2",
+            "seed": 350604,
+            "count": 22,
+            "rootDelta": 0,
+            "pawXZDelta": 0,
+            "allFourStance": true
+          },
+          {
+            "backend": "WEBGL1",
+            "seed": 350603,
+            "count": 20,
+            "rootDelta": 0,
+            "pawXZDelta": 0,
+            "allFourStance": true
+          },
+          {
+            "backend": "WEBGL1",
+            "seed": 350604,
+            "count": 22,
+            "rootDelta": 0,
+            "pawXZDelta": 0,
+            "allFourStance": true
+          },
+          {
+            "backend": "P3s",
+            "seed": 350603,
+            "count": 20,
+            "rootDelta": 0,
+            "pawXZDelta": 0,
+            "allFourStance": true
+          },
+          {
+            "backend": "P3s",
+            "seed": 350604,
+            "count": 22,
+            "rootDelta": 0,
+            "pawXZDelta": 0,
+            "allFourStance": true
+          }
+        ],
+        "boundaryCount": 126,
+        "performanceDisposition": "MEASURED_SOFTWARE_ADVERSE_RAF_IN_SOME_CONFIGURATIONS_NO_HARDWARE_ACCEPTANCE_OR_SPEEDUP_CLAIM",
+        "rafInterpretation": "Report all distributions and slow simulation rates caused by clamped frame advancement. Candidate may be slower or faster in mixed software workloads depending on backend/seed. No predeclared numerical cost gate or specific action failure established; require owner physical playback acceptability, not speculative optimization."
+      },
+      "S08": {
+        "disposition": "PASS_BOUNDED_EXACT_CONTROLLER_LIFECYCLE",
+        "actualVirtualTabHiddenObserved": false,
+        "visibilityWitness": "Synthetic document.hidden visibility events exercise exact preview controller and original boot sync; actual OS tab hidden not observed. Registered Universe preflight exercised actual embed arrival and return. Parent message source/origin tested in harness including rejection; no hidden advancement or catchup in bounded checks.",
+        "resumeJumpSeconds": {
+          "parent_inactive->parent_reactivate": 0,
+          "reduced_motion->reduced_restored": 0.050000000000000044,
+          "hidden_synthetic->visible_synthetic": 0
+        },
+        "terminalTime": 600,
+        "errors": [],
+        "negativeNavigationEvidence": "S08 synthetic HTTPS parent harness blocked before execution by runtime policy; no product startup failure asserted, no infrastructure investigation."
+      },
+      "visual": {
+        "method": "Native full landscape frames at 12fps, simulation time 1/12 second per frame, actual matched view and renderer, no temporal compression within excerpts. Ordered crops reviewed; not continuous human playback or 600-second real-time capture.",
+        "videos": {
+          "baseline-short-visit": {
+            "label": "baseline",
+            "seed": 350604,
+            "start": 0,
+            "duration": 15,
+            "frames": 180,
+            "fps": 12,
+            "bytes": 256847,
+            "sha256": "923be9045f9bbcef660dbeb66c324f51810bd72a60bed82f1953233d5f52e65d",
+            "file": "Harvest-P5-baseline-short-visit.mp4",
+            "size": [
+              540,
+              960
+            ]
+          },
+          "integrated-short-visit": {
+            "label": "candidate",
+            "seed": 350604,
+            "start": 0,
+            "duration": 15,
+            "frames": 180,
+            "fps": 12,
+            "bytes": 227275,
+            "sha256": "543c483387e38454b4300791896ae30f7b6a8ab40f7ddb706805595c4b7d2ed5",
+            "file": "Harvest-P5-integrated-short-visit.mp4",
+            "size": [
+              540,
+              960
+            ]
+          },
+          "quiet-short-visit": {
+            "label": "candidate",
+            "seed": 350603,
+            "start": 0,
+            "duration": 15,
+            "frames": 180,
+            "fps": 12,
+            "bytes": 204995,
+            "sha256": "47460c7c9253fe48a0c4b7ae783bc27eb4b9fe44fbeb3487f473410bd020f962",
+            "file": "Harvest-P5-quiet-short-visit.mp4",
+            "size": [
+              540,
+              960
+            ]
+          },
+          "integrated-deep-rest": {
+            "label": "candidate",
+            "seed": 350604,
+            "start": 26.8,
+            "duration": 8,
+            "frames": 96,
+            "fps": 12,
+            "bytes": 203622,
+            "sha256": "838a4f6f8701664783a5a6d06c495a8aee779674ce518d9dc7e1d7bea8f2081b",
+            "file": "Harvest-P5-integrated-deep-rest.mp4",
+            "size": [
+              540,
+              960
+            ]
+          },
+          "integrated-route-excerpt": {
+            "label": "candidate",
+            "seed": 350604,
+            "start": 142.4,
+            "duration": 8,
+            "frames": 96,
+            "fps": 12,
+            "bytes": 228264,
+            "sha256": "06fbf801dd8b4975c2d5bc8e8f3588ab3e2a5cc12c7445834831e6591d492378",
+            "file": "Harvest-P5-integrated-route-excerpt.mp4",
+            "size": [
+              540,
+              960
+            ]
+          }
+        },
+        "frames": 732,
+        "durationSeconds": 61,
+        "review": "Original anatomy, appearance, camera/landscape and locomotion preserved. Short seed350603 remains quiet; seed350604 shows planted attention, forward head lowering, vigilance and relaxation. Deeper supported seated lowering and return remain modest and legible. Preserved hop moves to second position without new motion; no visible split or collapse in reviewed frames. Behavior selection adds quiet dwell and variation; no ground consumption/grooming, no empirical intentionality claim. Owner normal-speed physical visual/performance disposition outstanding.",
+        "reviewSheets": {
+          "Harvest-P5-matched-review.jpg": {
+            "sha256": "9f2b087ac4e412f59a058d560ae7c140c6cd9729e1d0e9f75fb7b4b33d7ba4bd",
+            "bytes": 247946
+          },
+          "Harvest-P5-integrated-motion-review.jpg": {
+            "sha256": "666bbb23cdc87133eaffa9679a4e30790af3a2f7d079f5c6f53ec1b746766896",
+            "bytes": 569660
+          }
+        }
+      },
+      "ownerPreview": {
+        "350603": {
+          "status": "PASS_OFFLINE_PREVIEW_RENDER",
+          "data": {
+            "behavior": "P4_AUTONOMY",
+            "seed": "350603",
+            "playing": "true",
+            "candidate": "477130a537c8f3eab11c7c64090f3b087123b3e2",
+            "secure": false,
+            "webcrypto": false,
+            "canvas": [
+              1672,
+              941
+            ]
+          },
+          "bytes": 8551717,
+          "sha256": "7ed19994a2cf3c5d67c51ae330b545ab8c44fd4058f1f0e7a815bd253d642fae",
+          "ownerDriveCustody": "https://drive.google.com/file/d/14trLhxsOak-7YFUtQwRrv2s04odEAJu3/view"
+        },
+        "350604": {
+          "status": "PASS_OFFLINE_PREVIEW_RENDER",
+          "data": {
+            "behavior": "P4_AUTONOMY",
+            "seed": "350604",
+            "playing": "true",
+            "candidate": "477130a537c8f3eab11c7c64090f3b087123b3e2",
+            "secure": false,
+            "webcrypto": false,
+            "canvas": [
+              1672,
+              941
+            ]
+          },
+          "bytes": 8551717,
+          "sha256": "8ed94798f405c5589c12e0b23039d6c86fd00c99a81e5ebe9799b7557a4f0d63",
+          "ownerDriveCustody": "https://drive.google.com/file/d/1hWDvr45dxNqJLh-4uu5kF4vurUieccGH/view"
+        }
+      },
+      "decisionEvidence": "Prior S01/S02/S04–S07/S10 frozen decisions and P0–P4 unchanged; no repeat. Both evaluation seeds 300/600s plans retained; native boundary samples across complete 600s horizons, not continuous wall-clock full encounters. Preview runs full 600s at actual device cadence.",
+      "limitations": [
+        "Software WebGL measurements only; physical-device performance not independently measured. Adverse rAF and slow simulated time under software disclosed; do not assert normal real-time software playback or speedup.",
+        "Hidden/visible synthetic event witness, actual virtual window hidden not observed; real device hidden/visible for owner review.",
+        "Portable preview executes exact verified modules and art, fixed seed, same normal clock; offline transport wrapper replaces HTTPS boot and online return link with restart. Browser full-file access on owner device not tested; no hosted preview provider or production deployment.",
+        "Normal-speed videos are sampled native simulation-time clips, not full uninterrupted 600-second recordings or human physical observation.",
+        "No new executable behaviors, geometry, rig, performance optimization, shared engine changes, P0–P4 repetition, publication or owner KEEP."
+      ],
+      "next": "Owner physically review exact product 477130a5 in supplied local previews, including playback cadence and lifecycle. If acceptable, fresh KEEP for this product identity and evidence-only successor head; otherwise identify specific defect for bounded repair. No merge or deployment before KEEP.",
+      "archive": {
+        "url": "https://drive.google.com/file/d/12-afGVJH9v5L_64cDBHSlBvtaPQku3tO/view",
+        "bytes": 25016390,
+        "sha256": "bad724299c138a45acb79084b5ee3a42a42fccc934dbd311400e771b0abab04c",
+        "verifiedMembers": 136
+      },
+      "qualificationRecord": {
+        "url": "https://drive.google.com/file/d/1eOkEQvcIBdZygcp7P0-8QkMdQ2Fghn-y/view",
+        "bytes": 89830,
+        "sha256": "44b3afbe98743f47a39d09604b44934154b4795e712146d0070e66324d2265d2"
+      },
+      "interimReceipt": 7262621608
+    }
+  }
+}

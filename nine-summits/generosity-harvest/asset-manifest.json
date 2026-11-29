@@ -8,7 +8,7 @@
   "bodySha256": "471888f019742222a60da7bf7b762d13b6b776431ea3aebf642844012b142367",
   "materialSha256": "f5e537860ec62abc6c4a449187a8f6eeb3d898c8e60f1ff15d95da8bc2dab72d",
   "artSha256": "781e76003713549ab63a91e5afbd09fbed5d0fddb13ac6f359b413eadcdcc2e5",
-  "rendererSha256": "e353c25d89aabcddc8adeb715ac0846d88df92621b31a769d7d5c35d924dee8b",
+  "rendererSha256": "6fa518fe24543eb3da9e17abd45f8adacb28e9f1c4ff065451ce92377a9b9bd8",
   "durationSeconds": 30.8,
   "hopTimingSeconds": {
     "compression": 0.18,
@@ -19,7 +19,8 @@
   "placement": {
     "x": 7.5,
     "z": 6.6,
-    "clearanceOffset": -0.025639505594445198
+    "clearanceOffset": -0.025639505594445198,
+    "behaviorMode": "P4_AUTONOMY"
   },
   "files": {
     "art.png": {
@@ -132,5 +133,87 @@
     ],
     "restPoseCached": true,
     "priorAdverseReceipt": 7258858220
+  },
+  "behavior": {
+    "schema": "HARVEST_GEN3506_ENCOUNTER_v1",
+    "mode": "P4_AUTONOMY",
+    "durationMs": 600000,
+    "referenceDurationSeconds": 30.8,
+    "fallbackCommit": "6b3df1b967127cd06d001b471c14cfd5fca82779",
+    "disabled": [
+      "GROOM"
+    ],
+    "opportunities": "SEEDED_AUTHORED_PROXY_STREAM_NOT_SENSOR",
+    "terminal": "QUALIFIED_HOME_REST_HOLD"
+  },
+  "dependencies": {
+    "preview.mjs": {
+      "bytes": 3649,
+      "sha256": "1916ba391bab32f70c01c5c3851763121d31e242e56339ed21cb75cff3044e31"
+    },
+    "harvest.motion.js": {
+      "bytes": 121723,
+      "sha256": "6fa518fe24543eb3da9e17abd45f8adacb28e9f1c4ff065451ce92377a9b9bd8"
+    },
+    "behavior-program.v1.mjs": {
+      "bytes": 10964,
+      "sha256": "2cf3f8aa3a3b94514ea43c471d7a98d10587fa5d64e201909c3c925d5980ec75"
+    },
+    "behavior-autonomy.v1.mjs": {
+      "bytes": 7878,
+      "sha256": "b31f326e0b26b8e8496ca1934a40e15fea428d111498bf1cd9226eec25c5de3f"
+    },
+    "behavior-repertoire.v1.mjs": {
+      "bytes": 1640,
+      "sha256": "c5be52d640bf3503673806f94315db1c509dc83fad23e92054870c574a14c45a"
+    },
+    "behavior-encounter.v1.mjs": {
+      "bytes": 1524,
+      "sha256": "9fc0759012b51b6b75f241bdfb73841d3b21b7aa6a0f3ace552ccad92b290f16"
+    },
+    "articulated284-adapter.refined.private.mjs": {
+      "bytes": 9192,
+      "sha256": "26e23e24a029d0b9cfb4dd5c4a39d1a162e42ee48f3a2c290530a0950ee7fdb1"
+    },
+    "../../assets/engine/dgb.native-character-clips.v1.mjs": {
+      "bytes": 3669,
+      "sha256": "c5c03fa6c782148e3dca28bfbef3f2bf612280a4f4775ff4198dad11112b556e"
+    },
+    "../../assets/engine/dgb.native-character-gait-coordinator.v1.mjs": {
+      "bytes": 9029,
+      "sha256": "a371dcc36933b4e3673da30ef58f2a5e939e5468862986d0c32dd19369975789"
+    },
+    "../../assets/engine/dgb.native-character-ik-contact.v1.mjs": {
+      "bytes": 5061,
+      "sha256": "9ab794565d706c76937a6b20cb08e49bab7ac4c9e9fe30ce2422f020e966e1c4"
+    },
+    "../../assets/engine/dgb.native-character-pose-composer.v1.mjs": {
+      "bytes": 7775,
+      "sha256": "dc3c5aa92425b9693a0845c074765973929e4ef97285a9465589e8da9bc2f4c7"
+    },
+    "../../assets/engine/dgb.native-character-skeleton.v1.mjs": {
+      "bytes": 5206,
+      "sha256": "a716d510411bdd493cc968f0d0af07d4cfb064c1e62bf93281a7d16e99097175"
+    },
+    "../../assets/engine/dgb.native-character-skinning.v1.mjs": {
+      "bytes": 2694,
+      "sha256": "77f485507d3739feb070e3ee9ac7f039567c214ad7e61c332f0259686d47a871"
+    },
+    "../../assets/engine/dgb.native-frame-pipeline.v1.mjs": {
+      "bytes": 17880,
+      "sha256": "cdf85836f922bff873d141ce662c8e9e2fdfc3d865df886eeb8830ef5a09e2bb"
+    },
+    "../../assets/engine/dgb.native-material-light.v1.mjs": {
+      "bytes": 16628,
+      "sha256": "3d871aababf1282c337308f61fa0e2a08231341f9c03938c59e150d8320c04f0"
+    },
+    "../../assets/engine/dgb.native-scene-spatial.v1.mjs": {
+      "bytes": 11684,
+      "sha256": "ca734fb46168d3c4872bfe5839618282347005147119163136859cd393270708"
+    },
+    "../../assets/engine/dgb.native-webgl-device.v1.mjs": {
+      "bytes": 28319,
+      "sha256": "fb278e1c7a3145a9a01051845b76d291e4b0f514b091c9b9d1b12c77e3c0f800"
+    }
   }
 }

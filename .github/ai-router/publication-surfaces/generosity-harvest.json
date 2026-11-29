@@ -109,7 +109,7 @@
       "path": "/nine-summits/generosity-harvest/harvest.motion.js",
       "includes": [
         "A7/R8b/C13m2/M8-L5S1-P4c-C1",
-        "ambient:.35,intensity:.76",
+        "ambient:.35,intensity:.82",
         "castStride=1+2*castN",
         "t>=6.3&&t<14.4",
         "t>=19.7&&t<22.8",

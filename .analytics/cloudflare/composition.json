@@ -1,9 +1,9 @@
 {
   "schema": "DGB_CLOUDFLARE_RUM_COMPOSITION_V2",
-  "generatedAt": "2026-11-29T14:25:11Z",
+  "generatedAt": "2026-11-29T15:24:25Z",
   "window": {
-    "start": "2026-10-30T14:25:11Z",
-    "end": "2026-11-29T14:25:11Z"
+    "start": "2026-10-30T15:24:25Z",
+    "end": "2026-11-29T15:24:25Z"
   },
   "dimensions": {
     "requestPath": [
@@ -188,8 +188,8 @@
     "countryName": [
       {
         "value": "US",
-        "pageLoads": 1150,
-        "visits": 1043
+        "pageLoads": 1160,
+        "visits": 1063
       },
       {
         "value": "CN",
@@ -205,8 +205,8 @@
     "deviceType": [
       {
         "value": "desktop",
-        "pageLoads": 1066,
-        "visits": 960
+        "pageLoads": 1076,
+        "visits": 970
       },
       {
         "value": "mobile",
@@ -217,28 +217,28 @@
     "userAgentBrowser": [
       {
         "value": "ChromeHeadless",
-        "pageLoads": 684,
-        "visits": 678
+        "pageLoads": 704,
+        "visits": 698
       },
       {
         "value": "Chrome",
-        "pageLoads": 203,
+        "pageLoads": 213,
         "visits": 183
       },
       {
         "value": "ChromeMobile",
-        "pageLoads": 89,
-        "visits": 88
-      },
-      {
-        "value": "Edge",
-        "pageLoads": 83,
-        "visits": 33
+        "pageLoads": 99,
+        "visits": 98
       },
       {
         "value": "Firefox",
         "pageLoads": 65,
         "visits": 35
+      },
+      {
+        "value": "Edge",
+        "pageLoads": 63,
+        "visits": 23
       },
       {
         "value": "Unknown",
@@ -259,12 +259,12 @@
     "userAgentOS": [
       {
         "value": "Linux",
-        "pageLoads": 769,
-        "visits": 763
+        "pageLoads": 779,
+        "visits": 773
       },
       {
         "value": "Windows",
-        "pageLoads": 225,
+        "pageLoads": 215,
         "visits": 125
       },
       {
@@ -303,8 +303,8 @@
     "navigationType": [
       {
         "value": "navigate",
-        "pageLoads": 1086,
-        "visits": 1069
+        "pageLoads": 1106,
+        "visits": 1079
       },
       {
         "value": "routing-apis",

@@ -1,7 +1,7 @@
 {
   "schema": "PUBLICATION_SURFACE_VERIFICATION_v1",
   "surfaceId": "generosity-harvest",
-  "description": "Harvest first-party A7/R8b/C13m2-GH1-RS1-LR1/M8-L5S1-P4c-C1 refinement candidate; preserved landscape and M8 coat, authenticated seeded qualified autonomous encounter with preserved 30.8-second reference cycle and 0.8-second hops, responsive reflection and Universe return.",
+  "description": "Harvest first-party A7/R8b/C13m2-GH1-RS1-LR1/M8-L5S1-P4c-C1 refinement candidate; preserved landscape and M8 coat, authenticated seeded qualified autonomous encounter with preserved 30.8-second reference cycle and 0.8-second hops, responsive reflection and Universe return. Gen3507 scheduling-only balance; unchanged accepted animation, graphics, and reference fallback.",
   "checks": [
     {
       "path": "/nine-summits/generosity-harvest/index.html",
@@ -42,7 +42,9 @@
         "hopTimingSeconds",
         "HARVEST_GEN3506_ENCOUNTER_v1",
         "P4_AUTONOMY",
-        "600000"
+        "600000",
+        "HARVEST_GEN3507_SCHEDULING_BALANCE_v1",
+        "29b71a8338dbdc7da7ce7b7ccbe74106eb0fd4ea97c4a103f0b9bc7070aa91b1"
       ],
       "excludes": []
     },
@@ -55,7 +57,7 @@
         "ASSET_LAYOUT",
         "authenticateFirstPartyAssets",
         "FIRST_PARTY_EXPORTS",
-        "50dfc1113e42613fc45895347e23ba62496c61ba22196fc1528b8a76a9498a7a",
+        "7aced4c3a94916a458eb1aad4ade72d5e54558a8572cc0fa6798cecb54294025",
         "DEPENDENCY_HASH_"
       ],
       "excludes": []

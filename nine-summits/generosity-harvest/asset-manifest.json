@@ -144,7 +144,17 @@
       "GROOM"
     ],
     "opportunities": "SEEDED_AUTHORED_PROXY_STREAM_NOT_SENSOR",
-    "terminal": "QUALIFIED_HOME_REST_HOLD"
+    "terminal": "QUALIFIED_HOME_REST_HOLD",
+    "scheduling": {
+      "schema": "HARVEST_GEN3507_SCHEDULING_BALANCE_v1",
+      "generation": 3507,
+      "frozenCriteriaReceipt": 7263300046,
+      "qualificationReceipt": 7263862783,
+      "sourceSha256": "29b71a8338dbdc7da7ce7b7ccbe74106eb0fd4ea97c4a103f0b9bc7070aa91b1",
+      "baselineGeneration": 3506,
+      "baselineSourceSha256": "9fc0759012b51b6b75f241bdfb73841d3b21b7aa6a0f3ace552ccad92b290f16",
+      "model": "SEEDED_AUTHORED_PROXY_STREAM_NOT_SENSOR"
+    }
   },
   "dependencies": {
     "preview.mjs": {
@@ -168,8 +178,8 @@
       "sha256": "c5be52d640bf3503673806f94315db1c509dc83fad23e92054870c574a14c45a"
     },
     "behavior-encounter.v1.mjs": {
-      "bytes": 1524,
-      "sha256": "9fc0759012b51b6b75f241bdfb73841d3b21b7aa6a0f3ace552ccad92b290f16"
+      "bytes": 1586,
+      "sha256": "29b71a8338dbdc7da7ce7b7ccbe74106eb0fd4ea97c4a103f0b9bc7070aa91b1"
     },
     "articulated284-adapter.refined.private.mjs": {
       "bytes": 9192,

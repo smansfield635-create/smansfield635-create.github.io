@@ -1,6 +1,6 @@
 {
   "schema": "HARVEST_FIRST_PARTY_ASSET_MANIFEST_v1",
-  "candidate": "A7/R8b/C13m2/M8-L5S1-P4c-C1",
+  "candidate": "A7/R8b/C13m2-GH1/M8-L5S1-P4c-C1",
   "baselineCommit": "7038954404fbbcdef93c52386ab98baf386273ea",
   "baselineCandidate": "A7/R8b/C12/M8",
   "baselineArchiveSha256": "265216b3fa69b716fb2d07e4a0d8ea8c7f62dcbfb2a5f7fd474886c951018d9c",
@@ -8,12 +8,12 @@
   "bodySha256": "471888f019742222a60da7bf7b762d13b6b776431ea3aebf642844012b142367",
   "materialSha256": "f5e537860ec62abc6c4a449187a8f6eeb3d898c8e60f1ff15d95da8bc2dab72d",
   "artSha256": "781e76003713549ab63a91e5afbd09fbed5d0fddb13ac6f359b413eadcdcc2e5",
-  "rendererSha256": "888f84a86c8eff6a7ccebbe68c2e4fe1fe798c65b2b5b2dd8ca6f6d628ec15c3",
+  "rendererSha256": "15d2e7893f1d31733b2d0c84997d5d9331db19e7d102c8c5905f9a9e108ce2ec",
   "durationSeconds": 30.8,
   "hopTimingSeconds": {
-    "compression": 0.15,
-    "airborne": 0.45,
-    "recovery": 0.2,
+    "compression": 0.18,
+    "airborne": 0.25,
+    "recovery": 0.37,
     "total": 0.8
   },
   "placement": {
@@ -28,8 +28,8 @@
       "mime": "image/png"
     },
     "first-party-rabbit.c12.mjs": {
-      "bytes": 35042,
-      "sha256": "1e5269de232ebaa44225f124f5a31291b69f13885ee01f230a11bafdea9ff70f",
+      "bytes": 35030,
+      "sha256": "3aeaa57a2d560b723d14de4ba5c0323006150c9575f07eb804e6fd93e1fbc4dd",
       "mime": "text/javascript"
     }
   },
@@ -72,5 +72,13 @@
         "mime": "image/png"
       }
     }
+  },
+  "motionRepairBaselineCommit": "df7bcdcfc3939ce3196d0d1bc5cad8d01e7a60c7",
+  "motionRepair": {
+    "displacement": 1.18,
+    "verticalRise": 0.12,
+    "forepawLanding": 0.43,
+    "hindpawLanding": 0.5,
+    "settledAt": 0.66
   }
 }

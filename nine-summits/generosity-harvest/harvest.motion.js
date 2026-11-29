@@ -563,7 +563,7 @@ function privateV6PawShadowShaders(backend){
  return {vertexSource:head+a+' vec3 aPosition;'+a+' float aOpacity;uniform mat4 uMVP;'+vary+' float vOpacity;void main(){vOpacity=aOpacity;gl_Position=uMVP*vec4(aPosition,1.0);}',
  fragmentSource:head+'precision mediump float;'+inside+' float vOpacity;'+out+'void main(){'+write+'=vec4(.13,.115,.085,clamp(vOpacity,0.0,.22));}'};
 }
-// Gen3502 candidate A7/R8b/C13m2/M8-L5S1-P4c-C1; frozen body, coat and inherited Harvest placement.
+// Gen3502 candidate A7/R8b/C13m2-GH1/M8-L5S1-P4c-C1; frozen body, coat and inherited Harvest placement.
 // Local rigid-bind cache for the exact engine skinning equation. Original constructor retains input validation.
 function createHarvestCachedSkin(skeleton, spec){
  const validated=createSkinnedMesh(skeleton,spec), bind=skeleton.samplePose(), index=new Map(bind.joints.map((j,i)=>[j.id,i]));
@@ -691,7 +691,7 @@ function createFirstPartyAttachmentGPU({device,library,scene,mod,ground,shadowSh
     last={time:t,phase,root:[rootX,offsetY,rootZ],minBody,paws:pawReports,reusedStatic:false};return last;
   }
   frame(0);
-  return {firstParty:true,candidate:'A7/R8b/C13m2/M8-L5S1-P4c-C1',duration:cycle.duration,scale,initialBounds,frame,shadowNode,castNode,inspect:()=>last};
+  return {firstParty:true,candidate:'A7/R8b/C13m2-GH1/M8-L5S1-P4c-C1',duration:cycle.duration,scale,initialBounds,frame,shadowNode,castNode,inspect:()=>last};
 }
 
 function createFirstPartyAttachmentCPU({device,library,scene,mod,ground,shadowShaders,directPrograms,placement}){
@@ -785,7 +785,7 @@ function createFirstPartyAttachmentCPU({device,library,scene,mod,ground,shadowSh
     last={time:t,phase,root:[rootX,offsetY,rootZ],minBody,paws:pawReports,reusedStatic:false};return last;
   }
   frame(0);
-  return {firstParty:true,candidate:'A7/R8b/C13m2/M8-L5S1-P4c-C1',duration:cycle.duration,scale,initialBounds,frame,shadowNode,castNode,inspect:()=>last};
+  return {firstParty:true,candidate:'A7/R8b/C13m2-GH1/M8-L5S1-P4c-C1',duration:cycle.duration,scale,initialBounds,frame,shadowNode,castNode,inspect:()=>last};
 }
 
 export function createHarvestScene(canvas,{backend='AUTO',reducedMotion=false,onStatus=()=>{},illustrationMode=false}={}){

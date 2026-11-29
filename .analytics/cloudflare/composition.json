@@ -1,9 +1,9 @@
 {
   "schema": "DGB_CLOUDFLARE_RUM_COMPOSITION_V2",
-  "generatedAt": "2026-11-29T17:24:55Z",
+  "generatedAt": "2026-11-29T18:27:39Z",
   "window": {
-    "start": "2026-10-30T17:24:55Z",
-    "end": "2026-11-29T17:24:55Z"
+    "start": "2026-10-30T18:27:39Z",
+    "end": "2026-11-29T18:27:39Z"
   },
   "dimensions": {
     "requestPath": [
@@ -14,13 +14,8 @@
       },
       {
         "value": "/showroom/globe/h-earth/",
-        "pageLoads": 181,
-        "visits": 91
-      },
-      {
-        "value": "/products/education/personal-training/",
-        "pageLoads": 80,
-        "visits": 80
+        "pageLoads": 180,
+        "visits": 90
       },
       {
         "value": "/products/education/personal-training/course.html",
@@ -28,9 +23,14 @@
         "visits": 80
       },
       {
+        "value": "/products/education/personal-training/",
+        "pageLoads": 80,
+        "visits": 80
+      },
+      {
         "value": "/nine-summits/universe/",
-        "pageLoads": 47,
-        "visits": 47
+        "pageLoads": 49,
+        "visits": 49
       },
       {
         "value": "/",
@@ -39,8 +39,8 @@
       },
       {
         "value": "/nine-summits/generosity-harvest/",
-        "pageLoads": 37,
-        "visits": 30
+        "pageLoads": 41,
+        "visits": 32
       },
       {
         "value": "/graphics-engine/sculpt-lab/",
@@ -166,12 +166,12 @@
     "refererHost": [
       {
         "value": "(none)",
-        "pageLoads": 1033,
-        "visits": 1033
+        "pageLoads": 1036,
+        "visits": 1036
       },
       {
         "value": "diamondgatebridge.com",
-        "pageLoads": 108,
+        "pageLoads": 110,
         "visits": 0
       },
       {
@@ -188,8 +188,8 @@
     "countryName": [
       {
         "value": "US",
-        "pageLoads": 1154,
-        "visits": 1046
+        "pageLoads": 1159,
+        "visits": 1049
       },
       {
         "value": "CN",
@@ -205,8 +205,8 @@
     "deviceType": [
       {
         "value": "desktop",
-        "pageLoads": 1070,
-        "visits": 963
+        "pageLoads": 1075,
+        "visits": 966
       },
       {
         "value": "mobile",
@@ -217,13 +217,13 @@
     "userAgentBrowser": [
       {
         "value": "ChromeHeadless",
-        "pageLoads": 688,
-        "visits": 681
+        "pageLoads": 694,
+        "visits": 685
       },
       {
         "value": "Chrome",
-        "pageLoads": 203,
-        "visits": 183
+        "pageLoads": 202,
+        "visits": 182
       },
       {
         "value": "ChromeMobile",
@@ -259,13 +259,13 @@
     "userAgentOS": [
       {
         "value": "Linux",
-        "pageLoads": 773,
-        "visits": 766
+        "pageLoads": 779,
+        "visits": 770
       },
       {
         "value": "Windows",
-        "pageLoads": 225,
-        "visits": 125
+        "pageLoads": 224,
+        "visits": 124
       },
       {
         "value": "Android",
@@ -291,20 +291,20 @@
     "bot": [
       {
         "value": "1",
-        "pageLoads": 688,
-        "visits": 681
+        "pageLoads": 724,
+        "visits": 715
       },
       {
         "value": "0",
-        "pageLoads": 492,
-        "visits": 391
+        "pageLoads": 481,
+        "visits": 380
       }
     ],
     "navigationType": [
       {
         "value": "navigate",
-        "pageLoads": 1090,
-        "visits": 1072
+        "pageLoads": 1125,
+        "visits": 1115
       },
       {
         "value": "routing-apis",
@@ -315,8 +315,8 @@
     "deliveryType": [
       {
         "value": "unknown",
-        "pageLoads": 1169,
-        "visits": 1071
+        "pageLoads": 1144,
+        "visits": 1044
       },
       {
         "value": "cache",
@@ -327,15 +327,15 @@
     "requestHost": [
       {
         "value": "diamondgatebridge.com",
-        "pageLoads": 1180,
-        "visits": 1072
+        "pageLoads": 1215,
+        "visits": 1115
       }
     ],
     "siteTag": [
       {
         "value": "2599e14d0b404cc095e40d92300679b7",
-        "pageLoads": 1180,
-        "visits": 1072
+        "pageLoads": 1175,
+        "visits": 1035
       }
     ]
   }

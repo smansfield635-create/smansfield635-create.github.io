@@ -1,9 +1,9 @@
 {
   "schema": "DGB_HISTORICAL_OWNER_ENVELOPE_V1",
-  "generatedAt": "2026-11-29T17:24:55Z",
+  "generatedAt": "2026-11-29T18:27:39Z",
   "window": {
-    "start": "2026-08-31T17:24:55Z",
-    "end": "2026-11-29T17:24:55Z"
+    "start": "2026-08-31T18:27:39Z",
+    "end": "2026-11-29T18:27:39Z"
   },
   "knownOwnerFootprint": {
     "country": "US",
@@ -17,33 +17,33 @@
   },
   "interpretation": "Upper bound only: traffic outside this intersection is definitely not from the three known owner devices; traffic inside remains owner-compatible, not owner-proven.",
   "candidate": {
-    "pageLoads": 2330,
-    "visits": 650,
+    "pageLoads": 2340,
+    "visits": 710,
     "byDevice": {
       "tablet": {
-        "pageLoads": 2330,
-        "visits": 650
+        "pageLoads": 2340,
+        "visits": 710
       }
     },
     "byPath": {
-      "/": {
-        "pageLoads": 400,
-        "visits": 300
-      },
       "/campaigns/consider-the-energy/": {
         "pageLoads": 220,
         "visits": 20
       },
+      "/": {
+        "pageLoads": 500,
+        "visits": 380
+      },
       "/showroom/globe/audralia/": {
-        "pageLoads": 50,
+        "pageLoads": 30,
         "visits": 10
       },
       "/campaigns/consider-the-energy/jen-leney/": {
-        "pageLoads": 10,
+        "pageLoads": 20,
         "visits": 0
       },
       "/characters/": {
-        "pageLoads": 60,
+        "pageLoads": 50,
         "visits": 30
       },
       "/characters/legacy-dossiers.html": {
@@ -62,44 +62,28 @@
         "pageLoads": 10,
         "visits": 0
       },
-      "/about/": {
-        "pageLoads": 40,
-        "visits": 0
-      },
-      "/door/": {
-        "pageLoads": 20,
-        "visits": 0
-      },
-      "/h-earth-live-6d18e158/showroom/globe/h-earth/index.html": {
-        "pageLoads": 10,
-        "visits": 0
-      },
       "/showroom/": {
         "pageLoads": 10,
         "visits": 0
       },
       "/index.html": {
-        "pageLoads": 30,
+        "pageLoads": 20,
         "visits": 0
-      },
-      "/showroom/globe/h-earth/": {
-        "pageLoads": 50,
-        "visits": 10
       },
       "/showroom/globe/hearth/jeeves/": {
         "pageLoads": 10,
+        "visits": 0
+      },
+      "/about/": {
+        "pageLoads": 20,
         "visits": 0
       },
       "/preview/compass/holographic-orientation-v1/full/": {
         "pageLoads": 10,
         "visits": 0
       },
-      "/prelude/": {
-        "pageLoads": 20,
-        "visits": 0
-      },
       "/governance/": {
-        "pageLoads": 10,
+        "pageLoads": 20,
         "visits": 0
       },
       "/door/canonical-object.html": {
@@ -112,6 +96,14 @@
       },
       "/showroom/story/invitation/": {
         "pageLoads": 20,
+        "visits": 0
+      },
+      "/door/": {
+        "pageLoads": 10,
+        "visits": 0
+      },
+      "/prelude/": {
+        "pageLoads": 10,
         "visits": 0
       },
       "/showroom/story/timeline/": {
@@ -134,7 +126,7 @@
         "pageLoads": 10,
         "visits": 0
       },
-      "/campaigns/rob/": {
+      "/campaigns/wave/mr-lee/": {
         "pageLoads": 10,
         "visits": 0
       },
@@ -147,7 +139,7 @@
         "visits": 0
       },
       "/products/": {
-        "pageLoads": 30,
+        "pageLoads": 40,
         "visits": 10
       },
       "/products/archcoin/receivable/": {
@@ -166,29 +158,29 @@
         "pageLoads": 10,
         "visits": 0
       },
+      "/showroom/globe/h-earth/": {
+        "pageLoads": 50,
+        "visits": 10
+      },
       "/products/education/": {
-        "pageLoads": 260,
-        "visits": 70
+        "pageLoads": 210,
+        "visits": 60
       },
       "/analytics-owner-device/": {
         "pageLoads": 30,
         "visits": 30
       },
-      "/meet-sean-mansfield/": {
-        "pageLoads": 10,
+      "/analytics/": {
+        "pageLoads": 80,
         "visits": 0
       },
-      "/home/": {
+      "/products/archcoin/": {
         "pageLoads": 10,
         "visits": 10
       },
       "/governance-bridge/": {
-        "pageLoads": 150,
-        "visits": 120
-      },
-      "/analytics/": {
-        "pageLoads": 40,
-        "visits": 0
+        "pageLoads": 140,
+        "visits": 110
       },
       "/governance-bridge/governance/": {
         "pageLoads": 20,
@@ -204,17 +196,17 @@
       }
     },
     "byReferer": {
-      "www.google.com": {
-        "pageLoads": 280,
-        "visits": 280
-      },
       "diamondgatebridge.com": {
-        "pageLoads": 1680,
+        "pageLoads": 1630,
         "visits": 0
       },
+      "www.google.com": {
+        "pageLoads": 250,
+        "visits": 250
+      },
       "(none)": {
-        "pageLoads": 370,
-        "visits": 370
+        "pageLoads": 460,
+        "visits": 460
       }
     }
   }

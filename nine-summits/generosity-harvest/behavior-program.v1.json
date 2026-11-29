@@ -269,10 +269,10 @@
     "Prior negative evidence; no new engine, dependencies, rig extension, terrain reconstruction or interim release"
   ],
   "checkpoint": {
-    "completed": "P3_BOUNDED_SEEDED_AUTONOMY_FROZEN_SCENARIOS_AND_NATIVE_WITNESS",
-    "current": "P3_PASS_BOUNDED_FROZEN_EVENT_STREAM_NATIVE_SOFTWARE",
-    "next": "STOP_AT_P3; P4 repertoire expansion requires separate owner-directed continuation. P5 integration/release held.",
-    "qualification": "P0–P2 completed and preserved; P3 five frozen event-stream scenarios PASS, exact native software renderer traces and six new composition seams verified. No final integrated release/physical device entitlement.",
+    "completed": "P4_BOUNDED_CONTACT_EXPANSION_S09_CLOSED_WITH_ONE_ADMITTED_ONE_DISABLED",
+    "current": "P4_CLOSED_BOUNDED_DEEP_REST_ADMITTED_GROOMING_REJECTED_DISABLED",
+    "next": "STOP_AT_P4. P5 integrated qualification requires separate owner-directed continuation; do not reopen rejected grooming absent explicit authority/evidence. Final authenticated manifest and exact candidate binding pending; no publication without fresh KEEP.",
+    "qualification": "P0–P3 evidence preserved. P4 S09 PASS bounded admission; supported deeper seated relaxation qualified and admitted on REST->DEEP_REST->REST; one-paw grooming rejected and disabled with full negative evidence. P5 final integrated review, performance/lifecycle and owner KEEP not asserted.",
     "programRelease": "HOLD_UNTIL_P5_FRESH_KEEP"
   },
   "p1": {
@@ -880,5 +880,245 @@
       "No new dependencies, geometry or engine mutation; no P4 repertoire, publication, or repetition of completed P0–P2 qualification."
     ],
     "next": "STOP_AT_P3; P4 repertoire expansion requires separate owner-directed continuation. P5 integration/release held."
+  },
+  "p4": {
+    "schema": "GEN3506_P4_S09_BOUNDED_REPERTOIRE_QUALIFICATION_V1",
+    "parent": "cb295aabe69688afcfc9c0e7eafce16b0d5d231f",
+    "disposition": "P4_CLOSED_BOUNDED_DEEP_REST_ADMITTED_GROOMING_REJECTED_DISABLED",
+    "specReceipt": 7260737449,
+    "p3Receipt": 7261992889,
+    "source": {
+      "behavior-repertoire.v1.mjs": {
+        "sha": "cd457e12e108e60582e06ebf4219e4d1e79b923f",
+        "sha256": "c5be52d640bf3503673806f94315db1c509dc83fad23e92054870c574a14c45a"
+      },
+      "behavior-repertoire.scenario.v1.json": {
+        "sha": "fbb039e7c3a4a3fdb71e649a1d5a07ffd6ab50bd",
+        "sha256": "2a2e75323aa524c66e8db32ac2d44bd467b7261293cac7b7b25798755885333c"
+      },
+      "behavior-repertoire.v1.test.mjs": {
+        "sha": "0e0c3add76d299bd8d6b8ebcc1256b4f03495e56",
+        "sha256": "8672adf4cc43332ff6450a4f1520e41e0b24f0024999e74416bf46d2ecb29066"
+      },
+      "behavior-autonomy.v1.mjs": {
+        "sha": "560ab757edcd3d4294aa8853411488a767eac73b",
+        "sha256": "b31f326e0b26b8e8496ca1934a40e15fea428d111498bf1cd9226eec25c5de3f"
+      },
+      "harvest.motion.js": {
+        "sha": "efb48ca90e1448d1fc396d2e05e3b7c54bb5672f",
+        "sha256": "6fa518fe24543eb3da9e17abd45f8adacb28e9f1c4ff065451ce92377a9b9bd8"
+      },
+      "preview.mjs": {
+        "sha": "0a5e177711bc05d69e49257a5e0508d59d26f169",
+        "sha256": "3f331d4d05042906f904bf433c2a34790c9bbb82248aac0ca9ddb288c7cb7e96"
+      }
+    },
+    "preserved": {
+      "artSHA256": "781e76003713549ab63a91e5afbd09fbed5d0fddb13ac6f359b413eadcdcc2e5",
+      "rabbitGitBlob": "5b8300ff50216506fe7df4692e505e02fea57e9d",
+      "P2SamplerGitBlob": "cd76792ef3542c2c43cb6a7169ea679f99cf314e",
+      "engineUnchanged": true,
+      "default": "Gen3505 reference default/fallback unchanged; P3 graph remains default for P3_AUTONOMY; P4 graph explicit P4_AUTONOMY opt-in"
+    },
+    "behaviors": {
+      "DEEP_REST": {
+        "mechanical": {
+          "id": "DEEP_REST",
+          "samples": 321,
+          "failures": [],
+          "maxError": 0.0000026125717030317436,
+          "minY": -2.498001805406602e-16,
+          "minRatio": 0.48816438239203236,
+          "minMargin": 0.30693211656938557,
+          "minFaceGap": 0.7780846593311678,
+          "noseAtRest": [
+            0.009885732698187107,
+            1.2710415323584328,
+            1.2903905078149798
+          ],
+          "noseAtDwell": [
+            0.009885732698187107,
+            0.9960215268184774,
+            1.2247457094319438
+          ],
+          "closure": 0
+        },
+        "collisionScreen": {
+          "poses": 41,
+          "maxNonadjacentCrossings": 0,
+          "maxNewVsRest": 0,
+          "method": "Noncoplanar interior segment-triangle intersection, adjacent faces excluded; sampled not exhaustive."
+        },
+        "native": {
+          "frames": 96,
+          "fps": 12,
+          "durationSeconds": 8,
+          "backend": "P4",
+          "retainedResumedAndBoundaryRecords": 34,
+          "retainedErrors": 0
+        },
+        "disposition": "PASS_BOUNDED_SUPPORTED_SEATED_LOWERING"
+      },
+      "GROOM": {
+        "mechanical": {
+          "id": "GROOM",
+          "samples": 321,
+          "failures": [],
+          "maxError": 0.0000029789417651838627,
+          "minY": -2.7755575615628914e-16,
+          "minRatio": 0.010107398963703804,
+          "minMargin": 0.156234913892201,
+          "minFaceGap": 0.09905275069982478,
+          "noseAtRest": [
+            0.009885732698187107,
+            1.2710415323584328,
+            1.2903905078149798
+          ],
+          "noseAtDwell": [
+            0.027790408494958938,
+            0.875411426476837,
+            1.0117526279907945
+          ],
+          "closure": 0
+        },
+        "collisionScreen": {
+          "poses": 43,
+          "maxNonadjacentCrossings": 366,
+          "maxNewVsRest": 366,
+          "method": "Noncoplanar interior segment-triangle intersection, adjacent faces excluded; sampled not exhaustive."
+        },
+        "native": {
+          "frames": 96,
+          "fps": 12,
+          "durationSeconds": 8,
+          "backend": "P4",
+          "retainedResumedAndBoundaryRecords": 46,
+          "retainedErrors": 0
+        },
+        "disposition": "REJECTED_DISABLED_NONADJACENT_CROSSINGS_AND_UNQUALIFIED_CONTACT"
+      }
+    },
+    "s09": {
+      "disposition": "PASS_BOUNDED_ADMISSION_AND_NEGATIVE_CUSTODY",
+      "planSHA256": "1ddf964f496c3028f6c4b34bd9f6ca0b254b30b453a57d950ad4f7160ddea2ea",
+      "qualifiedEdges": [
+        "REST->DEEP_REST",
+        "DEEP_REST->REST"
+      ],
+      "admittedActions": [
+        "DEEP_REST"
+      ],
+      "disabled": [
+        "GROOM"
+      ],
+      "joins": [
+        {
+          "t": 0,
+          "mesh": 2.920540795418237e-15,
+          "paw": 5.79553433516819e-16,
+          "rootY": 4.163336342344337e-16,
+          "stance": true
+        },
+        {
+          "t": 1.8,
+          "mesh": 2.808666774861361e-15,
+          "paw": 4.1261629522333654e-16,
+          "rootY": 4.440892098500626e-16,
+          "stance": true
+        },
+        {
+          "t": 6,
+          "mesh": 2.010699415441723e-15,
+          "paw": 1.0448048107080504e-15,
+          "rootY": 3.608224830031759e-16,
+          "stance": true
+        },
+        {
+          "t": 8,
+          "mesh": 2.2644195468014707e-15,
+          "paw": 2.482534153247273e-16,
+          "rootY": 3.3306690738754696e-16,
+          "stance": true
+        },
+        {
+          "timeMs": 3600,
+          "mesh": 0,
+          "paw": 0
+        },
+        {
+          "timeMs": 11600,
+          "mesh": 2.2644195468014707e-15,
+          "paw": 2.482534153247273e-16
+        }
+      ],
+      "exactForcedSourceMatches": 7,
+      "native": {
+        "WEBGL2": {
+          "samples": 11,
+          "implementation": "P4",
+          "errors": 0,
+          "exactPlanEquality": true
+        },
+        "P3s": {
+          "samples": 11,
+          "implementation": "P3s",
+          "errors": 0,
+          "exactPlanEquality": true
+        }
+      },
+      "testOutputSHA256": "abd7ac902b26f25a59c252213a3f29e61620a07645886f6f6fc66fac5823bb44"
+    },
+    "visual": {
+      "Harvest-P4-deeper-relaxation.mp4": {
+        "bytes": 281777,
+        "sha256": "d7d31606b379c2ec60551d1c3a21f1f57dd992690e186c0b2b31bee21526e36b",
+        "width": 540,
+        "height": 960,
+        "r_frame_rate": "12/1",
+        "duration": "8.000000",
+        "nb_frames": "96",
+        "side_data_list": [
+          {}
+        ]
+      },
+      "Harvest-P4-grooming-rejected.mp4": {
+        "bytes": 312384,
+        "sha256": "2a39d8450574e9a2f5211a9c4e8daf22835e3d63d642f5b9125851e486b5f6b7",
+        "width": 540,
+        "height": 960,
+        "r_frame_rate": "12/1",
+        "duration": "8.000000",
+        "nb_frames": "96",
+        "side_data_list": [
+          {}
+        ]
+      },
+      "Harvest-P4-native-review.jpg": {
+        "bytes": 365287,
+        "sha256": "3118990ddbfbceefd7b772ae0788b867f6a5df5c2179488e2b1f88eec545ebf7"
+      }
+    },
+    "review": "Reviewed ordered actual native crops at rest, entry, dwell/contact attempt and return. Modest lowered seated posture reads as a supported quiet rest; not a prone tuck, sleep, or eyelid movement. Grooming paw approaches muzzle but cannot establish credible intended contact and has 366 nonadjacent triangle crossings. Do not admit. Full 8-second normal-speed videos at 12 fps are for independent playback; assistant reviewed ordered frames, not continuous human playback.",
+    "limitations": [
+      "Finite bounded authored attempts, not proof grooming impossible under all existing-rig poses; rejected rather than expand rig or search indefinitely.",
+      "Uniform surface vertex centroid projection and paw center polygon are support proxies, not mass/force or animal physiology. Face-gap measured on selected vertices, not proof of surface contact.",
+      "Native software Chromium/SwiftShader and original art; local module import transport and boot bypass, not hardware or final authenticated production startup.",
+      "Initial parallel capture timed out after 69 relaxation and 57 grooming screenshots; resumed missing frames sequentially, checked seven boundary/dwell times per behavior, retained complete normal-speed frames and resumed/boundary records; earlier in-memory per-frame logs lost on timeout.",
+      "No new micro deformation: existing micro-motion system remains preserved, masked off during new dynamic specimen to avoid unqualified layering.",
+      "Only qualified closed HOME phrase and two edges admitted. No P5 execution, merge or publication."
+    ],
+    "status": "P4_CLOSED_BOUNDED_DEEP_REST_ADMITTED_GROOMING_REJECTED_DISABLED",
+    "archive": {
+      "url": "https://drive.google.com/file/d/1qsaNMzlUaY7OfAB6mVg3bLq1vmr2ZMxb/view",
+      "fileId": "1qsaNMzlUaY7OfAB6mVg3bLq1vmr2ZMxb",
+      "bytes": 29811077,
+      "sha256": "f031653cf2f8ab33b085037ac6712f7224ae2291f807afe24e5c708d23c500d0",
+      "verifiedMembers": 83,
+      "qualificationSHA256": "9b0adc1b9c72ebbef95582bec9c679d41f87708d3f2ae359ed5b2dc07ba30e63",
+      "driveSizeAndParentReadback": true
+    },
+    "sourceCustody": "https://drive.google.com/file/d/1ny7U7tgCKZSTfXn66e22oNdHZh-2Ao43/view",
+    "qualificationRecord": "https://drive.google.com/file/d/1XeZOMvJ0thH238jq_3yKAXkmdC1mKLyn/view",
+    "next": "STOP_AT_P4. P5 integrated qualification requires separate owner-directed continuation; do not reopen rejected grooming absent explicit authority/evidence. Final authenticated manifest and exact candidate binding pending; no publication without fresh KEEP."
   }
 }

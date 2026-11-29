@@ -1,6 +1,6 @@
 {
   "schema": "HARVEST_FIRST_PARTY_ASSET_MANIFEST_v1",
-  "candidate": "A7/R8b/C13g/M8-L2S1",
+  "candidate": "A7/R8b/C13m2/M8-L5S1-P4c",
   "baselineCommit": "7038954404fbbcdef93c52386ab98baf386273ea",
   "baselineCandidate": "A7/R8b/C12/M8",
   "baselineArchiveSha256": "265216b3fa69b716fb2d07e4a0d8ea8c7f62dcbfb2a5f7fd474886c951018d9c",
@@ -8,7 +8,7 @@
   "bodySha256": "471888f019742222a60da7bf7b762d13b6b776431ea3aebf642844012b142367",
   "materialSha256": "f5e537860ec62abc6c4a449187a8f6eeb3d898c8e60f1ff15d95da8bc2dab72d",
   "artSha256": "781e76003713549ab63a91e5afbd09fbed5d0fddb13ac6f359b413eadcdcc2e5",
-  "rendererSha256": "75ee2c9a35122dac690c60ad07ea6a64d7b7d25d0971118914a92fec6a8efe3d",
+  "rendererSha256": "3186193467935293e5df0675464a5da857c1f7a334f7769a7616bc7fdc44d288",
   "durationSeconds": 30.8,
   "hopTimingSeconds": {
     "compression": 0.15,
@@ -28,8 +28,8 @@
       "mime": "image/png"
     },
     "first-party-rabbit.c12.mjs": {
-      "bytes": 34364,
-      "sha256": "1681e36e1fdeb66fa612ce32984e7b5e1f0975e4e1b3b1ee77829a72df3890d8",
+      "bytes": 35042,
+      "sha256": "1e5269de232ebaa44225f124f5a31291b69f13885ee01f230a11bafdea9ff70f",
       "mime": "text/javascript"
     }
   },

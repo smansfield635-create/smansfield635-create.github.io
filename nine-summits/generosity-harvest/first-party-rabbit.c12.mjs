@@ -240,7 +240,11 @@ function hop(t){
   const clearance=swing?Math.max(0,rise-.028)*Math.min(1,arch*4)+(.042+(fore?.016:.035))*fold:0;
   const extend=swing?(fore?.035:-.055)*fold:0;
   return {id:l.id,phase:swing?'SWING':'STANCE',footPitch:swing?(fore?.18:.27)*fold:0,target:[l.anchor[0]+side*(fore?.028:.018)*fold,.16+clearance,l.anchor[2]+rel+extend]};})};
- return {body:{position:[0,0,travel],yaw:0,rootY},plan,controls:{pelvis:[Math.sin(pitch/2),0,0,Math.cos(pitch/2)],spine:-.035*tuck,chest:.032*tuck,neck:.055*tuck}};
+ const g=1.5,pulse=(a,b)=>t>a&&t<b?Math.sin(Math.PI*(t-a)/(b-a))**2:0;
+ const crouch=pulse(0,.09),absorb=pulse(.69,end),gather=pulse(.31,.46),push=pulse(.085,.27),follow=pulse(.16,.52),earLag=pulse(.24,.69);
+ const q=x=>[Math.sin(x/2),0,0,Math.cos(x/2)];
+ const flex=pulse(.29,.47),bodyFlex=0.18*flex,chestFlex=-0.11*flex,pelvisFlex=0*flex;
+ return {body:{position:[0,0,travel],yaw:0,rootY},plan,controls:{pelvis:q(pitch+pelvisFlex),spine:bodyFlex-.035*tuck+g*(.045*crouch+.03*gather+.045*absorb),chest:chestFlex+.032*tuck+g*(-.035*crouch+.025*gather-.035*absorb),neck:.055*tuck+g*(.055*crouch+.095*push-.12*gather+.08*absorb),head:q(g*(-.075*push+.075*gather-.05*absorb)),earL:q(g*(.24*follow-.10*earLag)),earR:q(g*(.21*follow-.09*earLag)),earTipL:g*(.16*earLag-.07*absorb),earTipR:g*(.14*earLag-.065*absorb),tail:g*(.10*push-.075*gather)}};
 }
 function sample(t){
  t=Math.max(0,Math.min(T,t));let body={position:[0,0,0],yaw:0,rootY:-.025},plan=staticPlan(),phase="rest",controls={};

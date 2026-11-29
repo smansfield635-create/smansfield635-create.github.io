@@ -1,6 +1,6 @@
 // Gen3501: authenticate exact first-party module and unchanged artwork before attachment.
 // Legacy loader is retained only for the existing rollback consumer.
-const manifestHash='7ceaad518f4d756374ca7762afaf661ec1150c167fc6abb5573580f1d5904114';
+const manifestHash='8ff2b102202399535527d5c6288eef117d473bd09dfd1f3904e0f52c230f08f7';
 const legacyAllowed=['art.png','hop-poses.json','source/scene.gltf','source/scene.bin','source/textures/Main_baseColor.png'];
 const fail=(why)=>{throw Error('HARVEST_ASSET_'+why)};
 const digest=async bytes=>Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',bytes)),v=>v.toString(16).padStart(2,'0')).join('');
@@ -17,7 +17,7 @@ async function authenticate(base,read,firstParty){
   const b=new Uint8Array(length);let off=0;for(const c of chunks){b.set(c,off);off+=c.length}return b;
  }
  const raw=await get('asset-manifest.json',4096,['application/json']);if(await digest(raw)!==manifestHash)fail('MANIFEST_HASH');const outer=JSON.parse(new TextDecoder('utf-8',{fatal:true}).decode(raw));
- if(outer.schema!=='HARVEST_FIRST_PARTY_ASSET_MANIFEST_v1'||outer.candidate!=='A7/R8b/C13g/M8-L2S1'||outer.durationSeconds!==30.8)fail('MANIFEST_SCHEMA');
+ if(outer.schema!=='HARVEST_FIRST_PARTY_ASSET_MANIFEST_v1'||outer.candidate!=='A7/R8b/C13m2/M8-L5S1-P4c'||outer.durationSeconds!==30.8)fail('MANIFEST_SCHEMA');
  const m=firstParty?outer:outer.legacyRollback,allowed=firstParty?['art.png','first-party-rabbit.c12.mjs']:legacyAllowed;
  if(!m||(!firstParty&&(m.schema!=='HARVEST_284_PREPUBLICATION_ASSET_MANIFEST_v1'||m.candidate!=='repair003-owner-KEEP'))||Object.keys(m.files).sort().join('|')!==[...allowed].sort().join('|'))fail('MANIFEST_SCHEMA');
  const verified=new Map();for(const n of allowed){const e=m.files[n];const types=n.endsWith('.gltf')?['model/gltf+json','application/json','application/octet-stream']:n.endsWith('.mjs')?['text/javascript','application/javascript','application/octet-stream']:[e.mime];const b=await get(n,e.bytes,types);if(b.length!==e.bytes)fail('LENGTH_'+n);if(await digest(b)!==e.sha256)fail('HASH_'+n);verified.set(n,b)}

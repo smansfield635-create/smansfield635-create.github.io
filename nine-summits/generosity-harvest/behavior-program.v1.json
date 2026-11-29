@@ -270,8 +270,9 @@
   ],
   "checkpoint": {
     "completed": "P1_ACTION_TRANSITION_CONTRACTS_ENVIRONMENT_AND_FORCED_REPLAY",
-    "next": "P2_ATTENTION_INVESTIGATION_VIGILANCE_RELAXATION",
-    "qualification": "Bounded P1 checks PASS, no new behavior executable",
+    "current": "P2_HELD_NONADJACENT_MESH_CROSSINGS",
+    "next": "Resolve P2 investigation path feasibility; preserve original target and failed evidence",
+    "qualification": "P1 bounded PASS; P2 HOLD, zero new executable nodes or edges",
     "programRelease": "HOLD_UNTIL_P5_FRESH_KEEP"
   },
   "p1": {
@@ -318,5 +319,80 @@
     "correction": "P0 reference interval count corrected from 14 to 17 by exact source inspection; scenario intent unchanged.",
     "environment": "Two accepted sites with existing turn offsets, exact renderer world mapping, static reachable low sniff proxy and authored distant direction. No actual grass consumption or terrain reconstruction; dynamic reach path remains P2.",
     "manifestBinding": "Final candidate version, hashes, runtime dependency and publication assertions to be rebound at P5; no interim release."
+  },
+  "p2": {
+    "status": "HELD_NONADJACENT_MESH_CROSSINGS",
+    "admittedActions": [],
+    "preservedP1Head": "38756011c6d4b8a1ddfac2a4d3c8dfd95e5a4c18",
+    "referenceReceipt": 7261117527,
+    "prototype": "Forced attention → investigation/sniff → vigilance → relax, all paws planted; existing rig; chewing explicitly deferred.",
+    "mechanical": {
+      "samples": 409,
+      "strictIKFailures": 0,
+      "degenerateFaces": 0,
+      "maxSupportResidual": 0.000009964133673940855,
+      "minClearance": -0.000009906074426795086,
+      "maxBoundaryDelta": 3.096487449419435e-14,
+      "closure": 0,
+      "targetReachError": 0,
+      "minRelativeTriangleArea": 0.005206117315600523
+    },
+    "native": {
+      "samples": 260,
+      "webgl2": 240,
+      "webgl1": 10,
+      "forcedP3s": 10,
+      "errors": 0,
+      "normalSpeedSeconds": 10,
+      "frameRate": 24,
+      "physicalHardware": false
+    },
+    "failure": {
+      "diagnostic": "Noncoplanar segment/triangle crossings of nonadjacent faces; excludes faces sharing vertices, not exhaustive collision proof.",
+      "criticalTimes": [
+        0,
+        2.8,
+        3.5,
+        4.5,
+        6.3,
+        7.4,
+        8.8
+      ],
+      "intersectionPairs": [
+        0,
+        0,
+        0,
+        111,
+        1,
+        0,
+        0
+      ],
+      "localization": "Chest and foreleg/adjacent torso deformation in low sniff pose; not accepted locomotion.",
+      "alternativeStaticContactAndTargetCompatible": 25,
+      "alternativeInspectedForCrossing": 16,
+      "alternativeCrossingRange": [
+        77,
+        115
+      ],
+      "rootShiftCompatibleAndInspected": 17,
+      "rootShiftCrossingRange": [
+        65,
+        140
+      ],
+      "claimCeiling": "Tested path and variants rejected; not proof all possible poses fail. P1 proxy static contact reach witness was not collision-qualified; no dynamic target admission."
+    },
+    "repair": "Identified and corrected a micro-motion boundary discontinuity with zero-slope action-local envelope before final prototype captures; negative initial capture retained. Bounded pose and root-shift remedies failed mesh crossing checks. No further blind tuning.",
+    "evidence": {
+      "archive": "https://drive.google.com/file/d/1MhYq-u7njjHYxVq9hNF6Arxz-joVNXZK/view",
+      "bytes": 10794123,
+      "sha256": "413a0462d67259e2b1efb48d527fa44e19fe7bea82446d0bf328a026df38912e",
+      "rejectedSourceSHA256": {
+        "module": "0b934e293cfd5b2b3dc5031b98c69a60605c23fedf97499b2b685b2deb2ff507",
+        "program": "122ba0b506aeeb180bafe9eb75c78c72337f664da795c276156b9dc80d6ce4c7",
+        "renderer": "44cf0b01bab27f1ebb8d1cae2c10fb8ed926f165fa355d41a083fadac3427f9d",
+        "preview": "1cb203a188e24735dbf2e9829f91d022c92184a8ac8fb833c0f4777749fd3670"
+      }
+    },
+    "next": "Resolve P2 low investigation collision/pose feasibility under existing admitted scope; preserve failed target/path evidence. A separately qualified attention-only path may be used as partial evidence but not represented as completion of P2. Do not expand rig or move frozen target silently; no P3 until P2 qualified."
   }
 }

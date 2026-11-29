@@ -1,14 +1,14 @@
 {
   "schema": "PUBLICATION_SURFACE_VERIFICATION_v1",
   "surfaceId": "generosity-harvest",
-  "description": "Harvest first-party A7/R8b/C13m2-GH1-RS1-LR1/M8-L5S1-P4c-C1 refinement candidate; preserved landscape and M8 coat, authenticated native 30.8-second cycle with 0.8-second hops, responsive reflection and Universe return.",
+  "description": "Harvest first-party A7/R8b/C13m2-GH1-RS1-LR1/M8-L5S1-P4c-C1 refinement candidate; preserved landscape and M8 coat, authenticated seeded qualified autonomous encounter with preserved 30.8-second reference cycle and 0.8-second hops, responsive reflection and Universe return.",
   "checks": [
     {
       "path": "/nine-summits/generosity-harvest/index.html",
       "includes": [
         "Original V10 illustration with native articulated rabbit",
         "A7/R8b/C13m2-GH1-RS1-LR1/M8-L5S1-P4c-C1",
-        "boot.mjs?v=harvest-gen3505-c13m2-gh1-rs1-lr1-m8-l5s1-p4c-c1",
+        "boot.mjs?v=harvest-gen3506-p5-v1",
         "harvest-encounter",
         "harvest-embedded",
         "width:max(100cqw,177.6833156217cqh)",
@@ -36,10 +36,13 @@
         "471888f019742222a60da7bf7b762d13b6b776431ea3aebf642844012b142367",
         "f5e537860ec62abc6c4a449187a8f6eeb3d898c8e60f1ff15d95da8bc2dab72d",
         "781e76003713549ab63a91e5afbd09fbed5d0fddb13ac6f359b413eadcdcc2e5",
-        "e353c25d89aabcddc8adeb715ac0846d88df92621b31a769d7d5c35d924dee8b",
+        "6fa518fe24543eb3da9e17abd45f8adacb28e9f1c4ff065451ce92377a9b9bd8",
         "baselineCommit",
         "7038954404fbbcdef93c52386ab98baf386273ea",
-        "hopTimingSeconds"
+        "hopTimingSeconds",
+        "HARVEST_GEN3506_ENCOUNTER_v1",
+        "P4_AUTONOMY",
+        "600000"
       ],
       "excludes": []
     },
@@ -52,7 +55,8 @@
         "ASSET_LAYOUT",
         "authenticateFirstPartyAssets",
         "FIRST_PARTY_EXPORTS",
-        "8b373bd4b7b12ad348d02855b3303721d08cecf5a6252f6cb0d0f51727009866"
+        "50dfc1113e42613fc45895347e23ba62496c61ba22196fc1528b8a76a9498a7a",
+        "DEPENDENCY_HASH_"
       ],
       "excludes": []
     },
@@ -76,7 +80,9 @@
         "harvest-activity-v1",
         "let active=!encounter",
         "harvest-embedded",
-        "view.dataset.playing"
+        "view.dataset.playing",
+        "productionPlacement",
+        "referencePlacement"
       ],
       "excludes": [
         "loadArticulatedSource"
@@ -87,7 +93,7 @@
       "includes": [
         "attachFirstPartyRabbit",
         "drawFirstPartyRabbit",
-        "DURATION=30.8"
+        "REFERENCE_DURATION=30.8"
       ],
       "excludes": [
         "createCycle(source)"
@@ -111,8 +117,8 @@
         "A7/R8b/C13m2-GH1-RS1-LR1/M8-L5S1-P4c-C1",
         "ambient:.35,intensity:.82",
         "castStride=1+2*castN",
-        "t>=7.15&&t<13.65",
-        "t>=21.9&&t<22.15",
+        "cycle.resolve(t)",
+        "reference.cacheKey",
         "alpha=.30*Math.exp(-height*18)"
       ],
       "excludes": []

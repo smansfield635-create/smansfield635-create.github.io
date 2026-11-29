@@ -1,7 +1,7 @@
 // Gen3501 composition; frozen module and art authenticated before binding.
-import {createHarvestScene} from './harvest.motion.js?v=harvest-gen3505-c13m2-gh1-rs1-lr1-m8-l5s1-p4c-c1';
+import {createHarvestScene} from './harvest.motion.js?v=harvest-gen3506-p5-v1';
 const REFERENCE_DURATION=30.8;
-export async function mountPreview({rabbitModule,artBytes,backend='AUTO',placement,recording=false}){
+export async function mountPreview({rabbitModule,artBytes,backend='AUTO',placement,recording=false,onEnded=()=>{}}){
  const view=document.querySelector('#view'),canvas=view.querySelector('canvas'),art=view.querySelector('img'),button=document.querySelector('#play'),reset=document.querySelector('#reset');
  const media=matchMedia('(prefers-reduced-motion: reduce)');
  art.src=URL.createObjectURL(new Blob([artBytes],{type:'image/png'}));await art.decode();if(art.naturalWidth!==1672||art.naturalHeight!==941)throw Error('ART_DIMENSIONS');
@@ -10,7 +10,7 @@ export async function mountPreview({rabbitModule,artBytes,backend='AUTO',placeme
  const gl=canvas.getContext(scene.backend==='WEBGL2'?'webgl2':'webgl');let t=0,playing=false,raf=0,start=0,last=null,previousFrame=null;
  const draw=(v)=>{t=Math.max(0,Math.min(DURATION,v));last=scene.drawFirstPartyRabbit(t);return last};
  const pause=()=>{playing=false;cancelAnimationFrame(raf);raf=0;if(button)button.textContent='Play cycle'};
- const play=()=>{if(playing||media.matches||document.hidden)return;if(t>=DURATION){if(p3)return;draw(0);}playing=true;previousFrame=null;start=performance.now()-t*1000;if(button)button.textContent='Pause';const tick=now=>{if(!playing)return;if(p3){if(document.hidden||media.matches){pause();return;}const dt=previousFrame===null?0:Math.max(0,Math.min(.1,(now-previousFrame)/1000));previousFrame=now;draw(Math.min(DURATION,t+dt));if(t>=DURATION){pause();return;}}else draw(((now-start)/1000)%DURATION);raf=requestAnimationFrame(tick)};raf=requestAnimationFrame(tick)};
+ const play=()=>{if(playing||media.matches||document.hidden)return;if(t>=DURATION){if(p3)return;draw(0);}playing=true;previousFrame=null;start=performance.now()-t*1000;if(button)button.textContent='Pause';const tick=now=>{if(!playing)return;if(p3){if(document.hidden||media.matches){pause();return;}const dt=previousFrame===null?0:Math.max(0,Math.min(.1,(now-previousFrame)/1000));previousFrame=now;draw(Math.min(DURATION,t+dt));if(t>=DURATION){pause();onEnded();return;}}else draw(((now-start)/1000)%DURATION);raf=requestAnimationFrame(tick)};raf=requestAnimationFrame(tick)};
  if(button)button.onclick=()=>playing?pause():play();if(reset)reset.onclick=()=>{draw(0);pause()};media.addEventListener('change',e=>{if(e.matches)pause()});document.addEventListener('visibilitychange',()=>{if(document.hidden)pause()});if(!recording)new ResizeObserver(()=>{size();draw(t)}).observe(view);
  const inspect=()=>({time:t,playing,frame:Math.round(t*120),backend:scene.backend,scene:scene.status(),reduced:media.matches,canvas:[canvas.width,canvas.height],art:[art.naturalWidth,art.naturalHeight],glError:gl.getError()});
  function raster(v){const r=draw(v);let p=new Uint8Array(canvas.width*canvas.height*4);gl.readPixels(0,0,canvas.width,canvas.height,gl.RGBA,gl.UNSIGNED_BYTE,p);let nonzero=0,minX=canvas.width,minY=canvas.height,maxX=-1,maxY=-1;for(let y=0,i=0;y<canvas.height;y++)for(let x=0;x<canvas.width;x++,i+=4){if(p[i+3]>32){nonzero++;minX=Math.min(minX,x);maxX=Math.max(maxX,x);minY=Math.min(minY,y);maxY=Math.max(maxY,y)}}return {r,nonzero,bounds:[minX,canvas.height-1-maxY,maxX,canvas.height-1-minY],glError:gl.getError()};}

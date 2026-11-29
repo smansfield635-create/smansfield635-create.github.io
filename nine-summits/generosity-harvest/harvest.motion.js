@@ -1,3 +1,4 @@
+import {createReferenceProgram,bindEnvironment} from './behavior-program.v1.mjs';
 import {createSkeleton} from '../../assets/engine/dgb.native-character-skeleton.v1.mjs';
 import {createSkinnedMesh} from '../../assets/engine/dgb.native-character-skinning.v1.mjs';
 import {createHingeClip} from '../../assets/engine/dgb.native-character-clips.v1.mjs';
@@ -619,7 +620,7 @@ function createFirstPartyAttachment(args){
 
 function createFirstPartyAttachmentGPU({device,library,scene,mod,ground,shadowShaders,directPrograms,placement,program}){
   const {orient,buildRabbit,makeRabbitRig,continuousInfluences,buildGaitBind,makeSoleAdapter,makeCycle,buildOcularGlobe,buildRabbitVibrissae,buildSurfaceAtlas,bodyPigment,eyePigment,vibrissaPigment}=mod;
-  const body=orient(buildRabbit()),orig=makeRabbitRig(body,createSkeleton,createHarvestCachedSkin),o={...orig,influences:continuousInfluences(orig.vertices)},b=buildGaitBind(o,createSkeleton,createHarvestCachedSkin,createTwoBoneIK,IKMath),sole=makeSoleAdapter(o,b,createSkeleton,createHarvestCachedSkin,IKMath),cycle=makeCycle(b,sole,createHingeClip,createGaitCoordinator);
+  const body=orient(buildRabbit()),orig=makeRabbitRig(body,createSkeleton,createHarvestCachedSkin),o={...orig,influences:continuousInfluences(orig.vertices)},b=buildGaitBind(o,createSkeleton,createHarvestCachedSkin,createTwoBoneIK,IKMath),sole=makeSoleAdapter(o,b,createSkeleton,createHarvestCachedSkin,IKMath),cycle=createReferenceProgram(makeCycle(b,sole,createHingeClip,createGaitCoordinator));
   if(cycle.duration!==30.8||body.positions.length/3!==9556||body.triangles.length/3!==19108)throw Error('HARVEST_FIRST_PARTY_LAYOUT');
   const rest=cycle.sample(5.5),N=rest.p.length;
   const initialBounds=[Infinity,Infinity,Infinity,-Infinity,-Infinity,-Infinity];
@@ -632,6 +633,7 @@ function createFirstPartyAttachmentGPU({device,library,scene,mod,ground,shadowSh
   const pathY=inheritedTerrain(startX,startZ);
   function terrain(x,z){return pathY-0.00026039+0.00024282*(x-startX)+0.00042810*(z-startZ);}
   const offsetY=pathY+placement.clearanceOffset+0.0006301327486068196-initialBounds[1]*scale;
+  const environment=bindEnvironment({scale,offsetX,offsetY,offsetZ,soleOffset:sole.offset,terrain});
   const bindPose=sole.skeleton.samplePose(),jointIndex=new Map(bindPose.joints.map((j,i)=>[j.id,i])),jointCount=bindPose.joints.length;
   if(jointCount!==22)throw Error('HARVEST_P4_JOINT_COUNT');
   const skinMatrices=new Float32Array(jointCount*16);
@@ -672,7 +674,7 @@ function createFirstPartyAttachmentGPU({device,library,scene,mod,ground,shadowSh
   const shadowDirs=Array.from({length:castN},(_,i)=>[Math.cos(i*2*Math.PI/castN),Math.sin(i*2*Math.PI/castN)]);
   function frame(t){
     if(!Number.isFinite(t))throw Error('HARVEST_FIRST_PARTY_TIME_INVALID');t=Math.max(0,Math.min(cycle.duration,t));
-    const staticKey=t<4.6?'rest_home_start':(t>=7.15&&t<13.65)?'rest_far':(t>=19.35&&t<19.65)?'rest_before_home':(t>=21.9&&t<22.15)?'rest_near':t>=28.15?'rest_home_end':null;
+    const reference=cycle.resolve(t),staticKey=reference.cacheKey;
     const reuse=staticKey!==null&&staticKey===lastStaticKey,baseSample=reuse?lastSample:cycle.sample(t);const signals=staticKey===null?[0,0,0,0]:livingRestSignals(t),sameLiving=signals.every((v,i)=>v===livingSignals[i]);livingSignals=signals;livingYaw=Math.cos(baseSample.body.yaw);const sample=living.apply(baseSample,signals);
     const co=Math.cos(sample.body.yaw),si=Math.sin(sample.body.yaw),pos=sample.body.position,rootX=startX+pos[2]*scale,rootZ=startZ-pos[0]*scale;
     const phase=sample.phase;
@@ -711,12 +713,12 @@ function createFirstPartyAttachmentGPU({device,library,scene,mod,ground,shadowSh
     last={time:t,phase,root:[rootX,offsetY,rootZ],minBody,paws:pawReports,reusedStatic:false,reusedRestPose:reuse,livingRest:signals};return last;
   }
   frame(0);
-  return {firstParty:true,candidate:'A7/R8b/C13m2-GH1-RS1-LR1/M8-L5S1-P4c-C1',duration:cycle.duration,scale,initialBounds,frame,shadowNode,castNode,inspect:()=>last};
+  return {firstParty:true,candidate:'A7/R8b/C13m2-GH1-RS1-LR1/M8-L5S1-P4c-C1',duration:cycle.duration,scale,initialBounds,environment,frame,shadowNode,castNode,inspect:()=>last};
 }
 
 function createFirstPartyAttachmentCPU({device,library,scene,mod,ground,shadowShaders,directPrograms,placement}){
   const {orient,buildRabbit,makeRabbitRig,continuousInfluences,buildGaitBind,makeSoleAdapter,makeCycle,buildOcularGlobe,buildRabbitVibrissae,buildSurfaceAtlas,bodyPigment,eyePigment,vibrissaPigment}=mod;
-  const body=orient(buildRabbit()),orig=makeRabbitRig(body,createSkeleton,createHarvestCachedSkin),o={...orig,influences:continuousInfluences(orig.vertices)},b=buildGaitBind(o,createSkeleton,createHarvestCachedSkin,createTwoBoneIK,IKMath),sole=makeSoleAdapter(o,b,createSkeleton,createHarvestCachedSkin,IKMath),cycle=makeCycle(b,sole,createHingeClip,createGaitCoordinator);
+  const body=orient(buildRabbit()),orig=makeRabbitRig(body,createSkeleton,createHarvestCachedSkin),o={...orig,influences:continuousInfluences(orig.vertices)},b=buildGaitBind(o,createSkeleton,createHarvestCachedSkin,createTwoBoneIK,IKMath),sole=makeSoleAdapter(o,b,createSkeleton,createHarvestCachedSkin,IKMath),cycle=createReferenceProgram(makeCycle(b,sole,createHingeClip,createGaitCoordinator));
   if(cycle.duration!==30.8||body.positions.length/3!==9556||body.triangles.length/3!==19108)throw Error('HARVEST_FIRST_PARTY_LAYOUT');
   const rest=cycle.sample(5.5),N=rest.p.length;
   const initialBounds=[Infinity,Infinity,Infinity,-Infinity,-Infinity,-Infinity];
@@ -729,6 +731,7 @@ function createFirstPartyAttachmentCPU({device,library,scene,mod,ground,shadowSh
   const pathY=inheritedTerrain(startX,startZ);
   function terrain(x,z){return pathY-0.00026039+0.00024282*(x-startX)+0.00042810*(z-startZ);}
   const offsetY=pathY+placement.clearanceOffset+0.0006301327486068196-initialBounds[1]*scale;
+  const environment=bindEnvironment({scale,offsetX,offsetY,offsetZ,soleOffset:sole.offset,terrain});
   const eyes=[-1,1].map(side=>buildOcularGlobe(side)),fibers=[buildRabbitVibrissae()],base=[body,...eyes,...fibers],atlases=[buildSurfaceAtlas(body,bodyPigment),...eyes.map(e=>buildSurfaceAtlas(e,p=>eyePigment(p,e),{size:512,tile:10})),...fibers.map(e=>buildSurfaceAtlas(e,vibrissaPigment,{size:512,tile:10}))];
   const eyeSkins=[...eyes,...fibers].map(e=>{const vertices=Array.from({length:e.positions.length/3},(_,i)=>e.positions.slice(i*3,i*3+3));return createHarvestCachedSkin(sole.skeleton,{vertices,influences:vertices.map(()=>[{joint:'head',weight:1}])});});
   // Exact accepted witness normal accumulation and atlas expansion, with inherited +Z to +X rotation.
@@ -766,7 +769,7 @@ function createFirstPartyAttachmentCPU({device,library,scene,mod,ground,shadowSh
   const shadowDirs=Array.from({length:castN},(_,i)=>[Math.cos(i*2*Math.PI/castN),Math.sin(i*2*Math.PI/castN)]);
   function frame(t){
     if(!Number.isFinite(t))throw Error('HARVEST_FIRST_PARTY_TIME_INVALID');t=Math.max(0,Math.min(cycle.duration,t));
-    const staticKey=t<4.6?'rest_home_start':(t>=7.15&&t<13.65)?'rest_far':(t>=19.35&&t<19.65)?'rest_before_home':(t>=21.9&&t<22.15)?'rest_near':t>=28.15?'rest_home_end':null;
+    const reference=cycle.resolve(t),staticKey=reference.cacheKey;
     const reuse=staticKey!==null&&staticKey===lastStaticKey,baseSample=reuse?lastSample:cycle.sample(t);const signals=staticKey===null?[0,0,0,0]:livingRestSignals(t),sameLiving=signals.every((v,i)=>v===livingSignals[i]);livingSignals=signals;livingYaw=Math.cos(baseSample.body.yaw);const sample=living.apply(baseSample,signals);
     const co=Math.cos(sample.body.yaw),si=Math.sin(sample.body.yaw),pos=sample.body.position,rootX=startX+pos[2]*scale,rootZ=startZ-pos[0]*scale;
     const phase=sample.phase;
@@ -805,7 +808,7 @@ function createFirstPartyAttachmentCPU({device,library,scene,mod,ground,shadowSh
     last={time:t,phase,root:[rootX,offsetY,rootZ],minBody,paws:pawReports,reusedStatic:false,reusedRestPose:reuse,livingRest:signals};return last;
   }
   frame(0);
-  return {firstParty:true,candidate:'A7/R8b/C13m2-GH1-RS1-LR1/M8-L5S1-P4c-C1',duration:cycle.duration,scale,initialBounds,frame,shadowNode,castNode,inspect:()=>last};
+  return {firstParty:true,candidate:'A7/R8b/C13m2-GH1-RS1-LR1/M8-L5S1-P4c-C1',duration:cycle.duration,scale,initialBounds,environment,frame,shadowNode,castNode,inspect:()=>last};
 }
 
 export function createHarvestScene(canvas,{backend='AUTO',reducedMotion=false,onStatus=()=>{},illustrationMode=false}={}){
@@ -912,7 +915,7 @@ export function createHarvestScene(canvas,{backend='AUTO',reducedMotion=false,on
   function attachFirstPartyRabbit(mod,placement){
     if(disposed||rabbit||!illustrationMode)throw Error('HARVEST_FIRST_PARTY_BINDING_NOT_AVAILABLE');
     rabbit=createFirstPartyAttachment({device,library,scene,mod,ground,shadowShaders:privateV6PawShadowShaders,directPrograms:privateV4DirectEyes,placement});
-    time=0;frameNo=0;render();report();return Object.freeze({candidate:rabbit.candidate,duration:rabbit.duration,scale:rabbit.scale,initialBounds:rabbit.initialBounds,implementation:rabbit.implementation,fallbackReason:rabbit.fallbackReason});
+    time=0;frameNo=0;render();report();return Object.freeze({candidate:rabbit.candidate,duration:rabbit.duration,scale:rabbit.scale,initialBounds:rabbit.initialBounds,environment:{sniffWorld:rabbit.environment.sniffWorld,sniffGround:rabbit.environment.sniffGround,anchors:rabbit.environment.anchors},implementation:rabbit.implementation,fallbackReason:rabbit.fallbackReason});
   }
   function drawFirstPartyRabbit(t){
     if(disposed||!rabbit?.firstParty||!Number.isFinite(t))throw Error('HARVEST_FIRST_PARTY_NOT_ATTACHED');

@@ -170,7 +170,7 @@
       {
         "id": "S00_BASELINE_REPLAY",
         "phase": "P1",
-        "input": "One complete Gen3505 fixed 30.8s reference cycle including all 14 phase intervals and both endpoints",
+        "input": "One complete Gen3505 fixed 30.8s reference cycle including all 17 phase intervals and both endpoints",
         "expectation": "Same source-sampled root, joint/mesh, contact and micro-motion semantics; no new behavior"
       },
       {
@@ -269,9 +269,54 @@
     "Prior negative evidence; no new engine, dependencies, rig extension, terrain reconstruction or interim release"
   ],
   "checkpoint": {
-    "completed": "P0_REFERENCE_AND_COMPARISON_FREEZE",
-    "next": "P1_ACTION_TRANSITION_CONTRACTS_AND_ENVIRONMENTAL_PROXIES",
-    "qualification": "Not yet executed; no new executable actions",
+    "completed": "P1_ACTION_TRANSITION_CONTRACTS_ENVIRONMENT_AND_FORCED_REPLAY",
+    "next": "P2_ATTENTION_INVESTIGATION_VIGILANCE_RELAXATION",
+    "qualification": "Bounded P1 checks PASS, no new behavior executable",
     "programRelease": "HOLD_UNTIL_P5_FRESH_KEEP"
+  },
+  "p1": {
+    "status": "P1_REPLAY_EQUIVALENCE_AND_PROXIES_PASS_BOUNDED",
+    "referenceActionCount": 17,
+    "referenceEdgeCount": 17,
+    "sourceIdentities": {
+      "programGitBlob": "5ecdb9ccbe6f4934bda76bd83428051b60d037a2",
+      "testGitBlob": "0b02002926c88c6b681723783eef7096c328fb07",
+      "rendererGitBlob": "e3ee926f897e9cd4efe26eed1b15c72be3e0d6f5",
+      "programSHA256": "c5801046c22ea1260e9f7f5936f5c32cf194c3ccbc9eea81d93ae39fb115d045",
+      "rendererSHA256": "3a0b343c556eed521212f21dc6b3f5b290a6a25dd86921bf6bfe60915a9f27a0"
+    },
+    "numerical": {
+      "testsPassed": 4,
+      "matchedSamples": 334,
+      "meshDelta": 0,
+      "localTimeMeshDelta": 0,
+      "cacheKeysMatched": 334,
+      "maxBoundaryDelta": 4.354848929593182e-14,
+      "seam": 3.434752482434078e-16,
+      "sniffReachError": 0,
+      "sniffSupportResidual": 0.000008362532057185577,
+      "sniffMinClearance": -0.000008362532056875593
+    },
+    "native": {
+      "matchedPairs": 24,
+      "framebufferComparison": "matching FNV-1a hashes and runtime reports; not cryptographic pixel equality proof",
+      "configurations": [
+        "1280x720 WebGL2 P4",
+        "768x1024 WebGL1 P4",
+        "540x960 forced WebGL1 P3s"
+      ],
+      "errors": 0,
+      "proxyTargetAndGroundVisible": true,
+      "allAnchorsVisible": true,
+      "receiptDigests": {
+        "webgl2": "6f9128f70e016c672b43e8e61143dddafad6cfb483698f70180fe1ca093b8ed8",
+        "webgl1": "7eff9623e7985a302589027e3319e3df7b427fef065b6b1c0cacd830fa194a5c",
+        "p3s": "ecf6cd31bc7f619d1d9e299027bdf9786dffe160f6ebbcbfbaf35e1c356e6c7b"
+      },
+      "caveat": "Native software Chromium, original art and production responsive CSS; local module transport rewrites and boot bypass; physical hardware and integrated final authenticated startup not asserted."
+    },
+    "correction": "P0 reference interval count corrected from 14 to 17 by exact source inspection; scenario intent unchanged.",
+    "environment": "Two accepted sites with existing turn offsets, exact renderer world mapping, static reachable low sniff proxy and authored distant direction. No actual grass consumption or terrain reconstruction; dynamic reach path remains P2.",
+    "manifestBinding": "Final candidate version, hashes, runtime dependency and publication assertions to be rebound at P5; no interim release."
   }
 }

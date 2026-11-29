@@ -270,9 +270,9 @@
   ],
   "checkpoint": {
     "completed": "P1_ACTION_TRANSITION_CONTRACTS_ENVIRONMENT_AND_FORCED_REPLAY",
-    "current": "P2_HELD_NONADJACENT_MESH_CROSSINGS",
-    "next": "Resolve P2 investigation path feasibility; preserve original target and failed evidence",
-    "qualification": "P1 bounded PASS; P2 HOLD, zero new executable nodes or edges",
+    "current": "P2_HELD_COUPLED_REPAIR_REJECTED",
+    "next": "Owner disposition after one bounded coupled repair failed; preserve exact baseline and negative evidence",
+    "qualification": "P1 bounded PASS; P2 coupled repair rejected, no valid endpoint or transition qualification; zero new executable nodes or edges",
     "programRelease": "HOLD_UNTIL_P5_FRESH_KEEP"
   },
   "p1": {
@@ -393,6 +393,103 @@
         "preview": "1cb203a188e24735dbf2e9829f91d022c92184a8ac8fb833c0f4777749fd3670"
       }
     },
-    "next": "Resolve P2 low investigation collision/pose feasibility under existing admitted scope; preserve failed target/path evidence. A separately qualified attention-only path may be used as partial evidence but not represented as completion of P2. Do not expand rig or move frozen target silently; no P3 until P2 qualified."
+    "next": "Owner disposition after one bounded coupled repair failed; preserve exact baseline and negative evidence",
+    "coupledRepair": {
+      "status": "ONE_BOUNDED_COUPLED_POSE_REPAIR_REJECTED",
+      "ownerResumeReceipt": 7261239730,
+      "exactParent": "95d5961131dd603ae07673de6606c8122e8200e9",
+      "preservedArchiveSHA256": "413a0462d67259e2b1efb48d527fa44e19fe7bea82446d0bf328a026df38912e",
+      "sourceExecution": "Exact parent rabbit, renderer cached skin and unchanged native character JS modules loaded through connected GitHub and executed in V8. Imports/exports adapted in memory; no runtime source mutation. Original archive downloaded and SHA256 matched.",
+      "controls": [
+        "pelvis pitch",
+        "spine inclination",
+        "chest inclination",
+        "neck pitch",
+        "head pitch",
+        "rootY",
+        "rootZ"
+      ],
+      "frozenTarget": {
+        "id": "HOME_LOW_SNIFF",
+        "position": [
+          0.009885732698187107,
+          0.251185170589525,
+          0.7598955508539212
+        ],
+        "radius": 0.06
+      },
+      "method": {
+        "sequence": "Halton indices 1–2048 bases 2,3,5,7,11,13,17",
+        "jointRanges": [
+          [
+            -0.26,
+            0.26
+          ],
+          [
+            -0.1,
+            0.35
+          ],
+          [
+            -0.1,
+            0.3
+          ],
+          [
+            0.15,
+            0.45
+          ],
+          [
+            0.65,
+            1.5
+          ]
+        ],
+        "rootCoupling": "Compute nose centroid using existing cached skin at root origin; rootY and rootZ equal target-minus-predicted centroid on each axis plus Halton jitter (u-0.5)*0.065. rootX fixed at zero.",
+        "rootBounds": {
+          "y": [
+            -0.27,
+            -0.075
+          ],
+          "z": [
+            -0.16,
+            0.16
+          ]
+        },
+        "ranking": "abs(pelvis+spine+chest-.13)+.3*abs(pelvis+.16)+.25*abs(rootY+.165)+.25*abs(rootZ); stable ascending; first 80",
+        "earControls": "Prior rejected low pose: earL pitch -.7 yaw .07; earR pitch -.6 yaw -.06; tips .04/.03; tail -.035.",
+        "contact": "Same four STANCE anchors from cycle.sample(0), exact sole adapter 18 iterations, no solver weakening.",
+        "feasibility": "Reach <= .06, support residual <1e-5, min clearance >= -1e-5, then zero nonadjacent noncoplanar triangle crossings.",
+        "collision": "All 19108 triangles; .08-unit spatial grid AABB broad phase; shared vertex excluded; all six directed edges tested against triangle interior, det tolerance 1e-12 and barycentric/segment strict interior 1e-7; diagnostic not exhaustive."
+      },
+      "controlsReproduced": {
+        "vertices": 9556,
+        "triangles": 19108,
+        "restCrossings": 0,
+        "originalLowCrossings": 111,
+        "originalLowReach": 0
+      },
+      "counts": {
+        "jointProposals": 2048,
+        "rootBoundCompatible": 194,
+        "fullSoleEvaluations": 80,
+        "strictExceptions": 0,
+        "reachContactGroundCompatible": 1,
+        "zeroCrossingCompatible": 0
+      },
+      "onlyCompatible": {
+        "pelvis": -0.021074218750000012,
+        "spine": 0.29958847736625516,
+        "chest": 0.23049600000000006,
+        "neck": 0.3901499375260308,
+        "head": 0.8052421282699269,
+        "rootY": -0.1798179921576584,
+        "rootZ": -0.019640492222446612,
+        "reach": 0.02550580111886328,
+        "minClearance": -0.000005318242869672973,
+        "supportResidual": 0.000005318242869863129,
+        "crossings": 138
+      },
+      "transitionQualification": "NOT_RUN_NO_VALID_ENDPOINT; no normal-speed or native rendering PASS claimed. Existing P1 and previous P2 native evidence preserved; no new executable source.",
+      "claimCeiling": "One bounded coupled search rejected. Only 80 of 194 root-bound compatible proposals evaluated by full sole adapter; not exhaustive and does not establish universal infeasibility. No additional blind search authorized in this instruction.",
+      "next": "Stop at P2 HOLD; no P3, rig extension, target relocation or publication."
+    }
   }
 }

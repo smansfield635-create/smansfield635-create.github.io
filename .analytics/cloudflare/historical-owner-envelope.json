@@ -1,9 +1,9 @@
 {
   "schema": "DGB_HISTORICAL_OWNER_ENVELOPE_V1",
-  "generatedAt": "2026-11-29T22:24:42Z",
+  "generatedAt": "2026-11-29T23:24:31Z",
   "window": {
-    "start": "2026-08-31T22:24:42Z",
-    "end": "2026-11-29T22:24:42Z"
+    "start": "2026-08-31T23:24:31Z",
+    "end": "2026-11-29T23:24:31Z"
   },
   "knownOwnerFootprint": {
     "country": "US",
@@ -17,11 +17,11 @@
   },
   "interpretation": "Upper bound only: traffic outside this intersection is definitely not from the three known owner devices; traffic inside remains owner-compatible, not owner-proven.",
   "candidate": {
-    "pageLoads": 2310,
+    "pageLoads": 2290,
     "visits": 630,
     "byDevice": {
       "tablet": {
-        "pageLoads": 2310,
+        "pageLoads": 2290,
         "visits": 630
       }
     },
@@ -38,21 +38,17 @@
         "pageLoads": 50,
         "visits": 10
       },
-      "/characters/": {
-        "pageLoads": 60,
-        "visits": 30
-      },
       "/campaigns/consider-the-energy/jen-leney/": {
-        "pageLoads": 10,
-        "visits": 0
-      },
-      "/characters/legacy-dossiers.html": {
         "pageLoads": 10,
         "visits": 0
       },
       "/campaigns/consider-the-energy/secret-of-life-edition/": {
         "pageLoads": 10,
         "visits": 0
+      },
+      "/characters/": {
+        "pageLoads": 50,
+        "visits": 30
       },
       "/evidence/agentic-frontier/": {
         "pageLoads": 40,
@@ -70,6 +66,10 @@
         "pageLoads": 20,
         "visits": 0
       },
+      "/showroom/": {
+        "pageLoads": 10,
+        "visits": 0
+      },
       "/h-earth-live-6d18e158/showroom/globe/h-earth/index.html": {
         "pageLoads": 10,
         "visits": 0
@@ -77,10 +77,6 @@
       "/showroom/globe/h-earth/": {
         "pageLoads": 50,
         "visits": 10
-      },
-      "/showroom/": {
-        "pageLoads": 10,
-        "visits": 0
       },
       "/index.html": {
         "pageLoads": 30,
@@ -205,7 +201,7 @@
     },
     "byReferer": {
       "diamondgatebridge.com": {
-        "pageLoads": 1680,
+        "pageLoads": 1660,
         "visits": 0
       },
       "www.google.com": {

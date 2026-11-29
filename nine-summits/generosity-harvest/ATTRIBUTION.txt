@@ -1,4 +1,4 @@
-First-party Harvest rabbit: Diamond Gate Bridge — A7/R8b/C12/M8 geometry, articulated motion and material. Owner-approved frozen candidate; native Diamond Gate Graphics Engine.
+First-party Harvest rabbit: Diamond Gate Bridge — A7/R8b/C13g/M8-L2S1 articulated motion and native rabbit-specific lighting/shadows. Preserved A7/R8b body, skeleton and M8 coat from immutable released baseline 7038954404fbbcdef93c52386ab98baf386273ea; native Diamond Gate Graphics Engine.
 
 Legacy rollback custody only (not the active character):
 Rabbit Rigged — FourthGreen (https://sketchfab.com/FourthGreen)

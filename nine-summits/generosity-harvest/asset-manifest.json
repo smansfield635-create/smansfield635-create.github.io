@@ -1,11 +1,21 @@
 {
   "schema": "HARVEST_FIRST_PARTY_ASSET_MANIFEST_v1",
-  "candidate": "A7/R8b/C12/M8",
-  "archiveSha256": "265216b3fa69b716fb2d07e4a0d8ea8c7f62dcbfb2a5f7fd474886c951018d9c",
-  "bodySha256": "7e485f6ebcf93282108abc5801840a00a9b5abe777f506bdadd91664045c6be2",
+  "candidate": "A7/R8b/C13g/M8-L2S1",
+  "baselineCommit": "7038954404fbbcdef93c52386ab98baf386273ea",
+  "baselineCandidate": "A7/R8b/C12/M8",
+  "baselineArchiveSha256": "265216b3fa69b716fb2d07e4a0d8ea8c7f62dcbfb2a5f7fd474886c951018d9c",
+  "baselineBodySha256": "7e485f6ebcf93282108abc5801840a00a9b5abe777f506bdadd91664045c6be2",
+  "bodySha256": "471888f019742222a60da7bf7b762d13b6b776431ea3aebf642844012b142367",
   "materialSha256": "f5e537860ec62abc6c4a449187a8f6eeb3d898c8e60f1ff15d95da8bc2dab72d",
   "artSha256": "781e76003713549ab63a91e5afbd09fbed5d0fddb13ac6f359b413eadcdcc2e5",
+  "rendererSha256": "75ee2c9a35122dac690c60ad07ea6a64d7b7d25d0971118914a92fec6a8efe3d",
   "durationSeconds": 30.8,
+  "hopTimingSeconds": {
+    "compression": 0.15,
+    "airborne": 0.45,
+    "recovery": 0.2,
+    "total": 0.8
+  },
   "placement": {
     "x": 7.5,
     "z": 6.6,
@@ -18,8 +28,8 @@
       "mime": "image/png"
     },
     "first-party-rabbit.c12.mjs": {
-      "bytes": 34023,
-      "sha256": "2d7e9156fdbeb6ca9e46cdb7a92fa6a9d8faff5b97630acf2bf8e681802d7f8c",
+      "bytes": 34364,
+      "sha256": "1681e36e1fdeb66fa612ce32984e7b5e1f0975e4e1b3b1ee77829a72df3890d8",
       "mime": "text/javascript"
     }
   },

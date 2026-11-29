@@ -1,14 +1,14 @@
 {
   "schema": "PUBLICATION_SURFACE_VERIFICATION_v1",
   "surfaceId": "generosity-harvest",
-  "description": "Owner-approved Harvest artwork and first-party A7/R8b/C12/M8 rabbit in the responsive landscape-first public presentation, exact asset authentication, native 30.8-second automatic motion, progressive reflection and Universe return.",
+  "description": "Harvest first-party A7/R8b/C13g/M8-L2S1 refinement candidate; preserved landscape and M8 coat, authenticated native 30.8-second cycle with 0.8-second hops, responsive reflection and Universe return.",
   "checks": [
     {
       "path": "/nine-summits/generosity-harvest/index.html",
       "includes": [
         "Original V10 illustration with native articulated rabbit",
-        "A7/R8b/C12/M8",
-        "boot.mjs?v=harvest-gen3501-c12-m8-v3",
+        "A7/R8b/C13g/M8-L2S1",
+        "boot.mjs?v=harvest-gen3502-c13g-m8-l2s1",
         "harvest-encounter",
         "harvest-embedded",
         "width:max(100cqw,177.6833156217cqh)",
@@ -30,12 +30,16 @@
     {
       "path": "/nine-summits/generosity-harvest/asset-manifest.json",
       "includes": [
-        "A7/R8b/C12/M8",
+        "A7/R8b/C13g/M8-L2S1",
         "30.8",
-        "2d7e9156fdbeb6ca9e46cdb7a92fa6a9d8faff5b97630acf2bf8e681802d7f8c",
-        "7e485f6ebcf93282108abc5801840a00a9b5abe777f506bdadd91664045c6be2",
+        "1681e36e1fdeb66fa612ce32984e7b5e1f0975e4e1b3b1ee77829a72df3890d8",
+        "471888f019742222a60da7bf7b762d13b6b776431ea3aebf642844012b142367",
         "f5e537860ec62abc6c4a449187a8f6eeb3d898c8e60f1ff15d95da8bc2dab72d",
-        "781e76003713549ab63a91e5afbd09fbed5d0fddb13ac6f359b413eadcdcc2e5"
+        "781e76003713549ab63a91e5afbd09fbed5d0fddb13ac6f359b413eadcdcc2e5",
+        "75ee2c9a35122dac690c60ad07ea6a64d7b7d25d0971118914a92fec6a8efe3d",
+        "baselineCommit",
+        "7038954404fbbcdef93c52386ab98baf386273ea",
+        "hopTimingSeconds"
       ],
       "excludes": []
     },
@@ -48,7 +52,7 @@
         "ASSET_LAYOUT",
         "authenticateFirstPartyAssets",
         "FIRST_PARTY_EXPORTS",
-        "4658e737e49341bd4b624a6e94d6584609f1e0c77903f34ca767dd986ee24a64"
+        "7ceaad518f4d756374ca7762afaf661ec1150c167fc6abb5573580f1d5904114"
       ],
       "excludes": []
     },
@@ -56,7 +60,7 @@
       "path": "/nine-summits/generosity-harvest/ATTRIBUTION.txt",
       "includes": [
         "First-party Harvest rabbit",
-        "A7/R8b/C12/M8",
+        "A7/R8b/C13g/M8-L2S1",
         "Legacy rollback custody only",
         "FourthGreen",
         "CC BY 4.0",
@@ -94,7 +98,22 @@
       "includes": [
         "function makeCycle",
         "function buildRabbitVibrissae",
-        "function bodyPigment"
+        "function bodyPigment",
+        "launch=0.15000,land=0.60000,end=0.80000",
+        "t<6.3",
+        "t<19.7"
+      ],
+      "excludes": []
+    },
+    {
+      "path": "/nine-summits/generosity-harvest/harvest.motion.js",
+      "includes": [
+        "A7/R8b/C13g/M8-L2S1",
+        "ambient:.35,intensity:.76",
+        "castStride=1+2*castN",
+        "t>=6.3&&t<14.4",
+        "t>=19.7&&t<22.8",
+        "alpha=.30*Math.exp(-height*18)"
       ],
       "excludes": []
     }

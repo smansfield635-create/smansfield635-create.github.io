@@ -1,0 +1,277 @@
+{
+  "schema": "HARVEST_BIOLOGICAL_BEHAVIOR_PROGRAM_v1",
+  "version": "1.0",
+  "generation": 3506,
+  "programSpec": {
+    "receipt": "https://github.com/smansfield635-create/smansfield635-create.github.io/issues/7163#issuecomment-7260737449",
+    "sha256": "71de62a48c02d80cb8e6925a081aa56891f241ac1e6242e2d3af153ee9cf2811"
+  },
+  "admission": {
+    "receipt": "https://github.com/smansfield635-create/smansfield635-create.github.io/issues/7163#issuecomment-7260901377",
+    "lockCommit": "c0c0f355654768210e444bae3ce90f0376a64c4c",
+    "governingHead": "6b3df1b967127cd06d001b471c14cfd5fca82779"
+  },
+  "baseline": {
+    "releasedCommit": "6b3df1b967127cd06d001b471c14cfd5fca82779",
+    "acceptedCandidate": "0a63e30aa118d96d1d4fd142fcb16b908c12c9af",
+    "identity": "A7/R8b/C13m2-GH1-RS1-LR1/M8-L5S1-P4c-C1",
+    "manifestGitBlob": "a218d02f66ecc3681a49be43c752861bd26b58cf",
+    "manifestSHA256": "8b373bd4b7b12ad348d02855b3303721d08cecf5a6252f6cb0d0f51727009866",
+    "motionModuleSHA256": "e6268466d484b860c2dde24c1e4d951b6931cea5166cc9d72e3572f5fedaca0a",
+    "rendererSHA256": "e353c25d89aabcddc8adeb715ac0846d88df92621b31a769d7d5c35d924dee8b",
+    "bodySHA256": "471888f019742222a60da7bf7b762d13b6b776431ea3aebf642844012b142367",
+    "materialSHA256": "f5e537860ec62abc6c4a449187a8f6eeb3d898c8e60f1ff15d95da8bc2dab72d",
+    "artSHA256": "781e76003713549ab63a91e5afbd09fbed5d0fddb13ac6f359b413eadcdcc2e5",
+    "referenceDuration": 30.8,
+    "placement": {
+      "x": 7.5,
+      "z": 6.6,
+      "clearanceOffset": -0.025639505594445198
+    },
+    "hopTiming": {
+      "compression": 0.18,
+      "airborne": 0.25,
+      "recovery": 0.37,
+      "total": 0.8
+    },
+    "releaseReceipt": "https://github.com/smansfield635-create/smansfield635-create.github.io/issues/7163#issuecomment-7260880308",
+    "liveRuns": {
+      "harvest": 46297643894,
+      "universe": 46297692490
+    },
+    "rollback": "69a7bffdfd74db9a70c7a8993e1a6755bf41f984",
+    "livingRestEvidence": {
+      "receipt": "https://github.com/smansfield635-create/smansfield635-create.github.io/issues/7163#issuecomment-7260589386",
+      "archive": "https://drive.google.com/file/d/14kJZNGu6gBAHIR7PRm7c-pAS2OX0DfYR/view",
+      "archiveSHA256": "df8d08c9c77b9c7403ddeaefe9c065aa004dc6cbd9fab7f5707d1bbc8c0e747f",
+      "footageIDs": [
+        "GEN3505_NATIVE_8S_REST_EXCERPTS_24FPS",
+        "GEN3505_NATIVE_4P5S_MAGNIFIED_COMPARISON_24FPS"
+      ],
+      "qualification": "576 stationary geometry and 340 native rendering samples; 191/192 WebGL2 cached rest-pose reuse",
+      "softwareTiming": {
+        "method": "sequential draw plus gl.finish, baseline/candidate/baseline",
+        "medianMs": [
+          0.3,
+          4,
+          0.2
+        ],
+        "p95Ms": [
+          0.5,
+          7.4,
+          0.3
+        ],
+        "notHardwareOrRaf": true
+      }
+    },
+    "negativeEvidence": {
+      "idleExperiment": "https://github.com/smansfield635-create/smansfield635-create.github.io/pull/7686#issuecomment-7258750747",
+      "adverseReceipt": "https://github.com/smansfield635-create/smansfield635-create.github.io/pull/7686#issuecomment-7258858220",
+      "cacheEligibilitySeconds": [
+        14.7,
+        2
+      ],
+      "softwareRafMedianMs": [
+        100,
+        116.6
+      ],
+      "softwareRafP95Ms": [
+        116.7,
+        166.7
+      ],
+      "comparisonCaveat": "Different workloads and metrics; no direct speedup claim. Physical-device performance remains unverified."
+    }
+  },
+  "ethogram": {
+    "status": "FROZEN_QUALITATIVE_ARTISTIC_REFERENCE_NOT_BIOLOGICAL_FREQUENCY_MODEL",
+    "references": [
+      {
+        "id": "E_VARGA_FORAGE_SCAN",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7158370/"
+      },
+      {
+        "id": "E_EFSA_CONTEXT",
+        "url": "https://doi.org/10.2903/j.efsa.2020.5944"
+      },
+      {
+        "id": "E_OUTDOOR_BEHAVIOR",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12729517/"
+      },
+      {
+        "id": "E_RSPCA_REST_GROOM",
+        "url": "https://www.rspca.org.uk/en/adviceandwelfare/pets/rabbits/behaviour"
+      },
+      {
+        "id": "E_NASAL_VARIABILITY",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7150213/"
+      }
+    ],
+    "behaviors": [
+      {
+        "id": "REST",
+        "observable": "Supported seated posture, quiet dwell, intermittent breath/nose/ears; no compulsory constant motion",
+        "support": "Four paws at accepted anchors",
+        "transition": "Existing preparation or qualified local attention; return to supported rest",
+        "status": "BASELINE_ACCEPTED"
+      },
+      {
+        "id": "MOVE",
+        "observable": "Existing preparation, grounded hop, absorption, settling, stepping turn",
+        "support": "Existing phase-specific planted/swing schedule",
+        "transition": "Only accepted entry/exit and heading-compatible endpoints",
+        "status": "BASELINE_ACCEPTED"
+      },
+      {
+        "id": "ATTEND",
+        "observable": "Asymmetric ear orientation then head orientation toward bounded distant direction; ease back",
+        "support": "Four planted paws",
+        "transition": "Rest -> attend -> rest or investigate",
+        "status": "PROPOSED_DISABLED"
+      },
+      {
+        "id": "INVESTIGATE",
+        "observable": "Lower nose toward one reachable proxy, sniff, occasional head raise and return; chewing optional only if convincing",
+        "support": "Four planted paws; no unsupported bite or consumption claim",
+        "transition": "Attend -> investigate -> vigilance -> rest",
+        "status": "PROPOSED_DISABLED"
+      },
+      {
+        "id": "LOW_REST",
+        "observable": "Supported tucked/lowered relaxation; occasional rather than compulsory",
+        "support": "Explicit paw and if applicable body support",
+        "transition": "Existing rest -> qualified low rest -> existing rest",
+        "status": "PROPOSED_DISABLED"
+      },
+      {
+        "id": "GROOM_ONE_PAW",
+        "observable": "Support transfer, one forepaw reaches head/coat, then returns to support",
+        "support": "Remaining paws and qualified support geometry; intentional contact distinguished from penetration",
+        "transition": "Rest -> support transfer -> grooming -> paw replant -> rest",
+        "status": "PROPOSED_DISABLED"
+      }
+    ],
+    "priority": "Calm rests, foraging/investigation and periodic scanning dominate; occasional grooming and deeper relaxation; no rigid frequency targets.",
+    "sourceBasis": "Audited specification section 6; references inherited, not a new independent literature review."
+  },
+  "frozenScenarios": {
+    "version": "P0-SCENARIO-SET-1",
+    "seeds": {
+      "development": [
+        350601,
+        350602
+      ],
+      "evaluation": [
+        350603,
+        350604
+      ],
+      "note": "Authored reproducibility identifiers, not empirical frequencies. Evaluation seeds held out from tuning."
+    },
+    "scenarios": [
+      {
+        "id": "S00_BASELINE_REPLAY",
+        "phase": "P1",
+        "input": "One complete Gen3505 fixed 30.8s reference cycle including all 14 phase intervals and both endpoints",
+        "expectation": "Same source-sampled root, joint/mesh, contact and micro-motion semantics; no new behavior"
+      },
+      {
+        "id": "S01_SHORT_VISIT",
+        "phase": "P5",
+        "input": "First 15s of fresh seeded encounter",
+        "expectation": "Believable calm presence without rushed choreography"
+      },
+      {
+        "id": "S02_LONG_REST",
+        "phase": "P3/P5",
+        "input": "Qualified quiet dwell and repeated rest eligibility",
+        "expectation": "Rest remains valid; no timer-forced hop; intermittent life"
+      },
+      {
+        "id": "S03_VERTICAL_SLICE",
+        "phase": "P2",
+        "input": "Forced rest -> attention -> investigation -> vigilance -> rest",
+        "expectation": "Continuous support, reachable target, natural transitions, actual normal-speed review"
+      },
+      {
+        "id": "S04_UNREACHABLE",
+        "phase": "P3/P5",
+        "input": "Grazing target outside qualified reach",
+        "expectation": "Reject before scoring; safe rest or qualified recovery, trace reason"
+      },
+      {
+        "id": "S05_NO_ELIGIBLE",
+        "phase": "P3/P5",
+        "input": "Incompatible target/support/cooldown; no eligible action",
+        "expectation": "Safe continuation or qualified recovery; no arbitrary teleport"
+      },
+      {
+        "id": "S06_REPLAY_CADENCE",
+        "phase": "P3/P5",
+        "input": "Same seed/events at 24,30,60 fps and jittered sampling",
+        "expectation": "Identical decision trace, simulation time and IDs; no display-cadence randomness"
+      },
+      {
+        "id": "S07_INTERRUPTION",
+        "phase": "P3/P5",
+        "input": "Interruption request within committed movement versus declared exit window",
+        "expectation": "Complete or qualified recovery before new action"
+      },
+      {
+        "id": "S08_LIFECYCLE",
+        "phase": "P5",
+        "input": "Hidden/visible, parent inactive/active, reduced-motion, resize/orientation, paused redraw",
+        "expectation": "No hidden advancement, no catch-up jump, unchanged embed messaging"
+      },
+      {
+        "id": "S09_CONTACT_EXPANSION",
+        "phase": "P4",
+        "input": "Low rest and one-paw grooming independently",
+        "expectation": "Only qualified actions and edges enter graph; retain failed actions disabled"
+      },
+      {
+        "id": "S10_MULTIMINUTE",
+        "phase": "P5",
+        "input": "Each frozen evaluation seed for 300–600s, alongside matched repeated Gen3505 reference",
+        "expectation": "Review natural dwell, action occupancy, repeated sequences, transition/support violations, recovery, intentionality; not absolute no-repeat rule"
+      },
+      {
+        "id": "S11_BACKEND_COST",
+        "phase": "P5",
+        "input": "Matched viewport/DPR/quality and active state, counterbalanced single-context warmup/repeats on WebGL2 P4, WebGL1 P4 and forced P3s; actual devices separately when available",
+        "expectation": "Record cache hits, solves, normal/shadow updates, uploads, draw calls, CPU submission, median/tail rAF/stalls; do not conflate software with hardware"
+      }
+    ],
+    "interpretation": "Zero illegal graph edges, unsupported target choices or unintended contact discontinuities in tested scenarios; evidence is bounded. Exact baseline comparison before autonomy. No invented numerical performance gate; isolate measured adverse cost and disable offending actions where needed. Perceptual superiority judged on actual native evidence and owner KEEP, not numeric novelty."
+  },
+  "contractFields": [
+    "id",
+    "version",
+    "entryPosture",
+    "exitPosture",
+    "support",
+    "headingCompatibility",
+    "durationRange",
+    "interruptMarkers",
+    "rootTrajectory",
+    "endpointTransform",
+    "jointControlsAndLimits",
+    "contactSchedule",
+    "requiredProxyAndReachability",
+    "microMotionMasks",
+    "cacheClass",
+    "fallbackExit",
+    "reference",
+    "qualificationReceipt"
+  ],
+  "preservation": [
+    "Original artwork/camera/coat/anatomy and native engine",
+    "Accepted rest/preparation/hop/settling/turns and LR1 micro-motion",
+    "Fixed timeline fallback, P4/P3s, embed contract, hidden/inactive/reduced motion",
+    "Prior negative evidence; no new engine, dependencies, rig extension, terrain reconstruction or interim release"
+  ],
+  "checkpoint": {
+    "completed": "P0_REFERENCE_AND_COMPARISON_FREEZE",
+    "next": "P1_ACTION_TRANSITION_CONTRACTS_AND_ENVIRONMENTAL_PROXIES",
+    "qualification": "Not yet executed; no new executable actions",
+    "programRelease": "HOLD_UNTIL_P5_FRESH_KEEP"
+  }
+}

@@ -1,9 +1,9 @@
 {
   "schema": "DGB_PUBLIC_ANALYTICS_V1",
-  "generatedAt": "2026-11-29T02:29:22Z",
+  "generatedAt": "2026-11-29T03:29:08Z",
   "window30d": {
-    "start": "2026-10-30T02:29:22Z",
-    "end": "2026-11-29T02:29:22Z"
+    "start": "2026-10-30T03:29:08Z",
+    "end": "2026-11-29T03:29:08Z"
   },
   "daily": [
     {
@@ -92,7 +92,7 @@
     },
     {
       "date": "2026-11-21",
-      "pageLoads": 46
+      "pageLoads": 44
     },
     {
       "date": "2026-11-22",
@@ -124,23 +124,23 @@
     },
     {
       "date": "2026-11-29",
-      "pageLoads": 2
+      "pageLoads": 8
     }
   ],
   "summary": {
-    "pageLoads": 1316,
-    "botPageLoads": 837,
-    "nonBotPageLoads": 479
+    "pageLoads": 1165,
+    "botPageLoads": 684,
+    "nonBotPageLoads": 481
   },
   "referrers": [
     {
       "host": "(none)",
-      "pageLoads": 1029,
-      "visits": 1029
+      "pageLoads": 1032,
+      "visits": 1032
     },
     {
       "host": "diamondgatebridge.com",
-      "pageLoads": 91,
+      "pageLoads": 92,
       "visits": 0
     },
     {
@@ -162,8 +162,8 @@
     },
     {
       "path": "/showroom/globe/h-earth/",
-      "pageLoads": 177,
-      "visits": 102
+      "pageLoads": 176,
+      "visits": 101
     },
     {
       "path": "/products/education/personal-training/course.html",
@@ -176,19 +176,19 @@
       "visits": 80
     },
     {
+      "path": "/nine-summits/universe/",
+      "pageLoads": 46,
+      "visits": 46
+    },
+    {
       "path": "/",
       "pageLoads": 46,
       "visits": 46
     },
     {
-      "path": "/nine-summits/universe/",
-      "pageLoads": 45,
-      "visits": 45
-    },
-    {
       "path": "/nine-summits/generosity-harvest/",
-      "pageLoads": 17,
-      "visits": 12
+      "pageLoads": 21,
+      "visits": 15
     },
     {
       "path": "/graphics-engine/sculpt-lab/",

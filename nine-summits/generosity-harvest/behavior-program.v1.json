@@ -270,9 +270,9 @@
   ],
   "checkpoint": {
     "completed": "P1_ACTION_TRANSITION_CONTRACTS_ENVIRONMENT_AND_FORCED_REPLAY",
-    "current": "P2_HELD_COUPLED_REPAIR_REJECTED",
-    "next": "Owner disposition after one bounded coupled repair failed; preserve exact baseline and negative evidence",
-    "qualification": "P1 bounded PASS; P2 coupled repair rejected, no valid endpoint or transition qualification; zero new executable nodes or edges",
+    "current": "P2_TARGET_REVISED_MECHANICAL_PASS_NATIVE_REVIEW_PENDING",
+    "next": "P2 exact forced-slice native normal-speed review and direct renderer binding verification; no P3",
+    "qualification": "P1 bounded PASS; revised P2 forced sampler mechanical and sampled crossing PASS; native and artistic review pending",
     "programRelease": "HOLD_UNTIL_P5_FRESH_KEEP"
   },
   "p1": {
@@ -393,7 +393,7 @@
         "preview": "1cb203a188e24735dbf2e9829f91d022c92184a8ac8fb833c0f4777749fd3670"
       }
     },
-    "next": "Owner disposition after one bounded coupled repair failed; preserve exact baseline and negative evidence",
+    "next": "P2 exact forced-slice native normal-speed review and direct renderer binding verification; no P3",
     "coupledRepair": {
       "status": "ONE_BOUNDED_COUPLED_POSE_REPAIR_REJECTED",
       "ownerResumeReceipt": 7261239730,
@@ -490,6 +490,128 @@
       "transitionQualification": "NOT_RUN_NO_VALID_ENDPOINT; no normal-speed or native rendering PASS claimed. Existing P1 and previous P2 native evidence preserved; no new executable source.",
       "claimCeiling": "One bounded coupled search rejected. Only 80 of 194 root-bound compatible proposals evaluated by full sole adapter; not exhaustive and does not establish universal infeasibility. No additional blind search authorized in this instruction.",
       "next": "Stop at P2 HOLD; no P3, rig extension, target relocation or publication."
+    },
+    "targetRevision": {
+      "status": "P2_REVISED_FORWARD_INVESTIGATION_MECHANICAL_PASS_NATIVE_REVIEW_PENDING",
+      "parent": "dd39aea829ac620f4f41c9f8576c135395c56e54",
+      "authorization": "Owner instruction: one bounded investigation-target revision; retain prior failures",
+      "priorTarget": {
+        "id": "HOME_LOW_SNIFF",
+        "anchor": "A",
+        "position": [
+          0.009885732698187107,
+          0.251185170589525,
+          0.7598955508539212
+        ],
+        "radius": 0.06,
+        "kind": "AIR_NEAR_GRASS_NOSE_TARGET",
+        "status": "STATIC_REACH_WITNESS_ONLY",
+        "witness": {
+          "pelvis": 0,
+          "spine": 0.3,
+          "chest": 0.25,
+          "neck": 0.4,
+          "head": 0.8,
+          "rootY": -0.165
+        },
+        "note": "Not a blade of grass or a consumption target; action path not qualified until P2."
+      },
+      "refrozenTarget": {
+        "id": "HOME_FORWARD_AIR_SNIFF_V2",
+        "anchor": "A",
+        "position": [
+          0.009885732698187107,
+          0.8498051816466676,
+          0.9709446685600176
+        ],
+        "radius": 0.06,
+        "kind": "AUTHORED_FORWARD_AIR_INVESTIGATION",
+        "supersedes": "HOME_LOW_SNIFF",
+        "scope": "P2_FORCED_ONLY",
+        "note": "Derived from planted, collision-screened posture; not grass, bite or consumption."
+      },
+      "method": "One ordered posture-amplitude ladder with constant accepted pelvis, torso and root, neck/head inclination and ear counterrotation; choose deepest evaluated collision-free endpoint, not target fitting.",
+      "ladder": [
+        {
+          "amplitude": 0.35,
+          "noseY": 1.0874376843649143,
+          "crossings": 0
+        },
+        {
+          "amplitude": 0.6,
+          "noseY": 0.9769805654697368,
+          "crossings": 0
+        },
+        {
+          "amplitude": 0.85,
+          "noseY": 0.8895661355209581,
+          "crossings": 0
+        },
+        {
+          "amplitude": 1,
+          "noseY": 0.8498051816466676,
+          "crossings": 0
+        }
+      ],
+      "pose": {
+        "pelvis": -0.16,
+        "spine": 0.1,
+        "chest": 0.055,
+        "neck": 0.33,
+        "head": 0.775,
+        "rootY": -0.165,
+        "rootZ": 0,
+        "earL": -0.43,
+        "earR": -0.38
+      },
+      "evidence": {
+        "mechanicalSamples": 409,
+        "collisionSamples": 97,
+        "triangles": 19108,
+        "maxErr": 0.0000024441419596171887,
+        "minY": -1.1102230246251565e-16,
+        "degenerate": 0,
+        "minRelativeArea": 0.16524184457773505,
+        "reach": 0.00659431350133483,
+        "pawDrift": 0,
+        "boundary": 1.3761392409913291e-14,
+        "closure": 0,
+        "endpointNose": [
+          0.009885732698187107,
+          0.8498051816466676,
+          0.9709446685600176
+        ],
+        "baselineNose": [
+          0.009885732698187107,
+          1.2710415323584328,
+          1.2903905078149798
+        ],
+        "target": [
+          0.009885732698187107,
+          0.8498051816466676,
+          0.9709446685600176
+        ],
+        "exceptions": [],
+        "maxCross": 0,
+        "crossingFrames": []
+      },
+      "methodCaveat": "Exact parent source executed in V8 with imports/exports adapted in memory; existing CPU LR1 surface basis and actual sampled skeletal geometry; finite sampled nonadjacent noncoplanar segment/triangle crossing test, not exhaustive collision proof or native WebGL/hardware/artistic acceptance.",
+      "sourceBlobsBefore": {
+        "skinning": "d4eaa35746f3b5e8bd9e8f4c0d8df8a195150e35",
+        "clips": "e003d31d0a6ae158e37fc2a6678c427c01098b03",
+        "pose-composer": "fb6963182c877f539443ff1970cd7cfdec59e7ff",
+        "ik-contact": "e808fa433f13d75c3e88c7c43ca862367867d9b3",
+        "gait-coordinator": "0dddde2580350abc8d880e70a1ca30a90c8e867b",
+        "skeleton": "937fa563cf59c2a83c89df1c99d48c4f29651092",
+        "program": "5ecdb9ccbe6f4934bda76bd83428051b60d037a2",
+        "rabbit": "5b8300ff50216506fe7df4692e505e02fea57e9d",
+        "renderer": "e3ee926f897e9cd4efe26eed1b15c72be3e0d6f5",
+        "test": "0b02002926c88c6b681723783eef7096c328fb07",
+        "meta": "9e36742a8868a3ae6d2d929bbdbc6bf5b27b5501"
+      },
+      "nativeReview": "PENDING: exact production-landscape normal-speed rendering has not been executed for revised target; prior rejected footage is not qualification of new bytes.",
+      "admittedAutonomousActions": [],
+      "scope": "P2 forced sampler only; no default renderer or preview mutation, no P3, no chewing, no publication."
     }
   }
 }

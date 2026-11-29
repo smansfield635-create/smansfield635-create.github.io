@@ -1,12 +1,12 @@
 // Gen3501 composition; frozen module and art authenticated before binding.
-import {createHarvestScene} from './harvest.motion.js?v=harvest-gen3501-c12-m8';
+import {createHarvestScene} from './harvest.motion.js?v=harvest-gen3502-c13m2-m8-l5s1-p4c-c1';
 const DURATION=30.8;
 export async function mountPreview({rabbitModule,artBytes,backend='AUTO',placement,recording=false}){
  const view=document.querySelector('#view'),canvas=view.querySelector('canvas'),art=view.querySelector('img'),button=document.querySelector('#play'),reset=document.querySelector('#reset');
  const media=matchMedia('(prefers-reduced-motion: reduce)');
  art.src=URL.createObjectURL(new Blob([artBytes],{type:'image/png'}));await art.decode();if(art.naturalWidth!==1672||art.naturalHeight!==941)throw Error('ART_DIMENSIONS');
  const scene=createHarvestScene(canvas,{backend,reducedMotion:true,illustrationMode:true});
- const size=()=>{if(document.documentElement.classList.contains('harvest-encounter')){scene.resize(1672,941,1);return;}let r=view.getBoundingClientRect();scene.resize(r.width,r.height,1)};size();const bound=scene.attachFirstPartyRabbit(rabbitModule,placement);if(bound.duration!==DURATION||bound.candidate!=='A7/R8b/C12/M8')throw Error('HARVEST_FIRST_PARTY_BINDING');
+ const size=()=>{if(document.documentElement.classList.contains('harvest-encounter')){scene.resize(1672,941,1);return;}let r=view.getBoundingClientRect();scene.resize(r.width,r.height,1)};size();const bound=scene.attachFirstPartyRabbit(rabbitModule,placement);if(bound.duration!==DURATION||bound.candidate!=='A7/R8b/C13m2/M8-L5S1-P4c-C1')throw Error('HARVEST_FIRST_PARTY_BINDING');
  const gl=canvas.getContext(scene.backend==='WEBGL2'?'webgl2':'webgl');let t=0,playing=false,raf=0,start=0,last=null;
  const draw=(v)=>{t=Math.max(0,Math.min(DURATION,v));last=scene.drawFirstPartyRabbit(t);return last};
  const pause=()=>{playing=false;cancelAnimationFrame(raf);raf=0;if(button)button.textContent='Play cycle'};

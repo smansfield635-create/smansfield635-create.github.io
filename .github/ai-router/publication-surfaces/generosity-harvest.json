@@ -1,21 +1,30 @@
 {
   "schema": "PUBLICATION_SURFACE_VERIFICATION_v1",
   "surfaceId": "generosity-harvest",
-  "description": "Owner-approved Harvest artwork and first-party A7/R8b/C12/M8 rabbit, exact two-asset authentication, native 30.8-second cycle and existing controls.",
+  "description": "Owner-approved Harvest artwork and first-party A7/R8b/C12/M8 rabbit in the responsive landscape-first public presentation, exact asset authentication, native 30.8-second automatic motion, progressive reflection and Universe return.",
   "checks": [
     {
-      "path": "/nine-summits/generosity-harvest/",
+      "path": "/nine-summits/generosity-harvest/index.html",
       "includes": [
         "Original V10 illustration with native articulated rabbit",
-        "Play cycle",
-        "Starting pose",
-        "./boot.mjs",
-        "Character attribution",
         "A7/R8b/C12/M8",
-        "harvest-gen3501-c12-m8"
+        "boot.mjs?v=harvest-gen3501-c12-m8-v3",
+        "harvest-encounter",
+        "harvest-embedded",
+        "width:max(100cqw,177.6833156217cqh)",
+        "138.593cqh",
+        "THE HARVEST · 02",
+        "Show reflection",
+        "Return to the universe",
+        "href=\"/nine-summits/universe/\"",
+        "Character attribution"
       ],
       "excludes": [
-        "http-equiv=\"refresh\""
+        "http-equiv=\"refresh\"",
+        "id=\"play\"",
+        "id=\"reset\"",
+        "Play cycle",
+        "Starting pose"
       ]
     },
     {
@@ -60,7 +69,10 @@
       "includes": [
         "authenticateFirstPartyAssets",
         "harvest-ready-v1",
-        "harvest-activity-v1"
+        "harvest-activity-v1",
+        "let active=!encounter",
+        "harvest-embedded",
+        "view.dataset.playing"
       ],
       "excludes": [
         "loadArticulatedSource"
@@ -91,7 +103,7 @@
     "enabled": true,
     "path": "/nine-summits/generosity-harvest/",
     "timeoutMs": 90000,
-    "readySelector": "#play:not([disabled])",
+    "readySelector": "html.harvest-assets-ready #view[data-playing='true']",
     "readyAttribute": {
       "selector": "#view",
       "name": "style",
@@ -105,65 +117,54 @@
     "failOnPageErrors": true,
     "interactions": [
       {
-        "name": "Start continuous cycle",
+        "name": "Open direct Harvest reflection",
         "action": {
           "type": "click",
-          "selector": "#play"
+          "selector": "#harvest-reflection-toggle"
         },
         "assertions": [
           {
-            "type": "textContains",
-            "selector": "#play",
-            "value": "Pause"
+            "type": "attributeEquals",
+            "selector": "#love-world-hud",
+            "name": "data-collapsed",
+            "value": "false"
+          },
+          {
+            "type": "attributeEquals",
+            "selector": "#harvest-reflection-toggle",
+            "name": "aria-expanded",
+            "value": "true"
+          },
+          {
+            "type": "exists",
+            "selector": "#view[data-playing='true']"
           }
         ],
         "timeoutMs": 5000
       },
       {
-        "name": "Pause continuous cycle",
+        "name": "Restore direct landscape",
         "action": {
           "type": "click",
-          "selector": "#play"
+          "selector": "#harvest-reflection-toggle"
         },
         "assertions": [
           {
-            "type": "textContains",
-            "selector": "#play",
-            "value": "Play cycle"
-          }
-        ],
-        "timeoutMs": 5000
-      },
-      {
-        "name": "Resume continuous cycle",
-        "action": {
-          "type": "click",
-          "selector": "#play"
-        },
-        "assertions": [
+            "type": "attributeEquals",
+            "selector": "#love-world-hud",
+            "name": "data-collapsed",
+            "value": "true"
+          },
           {
-            "type": "textContains",
-            "selector": "#play",
-            "value": "Pause"
-          }
-        ],
-        "timeoutMs": 5000
-      },
-      {
-        "name": "Reset to starting pose",
-        "action": {
-          "type": "click",
-          "selector": "#reset"
-        },
-        "assertions": [
-          {
-            "type": "textContains",
-            "selector": "#play",
-            "value": "Play cycle"
+            "type": "attributeEquals",
+            "selector": "#love-return",
+            "name": "href",
+            "value": "/nine-summits/universe/"
           }
         ],
         "timeoutMs": 5000
       }
-    ]
+    ],
+    "captureScreenshot": true
   }
 }

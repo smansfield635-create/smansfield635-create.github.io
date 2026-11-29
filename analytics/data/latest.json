@@ -1,9 +1,9 @@
 {
   "schema": "DGB_PUBLIC_ANALYTICS_V1",
-  "generatedAt": "2026-11-29T07:25:06Z",
+  "generatedAt": "2026-11-29T08:27:21Z",
   "window30d": {
-    "start": "2026-10-30T07:25:06Z",
-    "end": "2026-11-29T07:25:06Z"
+    "start": "2026-10-30T08:27:21Z",
+    "end": "2026-11-29T08:27:21Z"
   },
   "daily": [
     {
@@ -16,11 +16,11 @@
     },
     {
       "date": "2026-11-02",
-      "pageLoads": 30
+      "pageLoads": 50
     },
     {
       "date": "2026-11-03",
-      "pageLoads": 40
+      "pageLoads": 30
     },
     {
       "date": "2026-11-04",
@@ -52,11 +52,11 @@
     },
     {
       "date": "2026-11-11",
-      "pageLoads": 30
+      "pageLoads": 50
     },
     {
       "date": "2026-11-12",
-      "pageLoads": 30
+      "pageLoads": 20
     },
     {
       "date": "2026-11-13",
@@ -64,11 +64,11 @@
     },
     {
       "date": "2026-11-14",
-      "pageLoads": 60
+      "pageLoads": 70
     },
     {
       "date": "2026-11-15",
-      "pageLoads": 50
+      "pageLoads": 30
     },
     {
       "date": "2026-11-16",
@@ -92,7 +92,7 @@
     },
     {
       "date": "2026-11-21",
-      "pageLoads": 41
+      "pageLoads": 36
     },
     {
       "date": "2026-11-22",
@@ -124,23 +124,23 @@
     },
     {
       "date": "2026-11-29",
-      "pageLoads": 26
+      "pageLoads": 27
     }
   ],
   "summary": {
-    "pageLoads": 1230,
-    "botPageLoads": 734,
-    "nonBotPageLoads": 496
+    "pageLoads": 1176,
+    "botPageLoads": 684,
+    "nonBotPageLoads": 492
   },
   "referrers": [
     {
       "host": "(none)",
-      "pageLoads": 1042,
-      "visits": 1042
+      "pageLoads": 1030,
+      "visits": 1030
     },
     {
       "host": "diamondgatebridge.com",
-      "pageLoads": 119,
+      "pageLoads": 107,
       "visits": 0
     },
     {
@@ -157,13 +157,13 @@
   "topPages": [
     {
       "path": "/analytics/",
-      "pageLoads": 605,
-      "visits": 605
+      "pageLoads": 585,
+      "visits": 585
     },
     {
       "path": "/showroom/globe/h-earth/",
-      "pageLoads": 195,
-      "visits": 93
+      "pageLoads": 181,
+      "visits": 91
     },
     {
       "path": "/products/education/personal-training/course.html",

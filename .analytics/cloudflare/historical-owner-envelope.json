@@ -1,9 +1,9 @@
 {
   "schema": "DGB_HISTORICAL_OWNER_ENVELOPE_V1",
-  "generatedAt": "2026-11-29T07:25:06Z",
+  "generatedAt": "2026-11-29T08:27:21Z",
   "window": {
-    "start": "2026-08-31T07:25:06Z",
-    "end": "2026-11-29T07:25:06Z"
+    "start": "2026-08-31T08:27:21Z",
+    "end": "2026-11-29T08:27:21Z"
   },
   "knownOwnerFootprint": {
     "country": "US",
@@ -17,21 +17,21 @@
   },
   "interpretation": "Upper bound only: traffic outside this intersection is definitely not from the three known owner devices; traffic inside remains owner-compatible, not owner-proven.",
   "candidate": {
-    "pageLoads": 2160,
-    "visits": 640,
+    "pageLoads": 2340,
+    "visits": 660,
     "byDevice": {
       "tablet": {
-        "pageLoads": 2160,
-        "visits": 640
+        "pageLoads": 2340,
+        "visits": 660
       }
     },
     "byPath": {
       "/": {
-        "pageLoads": 370,
-        "visits": 290
+        "pageLoads": 410,
+        "visits": 310
       },
       "/characters/": {
-        "pageLoads": 70,
+        "pageLoads": 60,
         "visits": 30
       },
       "/characters/legacy-dossiers.html": {
@@ -42,25 +42,33 @@
         "pageLoads": 40,
         "visits": 0
       },
-      "/campaigns/wave/": {
-        "pageLoads": 20,
-        "visits": 0
-      },
       "/campaigns/consider-the-energy/": {
         "pageLoads": 220,
         "visits": 20
       },
-      "/nine-summits-of-love/": {
-        "pageLoads": 10,
+      "/door/": {
+        "pageLoads": 20,
         "visits": 0
       },
-      "/products/archcoin/": {
+      "/showroom/globe/audralia/": {
+        "pageLoads": 50,
+        "visits": 10
+      },
+      "/campaigns/consider-the-energy/jen-leney/": {
         "pageLoads": 10,
         "visits": 0
       },
       "/about/": {
         "pageLoads": 40,
-        "visits": 10
+        "visits": 0
+      },
+      "/campaigns/consider-the-energy/secret-of-life-edition/": {
+        "pageLoads": 10,
+        "visits": 0
+      },
+      "/campaigns/wave/": {
+        "pageLoads": 10,
+        "visits": 0
       },
       "/showroom/": {
         "pageLoads": 10,
@@ -72,10 +80,10 @@
       },
       "/showroom/globe/h-earth/": {
         "pageLoads": 50,
-        "visits": 0
+        "visits": 10
       },
       "/index.html": {
-        "pageLoads": 40,
+        "pageLoads": 30,
         "visits": 0
       },
       "/showroom/globe/hearth/jeeves/": {
@@ -86,12 +94,8 @@
         "pageLoads": 10,
         "visits": 0
       },
-      "/showroom/globe/audralia/": {
-        "pageLoads": 50,
-        "visits": 10
-      },
       "/prelude/": {
-        "pageLoads": 10,
+        "pageLoads": 20,
         "visits": 0
       },
       "/governance/": {
@@ -103,15 +107,11 @@
         "visits": 0
       },
       "/showroom/globe/h-earth/awards/": {
-        "pageLoads": 290,
+        "pageLoads": 460,
         "visits": 0
       },
       "/showroom/story/invitation/": {
         "pageLoads": 20,
-        "visits": 0
-      },
-      "/door/": {
-        "pageLoads": 10,
         "visits": 0
       },
       "/showroom/story/timeline/": {
@@ -122,12 +122,8 @@
         "pageLoads": 10,
         "visits": 0
       },
-      "/nine-summits/": {
-        "pageLoads": 10,
-        "visits": 0
-      },
       "/build/": {
-        "pageLoads": 20,
+        "pageLoads": 10,
         "visits": 0
       },
       "/showroom/globe/hearth/": {
@@ -209,11 +205,11 @@
     },
     "byReferer": {
       "www.google.com": {
-        "pageLoads": 270,
-        "visits": 270
+        "pageLoads": 290,
+        "visits": 290
       },
       "diamondgatebridge.com": {
-        "pageLoads": 1520,
+        "pageLoads": 1680,
         "visits": 0
       },
       "(none)": {

@@ -1,7 +1,7 @@
 {
   "schema": "PUBLICATION_SURFACE_VERIFICATION_v1",
   "surfaceId": "generosity-harvest",
-  "description": "Owner-approved Harvest artwork and original articulated rabbit, with authenticated five-asset delivery and continuous cycle controls.",
+  "description": "Owner-approved Harvest artwork and first-party A7/R8b/C12/M8 rabbit, exact two-asset authentication, native 30.8-second cycle and existing controls.",
   "checks": [
     {
       "path": "/nine-summits/generosity-harvest/",
@@ -10,7 +10,9 @@
         "Play cycle",
         "Starting pose",
         "./boot.mjs",
-        "Character attribution"
+        "Character attribution",
+        "A7/R8b/C12/M8",
+        "harvest-gen3501-c12-m8"
       ],
       "excludes": [
         "http-equiv=\"refresh\""
@@ -19,8 +21,11 @@
     {
       "path": "/nine-summits/generosity-harvest/asset-manifest.json",
       "includes": [
-        "repair003-owner-KEEP",
-        "9970917c3286e074413d156b10281f55e9bafb7edfb6dd7a965d09fa77955add",
+        "A7/R8b/C12/M8",
+        "30.8",
+        "2d7e9156fdbeb6ca9e46cdb7a92fa6a9d8faff5b97630acf2bf8e681802d7f8c",
+        "7e485f6ebcf93282108abc5801840a00a9b5abe777f506bdadd91664045c6be2",
+        "f5e537860ec62abc6c4a449187a8f6eeb3d898c8e60f1ff15d95da8bc2dab72d",
         "781e76003713549ab63a91e5afbd09fbed5d0fddb13ac6f359b413eadcdcc2e5"
       ],
       "excludes": []
@@ -31,16 +36,53 @@
         "HTTPS_BASE_REQUIRED",
         "SECURE_SAME_ORIGIN_REQUIRED",
         "MANIFEST_HASH",
-        "ASSET_LAYOUT"
+        "ASSET_LAYOUT",
+        "authenticateFirstPartyAssets",
+        "FIRST_PARTY_EXPORTS",
+        "4658e737e49341bd4b624a6e94d6584609f1e0c77903f34ca767dd986ee24a64"
       ],
       "excludes": []
     },
     {
       "path": "/nine-summits/generosity-harvest/ATTRIBUTION.txt",
       "includes": [
+        "First-party Harvest rabbit",
+        "A7/R8b/C12/M8",
+        "Legacy rollback custody only",
         "FourthGreen",
         "CC BY 4.0",
         "AI-generated"
+      ],
+      "excludes": []
+    },
+    {
+      "path": "/nine-summits/generosity-harvest/boot.mjs",
+      "includes": [
+        "authenticateFirstPartyAssets",
+        "harvest-ready-v1",
+        "harvest-activity-v1"
+      ],
+      "excludes": [
+        "loadArticulatedSource"
+      ]
+    },
+    {
+      "path": "/nine-summits/generosity-harvest/preview.mjs",
+      "includes": [
+        "attachFirstPartyRabbit",
+        "drawFirstPartyRabbit",
+        "DURATION=30.8"
+      ],
+      "excludes": [
+        "createCycle(source)"
+      ]
+    },
+    {
+      "path": "/nine-summits/generosity-harvest/first-party-rabbit.c12.mjs",
+      "includes": [
+        "function makeCycle",
+        "function buildRabbitVibrissae",
+        "function bodyPigment"
       ],
       "excludes": []
     }

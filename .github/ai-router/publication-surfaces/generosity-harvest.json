@@ -164,6 +164,7 @@
         ],
         "timeoutMs": 5000
       }
-    ]
+    ],
+    "captureScreenshot": true
   }
 }

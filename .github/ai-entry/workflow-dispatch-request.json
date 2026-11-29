@@ -1,9 +1,8 @@
 {
   "schema": "AI_ENTRY_WORKFLOW_DISPATCH_REQUEST_v1",
-  "requestId": "gen3501-harvest-release-972ed64e",
+  "requestId": "gen3501-harvest-release-972ed64e-r1",
   "capabilityId": "PAGES_EXACT_HEAD_DEPLOY",
   "inputs": {
-    "target_sha": "972ed64e199583c24c9dbc73eee6fab35d87093f",
     "surface_id": "generosity-harvest"
   }
 }

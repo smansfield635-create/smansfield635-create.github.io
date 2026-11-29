@@ -1,9 +1,9 @@
 {
   "schema": "DGB_PUBLIC_ANALYTICS_V1",
-  "generatedAt": "2026-11-29T19:24:02Z",
+  "generatedAt": "2026-11-29T20:24:25Z",
   "window30d": {
-    "start": "2026-10-30T19:24:02Z",
-    "end": "2026-11-29T19:24:02Z"
+    "start": "2026-10-30T20:24:25Z",
+    "end": "2026-11-29T20:24:25Z"
   },
   "daily": [
     {
@@ -92,7 +92,7 @@
     },
     {
       "date": "2026-11-21",
-      "pageLoads": 45
+      "pageLoads": 44
     },
     {
       "date": "2026-11-22",
@@ -124,7 +124,7 @@
     },
     {
       "date": "2026-11-29",
-      "pageLoads": 50
+      "pageLoads": 51
     }
   ],
   "summary": {
@@ -166,12 +166,12 @@
       "visits": 90
     },
     {
-      "path": "/products/education/personal-training/",
+      "path": "/products/education/personal-training/course.html",
       "pageLoads": 80,
       "visits": 80
     },
     {
-      "path": "/products/education/personal-training/course.html",
+      "path": "/products/education/personal-training/",
       "pageLoads": 80,
       "visits": 80
     },

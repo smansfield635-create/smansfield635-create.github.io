@@ -49,12 +49,16 @@
       "path": "/nine-summits/generosity-harvest/index.html",
       "includes": [
         "harvest-encounter",
-        "boot.mjs?v=harvest-gen3501-c12-m8-v2",
+        "boot.mjs?v=harvest-gen3501-c12-m8-v3",
         "width:max(100cqw,177.6833156217cqh)",
         "138.593cqh",
-        "A7/R8b/C12/M8"
+        "A7/R8b/C12/M8",
+        "harvest-embedded"
       ],
-      "excludes": []
+      "excludes": [
+        "id=\"play\"",
+        "id=\"reset\""
+      ]
     },
     {
       "path": "/nine-summits/generosity-harvest/boot.mjs",

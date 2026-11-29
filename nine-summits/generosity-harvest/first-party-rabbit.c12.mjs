@@ -209,7 +209,7 @@ function makeSoleAdapter(orig,r4,createSkeleton,createSkinnedMesh,IKMath){
 }
 
 function makeCycle(r4,a,createHingeClip,createGaitCoordinator,turnLower=.025){
-const D=[-.15918126332774435,0,-.7879286816007789],distance=2.314052941949914,T=30.8,clamp=x=>Math.max(0,Math.min(1,x)),smooth=x=>{x=clamp(x);return x*x*(3-2*x);},mix=(x,y,f)=>x+(y-x)*f,rot=(p,yaw)=>[p[0]*Math.cos(yaw)+p[2]*Math.sin(yaw),p[1],-p[0]*Math.sin(yaw)+p[2]*Math.cos(yaw)],add=(p,q)=>p.map((v,i)=>v+q[i]),sub=(p,q)=>p.map((v,i)=>v-q[i]),scl=(p,f)=>p.map(v=>v*f);
+const D=[-.15918126332774435,0,-.7879286816007789],distance=1.18,T=30.8,clamp=x=>Math.max(0,Math.min(1,x)),smooth=x=>{x=clamp(x);return x*x*(3-2*x);},mix=(x,y,f)=>x+(y-x)*f,rot=(p,yaw)=>[p[0]*Math.cos(yaw)+p[2]*Math.sin(yaw),p[1],-p[0]*Math.sin(yaw)+p[2]*Math.cos(yaw)],add=(p,q)=>p.map((v,i)=>v+q[i]),sub=(p,q)=>p.map((v,i)=>v-q[i]),scl=(p,f)=>p.map(v=>v*f);
 const B=[0,0,distance],C=add(B,D);
 function turnBody(t){const f=smooth(t/4.5);return {position:scl(D,f),yaw:Math.PI*f,rootY:-.025-turnLower*Math.sin(Math.PI*clamp(t/4.5))**2};}
 const turnClip=createHingeClip(r4.skeleton,{duration:4.5,frames:[{time:0,controls:{}},{time:4.5,controls:{}}]});
@@ -224,15 +224,15 @@ const turnGait=createGaitCoordinator(r4.skeleton,{clip:turnClip,legs:turnLegs,gr
 function localPlan(body,worldPlan){return {legs:worldPlan.legs.map(l=>{const leg=r4.legs.find(x=>x.id===l.id),center=a.bind[l.id].c,q=rot(sub([l.target[0],0,l.target[2]],body.position),-body.yaw);return {id:l.id,phase:l.phase,target:[q[0]+leg.anchor[0]-center[0],l.target[1],q[2]+leg.anchor[2]-center[2]]};})};}
 function staticPlan(){return {legs:r4.legs.map(l=>({id:l.id,phase:"STANCE",target:[l.anchor[0],.16,l.anchor[2]]}))};}
 function hop(t){
- const launch=0.15000,land=0.60000,end=0.80000,foreOff=0.10500,hindOn=0.66000,accel=0.10500,brake=0.67000,H=0.24;
+ const launch=0.18000,land=0.43000,end=0.80000,foreOff=0.10500,hindOn=0.50000,accel=0.07500,brake=0.56000,H=0.12;
  const u=clamp((t-launch)/(land-launch)),flight=t>=launch&&t<land,span=land-launch+(launch-accel)/2+(brake-land)/2;
  const vel=distance/span;
  function progress(s){if(s<=accel)return 0;if(s<launch)return vel*(s-accel)**2/(2*(launch-accel));if(s<land)return vel*((launch-accel)/2+s-launch);if(s<brake){const d=s-land;return vel*((launch-accel)/2+land-launch+d-d*d/(2*(brake-land)));}return distance;}
  const travel=progress(t),rise=flight?H*4*u*(1-u):0;
  let rootY=-.025;
- if(t<launch){const w=clamp(t/launch);rootY=-.025-.067*Math.sin(Math.PI*w)**2-.018*smooth(w);}
+ if(t<launch){const w=clamp(t/launch);rootY=-.025-.085*Math.sin(Math.PI*w)**2-.018*smooth(w);}
  else if(t<land)rootY=-.043+rise-.020*u;
- else if(t<end){const w=clamp((t-land)/(end-land));rootY=-.063+.038*smooth(w)-.050*Math.sin(Math.PI*w)**2;}
+ else if(t<end){const w=clamp((t-land)/(.66-land));rootY=-.063+.038*smooth(w)-.055*Math.sin(Math.PI*w)**2;}
  const arc=flight?Math.sin(Math.PI*u):0,tuck=arc*arc,pitch=flight?-.065*Math.sin(2*Math.PI*u)*arc:0;
  const plan={legs:r4.legs.map(l=>{const fore=l.id.startsWith('fore'),side=l.id.endsWith('L')?-1:1,off=fore?foreOff:launch,on=fore?land:hindOn,s=clamp((t-off)/(on-off)),swing=t>off&&t<on;
   // Preserve planted world anchors; smoothly transfer swing from launch to landing anchor.
@@ -241,9 +241,9 @@ function hop(t){
   const extend=swing?(fore?.035:-.055)*fold:0;
   return {id:l.id,phase:swing?'SWING':'STANCE',footPitch:swing?(fore?.18:.27)*fold:0,target:[l.anchor[0]+side*(fore?.028:.018)*fold,.16+clearance,l.anchor[2]+rel+extend]};})};
  const g=1.5,pulse=(a,b)=>t>a&&t<b?Math.sin(Math.PI*(t-a)/(b-a))**2:0;
- const crouch=pulse(0,.09),absorb=pulse(.69,end),gather=pulse(.31,.46),push=pulse(.085,.27),follow=pulse(.16,.52),earLag=pulse(.24,.69);
+ const crouch=pulse(0,.13),absorb=pulse(.43,.64),gather=pulse(.27,.43),push=pulse(.095,.235),follow=pulse(.18,.43),earLag=pulse(.25,.61);
  const q=x=>[Math.sin(x/2),0,0,Math.cos(x/2)];
- const flex=pulse(.29,.47),bodyFlex=0.18*flex,chestFlex=-0.11*flex,pelvisFlex=0*flex;
+ const flex=pulse(.23,.43),bodyFlex=0.18*flex,chestFlex=-0.11*flex,pelvisFlex=0*flex;
  return {body:{position:[0,0,travel],yaw:0,rootY},plan,controls:{pelvis:q(pitch+pelvisFlex),spine:bodyFlex-.035*tuck+g*(.045*crouch+.03*gather+.045*absorb),chest:chestFlex+.032*tuck+g*(-.035*crouch+.025*gather-.035*absorb),neck:.055*tuck+g*(.055*crouch+.095*push-.12*gather+.08*absorb),head:q(g*(-.075*push+.075*gather-.05*absorb)),earL:q(g*(.24*follow-.10*earLag)),earR:q(g*(.21*follow-.09*earLag)),earTipL:g*(.16*earLag-.07*absorb),earTipR:g*(.14*earLag-.065*absorb),tail:g*(.10*push-.075*gather)}};
 }
 function sample(t){

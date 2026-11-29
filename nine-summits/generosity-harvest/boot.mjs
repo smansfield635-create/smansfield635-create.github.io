@@ -1,5 +1,5 @@
-import {authenticateFirstPartyAssets} from './integrity.mjs?v=harvest-gen3502-c13m2-m8-l5s1-p4c';
-import {mountPreview} from './preview.mjs?v=harvest-gen3502-c13m2-m8-l5s1-p4c';
+import {authenticateFirstPartyAssets} from './integrity.mjs?v=harvest-gen3502-c13m2-m8-l5s1-p4c-c1';
+import {mountPreview} from './preview.mjs?v=harvest-gen3502-c13m2-m8-l5s1-p4c-c1';
 const view=document.querySelector('#view'),status=document.querySelector('#status');
 const hud=document.querySelector('#love-world-hud'),reflection=document.querySelector('#harvest-reflection-toggle');
 reflection.addEventListener('click',()=>{const collapsed=hud.dataset.collapsed!=='true';hud.dataset.collapsed=String(collapsed);reflection.setAttribute('aria-expanded',String(!collapsed));reflection.textContent=collapsed?'Show reflection':'View landscape';});

@@ -1,6 +1,6 @@
 {
   "schema": "HARVEST_FIRST_PARTY_ASSET_MANIFEST_v1",
-  "candidate": "A7/R8b/C13m2/M8-L5S1-P4c",
+  "candidate": "A7/R8b/C13m2/M8-L5S1-P4c-C1",
   "baselineCommit": "7038954404fbbcdef93c52386ab98baf386273ea",
   "baselineCandidate": "A7/R8b/C12/M8",
   "baselineArchiveSha256": "265216b3fa69b716fb2d07e4a0d8ea8c7f62dcbfb2a5f7fd474886c951018d9c",
@@ -8,7 +8,7 @@
   "bodySha256": "471888f019742222a60da7bf7b762d13b6b776431ea3aebf642844012b142367",
   "materialSha256": "f5e537860ec62abc6c4a449187a8f6eeb3d898c8e60f1ff15d95da8bc2dab72d",
   "artSha256": "781e76003713549ab63a91e5afbd09fbed5d0fddb13ac6f359b413eadcdcc2e5",
-  "rendererSha256": "3186193467935293e5df0675464a5da857c1f7a334f7769a7616bc7fdc44d288",
+  "rendererSha256": "888f84a86c8eff6a7ccebbe68c2e4fe1fe798c65b2b5b2dd8ca6f6d628ec15c3",
   "durationSeconds": 30.8,
   "hopTimingSeconds": {
     "compression": 0.15,

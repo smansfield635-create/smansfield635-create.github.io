@@ -246,17 +246,27 @@ function hop(t){
  const flex=pulse(.23,.43),bodyFlex=0.18*flex,chestFlex=-0.11*flex,pelvisFlex=0*flex;
  return {body:{position:[0,0,travel],yaw:0,rootY},plan,controls:{pelvis:q(pitch+pelvisFlex),spine:bodyFlex-.035*tuck+g*(.045*crouch+.03*gather+.045*absorb),chest:chestFlex+.032*tuck+g*(-.035*crouch+.025*gather-.035*absorb),neck:.055*tuck+g*(.055*crouch+.095*push-.12*gather+.08*absorb),head:q(g*(-.075*push+.075*gather-.05*absorb)),earL:q(g*(.24*follow-.10*earLag)),earR:q(g*(.21*follow-.09*earLag)),earTipL:g*(.16*earLag-.07*absorb),earTipR:g*(.14*earLag-.065*absorb),tail:g*(.10*push-.075*gather)}};
 }
+// Rest is a seated, weight-supported pose, not the standing bind pose.
+function restingPose(amount,preparation=0){
+ const q=x=>[Math.sin(x/2),0,0,Math.cos(x/2)];
+ return {rootY:-.025-.14*amount-.035*preparation,rootZ:-.065*preparation,
+  controls:{pelvis:q(-.16*amount-.07*preparation),spine:.10*amount+.055*preparation,chest:.055*amount,neck:.11*amount+.045*preparation,head:q(.075*amount),earL:q(.12*amount),earR:q(.10*amount),earTipL:.055*amount,earTipR:.045*amount,tail:-.035*amount}};
+}
 function sample(t){
- t=Math.max(0,Math.min(T,t));let body={position:[0,0,0],yaw:0,rootY:-.025},plan=staticPlan(),phase="rest",controls={};
- if(t<5.5){phase="quiet";controls={tail:.04*Math.sin(2*Math.PI*t/5.5)*Math.sin(Math.PI*t/5.5)**2};}
- else if(t<6.3){phase="hop_out";({body,plan,controls}=hop(t-5.5));}
- else if(t<14.4){phase=t<9.4?"settle_out":"quiet_far";body.position=B;}
+ t=Math.max(0,Math.min(T,t));let body={position:[0,0,0],yaw:0,rootY:-.025},plan=staticPlan(),phase="rest",controls={},rootZ=0;
+ function pose(amount,prep=0){const r=restingPose(amount,prep);body.rootY=r.rootY;rootZ=r.rootZ;controls=r.controls;}
+ function prepare(u){const f=smooth(u);pose(1-f,Math.sin(Math.PI*clamp(u))**2);}
+ if(t<4.6){phase="rest_home";pose(1);}
+ else if(t<5.5){phase="prepare_out";prepare((t-4.6)/.9);}
+ else if(t<6.3){phase=t<5.68?"push_out":t<5.93?"hop_out":"land_out";({body,plan,controls}=hop(t-5.5));}
+ else if(t<14.4){body.position=B;if(t<7.15){phase="settle_out";pose(smooth((t-6.3)/.85));}else if(t<13.65){phase="rest_far";pose(1);}else{phase="unrest_for_turn";pose(1-smooth((t-13.65)/.75));}}
  else if(t<18.9){phase="turn_out";const l=turnBody(t-14.4);plan=localPlan(l,turnGait.plan(t-14.4));body={...l,position:add(B,l.position)};}
- else if(t<19.7){phase="hop_home";({body,plan,controls}=hop(t-18.9));body={...body,position:add(C,rot(body.position,Math.PI)),yaw:Math.PI};}
- else if(t<22.8){phase="settle_home";body={...body,position:D,yaw:Math.PI};}
+ else if(t<20.35){body={...body,position:C,yaw:Math.PI};if(t<19.35){phase="settle_after_turn";pose(smooth((t-18.9)/.45));}else if(t<19.65){phase="rest_before_home";pose(1);}else{phase="prepare_home";prepare((t-19.65)/.70);}}
+ else if(t<21.15){phase=t<20.53?"push_home":t<20.78?"hop_home":"land_home";({body,plan,controls}=hop(t-20.35));body={...body,position:add(C,rot(body.position,Math.PI)),yaw:Math.PI};}
+ else if(t<22.8){body={...body,position:D,yaw:Math.PI};if(t<21.9){phase="settle_home";pose(smooth((t-21.15)/.75));}else if(t<22.15){phase="rest_near";pose(1);}else{phase="unrest_for_turn";pose(1-smooth((t-22.15)/.65));}}
  else if(t<27.3){phase="turn_home";const l=turnBody(t-22.8);plan=localPlan(l,turnGait.plan(t-22.8));body={...l,position:add(D,rot(l.position,Math.PI)),yaw:Math.PI+l.yaw};}
- else{phase="quiet_home";body.yaw=2*Math.PI;}
- const base=r4.skeleton.samplePose({controls,rootTranslation:[0,body.rootY,0]});
+ else{body.yaw=2*Math.PI;if(t<28.15){phase="settle_final";pose(smooth((t-27.3)/.85));}else{phase="rest_home";pose(1);}}
+ const base=r4.skeleton.samplePose({controls,rootTranslation:[0,body.rootY,rootZ]});
  const r=a.sample(base,plan,18),p=r.p.map(v=>add(rot(v,body.yaw),body.position));return {phase,body,plan,r,p};
 }
 return {duration:T,sample,turnLegs:turnLegs.map(l=>({id:l.id,contacts:l.contacts,clearance:l.clearance}))};

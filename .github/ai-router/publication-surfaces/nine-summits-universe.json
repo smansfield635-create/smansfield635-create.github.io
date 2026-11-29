@@ -1,7 +1,7 @@
 {
   "schema": "PUBLICATION_SURFACE_VERIFICATION_v1",
   "surfaceId": "nine-summits-universe",
-  "description": "Nine Summits Universe: nine teaching relationships, book-first Gratitude selection, and Harvest first-party A7/R8b/C13m2-GH1/M8-L5S1-P4c-C1 refinement arrival with automatic motion and return.",
+  "description": "Nine Summits Universe: nine teaching relationships, book-first Gratitude selection, and Harvest first-party A7/R8b/C13m2-GH1-RS1/M8-L5S1-P4c-C1 refinement arrival with automatic motion and return.",
   "checks": [
     {
       "path": "/nine-summits/universe/index.html",
@@ -49,10 +49,10 @@
       "path": "/nine-summits/generosity-harvest/index.html",
       "includes": [
         "harvest-encounter",
-        "boot.mjs?v=harvest-gen3503-c13m2-gh1-m8-l5s1-p4c-c1",
+        "boot.mjs?v=harvest-gen3504-c13m2-gh1-rs1-m8-l5s1-p4c-c1",
         "width:max(100cqw,177.6833156217cqh)",
         "138.593cqh",
-        "A7/R8b/C13m2-GH1/M8-L5S1-P4c-C1",
+        "A7/R8b/C13m2-GH1-RS1/M8-L5S1-P4c-C1",
         "harvest-embedded"
       ],
       "excludes": [
@@ -85,9 +85,9 @@
     {
       "path": "/nine-summits/generosity-harvest/asset-manifest.json",
       "includes": [
-        "A7/R8b/C13m2-GH1/M8-L5S1-P4c-C1",
-        "3aeaa57a2d560b723d14de4ba5c0323006150c9575f07eb804e6fd93e1fbc4dd",
-        "15d2e7893f1d31733b2d0c84997d5d9331db19e7d102c8c5905f9a9e108ce2ec"
+        "A7/R8b/C13m2-GH1-RS1/M8-L5S1-P4c-C1",
+        "e6268466d484b860c2dde24c1e4d951b6931cea5166cc9d72e3572f5fedaca0a",
+        "22d55ae972c5edd750487711b72bea2cb6da5277113809740de3ee5fce8b8780"
       ],
       "excludes": []
     }

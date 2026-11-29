@@ -1,6 +1,6 @@
 {
   "schema": "HARVEST_FIRST_PARTY_ASSET_MANIFEST_v1",
-  "candidate": "A7/R8b/C13m2-GH1/M8-L5S1-P4c-C1",
+  "candidate": "A7/R8b/C13m2-GH1-RS1/M8-L5S1-P4c-C1",
   "baselineCommit": "7038954404fbbcdef93c52386ab98baf386273ea",
   "baselineCandidate": "A7/R8b/C12/M8",
   "baselineArchiveSha256": "265216b3fa69b716fb2d07e4a0d8ea8c7f62dcbfb2a5f7fd474886c951018d9c",
@@ -8,7 +8,7 @@
   "bodySha256": "471888f019742222a60da7bf7b762d13b6b776431ea3aebf642844012b142367",
   "materialSha256": "f5e537860ec62abc6c4a449187a8f6eeb3d898c8e60f1ff15d95da8bc2dab72d",
   "artSha256": "781e76003713549ab63a91e5afbd09fbed5d0fddb13ac6f359b413eadcdcc2e5",
-  "rendererSha256": "15d2e7893f1d31733b2d0c84997d5d9331db19e7d102c8c5905f9a9e108ce2ec",
+  "rendererSha256": "22d55ae972c5edd750487711b72bea2cb6da5277113809740de3ee5fce8b8780",
   "durationSeconds": 30.8,
   "hopTimingSeconds": {
     "compression": 0.18,
@@ -28,8 +28,8 @@
       "mime": "image/png"
     },
     "first-party-rabbit.c12.mjs": {
-      "bytes": 35030,
-      "sha256": "3aeaa57a2d560b723d14de4ba5c0323006150c9575f07eb804e6fd93e1fbc4dd",
+      "bytes": 36375,
+      "sha256": "e6268466d484b860c2dde24c1e4d951b6931cea5166cc9d72e3572f5fedaca0a",
       "mime": "text/javascript"
     }
   },
@@ -80,5 +80,46 @@
     "forepawLanding": 0.43,
     "hindpawLanding": 0.5,
     "settledAt": 0.66
+  },
+  "behaviorRepairBaselineCommit": "be748a1ac9ac65932929d3b1621bcea9554dd20d",
+  "behaviorRepair": {
+    "sequence": [
+      "rest",
+      "prepare",
+      "small grounded hop",
+      "settle",
+      "rest"
+    ],
+    "outbound": {
+      "prepare": [
+        4.6,
+        5.5
+      ],
+      "hop": [
+        5.5,
+        6.3
+      ],
+      "settle": [
+        6.3,
+        7.15
+      ]
+    },
+    "return": {
+      "prepare": [
+        19.65,
+        20.35
+      ],
+      "hop": [
+        20.35,
+        21.15
+      ],
+      "settle": [
+        21.15,
+        21.9
+      ]
+    },
+    "restRootDrop": 0.14,
+    "prepareWeightShift": 0.065,
+    "placementCalibrationTime": 5.5
   }
 }

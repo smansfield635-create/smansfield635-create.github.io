@@ -1,4 +1,4 @@
-First-party Harvest rabbit: Diamond Gate Bridge — A7/R8b/C13m2-GH1-RS1/M8-L5S1-P4c-C1 M2 articulated motion with GH1 grounded-hop and RS1 resting-state repair, L5 geometry-derived indirect occlusion and native rabbit-specific lighting/shadows, with P4c capability-aware GPU deformation and preserved CPU fallback. Preserved A7/R8b body, skeleton and M8 coat from immutable released baseline 7038954404fbbcdef93c52386ab98baf386273ea; native Diamond Gate Graphics Engine.
+First-party Harvest rabbit: Diamond Gate Bridge — A7/R8b/C13m2-GH1-RS1-LR1/M8-L5S1-P4c-C1 M2 articulated motion with GH1 grounded-hop and RS1 resting-state repair and LR1 localized living rest, L5 geometry-derived indirect occlusion and native rabbit-specific lighting/shadows, with P4c capability-aware GPU deformation and preserved CPU fallback. Preserved A7/R8b body, skeleton and M8 coat from immutable released baseline 7038954404fbbcdef93c52386ab98baf386273ea; native Diamond Gate Graphics Engine.
 
 Legacy rollback custody only (not the active character):
 Rabbit Rigged — FourthGreen (https://sketchfab.com/FourthGreen)

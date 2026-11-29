@@ -829,6 +829,78 @@ function h3500ScopeSelfTest(){
   return {result:results.every(Boolean)?'PASS':'FAIL',passed:results.filter(Boolean).length,total:results.length};
 }
 
+
+/* Gen3501: exact successor recognition of the admitted first-party replacement.
+ * This does not activate Harvest, transfer other authority or grant release rights. */
+const H3501_OP='DGB_HARVEST_FIRST_PARTY_A7_R8B_C12_M8_REPLACEMENT_20261129_001';
+const H3501_HEAD='185ac242696b4b732e74a8803bb2b89f8c4f395f';
+const H3501_SCOPE='NINE_SUMMITS:GENEROSITY_HARVEST:FIRST_PARTY:A7_R8B_C12_M8:REPLACEMENT';
+const H3501_COMMENT=7248247583;
+const H3501_PATHS=Object.freeze([".github/ai-router/publication-surfaces/generosity-harvest.json",".github/ai-router/publication-surfaces/nine-summits-universe.json","nine-summits/generosity-harvest/ATTRIBUTION.txt","nine-summits/generosity-harvest/asset-manifest.json","nine-summits/generosity-harvest/boot.mjs","nine-summits/generosity-harvest/first-party-rabbit.c12.mjs","nine-summits/generosity-harvest/harvest.motion.js","nine-summits/generosity-harvest/index.html","nine-summits/generosity-harvest/integrity.mjs","nine-summits/generosity-harvest/preview.mjs","tools/repository-ai-entry-router.mjs"]);
+const H3501_PRODUCT=H3501_PATHS.filter(p=>p.startsWith('nine-summits/generosity-harvest/'));
+const h3501Exact=paths=>Array.isArray(paths)&&paths.length===H3501_PATHS.length&&m163Equal([...paths].sort(),H3501_PATHS);
+const H3501_PIN=Object.freeze({request:'b6ba51ebe5fe66cbe0a4175b419e1720bb96e851c5269f7583acf95d5fef52c5',procedure:'d574af5226b92685f74d012cdc8e94871968e8b518082213c6c03d9e7166c695',body:'de3beca2bc04e7eaf5e4fa019cce38db20117b40ed849e844383bc59e0705047',binding:'52681863f4fb02c7da52c7e71fa93024556e20ae70cff061076c4b9f7581d037'});
+function h3501Evidence({source,ledger,head,paths,task,mutationIntent}={},pin=H3501_PIN){
+  try{
+    if(task!==H3501_OP||mutationIntent!==true||!h3501Exact(paths))return hFail('GEN3501_EXACT_TASK_PATHS_REQUIRED');
+    if(!/^[a-f0-9]{40}$/.test(head??'')||source?.id!==H3501_COMMENT||source?.user?.login!=='smansfield635-create'||source?.author_association!=='OWNER'||!String(source?.issue_url).endsWith('/7163')||!source?.body?.startsWith('REMOTE_OPERATION_SUCCESSOR_REQUEST_V1\n')||m163Hash(source.body)!==pin.body)return hFail('GEN3501_OWNER_SUCCESSOR_COMMENT_INVALID');
+    const packet=JSON.parse(source.body.slice(source.body.indexOf('\n')+1)),r=packet.operationRequest,p=packet.constructionProcedure,t=packet.transition;
+    if(packet.schema!=='REMOTE_OPERATION_SUCCESSOR_INVOCATION_REQUEST_v1'||packet.repository!==M163_REPO||r?.operationId!==H3501_OP||r?.projectId!==H_PROJECT||r?.operationClass!=='RUNTIME_OR_AUTHORITY'||r?.lockScope!==H3501_SCOPE||r?.exactGoverningHead!==H3501_HEAD||p?.exactGoverningHead!==H3501_HEAD||!h3501Exact(r?.allowedPaths)||!h3501Exact(p?.exactAllowedRepositoryPaths)||r?.subjectIdentity?.candidate!=='A7/R8b/C12/M8'||r?.subjectIdentity?.archiveSHA256!=='265216b3fa69b716fb2d07e4a0d8ea8c7f62dcbfb2a5f7fd474886c951018d9c'||t?.predecessor?.lockGeneration!==3500||t?.predecessor?.operationId!==H3500_OP||t?.successor?.operationId!==H3501_OP||t?.successor?.governingHead!==H3501_HEAD||t?.transitionId!=='HARVEST_GEN3500_TO_A7_R8B_C12_M8_20261129_001'||m163Hash(JSON.stringify(m163Stable(r)))!==pin.request||m163Hash(JSON.stringify(m163Stable(p)))!==pin.procedure)return hFail('GEN3501_PACKET_SCOPE_INVALID');
+    const active=Object.values(ledger?.activeScopes??{}),locks=active.filter(x=>x?.operationId===H3501_OP);
+    if(locks.length!==1||active.some(x=>[2983,3500].includes(x?.lockGeneration)))return hFail('GEN3501_ACTIVE_LOCK_OR_PREDECESSOR_INVALID');
+    const lock=locks[0],prov=lock.authorityProvenance,inv=prov?.invocation,identity=prov?.authorityIdentity;
+    if(lock.lockGeneration!==3501||lock.governingHead!==H3501_HEAD||lock.lockScope!==H3501_SCOPE||lock.released!==false||!['ADMITTED_LOCKED','EXECUTING'].includes(lock.state)||lock.scopeHash!==m163Hash(H3501_SCOPE.toUpperCase())||lock.requestDigest!==pin.request||lock.procedureLocatorDigest!==pin.procedure||prov?.origin!=='CANONICAL_SUCCESSOR'||prov?.bindingDigest!==pin.binding||identity?.operationId!==H3501_OP||identity?.lockGeneration!==3501||identity?.governingHead!==H3501_HEAD||identity?.lockScope!==H3501_SCOPE||identity?.scopeHash!==lock.scopeHash||identity?.requestDigest!==pin.request||identity?.procedureLocatorDigest!==pin.procedure||inv?.commentId!==H3501_COMMENT||inv?.repository!==M163_REPO||inv?.commentBodySha256!==pin.body||inv?.commentAuthorLogin!=='smansfield635-create'||inv?.commentAuthorAssociation!=='OWNER'||inv?.marker!=='REMOTE_OPERATION_SUCCESSOR_REQUEST_V1'||inv?.workflowRunId!==46207328110||inv?.workflowSha!==H3501_HEAD||lock.predecessor?.operationId!==H3500_OP||lock.predecessor?.lockGeneration!==3500||lock.predecessor?.terminalDisposition!=='SUPERSEDED'||lock.predecessor?.authorityInherited!==false||lock.predecessor?.transitionId!==t.transitionId)return hFail('GEN3501_CANONICAL_SUCCESSOR_PROVENANCE_INVALID');
+    return {eligible:true,operationId:H3501_OP,lockGeneration:3501,projectId:H_PROJECT,allowedPaths:H3501_PATHS,lockRefHead:head,activationAuthority:false,authorityEffect:'NONE_PATH_RECOGNITION_ONLY'};
+  }catch{return hFail('GEN3501_EVIDENCE_PARSE_FAILED');}
+}
+function h3501Promote(raw,registry,proof){
+  if(proof?.eligible!==true||proof.operationId!==H3501_OP||proof.lockGeneration!==3501||!h3501Exact(proof.allowedPaths))throw new Error('GEN3501_ADMISSION_MISSING');
+  const projects=(registry?.projects??[]).filter(x=>x.projectId===H_PROJECT);
+  if(projects.length!==1||projects[0].status!=='HELD'||!m163Equal(projects[0].ownedPathPrefixes,[])||!m163Equal([...(projects[0].ownedExactPaths??[])].sort(),[...H_PATHS].sort()))throw new Error('GEN3501_HELD_REGISTRATION_MISMATCH');
+  const infra=registry?.routerInfrastructure?.projectId;
+  if(infra!=='REPOSITORY_AI_ROUTER_INFRASTRUCTURE'||raw?.disposition!=='BLOCK'||!h3501Exact(raw.routes?.map(x=>x.path)))throw new Error('GEN3501_RAW_ROUTE_SCOPE_MISMATCH');
+  const routes=raw.routes.map(x=>{
+    if(H3501_PRODUCT.includes(x.path)){
+      const held=H_PATHS.includes(x.path)&&x.routeClass==='REGISTERED_PROJECT'&&x.projectId===H_PROJECT&&x.disposition==='BLOCK';
+      const unregistered=x.routeClass==='UNREGISTERED'&&x.disposition==='BLOCK'&&x.projectId==null;
+      if(!unregistered&&!held)throw new Error('GEN3501_PRODUCT_ROUTE_CONFLICT:'+x.path);
+      return {...x,routeClass:'GEN3501_AUTHENTIC_HELD_HARVEST_CANDIDATE',projectId:H_PROJECT,disposition:'PASS'};
+    }
+    if(!H3501_PATHS.includes(x.path)||x.routeClass!=='ROUTER_INFRASTRUCTURE'||x.projectId!==infra||x.disposition!=='PASS')throw new Error('GEN3501_SHARED_ROUTE_CONFLICT:'+x.path);
+    return x;
+  });
+  return {...raw,routes,disposition:'PASS',legacyDisposition:raw.disposition,admittedCandidateScopeRecognition:'GEN3501_EXACT_ELEVEN_PATHS_ONLY',separateActivationRequired:true};
+}
+async function h3501Live(paths,task,mutationIntent){
+  if(task!==H3501_OP||mutationIntent!==true||!h3501Exact(paths))throw new Error('GEN3501_EXACT_TASK_PATHS_REQUIRED');
+  const api='https://api.github.com/repos/'+M163_REPO;
+  const [source,ref]=await Promise.all([fetchM163Json(api+'/issues/comments/'+H3501_COMMENT),fetchM163Json(api+'/git/ref/heads/operation-locks/repository-operation-intake-v1')]);
+  const head=ref?.object?.sha;
+  if(!/^[a-f0-9]{40}$/.test(head??''))throw new Error('GEN3501_LOCK_REF_INVALID');
+  const doc=await fetchM163Json(api+'/contents/.github/operation-intake/active-operation-ledger.v1.json?ref='+head);
+  if(!/^[a-f0-9]{40}$/.test(doc?.sha??''))throw new Error('GEN3501_LEDGER_BLOB_INVALID');
+  const blob=doc.encoding==='base64'&&doc.content?.trim()?doc:await fetchM163Json(api+'/git/blobs/'+doc.sha);
+  if(blob?.encoding!=='base64'||typeof blob.content!=='string')throw new Error('GEN3501_LEDGER_CONTENT_INVALID');
+  const ledger=JSON.parse(Buffer.from(blob.content.replace(/\s/g,''),'base64').toString('utf8'));
+  const proof=h3501Evidence({source,ledger,head,paths,task,mutationIntent});
+  if(!proof.eligible)throw new Error('GEN3501_PROVENANCE_INVALID:'+proof.code);
+  return proof;
+}
+function h3501ScopeSelfTest(){
+  const paths=[...H3501_PATHS],r={operationId:H3501_OP,projectId:H_PROJECT,operationClass:'RUNTIME_OR_AUTHORITY',lockScope:H3501_SCOPE,exactGoverningHead:H3501_HEAD,allowedPaths:paths,subjectIdentity:{candidate:'A7/R8b/C12/M8',archiveSHA256:'265216b3fa69b716fb2d07e4a0d8ea8c7f62dcbfb2a5f7fd474886c951018d9c'}},p={exactGoverningHead:H3501_HEAD,exactAllowedRepositoryPaths:paths},t={predecessor:{lockGeneration:3500,operationId:H3500_OP},successor:{operationId:H3501_OP,governingHead:H3501_HEAD},transitionId:'HARVEST_GEN3500_TO_A7_R8B_C12_M8_20261129_001'};
+  const source={id:H3501_COMMENT,user:{login:'smansfield635-create'},author_association:'OWNER',issue_url:'https://api.github.com/repos/'+M163_REPO+'/issues/7163',body:'REMOTE_OPERATION_SUCCESSOR_REQUEST_V1\n'+JSON.stringify({schema:'REMOTE_OPERATION_SUCCESSOR_INVOCATION_REQUEST_v1',repository:M163_REPO,operationRequest:r,constructionProcedure:p,transition:t})};
+  const pin={request:m163Hash(JSON.stringify(m163Stable(r))),procedure:m163Hash(JSON.stringify(m163Stable(p))),body:m163Hash(source.body),binding:'a'.repeat(64)};
+  const identity={operationId:H3501_OP,lockGeneration:3501,governingHead:H3501_HEAD,lockScope:H3501_SCOPE,scopeHash:m163Hash(H3501_SCOPE.toUpperCase()),requestDigest:pin.request,procedureLocatorDigest:pin.procedure};
+  const lock={...identity,state:'ADMITTED_LOCKED',released:false,predecessor:{operationId:H3500_OP,lockGeneration:3500,terminalDisposition:'SUPERSEDED',authorityInherited:false,transitionId:t.transitionId},authorityProvenance:{origin:'CANONICAL_SUCCESSOR',bindingDigest:pin.binding,authorityIdentity:identity,invocation:{commentId:H3501_COMMENT,repository:M163_REPO,commentBodySha256:pin.body,commentAuthorLogin:'smansfield635-create',commentAuthorAssociation:'OWNER',marker:'REMOTE_OPERATION_SUCCESSOR_REQUEST_V1',workflowRunId:46207328110,workflowSha:H3501_HEAD}}};
+  const args={source,ledger:{activeScopes:{one:lock}},head:'a'.repeat(40),paths,task:H3501_OP,mutationIntent:true};
+  const proof=h3501Evidence(args,pin),infra='REPOSITORY_AI_ROUTER_INFRASTRUCTURE',registry={routerInfrastructure:{projectId:infra},projects:[{projectId:H_PROJECT,status:'HELD',ownedPathPrefixes:[],ownedExactPaths:H_PATHS}]};
+  const raw={disposition:'BLOCK',routes:paths.map(path=>!H3501_PRODUCT.includes(path)?{path,routeClass:'ROUTER_INFRASTRUCTURE',projectId:infra,disposition:'PASS'}:H_PATHS.includes(path)?{path,routeClass:'REGISTERED_PROJECT',projectId:H_PROJECT,disposition:'BLOCK'}:{path,routeClass:'UNREGISTERED',projectId:null,disposition:'BLOCK'})};
+  const rejects=fn=>{try{fn();return false;}catch{return true;}};
+  const negative=x=>h3501Evidence({...args,...x},pin).eligible===false;
+  const results=[proof.eligible===true,h3501Promote(raw,registry,proof).disposition==='PASS',negative({task:'OTHER'}),negative({paths:paths.slice(1)}),negative({paths:[...paths,'foreign.js']}),negative({paths:[...paths.slice(1),paths[1]]}),negative({source:{...source,body:source.body+' '}}),negative({ledger:{activeScopes:{one:{...lock,released:true}}}}),negative({ledger:{activeScopes:{one:lock,two:lock}}}),negative({ledger:{activeScopes:{one:lock,two:{lockGeneration:3500}}}}),negative({ledger:{activeScopes:{one:{...lock,predecessor:{...lock.predecessor,terminalDisposition:'ACTIVE'}}}}}),h3501Evidence(args).eligible===false,rejects(()=>h3501Promote({...raw,routes:raw.routes.map(x=>x.path===H3501_PRODUCT[0]?{...x,routeClass:'REGISTERED_PROJECT',projectId:'OTHER',disposition:'PASS'}:x)},registry,proof)),rejects(()=>h3501Promote({...raw,routes:raw.routes.map(x=>x.path===paths[0]?{...x,routeClass:'UNREGISTERED',projectId:null,disposition:'BLOCK'}:x)},registry,proof)),rejects(()=>h3501Promote(raw,{...registry,projects:[{...registry.projects[0],status:'ACTIVE_REGISTERED_PROJECT'}]},proof))];
+  return {result:results.every(Boolean)?'PASS':'FAIL',passed:results.filter(Boolean).length,total:results.length};
+}
+
 function selfTest(root) {
   const cases = [
     ['HTML_INSTRUCTION_COPY_IS_MICRO',['index.html'],'add approved instructions copy','STATIC_EDITORIAL_MICRO'],
@@ -869,7 +941,8 @@ function selfTest(root) {
   const gen3323C2CCandidateScope=gen3323C2CScopeSelfTest();
   const harvestCandidateScope=hScopeSelfTest();
   const harvest3500Scope=h3500ScopeSelfTest();
-  return { schema:'PAGE_MUTATION_CLASSIFICATION_INSTRUMENT_SELF_TEST_v1', instrumentId:'PAGE_MUTATION_CLASSIFICATION_INSTRUMENT_v1', result:cases.every((c)=>c.pass)&&decisionChecks.every(Boolean)&&legacyPass&&m163CandidateScope.result==='PASS'&&gen3290CandidateScope.result==='PASS'&&gen3323C2CCandidateScope.result==='PASS'&&harvestCandidateScope.result==='PASS'&&harvest3500Scope.result==='PASS'?'PASS':'FAIL', scenarios:cases, wholeEstateExecutionDecisionChecks:decisionChecks, legacyRouterSelfTest:legacyPass?'PASS':'FAIL', m163CandidateScope,gen3290CandidateScope,gen3323C2CCandidateScope,harvestCandidateScope,harvest3500Scope };
+  const harvest3501Scope=h3501ScopeSelfTest();
+  return { schema:'PAGE_MUTATION_CLASSIFICATION_INSTRUMENT_SELF_TEST_v1', instrumentId:'PAGE_MUTATION_CLASSIFICATION_INSTRUMENT_v1', result:cases.every((c)=>c.pass)&&decisionChecks.every(Boolean)&&legacyPass&&m163CandidateScope.result==='PASS'&&gen3290CandidateScope.result==='PASS'&&gen3323C2CCandidateScope.result==='PASS'&&harvestCandidateScope.result==='PASS'&&harvest3500Scope.result==='PASS'&&harvest3501Scope.result==='PASS'?'PASS':'FAIL', scenarios:cases, wholeEstateExecutionDecisionChecks:decisionChecks, legacyRouterSelfTest:legacyPass?'PASS':'FAIL', m163CandidateScope,gen3290CandidateScope,gen3323C2CCandidateScope,harvestCandidateScope,harvest3500Scope,harvest3501Scope };
 }
 const root = discoverRoot(process.cwd());
 const argv = process.argv.slice(2);
@@ -977,7 +1050,17 @@ if(parsed.task===H3500_OP&&parsed.mutationIntent){
     harvest3500ScopeProof=proof;
   }catch(error){harvest3500ScopeFailure=String(error.code??error.message??'GEN3500_PROVENANCE_INVALID');}
 }
-const blocked=(legacy.status!==0&&!gen3096ScopeProof&&!m163ScopeProof&&!gen3290ScopeProof&&!gen3323C2CScopeProof&&!harvestScopeProof&&!harvest3500ScopeProof)||routeReceipt.disposition!=='PASS';
+let harvest3501ScopeProof=null;
+let harvest3501ScopeFailure=null;
+if(parsed.task===H3501_OP&&parsed.mutationIntent){
+  try{
+    const proof=await h3501Live(paths,parsed.task,parsed.mutationIntent);
+    const registry=JSON.parse(fs.readFileSync(path.join(root,'.github/ai-router/router.v1.json'),'utf8'));
+    routeReceipt=h3501Promote(rawRouteReceipt,registry,proof);
+    harvest3501ScopeProof=proof;
+  }catch(error){harvest3501ScopeFailure=String(error.code??error.message??'GEN3501_PROVENANCE_INVALID');}
+}
+const blocked=(legacy.status!==0&&!gen3096ScopeProof&&!m163ScopeProof&&!gen3290ScopeProof&&!gen3323C2CScopeProof&&!harvestScopeProof&&!harvest3500ScopeProof&&!harvest3501ScopeProof)||routeReceipt.disposition!=='PASS';
 const isStatic = classification.mutationClass==='STATIC_EDITORIAL_MICRO';
 const passResult = isStatic ? 'PASS_STATIC_EDITORIAL_MICRO' : 'PASS_BOUNDED_PAGE_RELEASE';
 const executionResult = isStatic ? 'NOT_REQUIRED_STATIC_EDITORIAL_MICRO' : 'NOT_REQUIRED_BOUNDED_PAGE_RELEASE';
@@ -999,6 +1082,8 @@ const receipt={
   ...(harvestScopeProof?{harvestAdmissionProvenance:harvestScopeProof}:{}),
   ...(harvest3500ScopeProof?{harvest3500AdmissionProvenance:harvest3500ScopeProof}:{}),
   ...(harvest3500ScopeFailure?{harvest3500ProvenanceFailure:harvest3500ScopeFailure}:{}),
+  ...(harvest3501ScopeProof?{harvest3501AdmissionProvenance:harvest3501ScopeProof}:{}),
+  ...(harvest3501ScopeFailure?{harvest3501ProvenanceFailure:harvest3501ScopeFailure}:{}),
    ...(harvestScopeFailure?{harvestProvenanceFailure:harvestScopeFailure}:{}),
    pageMutationClassification:{
     schema:'PAGE_MUTATION_CLASSIFICATION_RECEIPT_v1',

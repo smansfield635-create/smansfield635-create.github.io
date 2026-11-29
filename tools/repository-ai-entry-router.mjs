@@ -901,6 +901,97 @@ function h3501ScopeSelfTest(){
   return {result:results.every(Boolean)?'PASS':'FAIL',passed:results.filter(Boolean).length,total:results.length};
 }
 
+
+/* Gen3507: exact authenticated admitted scheduling scope; no project activation,
+ * prefix registration, new authority, or change to the seven product files. */
+const H3507_OP='DGB_HARVEST_GEN3506_BEHAVIORAL_SCHEDULING_BALANCE_20261129_001';
+const H3507_HEAD='a9279233e122bc0cb39461671a35fa8f533a2e51';
+const H3507_SCOPE='NINE_SUMMITS:GENEROSITY_HARVEST:FIRST_PARTY:BEHAVIORAL_SCHEDULING_BALANCE';
+const H3507_COMMENT=7263425277;
+const H3507_RUN=46316026392;
+const H3507_PATHS=Object.freeze([".github/ai-router/publication-surfaces/generosity-harvest.json",".github/ai-router/publication-surfaces/nine-summits-universe.json","nine-summits/generosity-harvest/asset-manifest.json","nine-summits/generosity-harvest/behavior-autonomy.v1.mjs","nine-summits/generosity-harvest/behavior-autonomy.v1.test.mjs","nine-summits/generosity-harvest/behavior-encounter.v1.mjs","nine-summits/generosity-harvest/behavior-encounter.v1.test.mjs","nine-summits/generosity-harvest/behavior-program.v1.json","nine-summits/generosity-harvest/integrity.mjs"]);
+const H3507_PRODUCT=H3507_PATHS.slice(2);
+const H3507_PIN=Object.freeze({request:'beca960f5234af5159264a407bd557545a042e1a577cc6ee008b7b98201be61b',procedure:'5d48a7240a60e8fe1acd9d3efec522d43cb20f60df29f4edae79c8ae4a76f538',body:'677e6577e64d354172fd3e7084ed101cb133d17e3017d0b93f89c256e69a6032',binding:'3197bb8d8b66e0b71eaa6734b2fd8868c3f470c49ecbe54204c1bf4d86df6347'});
+const H3507_SCOPE_HASH='4c90d743018f3f6595bdb618f03151ba9ec9e4e0496562c885fc4d57061d1602';
+const H3507_ANCHOR='7a78254a5a9e6f1089c97978f87ca262703d2a8f';
+const h3507Exact=paths=>Array.isArray(paths)&&paths.length===9&&m163Equal([...paths].sort(),H3507_PATHS);
+function h3507Identity(pin){return {operationId:H3507_OP,lockGeneration:3507,governingHead:H3507_HEAD,lockScope:H3507_SCOPE,scopeHash:H3507_SCOPE_HASH,requestDigest:pin.request,procedureLocatorDigest:pin.procedure};}
+function h3507Evidence({source,ledger,head,paths,task,mutationIntent}={},pin=H3507_PIN){
+  try{
+    if(task!==H3507_OP||mutationIntent!==true||!h3507Exact(paths))return hFail('GEN3507_EXACT_TASK_PATHS_REQUIRED');
+    if(!/^[a-f0-9]{40}$/.test(head??'')||source?.id!==H3507_COMMENT||source?.user?.login!=='smansfield635-create'||source?.author_association!=='OWNER'||source?.issue_url!=='https://api.github.com/repos/'+M163_REPO+'/issues/7163'||!source?.body?.startsWith('CANONICAL_OPERATION_INTAKE_REQUEST_V1\n')||m163Hash(source.body)!==pin.body)return hFail('GEN3507_OWNER_PACKET_INVALID');
+    const packet=JSON.parse(source.body.slice(source.body.indexOf('\n')+1)),r=packet.operationRequest,p=packet.constructionProcedure;
+    if(packet.schema!=='CANONICAL_OPERATION_INTAKE_TRANSPORT_REQUEST_v1'||!m163Equal(Object.keys(packet).sort(),['constructionProcedure','operationRequest','schema'])||r?.operationId!==H3507_OP||r?.projectId!==H_PROJECT||r?.operationClass!=='RUNTIME_OR_AUTHORITY'||p?.operationClass!=='RUNTIME_OR_AUTHORITY'||r?.lockScope!==H3507_SCOPE||r?.exactGoverningHead!==H3507_HEAD||p?.exactGoverningHead!==H3507_HEAD||!h3507Exact(r?.allowedPaths)||!h3507Exact(p?.exactAllowedRepositoryPaths)||r?.subjectIdentity?.baselineGeneration!==3506||r?.subjectIdentity?.baselineCommit!=='5d310ef078aaab583b072fe39ddca30669c022bf'||r?.subjectIdentity?.criteriaFreeze!==7263300046||r?.fingerprintDomain?.domain!=='HARVEST_GEN3506_SCHEDULING_ONLY_V1'||m163Hash(JSON.stringify(m163Stable(r)))!==pin.request||m163Hash(JSON.stringify(m163Stable(p)))!==pin.procedure)return hFail('GEN3507_PACKET_SCOPE_INVALID');
+    const active=Object.values(ledger?.activeScopes??{}),locks=active.filter(x=>x?.operationId===H3507_OP);
+    if(locks.length!==1||active.some(x=>x?.lockGeneration===3506))return hFail('GEN3507_ACTIVE_LOCK_NOT_UNIQUE_OR_BASELINE_NOT_CLOSED');
+    const lock=locks[0],prov=lock.authorityProvenance,inv=prov?.invocation,identity=h3507Identity(pin);
+    if(lock.schema!=='REPOSITORY_OPERATION_LOCK_v1'||lock.released!==false||!['ADMITTED_LOCKED','EXECUTING'].includes(lock.state)||!Object.entries(identity).every(([k,v])=>lock[k]===v)||H3507_SCOPE_HASH!==m163Hash(H3507_SCOPE.toUpperCase())||prov?.schema!=='REPOSITORY_OPERATION_AUTHORITY_PROVENANCE_v1'||prov?.origin!=='CANONICAL_INTAKE'||prov?.bindingDigest!==pin.binding||prov?.lineageAnchorCommitSha!==H3507_ANCHOR||!m163Equal(m163Stable(prov?.authorityIdentity),m163Stable(identity))||inv?.schema!=='REPOSITORY_OPERATION_AUTHORITY_INVOCATION_v1'||inv?.commentId!==H3507_COMMENT||inv?.issueNumber!==7163||inv?.repository!==M163_REPO||inv?.commentBodySha256!==pin.body||inv?.commentAuthorLogin!=='smansfield635-create'||inv?.commentAuthorAssociation!=='OWNER'||inv?.marker!=='CANONICAL_OPERATION_INTAKE_REQUEST_V1'||inv?.eventName!=='workflow_dispatch'||inv?.eventAction!=='dispatched'||inv?.dispatchActorLogin!=='github-actions[bot]'||inv?.workflowRunId!==H3507_RUN||inv?.workflowRunAttempt!==1||inv?.workflowSha!==H3507_HEAD||inv?.workflowRef!==M163_REPO+'/.github/workflows/canonical-operation-intake-transport-v1.yml@refs/heads/main')return hFail('GEN3507_CANONICAL_LOCK_PROVENANCE_INVALID');
+    const {bindingDigest,...core}=prov;
+    if(m163Hash(JSON.stringify(m163Stable(core)))!==bindingDigest)return hFail('GEN3507_PROVENANCE_BINDING_INVALID');
+    return {eligible:true,operationId:H3507_OP,lockGeneration:3507,projectId:H_PROJECT,allowedPaths:H3507_PATHS,lockRefHead:head,authorityEffect:'NONE_PATH_RECOGNITION_ONLY',activationAuthority:false};
+  }catch{return hFail('GEN3507_EVIDENCE_PARSE_FAILED');}
+}
+function h3507Promote(raw,registry,proof){
+  if(proof?.eligible!==true||proof.operationId!==H3507_OP||proof.lockGeneration!==3507||!h3507Exact(proof.allowedPaths))throw new Error('GEN3507_ADMISSION_MISSING');
+  const projects=(registry?.projects??[]).filter(x=>x.projectId===H_PROJECT);
+  if(projects.length!==1||projects[0].status!=='HELD'||!m163Equal(projects[0].ownedPathPrefixes,[])||!m163Equal([...(projects[0].ownedExactPaths??[])].sort(),[...H_PATHS].sort()))throw new Error('GEN3507_HELD_REGISTRATION_MISMATCH');
+  const infra=registry?.routerInfrastructure?.projectId;
+  if(infra!=='REPOSITORY_AI_ROUTER_INFRASTRUCTURE'||raw?.disposition!=='BLOCK'||!h3507Exact(raw.routes?.map(x=>x.path)))throw new Error('GEN3507_RAW_ROUTE_SCOPE_MISMATCH');
+  let promoted=0;
+  const routes=raw.routes.map(x=>{
+    if(H3507_PRODUCT.includes(x.path)){
+      if(x.routeClass!=='UNREGISTERED'||x.disposition!=='BLOCK'||x.projectId!=null)throw new Error('GEN3507_PRODUCT_ROUTE_CONFLICT:'+x.path);
+      promoted++;
+      return {...x,routeClass:'GEN3507_AUTHENTIC_HELD_HARVEST_CANDIDATE',projectId:H_PROJECT,disposition:'PASS'};
+    }
+    if(!H3507_PATHS.slice(0,2).includes(x.path)||x.routeClass!=='ROUTER_INFRASTRUCTURE'||x.projectId!==infra||x.disposition!=='PASS')throw new Error('GEN3507_SHARED_ROUTE_CONFLICT:'+x.path);
+    return x;
+  });
+  if(promoted!==7)throw new Error('GEN3507_SEVEN_PRODUCT_ROUTE_COUNT_MISMATCH');
+  return {...raw,routes,disposition:'PASS',legacyDisposition:raw.disposition,admittedCandidateScopeRecognition:'GEN3507_EXACT_NINE_PATHS_ONLY',separateActivationRequired:true};
+}
+async function h3507Live(paths,task,mutationIntent){
+  if(task!==H3507_OP||mutationIntent!==true||!h3507Exact(paths))throw new Error('GEN3507_EXACT_TASK_PATHS_REQUIRED');
+  const api='https://api.github.com/repos/'+M163_REPO;
+  const [source,ref]=await Promise.all([fetchM163Json(api+'/issues/comments/'+H3507_COMMENT),fetchM163Json(api+'/git/ref/heads/operation-locks/repository-operation-intake-v1')]);
+  const head=ref?.object?.sha;
+  if(!/^[a-f0-9]{40}$/.test(head??''))throw new Error('GEN3507_LOCK_REF_INVALID');
+  const doc=await fetchM163Json(api+'/contents/.github/operation-intake/active-operation-ledger.v1.json?ref='+head);
+  if(!/^[a-f0-9]{40}$/.test(doc?.sha??''))throw new Error('GEN3507_LEDGER_BLOB_INVALID');
+  const blob=doc.encoding==='base64'&&doc.content?.trim()?doc:await fetchM163Json(api+'/git/blobs/'+doc.sha);
+  if(blob?.encoding!=='base64'||typeof blob.content!=='string')throw new Error('GEN3507_LEDGER_CONTENT_INVALID');
+  const bytes=Buffer.from(blob.content.replace(/\s/g,''),'base64');
+  if(createHash('sha1').update('blob '+bytes.length+'\0').update(bytes).digest('hex')!==doc.sha)throw new Error('GEN3507_LEDGER_BLOB_HASH_MISMATCH');
+  const proof=h3507Evidence({source,ledger:JSON.parse(bytes.toString('utf8')),head,paths,task,mutationIntent});
+  if(!proof.eligible)throw new Error('GEN3507_PROVENANCE_INVALID:'+proof.code);
+  return proof;
+}
+function h3507ScopeSelfTest(){
+  const paths=[...H3507_PATHS],r={operationId:H3507_OP,projectId:H_PROJECT,operationClass:'RUNTIME_OR_AUTHORITY',lockScope:H3507_SCOPE,exactGoverningHead:H3507_HEAD,allowedPaths:paths,subjectIdentity:{baselineGeneration:3506,baselineCommit:'5d310ef078aaab583b072fe39ddca30669c022bf',criteriaFreeze:7263300046},fingerprintDomain:{domain:'HARVEST_GEN3506_SCHEDULING_ONLY_V1'}},p={operationClass:'RUNTIME_OR_AUTHORITY',exactGoverningHead:H3507_HEAD,exactAllowedRepositoryPaths:paths};
+  const source={id:H3507_COMMENT,user:{login:'smansfield635-create'},author_association:'OWNER',issue_url:'https://api.github.com/repos/'+M163_REPO+'/issues/7163',body:'CANONICAL_OPERATION_INTAKE_REQUEST_V1\n'+JSON.stringify({schema:'CANONICAL_OPERATION_INTAKE_TRANSPORT_REQUEST_v1',operationRequest:r,constructionProcedure:p})};
+  const pin={request:m163Hash(JSON.stringify(m163Stable(r))),procedure:m163Hash(JSON.stringify(m163Stable(p))),body:m163Hash(source.body)},identity=h3507Identity(pin);
+  const core={schema:'REPOSITORY_OPERATION_AUTHORITY_PROVENANCE_v1',origin:'CANONICAL_INTAKE',authorityIdentity:identity,lineageAnchorCommitSha:H3507_ANCHOR,invocation:{schema:'REPOSITORY_OPERATION_AUTHORITY_INVOCATION_v1',commentId:H3507_COMMENT,issueNumber:7163,repository:M163_REPO,commentBodySha256:pin.body,commentAuthorLogin:'smansfield635-create',commentAuthorAssociation:'OWNER',marker:'CANONICAL_OPERATION_INTAKE_REQUEST_V1',eventName:'workflow_dispatch',eventAction:'dispatched',dispatchActorLogin:'github-actions[bot]',workflowRunId:H3507_RUN,workflowRunAttempt:1,workflowSha:H3507_HEAD,workflowRef:M163_REPO+'/.github/workflows/canonical-operation-intake-transport-v1.yml@refs/heads/main'}};
+  pin.binding=m163Hash(JSON.stringify(m163Stable(core)));
+  const lock={...identity,schema:'REPOSITORY_OPERATION_LOCK_v1',state:'ADMITTED_LOCKED',released:false,authorityProvenance:{...core,bindingDigest:pin.binding}};
+  const args={source,ledger:{activeScopes:{one:lock}},head:'a'.repeat(40),paths,task:H3507_OP,mutationIntent:true};
+  const proof=h3507Evidence(args,pin),infra='REPOSITORY_AI_ROUTER_INFRASTRUCTURE',registry={routerInfrastructure:{projectId:infra},projects:[{projectId:H_PROJECT,status:'HELD',ownedPathPrefixes:[],ownedExactPaths:H_PATHS}]};
+  const raw={disposition:'BLOCK',routes:paths.map(path=>H3507_PRODUCT.includes(path)?{path,routeClass:'UNREGISTERED',projectId:null,disposition:'BLOCK'}:{path,routeClass:'ROUTER_INFRASTRUCTURE',projectId:infra,disposition:'PASS'})};
+  const rejects=fn=>{try{fn();return false;}catch{return true;}},negative=x=>h3507Evidence({...args,...x},pin).eligible===false,changedLock=x=>({ledger:{activeScopes:{one:{...lock,...x}}}});
+  const promoted=h3507Promote(raw,registry,proof);
+  const results=[proof.eligible===true,promoted.disposition==='PASS'&&promoted.routes.filter(x=>x.projectId===H_PROJECT).length===7&&m163Equal(promoted.routes.slice(0,2),raw.routes.slice(0,2)),negative({task:'OTHER'}),negative({mutationIntent:false}),negative({paths:paths.slice(1)}),negative({paths:[...paths,'other.js']}),negative({paths:[...paths.slice(1),paths[1]]}),negative({source:{...source,body:source.body+' '}}),negative({source:{...source,author_association:'COLLABORATOR'}}),negative(changedLock({released:true})),negative(changedLock({lockGeneration:3506})),negative(changedLock({governingHead:'0'.repeat(40)})),negative(changedLock({authorityProvenance:{...lock.authorityProvenance,bindingDigest:'0'.repeat(64)}})),negative({ledger:{activeScopes:{one:lock,two:lock}}}),negative({ledger:{activeScopes:{one:lock,two:{lockGeneration:3506}}}}),h3507Evidence(args).eligible===false,rejects(()=>h3507Promote({...raw,routes:raw.routes.map(x=>x.path===H3507_PRODUCT[0]?{...x,routeClass:'REGISTERED_PROJECT',projectId:'OTHER',disposition:'PASS'}:x)},registry,proof)),rejects(()=>h3507Promote({...raw,routes:raw.routes.map(x=>x.path===paths[0]?{...x,routeClass:'UNREGISTERED',projectId:null,disposition:'BLOCK'}:x)},registry,proof)),rejects(()=>h3507Promote(raw,{...registry,projects:[{...registry.projects[0],status:'ACTIVE_REGISTERED_PROJECT'}]},proof))];
+  return {result:results.every(Boolean)?'PASS':'FAIL',passed:results.filter(Boolean).length,total:results.length};
+}
+/* Passive CI on the single repair PR is the clean live qualification of this
+ * router change. No workflow or transport changes, no arbitrary caller input.
+ * Unrelated PRs and later closed operations retain the deterministic fixtures. */
+function h3507RepairLiveSelfTest(root){
+  if(process.env.GITHUB_EVENT_NAME!=='pull_request'||process.env.GITHUB_HEAD_REF!=='router-gen3508-gen3507-exact-scope')return {result:'NOT_APPLICABLE'};
+  const call=spawnSync(process.execPath,[path.join(root,'tools/repository-ai-entry-router.mjs'),'--mutation-intent','--task',H3507_OP,...H3507_PATHS.flatMap(p=>['--path',p])],{cwd:root,encoding:'utf8',timeout:120000,maxBuffer:1024*1024});
+  let receipt=null;try{receipt=JSON.parse(call.stdout||'{}')}catch{}
+  const pass=call.status===0&&receipt?.disposition==='PASS'&&receipt?.pageMutationClassification?.result==='PASS_GOVERNED_RUNTIME_OR_AUTHORITY'&&receipt?.harvest3507AdmissionProvenance?.lockGeneration===3507&&receipt?.governingHead===process.env.EXPECTED_HEAD&&receipt?.routes?.filter(x=>x.projectId===H_PROJECT&&x.disposition==='PASS').length===7&&receipt?.routes?.filter(x=>x.routeClass==='ROUTER_INFRASTRUCTURE'&&x.disposition==='PASS').length===2;
+  return {result:pass?'PASS':'FAIL',exitCode:call.status,receipt,error:call.error?.message??null,stderr:call.stderr??null};
+}
+
 function selfTest(root) {
   const cases = [
     ['HTML_INSTRUCTION_COPY_IS_MICRO',['index.html'],'add approved instructions copy','STATIC_EDITORIAL_MICRO'],
@@ -942,7 +1033,9 @@ function selfTest(root) {
   const harvestCandidateScope=hScopeSelfTest();
   const harvest3500Scope=h3500ScopeSelfTest();
   const harvest3501Scope=h3501ScopeSelfTest();
-  return { schema:'PAGE_MUTATION_CLASSIFICATION_INSTRUMENT_SELF_TEST_v1', instrumentId:'PAGE_MUTATION_CLASSIFICATION_INSTRUMENT_v1', result:cases.every((c)=>c.pass)&&decisionChecks.every(Boolean)&&legacyPass&&m163CandidateScope.result==='PASS'&&gen3290CandidateScope.result==='PASS'&&gen3323C2CCandidateScope.result==='PASS'&&harvestCandidateScope.result==='PASS'&&harvest3500Scope.result==='PASS'&&harvest3501Scope.result==='PASS'?'PASS':'FAIL', scenarios:cases, wholeEstateExecutionDecisionChecks:decisionChecks, legacyRouterSelfTest:legacyPass?'PASS':'FAIL', m163CandidateScope,gen3290CandidateScope,gen3323C2CCandidateScope,harvestCandidateScope,harvest3500Scope,harvest3501Scope };
+  const harvest3507Scope=h3507ScopeSelfTest();
+  const harvest3507LiveScope=h3507RepairLiveSelfTest(root);
+  return { schema:'PAGE_MUTATION_CLASSIFICATION_INSTRUMENT_SELF_TEST_v1', instrumentId:'PAGE_MUTATION_CLASSIFICATION_INSTRUMENT_v1', result:cases.every((c)=>c.pass)&&decisionChecks.every(Boolean)&&legacyPass&&m163CandidateScope.result==='PASS'&&gen3290CandidateScope.result==='PASS'&&gen3323C2CCandidateScope.result==='PASS'&&harvestCandidateScope.result==='PASS'&&harvest3500Scope.result==='PASS'&&harvest3501Scope.result==='PASS'&&harvest3507Scope.result==='PASS'&&['PASS','NOT_APPLICABLE'].includes(harvest3507LiveScope.result)?'PASS':'FAIL', scenarios:cases, wholeEstateExecutionDecisionChecks:decisionChecks, legacyRouterSelfTest:legacyPass?'PASS':'FAIL', m163CandidateScope,gen3290CandidateScope,gen3323C2CCandidateScope,harvestCandidateScope,harvest3500Scope,harvest3501Scope,harvest3507Scope,harvest3507LiveScope };
 }
 const root = discoverRoot(process.cwd());
 const argv = process.argv.slice(2);
@@ -1060,7 +1153,17 @@ if(parsed.task===H3501_OP&&parsed.mutationIntent){
     harvest3501ScopeProof=proof;
   }catch(error){harvest3501ScopeFailure=String(error.code??error.message??'GEN3501_PROVENANCE_INVALID');}
 }
-const blocked=(legacy.status!==0&&!gen3096ScopeProof&&!m163ScopeProof&&!gen3290ScopeProof&&!gen3323C2CScopeProof&&!harvestScopeProof&&!harvest3500ScopeProof&&!harvest3501ScopeProof)||routeReceipt.disposition!=='PASS';
+let harvest3507ScopeProof=null;
+let harvest3507ScopeFailure=null;
+if(parsed.task===H3507_OP&&parsed.mutationIntent){
+  try{
+    const proof=await h3507Live(paths,parsed.task,parsed.mutationIntent);
+    const registry=JSON.parse(fs.readFileSync(path.join(root,'.github/ai-router/router.v1.json'),'utf8'));
+    routeReceipt=h3507Promote(rawRouteReceipt,registry,proof);
+    harvest3507ScopeProof=proof;
+  }catch(error){harvest3507ScopeFailure=String(error.code??error.message??'GEN3507_PROVENANCE_INVALID');}
+}
+const blocked=(legacy.status!==0&&!gen3096ScopeProof&&!m163ScopeProof&&!gen3290ScopeProof&&!gen3323C2CScopeProof&&!harvestScopeProof&&!harvest3500ScopeProof&&!harvest3501ScopeProof&&!harvest3507ScopeProof)||routeReceipt.disposition!=='PASS';
 const isStatic = classification.mutationClass==='STATIC_EDITORIAL_MICRO';
 const passResult = isStatic ? 'PASS_STATIC_EDITORIAL_MICRO' : 'PASS_BOUNDED_PAGE_RELEASE';
 const executionResult = isStatic ? 'NOT_REQUIRED_STATIC_EDITORIAL_MICRO' : 'NOT_REQUIRED_BOUNDED_PAGE_RELEASE';
@@ -1085,6 +1188,8 @@ const receipt={
   ...(harvest3501ScopeProof?{harvest3501AdmissionProvenance:harvest3501ScopeProof}:{}),
   ...(harvest3501ScopeFailure?{harvest3501ProvenanceFailure:harvest3501ScopeFailure}:{}),
    ...(harvestScopeFailure?{harvestProvenanceFailure:harvestScopeFailure}:{}),
+   ...(harvest3507ScopeProof?{harvest3507AdmissionProvenance:harvest3507ScopeProof}:{}),
+   ...(harvest3507ScopeFailure?{harvest3507ProvenanceFailure:harvest3507ScopeFailure}:{}),
    pageMutationClassification:{
     schema:'PAGE_MUTATION_CLASSIFICATION_RECEIPT_v1',
     instrumentId:'PAGE_MUTATION_CLASSIFICATION_INSTRUMENT_v1',

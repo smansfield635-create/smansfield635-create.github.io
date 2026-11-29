@@ -563,7 +563,7 @@ function privateV6PawShadowShaders(backend){
  return {vertexSource:head+a+' vec3 aPosition;'+a+' float aOpacity;uniform mat4 uMVP;'+vary+' float vOpacity;void main(){vOpacity=aOpacity;gl_Position=uMVP*vec4(aPosition,1.0);}',
  fragmentSource:head+'precision mediump float;'+inside+' float vOpacity;'+out+'void main(){'+write+'=vec4(.13,.115,.085,clamp(vOpacity,0.0,.22));}'};
 }
-// Gen3502 candidate A7/R8b/C13m2-GH1-RS1/M8-L5S1-P4c-C1; frozen body, coat and inherited Harvest placement.
+// Gen3502 candidate A7/R8b/C13m2-GH1-RS1-LR1/M8-L5S1-P4c-C1; frozen body, coat and inherited Harvest placement.
 // Local rigid-bind cache for the exact engine skinning equation. Original constructor retains input validation.
 function createHarvestCachedSkin(skeleton, spec){
  const validated=createSkinnedMesh(skeleton,spec), bind=skeleton.samplePose(), index=new Map(bind.joints.map((j,i)=>[j.id,i]));
@@ -576,17 +576,37 @@ function createHarvestCachedSkin(skeleton, spec){
  }
  return Object.freeze({vertexCount:validated.vertexCount,deform,bindVertices:validated.bindVertices});
 }
+// Gen3505: zero-slope pulses over true stationary intervals only; no new gait or pose solve.
+function livingRestSignals(t){
+ const p=(a,b)=>t>a&&t<b?Math.sin(Math.PI*(t-a)/(b-a))**2:0;
+ const twitch=(a,b)=>p(a,b)*Math.sin(2*Math.PI*3.4*(t-a))**2;
+ return [p(.12,1.58)+p(1.58,3.02)+p(3.02,4.48)+p(7.25,8.77)+p(8.77,10.29)+p(10.29,11.81)+p(11.81,13.54)+p(28.25,29.48)+p(29.48,30.7),
+ twitch(.45,1.24)+twitch(2.71,3.57)+twitch(7.8,8.62)+twitch(10.1,11.04)+twitch(12.12,12.87)+twitch(28.72,29.65),
+ p(1.35,2.25)+.55*p(3.64,4.16)+p(8.82,9.72)+.7*p(11.65,12.37)+.7*p(29.65,30.35),
+ -.75*p(.65,1.15)+p(2.6,3.38)-.8*p(7.7,8.38)+p(10.8,11.65)+.8*p(28.48,29.24)];
+}
+function livingRestBasis(x,y,z){
+ const S=(a,b,v)=>{const q=Math.max(0,Math.min(1,(v-a)/(b-a)));return q*q*(3-2*q);},ax=Math.abs(x);
+ const breath=S(.55,.88,y)*(1-S(1.16,1.42,y))*S(-.90,-.55,z)*(1-S(.37,.68,z))*S(.16,.38,ax);
+ const nose=(1-S(.055,.14,ax))*S(1.33,1.43,y)*(1-S(1.48,1.58,y))*S(1.17,1.30,z);
+ const ear=S(1.70,1.91,y)*Math.max(0,y-1.70)*S(.08,.18,ax);
+ return [x*.065*breath,.028*breath,0,0,.030*nose,.012*nose,x<0?-.12*ear:0,0,x<0?.24*ear:0,x>0?.12*ear:0,0,x>0?.24*ear:0];
+}
+function makeLivingRest(body){
+ const active=[];for(let i=0;i<body.positions.length/3;i++){const d=livingRestBasis(...body.positions.slice(i*3,i*3+3));if(d.some(Boolean))active.push({i,d});}
+ return {active,apply(base,signals){if(!signals.some(Boolean))return base;const p=base.p.slice(),c=Math.cos(base.body.yaw);for(const {i,d} of active){const q=p[i],dx=d[0]*signals[0]+d[3]*signals[1]+d[6]*signals[2]+d[9]*signals[3],dy=d[1]*signals[0]+d[4]*signals[1]+d[7]*signals[2]+d[10]*signals[3],dz=d[2]*signals[0]+d[5]*signals[1]+d[8]*signals[2]+d[11]*signals[3];p[i]=[q[0]+c*dx,q[1]+dy,q[2]+c*dz];}return {...base,p};}};
+}
 function compileP4Program(device){
   const two=device.backend==='WEBGL2',head=two?'#version 300 es\n':'',a=two?'in':'attribute',v=two?'out':'varying',f=two?'in':'varying',out=two?'out vec4 outColor;':'',write=two?'outColor':'gl_FragColor',tex=two?'texture':'texture2D';
   // Existing E4 texture/light resources; private combined Lambert draw binding.
-  return device.createProgram({vertexSource:head+`${a} float aNormal;${a} vec2 aUV;${a} vec3 aRest;${a} float aAO;${a} vec4 aJoints;${a} vec4 aWeights;uniform mat4 uSkin[22];uniform mat4 uMVP;${v} vec3 n;${v} vec2 uv;${v} vec3 rest;${v} float ao;vec3 octDecode(float q){float y=floor(q/4096.);float x=q-y*4096.;vec2 f=vec2(x,y)*(2./4095.)-1.;vec3 v=vec3(f,1.-abs(f.x)-abs(f.y));if(v.z<0.)v.xy=(1.-abs(v.yx))*vec2(v.x<0.?-1.:1.,v.y<0.?-1.:1.);return normalize(v);}void main(){n=octDecode(aNormal);uv=aUV;rest=aRest;ao=aAO;vec4 r=vec4(aRest,1.);vec3 p=(uSkin[int(aJoints.x)]*r).xyz*aWeights.x;p+=(uSkin[int(aJoints.y)]*r).xyz*aWeights.y;p+=(uSkin[int(aJoints.z)]*r).xyz*aWeights.z;p+=(uSkin[int(aJoints.w)]*r).xyz*aWeights.w;gl_Position=uMVP*vec4(p,1.);}`,fragmentSource:head+`precision highp float;${f} vec3 n;${f} vec2 uv;${f} vec3 rest;${f} float ao;uniform float uSurface;uniform sampler2D uTexture;uniform vec3 uLightDirection;uniform vec3 uLightColor;uniform float uAmbient;uniform float uIntensity;${out}float g(float x){return exp(-x*x);}void main(){vec4 c=${tex}(uTexture,uv);vec3 N=normalize(n);float lambert=max(dot(N,uLightDirection),0.);float sky=clamp(N.y*.5+.5,0.,1.);vec3 fill=mix(vec3(.125,.145,.070),vec3(.150,.176,.195),sky);float bounce=max(dot(N,normalize(vec3(.55,.23,.60))),0.);vec3 indirect=vec3(uAmbient)+fill+vec3(.97,.94,.72)*(.15*bounce);vec3 light=clamp(indirect*pow(clamp(ao,0.,1.),1.45)+uLightColor*(uIntensity*lambert),0.,1.12);float ax=abs(rest.x);float shade=1.;vec3 V=normalize(vec3(.39,.20,.90));vec3 H=normalize(uLightDirection+V);float glint=0.;if(uSurface<.5){float side=smoothstep(.16,.38,ax);float fold=side*g((rest.y-.43-.32*(rest.z+.48))/.11)*g((rest.z+.38)/.30);float inner=(1.-smoothstep(.12,.32,ax))*g((rest.y-.34)/.22)*(g((rest.z-.42)/.26)+g((rest.z+.48)/.29));float throat=(1.-smoothstep(.12,.32,ax))*g((rest.y-1.12)/.20)*g((rest.z-.60)/.27);float under=(1.-smoothstep(.10,.39,ax))*g((rest.y-.60)/.24)*g((rest.z+.14)/.65);float shoulder=side*g((rest.y-.68)/.18)*g((rest.z-.21)/.19);float oc=clamp(.90*fold+.74*inner+.62*throat+.40*under+.48*shoulder,0.,1.);float haunch=side*g((rest.y-.79)/.36)*g((rest.z+.54)/.39);float scapula=side*g((rest.y-.99)/.28)*g((rest.z-.24)/.24);float neckFold=side*g((rest.y-1.13)/.23)*g((rest.z-.53)/.15);float flankCrease=side*g((rest.y-.63-.20*(rest.z+.34))/.14)*g((rest.z+.02)/.25);float innerEar=g((rest.y-2.01)/.26)*g((abs(rest.x)-(.22+.10*clamp((rest.y-1.76)/.46,0.,1.)))/.07)*smoothstep(.03,.10,rest.z-(.65-.34*clamp((rest.y-1.76)/.46,0.,1.)));float facial=side*g((rest.y-1.37)/.17)*g((rest.z-.91)/.19);float region=clamp(.74*oc+.25*neckFold+.27*flankCrease+.16*innerEar,0.,1.);shade=1.-.57*region;shade+=.16*haunch*(.30+.70*lambert)+.12*scapula*(.30+.70*lambert)+.09*facial;float bodyFlow=smoothstep(.45,.90,rest.y)*(1.-smoothstep(1.42,1.65,rest.y));float earFlow=smoothstep(1.64,1.92,rest.y);float crossFlow=mix(rest.y+.30*rest.z,rest.x+.23*rest.z,earFlow);float alongFlow=mix(rest.z,rest.y,earFlow);float warp=sin(alongFlow*19.+rest.x*9.)*.75+sin(alongFlow*37.+rest.y*13.)*.30;float hair=sin(crossFlow*119.+warp)*sin((rest.x+rest.y*.26)*91.+sin(alongFlow*23.)*.7);float locks=sin(crossFlow*63.+warp*2.1+sin(rest.x*31.+rest.z*11.))*sin(alongFlow*29.+rest.x*24.);float grain=sin(crossFlow*197.+warp)*sin(alongFlow*46.+rest.x*31.);float fine=clamp(.52*hair+.35*locks+.13*grain,-1.,1.);float coatMask=1.-smoothstep(1.12,1.25,rest.z);shade*=1.+coatMask*(.12*fine+.018*locks);shade+=coatMask*(.035*bodyFlow*haunch+.035*facial);float scatter=pow(1.-max(dot(N,V),0.),2.)*(.25+.75*lambert);float softSpec=pow(max(dot(N,H),0.),9.);glint=.16*(.25*softSpec+.75*scatter)*(.86+.14*hair);}else if(uSurface<1.5){glint=0.18*pow(max(dot(N,H),0.),32.);}else{glint=.035*pow(max(dot(N,H),0.),12.);}${write}=vec4(clamp(c.rgb*light*shade+vec3(1.,.86,.64)*glint,0.,1.),c.a);}`});
+  return device.createProgram({vertexSource:head+`${a} float aNormal;${a} vec2 aUV;${a} vec3 aRest;${a} float aAO;${a} vec4 aJoints;${a} vec4 aWeights;uniform mat4 uSkin[22];uniform mat4 uMVP;uniform vec4 uLiving;uniform float uLivingYaw;${v} vec3 n;${v} vec2 uv;${v} vec3 rest;${v} float ao;vec3 octDecode(float q){float y=floor(q/4096.);float x=q-y*4096.;vec2 f=vec2(x,y)*(2./4095.)-1.;vec3 v=vec3(f,1.-abs(f.x)-abs(f.y));if(v.z<0.)v.xy=(1.-abs(v.yx))*vec2(v.x<0.?-1.:1.,v.y<0.?-1.:1.);return normalize(v);}void main(){n=octDecode(aNormal);uv=aUV;rest=aRest;ao=aAO;vec4 r=vec4(aRest,1.);vec3 p=(uSkin[int(aJoints.x)]*r).xyz*aWeights.x;p+=(uSkin[int(aJoints.y)]*r).xyz*aWeights.y;p+=(uSkin[int(aJoints.z)]*r).xyz*aWeights.z;p+=(uSkin[int(aJoints.w)]*r).xyz*aWeights.w;float ax=abs(aRest.x),y=aRest.y,z=aRest.z;float b=smoothstep(.55,.88,y)*(1.-smoothstep(1.16,1.42,y))*smoothstep(-.90,-.55,z)*(1.-smoothstep(.37,.68,z))*smoothstep(.16,.38,ax);float nose=(1.-smoothstep(.055,.14,ax))*smoothstep(1.33,1.43,y)*(1.-smoothstep(1.48,1.58,y))*smoothstep(1.17,1.30,z);float ear=smoothstep(1.70,1.91,y)*max(0.,y-1.70)*smoothstep(.08,.18,ax);float e=aRest.x<0.?uLiving.z:uLiving.w;float dx=aRest.x*.065*b*uLiving.x+sign(aRest.x)*.12*ear*e;float dy=.028*b*uLiving.x+.030*nose*uLiving.y;float dz=.012*nose*uLiving.y+.24*ear*e;p+=vec3(uLivingYaw*dz,dy,-uLivingYaw*dx);gl_Position=uMVP*vec4(p,1.);}`,fragmentSource:head+`precision highp float;${f} vec3 n;${f} vec2 uv;${f} vec3 rest;${f} float ao;uniform float uSurface;uniform sampler2D uTexture;uniform vec3 uLightDirection;uniform vec3 uLightColor;uniform float uAmbient;uniform float uIntensity;${out}float g(float x){return exp(-x*x);}void main(){vec4 c=${tex}(uTexture,uv);vec3 N=normalize(n);float lambert=max(dot(N,uLightDirection),0.);float sky=clamp(N.y*.5+.5,0.,1.);vec3 fill=mix(vec3(.125,.145,.070),vec3(.150,.176,.195),sky);float bounce=max(dot(N,normalize(vec3(.55,.23,.60))),0.);vec3 indirect=vec3(uAmbient)+fill+vec3(.97,.94,.72)*(.15*bounce);vec3 light=clamp(indirect*pow(clamp(ao,0.,1.),1.45)+uLightColor*(uIntensity*lambert),0.,1.12);float ax=abs(rest.x);float shade=1.;vec3 V=normalize(vec3(.39,.20,.90));vec3 H=normalize(uLightDirection+V);float glint=0.;if(uSurface<.5){float side=smoothstep(.16,.38,ax);float fold=side*g((rest.y-.43-.32*(rest.z+.48))/.11)*g((rest.z+.38)/.30);float inner=(1.-smoothstep(.12,.32,ax))*g((rest.y-.34)/.22)*(g((rest.z-.42)/.26)+g((rest.z+.48)/.29));float throat=(1.-smoothstep(.12,.32,ax))*g((rest.y-1.12)/.20)*g((rest.z-.60)/.27);float under=(1.-smoothstep(.10,.39,ax))*g((rest.y-.60)/.24)*g((rest.z+.14)/.65);float shoulder=side*g((rest.y-.68)/.18)*g((rest.z-.21)/.19);float oc=clamp(.90*fold+.74*inner+.62*throat+.40*under+.48*shoulder,0.,1.);float haunch=side*g((rest.y-.79)/.36)*g((rest.z+.54)/.39);float scapula=side*g((rest.y-.99)/.28)*g((rest.z-.24)/.24);float neckFold=side*g((rest.y-1.13)/.23)*g((rest.z-.53)/.15);float flankCrease=side*g((rest.y-.63-.20*(rest.z+.34))/.14)*g((rest.z+.02)/.25);float innerEar=g((rest.y-2.01)/.26)*g((abs(rest.x)-(.22+.10*clamp((rest.y-1.76)/.46,0.,1.)))/.07)*smoothstep(.03,.10,rest.z-(.65-.34*clamp((rest.y-1.76)/.46,0.,1.)));float facial=side*g((rest.y-1.37)/.17)*g((rest.z-.91)/.19);float region=clamp(.74*oc+.25*neckFold+.27*flankCrease+.16*innerEar,0.,1.);shade=1.-.57*region;shade+=.16*haunch*(.30+.70*lambert)+.12*scapula*(.30+.70*lambert)+.09*facial;float bodyFlow=smoothstep(.45,.90,rest.y)*(1.-smoothstep(1.42,1.65,rest.y));float earFlow=smoothstep(1.64,1.92,rest.y);float crossFlow=mix(rest.y+.30*rest.z,rest.x+.23*rest.z,earFlow);float alongFlow=mix(rest.z,rest.y,earFlow);float warp=sin(alongFlow*19.+rest.x*9.)*.75+sin(alongFlow*37.+rest.y*13.)*.30;float hair=sin(crossFlow*119.+warp)*sin((rest.x+rest.y*.26)*91.+sin(alongFlow*23.)*.7);float locks=sin(crossFlow*63.+warp*2.1+sin(rest.x*31.+rest.z*11.))*sin(alongFlow*29.+rest.x*24.);float grain=sin(crossFlow*197.+warp)*sin(alongFlow*46.+rest.x*31.);float fine=clamp(.52*hair+.35*locks+.13*grain,-1.,1.);float coatMask=1.-smoothstep(1.12,1.25,rest.z);shade*=1.+coatMask*(.12*fine+.018*locks);shade+=coatMask*(.035*bodyFlow*haunch+.035*facial);float scatter=pow(1.-max(dot(N,V),0.),2.)*(.25+.75*lambert);float softSpec=pow(max(dot(N,H),0.),9.);glint=.16*(.25*softSpec+.75*scatter)*(.86+.14*hair);}else if(uSurface<1.5){glint=0.18*pow(max(dot(N,H),0.),32.);}else{glint=.035*pow(max(dot(N,H),0.),12.);}${write}=vec4(clamp(c.rgb*light*shade+vec3(1.,.86,.64)*glint,0.,1.),c.a);}`});
 }
 function createFirstPartyAttachment(args){
   const {device}=args,gl=device.gl;
   const precision=gl.getShaderPrecisionFormat(gl.VERTEX_SHADER,gl.HIGH_FLOAT);
   let reason=null;
   if(!precision||precision.precision<23||precision.rangeMax<24)reason='VERTEX_PRECISION';
-  else if(gl.getParameter(gl.MAX_VERTEX_UNIFORM_VECTORS)<92)reason='VERTEX_UNIFORM_CAPACITY';
+  else if(gl.getParameter(gl.MAX_VERTEX_UNIFORM_VECTORS)<94)reason='VERTEX_UNIFORM_CAPACITY';
   else if(gl.getParameter(gl.MAX_VERTEX_ATTRIBS)<6)reason='VERTEX_ATTRIBUTE_CAPACITY';
   let program;
   if(!reason){try{program=compileP4Program(device);}catch(error){
@@ -629,7 +649,7 @@ function createFirstPartyAttachmentGPU({device,library,scene,mod,ground,shadowSh
   const uniformCache=new WeakMap();
   const parts=base.map((m,i)=>{const atlas=atlases[i],ex=expansions[i];const rest=new Float32Array(atlas.renderToMaster.length*3),ao=new Float32Array(atlas.renderToMaster.length),joints=new Float32Array(atlas.renderToMaster.length*4),weights=new Float32Array(joints.length);for(let k=0;k<atlas.renderToMaster.length;k++){const j=atlas.renderToMaster[k]*3;rest.set(m.positions.slice(j,j+3),k*3);ao[k]=i===0?restAO[atlas.renderToMaster[k]]/255:1;const infl=i===0?o.influences[atlas.renderToMaster[k]]:[{joint:'head',weight:1}];if(infl.length>4)throw Error('HARVEST_P4_INFLUENCES');infl.forEach(({joint,weight},j)=>{joints[k*4+j]=jointIndex.get(joint);weights[k*4+j]=weight;});}ex.fill(Array.from({length:m.positions.length/3},(_,j)=>m.positions.slice(j*3,j*3+3)));const texture=library.createTexture2D({width:atlas.width,height:atlas.height,pixels:atlas.pixels,filter:'LINEAR'});library.createMaterial({kind:'TEXTURED',texture,baseColor:[1,1,1,1]});const mesh=device.createMesh({vertexCount:ex.nout.length,indices:atlas.indices,attributes:[{name:'aJoints',size:4,data:joints},{name:'aWeights',size:4,data:weights},{name:'aNormal',size:1,data:ex.nout,dynamic:true},{name:'aUV',size:2,data:atlas.uvs},{name:'aRest',size:3,data:rest},{name:'aAO',size:1,data:ao}]}),node=scene.createNode({scale:[scale,scale,scale],position:[offsetX,offsetY,offsetZ]});
   let prior=null;
-  directPrograms.set(mesh,{program,beforeDraw(gl,h){const u=n=>{const loc=gl.getUniformLocation(h,n);if(loc===null)throw Error('HARVEST_LIT_UNIFORM_'+n);return loc};let locs=uniformCache.get(h);if(!locs){locs=['uTexture','uLightDirection','uLightColor','uAmbient','uIntensity','uSurface','uSkin[0]'].map(u);uniformCache.set(h,locs);}const active=gl.getParameter(gl.ACTIVE_TEXTURE);gl.activeTexture(gl.TEXTURE0);prior={active,binding:gl.getParameter(gl.TEXTURE_BINDING_2D)};gl.bindTexture(gl.TEXTURE_2D,texture.gpu);gl.uniform1i(locs[0],0);gl.uniform3fv(locs[1],light.direction);gl.uniform3fv(locs[2],light.color);gl.uniform1f(locs[3],light.ambient);gl.uniform1f(locs[4],light.intensity);gl.uniform1f(locs[5],i===0?0:i<3?1:2);gl.uniformMatrix4fv(locs[6],false,skinMatrices);},afterDraw(gl){if(prior){gl.activeTexture(gl.TEXTURE0);gl.bindTexture(gl.TEXTURE_2D,prior.binding);gl.activeTexture(prior.active);prior=null;}}});
+  directPrograms.set(mesh,{program,beforeDraw(gl,h){const u=n=>{const loc=gl.getUniformLocation(h,n);if(loc===null)throw Error('HARVEST_LIT_UNIFORM_'+n);return loc};let locs=uniformCache.get(h);if(!locs){locs=['uTexture','uLightDirection','uLightColor','uAmbient','uIntensity','uSurface','uSkin[0]','uLiving','uLivingYaw'].map(u);uniformCache.set(h,locs);}const active=gl.getParameter(gl.ACTIVE_TEXTURE);gl.activeTexture(gl.TEXTURE0);prior={active,binding:gl.getParameter(gl.TEXTURE_BINDING_2D)};gl.bindTexture(gl.TEXTURE_2D,texture.gpu);gl.uniform1i(locs[0],0);gl.uniform3fv(locs[1],light.direction);gl.uniform3fv(locs[2],light.color);gl.uniform1f(locs[3],light.ambient);gl.uniform1f(locs[4],light.intensity);gl.uniform1f(locs[5],i===0?0:i<3?1:2);gl.uniformMatrix4fv(locs[6],false,skinMatrices);gl.uniform4fv(locs[7],i===0?livingSignals:[0,0,0,0]);gl.uniform1f(locs[8],livingYaw);},afterDraw(gl){if(prior){gl.activeTexture(gl.TEXTURE0);gl.bindTexture(gl.TEXTURE_2D,prior.binding);gl.activeTexture(prior.active);prior=null;}}});
 
     scene.setRenderable(node,{mesh,program,bounds:{center:[centerX,1.2,centerZ],radius:10},cull:'NONE'});return mesh;
   });
@@ -645,7 +665,7 @@ function createFirstPartyAttachmentGPU({device,library,scene,mod,ground,shadowSh
   const shadowMesh=device.createMesh({vertexCount:count,indices:new Uint16Array(indices),attributes:[{name:'aPosition',size:4,data:packedShadow(shadowP,opacity),dynamic:true}]});
   const shadowNode=scene.createNode();scene.setRenderable(shadowNode,{mesh:shadowMesh,program:shadowProgram,pass:'TRANSPARENT',cull:'NONE',bounds:{center:[startX,0,startZ],radius:12}});directPrograms.set(shadowMesh,shadowProgram);
 
-  let last=null,lastStaticKey=null,lastSample=null;
+  let last=null,lastStaticKey=null,lastSample=null,livingSignals=[0,0,0,0],livingYaw=1;const living=makeLivingRest(body);
   const worldBody=new Float32Array(N*3),projectedX=new Float64Array(N),projectedZ=new Float64Array(N);
   const blockSize=32,blockCount=Math.ceil(N/blockSize),bounds=new Float64Array(blockCount*4);
   const bellyIds=Array.from({length:N},(_,i)=>i).filter(i=>{const x=body.positions[i*3],y=body.positions[i*3+1],z=body.positions[i*3+2];return Math.abs(x)<.32&&y>.30&&y<.68&&z>-.65&&z<.46;});
@@ -653,13 +673,13 @@ function createFirstPartyAttachmentGPU({device,library,scene,mod,ground,shadowSh
   function frame(t){
     if(!Number.isFinite(t))throw Error('HARVEST_FIRST_PARTY_TIME_INVALID');t=Math.max(0,Math.min(cycle.duration,t));
     const staticKey=t<4.6?'rest_home_start':(t>=7.15&&t<13.65)?'rest_far':(t>=19.35&&t<19.65)?'rest_before_home':(t>=21.9&&t<22.15)?'rest_near':t>=28.15?'rest_home_end':null;
-    const reuse=staticKey!==null&&staticKey===lastStaticKey,sample=reuse?lastSample:cycle.sample(t);
+    const reuse=staticKey!==null&&staticKey===lastStaticKey,baseSample=reuse?lastSample:cycle.sample(t);const signals=staticKey===null?[0,0,0,0]:livingRestSignals(t),sameLiving=signals.every((v,i)=>v===livingSignals[i]);livingSignals=signals;livingYaw=Math.cos(baseSample.body.yaw);const sample=living.apply(baseSample,signals);
     const co=Math.cos(sample.body.yaw),si=Math.sin(sample.body.yaw),pos=sample.body.position,rootX=startX+pos[2]*scale,rootZ=startZ-pos[0]*scale;
     const phase=sample.phase;
-    if(reuse){last={...last,time:t,phase,reusedStatic:true};return last;}
-    const eyeP=eyeSkins.map(s=>s.deform(sample.r.pose).map(v=>[v[0]*co+v[2]*si+pos[0],v[1]+pos[1],-v[0]*si+v[2]*co+pos[2]]));
-    const ps=[sample.p,...eyeP];setMatrices(sample);
-    for(let j=0;j<parts.length;j++){const e=expansions[j];e.fill(ps[j]);device.updateMeshAttribute(parts[j],'aNormal',e.nout);}
+    if(reuse&&sameLiving){last={...last,time:t,phase,reusedStatic:true,reusedRestPose:true};return last;}
+    const eyeP=reuse?[]:eyeSkins.map(s=>s.deform(sample.r.pose).map(v=>[v[0]*co+v[2]*si+pos[0],v[1]+pos[1],-v[0]*si+v[2]*co+pos[2]]));
+    const ps=[sample.p,...eyeP];if(!reuse)setMatrices(sample);
+    for(let j=0;j<ps.length;j++){const e=expansions[j];e.fill(ps[j]);device.updateMeshAttribute(parts[j],'aNormal',e.nout);}
     for(let i=0;i<N;i++){const v=sample.p[i],k=3*i;worldBody[k]=v[2];worldBody[k+1]=v[1]+sole.offset;worldBody[k+2]=-v[0];}
     const p=worldBody;
     let minBody=Infinity,pawReports={},cx=0,cz=0;
@@ -687,11 +707,11 @@ function createFirstPartyAttachmentGPU({device,library,scene,mod,ground,shadowSh
     }
     device.updateMeshAttribute(shadowMesh,'aPosition',packedShadow(shadowP,opacity));
 
-    lastStaticKey=staticKey;lastSample=sample;
-    last={time:t,phase,root:[rootX,offsetY,rootZ],minBody,paws:pawReports,reusedStatic:false};return last;
+    lastStaticKey=staticKey;lastSample=baseSample;
+    last={time:t,phase,root:[rootX,offsetY,rootZ],minBody,paws:pawReports,reusedStatic:false,reusedRestPose:reuse,livingRest:signals};return last;
   }
   frame(0);
-  return {firstParty:true,candidate:'A7/R8b/C13m2-GH1-RS1/M8-L5S1-P4c-C1',duration:cycle.duration,scale,initialBounds,frame,shadowNode,castNode,inspect:()=>last};
+  return {firstParty:true,candidate:'A7/R8b/C13m2-GH1-RS1-LR1/M8-L5S1-P4c-C1',duration:cycle.duration,scale,initialBounds,frame,shadowNode,castNode,inspect:()=>last};
 }
 
 function createFirstPartyAttachmentCPU({device,library,scene,mod,ground,shadowShaders,directPrograms,placement}){
@@ -739,7 +759,7 @@ function createFirstPartyAttachmentCPU({device,library,scene,mod,ground,shadowSh
   const shadowMesh=device.createMesh({vertexCount:count,indices:new Uint16Array(indices),attributes:[{name:'aPosition',size:4,data:packedShadow(shadowP,opacity),dynamic:true}]});
   const shadowNode=scene.createNode();scene.setRenderable(shadowNode,{mesh:shadowMesh,program:shadowProgram,pass:'TRANSPARENT',cull:'NONE',bounds:{center:[startX,0,startZ],radius:12}});directPrograms.set(shadowMesh,shadowProgram);
 
-  let last=null,lastStaticKey=null,lastSample=null;
+  let last=null,lastStaticKey=null,lastSample=null,livingSignals=[0,0,0,0],livingYaw=1;const living=makeLivingRest(body);
   const worldBody=new Float32Array(N*3),projectedX=new Float64Array(N),projectedZ=new Float64Array(N);
   const blockSize=32,blockCount=Math.ceil(N/blockSize),bounds=new Float64Array(blockCount*4);
   const bellyIds=Array.from({length:N},(_,i)=>i).filter(i=>{const x=body.positions[i*3],y=body.positions[i*3+1],z=body.positions[i*3+2];return Math.abs(x)<.32&&y>.30&&y<.68&&z>-.65&&z<.46;});
@@ -747,13 +767,13 @@ function createFirstPartyAttachmentCPU({device,library,scene,mod,ground,shadowSh
   function frame(t){
     if(!Number.isFinite(t))throw Error('HARVEST_FIRST_PARTY_TIME_INVALID');t=Math.max(0,Math.min(cycle.duration,t));
     const staticKey=t<4.6?'rest_home_start':(t>=7.15&&t<13.65)?'rest_far':(t>=19.35&&t<19.65)?'rest_before_home':(t>=21.9&&t<22.15)?'rest_near':t>=28.15?'rest_home_end':null;
-    const reuse=staticKey!==null&&staticKey===lastStaticKey,sample=reuse?lastSample:cycle.sample(t);
+    const reuse=staticKey!==null&&staticKey===lastStaticKey,baseSample=reuse?lastSample:cycle.sample(t);const signals=staticKey===null?[0,0,0,0]:livingRestSignals(t),sameLiving=signals.every((v,i)=>v===livingSignals[i]);livingSignals=signals;livingYaw=Math.cos(baseSample.body.yaw);const sample=living.apply(baseSample,signals);
     const co=Math.cos(sample.body.yaw),si=Math.sin(sample.body.yaw),pos=sample.body.position,rootX=startX+pos[2]*scale,rootZ=startZ-pos[0]*scale;
     const phase=sample.phase;
-    if(reuse){last={...last,time:t,phase,reusedStatic:true};return last;}
-    const eyeP=eyeSkins.map(s=>s.deform(sample.r.pose).map(v=>[v[0]*co+v[2]*si+pos[0],v[1]+pos[1],-v[0]*si+v[2]*co+pos[2]]));
+    if(reuse&&sameLiving){last={...last,time:t,phase,reusedStatic:true,reusedRestPose:true};return last;}
+    const eyeP=reuse?[]:eyeSkins.map(s=>s.deform(sample.r.pose).map(v=>[v[0]*co+v[2]*si+pos[0],v[1]+pos[1],-v[0]*si+v[2]*co+pos[2]]));
     const ps=[sample.p,...eyeP];
-    for(let j=0;j<parts.length;j++){const e=expansions[j];e.fill(ps[j]);device.updateMeshAttribute(parts[j],'aPosition',e.pout);device.updateMeshAttribute(parts[j],'aNormal',e.nout);}
+    for(let j=0;j<ps.length;j++){const e=expansions[j];e.fill(ps[j]);device.updateMeshAttribute(parts[j],'aPosition',e.pout);device.updateMeshAttribute(parts[j],'aNormal',e.nout);}
     for(let i=0;i<N;i++){const v=sample.p[i],k=3*i;worldBody[k]=v[2];worldBody[k+1]=v[1]+sole.offset;worldBody[k+2]=-v[0];}
     const p=worldBody;
     let minBody=Infinity,pawReports={},cx=0,cz=0;
@@ -781,11 +801,11 @@ function createFirstPartyAttachmentCPU({device,library,scene,mod,ground,shadowSh
     }
     device.updateMeshAttribute(shadowMesh,'aPosition',packedShadow(shadowP,opacity));
 
-    lastStaticKey=staticKey;lastSample=sample;
-    last={time:t,phase,root:[rootX,offsetY,rootZ],minBody,paws:pawReports,reusedStatic:false};return last;
+    lastStaticKey=staticKey;lastSample=baseSample;
+    last={time:t,phase,root:[rootX,offsetY,rootZ],minBody,paws:pawReports,reusedStatic:false,reusedRestPose:reuse,livingRest:signals};return last;
   }
   frame(0);
-  return {firstParty:true,candidate:'A7/R8b/C13m2-GH1-RS1/M8-L5S1-P4c-C1',duration:cycle.duration,scale,initialBounds,frame,shadowNode,castNode,inspect:()=>last};
+  return {firstParty:true,candidate:'A7/R8b/C13m2-GH1-RS1-LR1/M8-L5S1-P4c-C1',duration:cycle.duration,scale,initialBounds,frame,shadowNode,castNode,inspect:()=>last};
 }
 
 export function createHarvestScene(canvas,{backend='AUTO',reducedMotion=false,onStatus=()=>{},illustrationMode=false}={}){

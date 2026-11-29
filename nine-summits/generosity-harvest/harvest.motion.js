@@ -1,3 +1,8 @@
+import {createSkeleton} from '../../assets/engine/dgb.native-character-skeleton.v1.mjs';
+import {createSkinnedMesh} from '../../assets/engine/dgb.native-character-skinning.v1.mjs';
+import {createHingeClip} from '../../assets/engine/dgb.native-character-clips.v1.mjs';
+import {createTwoBoneIK,IKMath} from '../../assets/engine/dgb.native-character-ik-contact.v1.mjs';
+import {createGaitCoordinator} from '../../assets/engine/dgb.native-character-gait-coordinator.v1.mjs';
 import {createArticulated284} from './articulated284-adapter.refined.private.mjs';
 /**
  * Generosity Harvest / Gen3442: HELD V2 composition-first geometry reconciliation.
@@ -558,6 +563,86 @@ function privateV6PawShadowShaders(backend){
  return {vertexSource:head+a+' vec3 aPosition;'+a+' float aOpacity;uniform mat4 uMVP;'+vary+' float vOpacity;void main(){vOpacity=aOpacity;gl_Position=uMVP*vec4(aPosition,1.0);}',
  fragmentSource:head+'precision mediump float;'+inside+' float vOpacity;'+out+'void main(){'+write+'=vec4(.13,.115,.085,clamp(vOpacity,0.0,.22));}'};
 }
+// Gen3501: frozen A7/R8b/C12/M8; native witness binding, inherited Harvest placement.
+function createFirstPartyAttachment({device,library,scene,mod,ground,shadowShaders,directPrograms,placement}){
+  const {orient,buildRabbit,makeRabbitRig,continuousInfluences,buildGaitBind,makeSoleAdapter,makeCycle,buildOcularGlobe,buildRabbitVibrissae,buildSurfaceAtlas,bodyPigment,eyePigment,vibrissaPigment}=mod;
+  const body=orient(buildRabbit()),orig=makeRabbitRig(body,createSkeleton,createSkinnedMesh),o={...orig,influences:continuousInfluences(orig.vertices)},b=buildGaitBind(o,createSkeleton,createSkinnedMesh,createTwoBoneIK,IKMath),sole=makeSoleAdapter(o,b,createSkeleton,createSkinnedMesh,IKMath),cycle=makeCycle(b,sole,createHingeClip,createGaitCoordinator);
+  if(cycle.duration!==30.8||body.positions.length/3!==9556||body.triangles.length/3!==19108)throw Error('HARVEST_FIRST_PARTY_LAYOUT');
+  const rest=cycle.sample(0),N=rest.p.length;
+  const initialBounds=[Infinity,Infinity,Infinity,-Infinity,-Infinity,-Infinity];
+  for(const q of rest.p){const v=[q[2],q[1]+sole.offset,-q[0]];for(let j=0;j<3;j++){initialBounds[j]=Math.min(initialBounds[j],v[j]);initialBounds[j+3]=Math.max(initialBounds[j+3],v[j]);}}
+  // Measured prior source starting-pose world height and base; uniform scale only.
+  const scale=2.1496521711408105/(initialBounds[4]-initialBounds[1]);
+  const centerX=(initialBounds[0]+initialBounds[3])/2,centerZ=(initialBounds[2]+initialBounds[5])/2;
+  const startX=placement.x,startZ=placement.z,offsetX=startX-centerX*scale,offsetZ=startZ-centerZ*scale;
+  function inheritedTerrain(x,z){const dx=51/86,dz=37/63,u=(x+25)/dx,v=(z+21)/dz,i=Math.floor(u),j=Math.floor(v);if(i<0||i>=86||j<0||j>=63)throw Error('TRAJECTORY_OUTSIDE_TERRAIN');const X=-25+i*dx,Z=-21+j*dz,f=u-i,g=v-j,a=ground(X,Z),b=ground(X,Z+dz),c=ground(X+dx,Z+dz),e=ground(X+dx,Z);return g>=f?a*(1-g)+b*(g-f)+c*f:a*(1-f)+c*g+e*(f-g);}
+  const pathY=inheritedTerrain(startX,startZ);
+  function terrain(x,z){return pathY-0.00026039+0.00024282*(x-startX)+0.00042810*(z-startZ);}
+  const offsetY=pathY+placement.clearanceOffset+0.0006301327486068196-initialBounds[1]*scale;
+  const eyes=[-1,1].map(side=>buildOcularGlobe(side)),fibers=[buildRabbitVibrissae()],base=[body,...eyes,...fibers],atlases=[buildSurfaceAtlas(body,bodyPigment),...eyes.map(e=>buildSurfaceAtlas(e,p=>eyePigment(p,e),{size:512,tile:10})),...fibers.map(e=>buildSurfaceAtlas(e,vibrissaPigment,{size:512,tile:10}))];
+  const eyeSkins=[...eyes,...fibers].map(e=>{const vertices=Array.from({length:e.positions.length/3},(_,i)=>e.positions.slice(i*3,i*3+3));return createSkinnedMesh(sole.skeleton,{vertices,influences:vertices.map(()=>[{joint:'head',weight:1}])});});
+  // Exact accepted witness normal accumulation and atlas expansion, with inherited +Z to +X rotation.
+  function makeExpansion(mesh,atlas){const count=mesh.positions.length/3,tri=mesh.triangles,map=atlas.renderToMaster,n=new Float64Array(3*count),pout=new Float32Array(map.length*3),nout=new Float32Array(map.length*3);return {pout,nout,fill(p){n.fill(0);for(let i=0;i<tri.length;i+=3){const ai=tri[i],bi=tri[i+1],ci=tri[i+2],aa=p[ai],bb=p[bi],cc=p[ci],ux=bb[0]-aa[0],uy=bb[1]-aa[1],uz=bb[2]-aa[2],vx=cc[0]-aa[0],vy=cc[1]-aa[1],vz=cc[2]-aa[2],nx=uy*vz-uz*vy,ny=uz*vx-ux*vz,nz=ux*vy-uy*vx;for(let j=i;j<i+3;j++){const k=3*tri[j];n[k]+=nx;n[k+1]+=ny;n[k+2]+=nz;}}for(let i=0;i<count;i++){const k=3*i,len=Math.hypot(n[k],n[k+1],n[k+2])||1;n[k]/=len;n[k+1]/=len;n[k+2]/=len;}for(let i=0;i<map.length;i++){const j=map[i],k=3*i,l=3*j;pout[k]=p[j][2];pout[k+1]=p[j][1]+sole.offset;pout[k+2]=-p[j][0];nout[k]=n[l+2];nout[k+1]=n[l+1];nout[k+2]=-n[l];}}};}
+  const light=library.createMaterial({kind:'LIT',light:{direction:[-.82,.94,-.20],ambient:.68,intensity:.53,color:[1,.91,.75]}}).light;
+  const two=device.backend==='WEBGL2',head=two?'#version 300 es\n':'',a=two?'in':'attribute',v=two?'out':'varying',f=two?'in':'varying',out=two?'out vec4 outColor;':'',write=two?'outColor':'gl_FragColor',tex=two?'texture':'texture2D';
+  // Existing E4 texture/light resources; private combined Lambert draw binding.
+  const program=device.createProgram({vertexSource:head+`${a} vec3 aPosition;${a} vec3 aNormal;${a} vec2 aUV;uniform mat4 uMVP;${v} vec3 n;${v} vec2 uv;void main(){n=aNormal;uv=aUV;gl_Position=uMVP*vec4(aPosition,1.);}`,fragmentSource:head+`precision highp float;${f} vec3 n;${f} vec2 uv;uniform sampler2D uTexture;uniform vec3 uLightDirection;uniform vec3 uLightColor;uniform float uAmbient;uniform float uIntensity;${out}void main(){vec4 c=${tex}(uTexture,uv);float lambert=max(dot(normalize(n),uLightDirection),0.);vec3 light=clamp(vec3(uAmbient)+uLightColor*(uIntensity*lambert),0.,1.12);${write}=vec4(clamp(c.rgb*light,0.,1.),c.a);}`});
+
+  const expansions=base.map((m,i)=>makeExpansion(m,atlases[i]));
+  const parts=base.map((m,i)=>{const atlas=atlases[i],ex=expansions[i];ex.fill(Array.from({length:m.positions.length/3},(_,j)=>m.positions.slice(j*3,j*3+3)));const texture=library.createTexture2D({width:atlas.width,height:atlas.height,pixels:atlas.pixels,filter:'LINEAR'});library.createMaterial({kind:'TEXTURED',texture,baseColor:[1,1,1,1]});const mesh=device.createMesh({vertexCount:ex.pout.length/3,indices:atlas.indices,attributes:[{name:'aPosition',size:3,data:ex.pout,dynamic:true},{name:'aNormal',size:3,data:ex.nout,dynamic:true},{name:'aUV',size:2,data:atlas.uvs}]}),node=scene.createNode({scale:[scale,scale,scale],position:[offsetX,offsetY,offsetZ]});
+  let prior=null;
+  directPrograms.set(mesh,{program,beforeDraw(gl,h){const u=n=>{const loc=gl.getUniformLocation(h,n);if(loc===null)throw Error('HARVEST_LIT_UNIFORM_'+n);return loc};const locs=['uTexture','uLightDirection','uLightColor','uAmbient','uIntensity'].map(u);const active=gl.getParameter(gl.ACTIVE_TEXTURE);gl.activeTexture(gl.TEXTURE0);prior={active,binding:gl.getParameter(gl.TEXTURE_BINDING_2D)};gl.bindTexture(gl.TEXTURE_2D,texture.gpu);gl.uniform1i(locs[0],0);gl.uniform3fv(locs[1],light.direction);gl.uniform3fv(locs[2],light.color);gl.uniform1f(locs[3],light.ambient);gl.uniform1f(locs[4],light.intensity);},afterDraw(gl){if(prior){gl.activeTexture(gl.TEXTURE0);gl.bindTexture(gl.TEXTURE_2D,prior.binding);gl.activeTexture(prior.active);prior=null;}}});
+
+    scene.setRenderable(node,{mesh,program,bounds:{center:[centerX,1.2,centerZ],radius:10},cull:'NONE'});return mesh;
+  });
+  const paws=Object.keys(sole.patch);const segments=24, per=1+2*segments, count=per*4;
+  const shadowP=new Float32Array(count*3),opacity=new Float32Array(count),indices=[];
+  for(let p=0;p<4;p++){let a=p*per;for(let k=0;k<segments;k++){const j=(k+1)%segments,b=a+1+k,c=a+1+j,d=a+1+segments+k,e=a+1+segments+j;indices.push(a,b,c,b,d,e,b,e,c);}}
+  const shadowProgram=device.createProgram({...shadowShaders(device.backend),fragmentSource:shadowShaders(device.backend).fragmentSource.replace(".13,.115,.085,clamp(vOpacity,0.0,.22)",".10,.075,.052,clamp(vOpacity,0.0,.42)")});
+  const castN=48, castCount=1+2*castN, castP=new Float32Array(3*castCount),castA=new Float32Array(castCount),castI=[];
+  for(let j=0;j<castN;j++){let k=(j+1)%castN,a=1+j,b=1+k,c=1+castN+j,d=1+castN+k;castI.push(0,a,b,a,c,d,a,d,b);}
+  const castMesh=device.createMesh({vertexCount:castCount,indices:new Uint16Array(castI),attributes:[{name:'aPosition',size:3,data:castP,dynamic:true},{name:'aOpacity',size:1,data:castA,dynamic:true}]});
+  const castNode=scene.createNode();scene.setRenderable(castNode,{mesh:castMesh,program:shadowProgram,pass:'TRANSPARENT',cull:'NONE',bounds:{center:[startX,0,startZ],radius:12}});directPrograms.set(castMesh,shadowProgram);
+  const shadowMesh=device.createMesh({vertexCount:count,indices:new Uint16Array(indices),attributes:[{name:'aPosition',size:3,data:shadowP,dynamic:true},{name:'aOpacity',size:1,data:opacity,dynamic:true}]});
+  const shadowNode=scene.createNode();scene.setRenderable(shadowNode,{mesh:shadowMesh,program:shadowProgram,pass:'TRANSPARENT',cull:'NONE',bounds:{center:[startX,0,startZ],radius:12}});directPrograms.set(shadowMesh,shadowProgram);
+
+  let last=null,lastStaticKey=null,lastSample=null;
+  const worldBody=new Float32Array(N*3);
+  function frame(t){
+    if(!Number.isFinite(t))throw Error('HARVEST_FIRST_PARTY_TIME_INVALID');t=Math.max(0,Math.min(cycle.duration,t));
+    const staticKey=(t>=6.9&&t<14.4)?'far':(t>=20.3&&t<22.8)?'near':t>=27.3?'home':null;
+    const reuse=staticKey!==null&&staticKey===lastStaticKey,sample=reuse?lastSample:cycle.sample(t);
+    const co=Math.cos(sample.body.yaw),si=Math.sin(sample.body.yaw),pos=sample.body.position,rootX=startX+pos[2]*scale,rootZ=startZ-pos[0]*scale;
+    const phase=staticKey==='far'?(t<9.4?'settle_out':'quiet_far'):sample.phase;
+    if(reuse){last={...last,time:t,phase,reusedStatic:true};return last;}
+    const eyeP=eyeSkins.map(s=>s.deform(sample.r.pose).map(v=>[v[0]*co+v[2]*si+pos[0],v[1]+pos[1],-v[0]*si+v[2]*co+pos[2]]));
+    const ps=[sample.p,...eyeP];
+    for(let j=0;j<parts.length;j++){const e=expansions[j];e.fill(ps[j]);device.updateMeshAttribute(parts[j],'aPosition',e.pout);device.updateMeshAttribute(parts[j],'aNormal',e.nout);}
+    for(let i=0;i<N;i++){const v=sample.p[i];worldBody.set([v[2],v[1]+sole.offset,-v[0]],3*i);}
+    const p=worldBody;
+    let minBody=Infinity, pawReports={},projected=[];
+    for(let i=0;i<N;i++){const x=offsetX+p[3*i]*scale,y=offsetY+p[3*i+1]*scale,z=offsetZ+p[3*i+2]*scale;minBody=Math.min(minBody,y-terrain(x,z));const h=Math.max(0,y-terrain(x,z));projected.push([x+h*.82,z+h*.20]);}
+    // A soft, directional convex support envelope; not a physically solved shadow map.
+    let cx=0,cz=0;for(const q of projected){cx+=q[0];cz+=q[1];}cx/=N;cz/=N;castP.set([cx,terrain(cx,cz)+.001,cz],0);castA[0]=.32;
+    for(let j=0;j<castN;j++){let a=j*2*Math.PI/castN,dx=Math.cos(a),dz=Math.sin(a),radius=0;for(const q of projected)radius=Math.max(radius,(q[0]-cx)*dx+(q[1]-cz)*dz);for(let ring=0;ring<2;ring++){let r=radius*(ring?1.00:.72)+(ring?.055:0),i=1+ring*castN+j;castP.set([cx+r*dx,terrain(cx+r*dx,cz+r*dz)+.001,cz+r*dz],i*3);castA[i]=ring?0:.24;}}
+    device.updateMeshAttribute(castMesh,'aPosition',castP);device.updateMeshAttribute(castMesh,'aOpacity',castA);
+    for(let pi=0;pi<4;pi++){
+      const name=paws[pi],ids=sole.patch[name];let x=0,z=0,loX=Infinity,hiX=-Infinity,loZ=Infinity,hiZ=-Infinity,min=Infinity,max=-Infinity;
+      for(const i of ids){const X=offsetX+p[3*i]*scale,Y=offsetY+p[3*i+1]*scale,Z=offsetZ+p[3*i+2]*scale,c=Y-terrain(X,Z);x+=X;z+=Z;loX=Math.min(loX,X);hiX=Math.max(hiX,X);loZ=Math.min(loZ,Z);hiZ=Math.max(hiZ,Z);min=Math.min(min,c);max=Math.max(max,c);}
+      x/=ids.length;z/=ids.length;const contact=sample.plan.legs.find(l=>l.id===name)?.phase==='STANCE',height=Math.max(0,min),rx=Math.max(.065,(hiX-loX)*.65)+height*.10,rz=Math.max(.06,(hiZ-loZ)*.65)+height*.10,alpha=contact?.36:Math.max(.006,.052*Math.exp(-height*8.0));
+      const base=pi*per;shadowP.set([x,terrain(x,z)+.003,z],base*3);opacity[base]=alpha;
+      for(let ring=0;ring<2;ring++)for(let j=0;j<segments;j++){const a=j*Math.PI*2/segments,s=ring?1:.58,X=x+rx*s*Math.cos(a),Z=z+rz*s*Math.sin(a),i=base+1+ring*segments+j;shadowP.set([X,terrain(X,Z)+.003,Z],i*3);opacity[i]=ring?0:alpha*.65;}
+      pawReports[name]={contact,min,max,x,z};
+    }
+    device.updateMeshAttribute(shadowMesh,'aPosition',shadowP);device.updateMeshAttribute(shadowMesh,'aOpacity',opacity);
+
+    lastStaticKey=staticKey;lastSample=sample;
+    last={time:t,phase,root:[rootX,offsetY,rootZ],minBody,paws:pawReports,reusedStatic:false};return last;
+  }
+  frame(0);
+  return {firstParty:true,candidate:'A7/R8b/C12/M8',duration:cycle.duration,scale,initialBounds,frame,shadowNode,castNode,inspect:()=>last};
+}
+
 export function createHarvestScene(canvas,{backend='AUTO',reducedMotion=false,onStatus=()=>{},illustrationMode=false}={}){
   if(!canvas||typeof canvas.getContext!=='function'||!['AUTO','WEBGL1','WEBGL2'].includes(backend)||typeof onStatus!=='function')
     throw new TypeError('HARVEST_OPTIONS_INVALID');
@@ -647,6 +732,7 @@ export function createHarvestScene(canvas,{backend='AUTO',reducedMotion=false,on
       scene.setTransform(birds[k],{position:[-4.5+k*1.05+drift,4+k*.32+v*.11,-14-k*.5],
         rotation:[0,0,Math.sin(v*.18),Math.cos(v*.18)]});
     }
+    if(rabbit?.firstParty){const t=(time/1000)%rabbit.duration;frameNo=Math.round(t*120);rabbit.frame(t);render();raf=requestAnimationFrame(tick);return;}
     if(rabbit?.articulated284){
       frameNo=Math.min(168,time*.12);rabbit.frame(frameNo);render();if(frameNo>=168){playing=false;raf=0;report();return;}raf=requestAnimationFrame(tick);return;
     }
@@ -658,6 +744,16 @@ export function createHarvestScene(canvas,{backend='AUTO',reducedMotion=false,on
   }
   function pause(){playing=false;cancelAnimationFrame(raf);last=0;report();}
   function play(){if(disposed)throw Error('HARVEST_DISPOSED');if(playing&&raf)return;if(rabbit?.articulated284&&time>=1400){time=0;frameNo=0;rabbit.frame(0);}playing=true;last=0;raf=requestAnimationFrame(tick);report();}
+  function attachFirstPartyRabbit(mod,placement){
+    if(disposed||rabbit||!illustrationMode)throw Error('HARVEST_FIRST_PARTY_BINDING_NOT_AVAILABLE');
+    rabbit=createFirstPartyAttachment({device,library,scene,mod,ground,shadowShaders:privateV6PawShadowShaders,directPrograms:privateV4DirectEyes,placement});
+    time=0;frameNo=0;render();report();return Object.freeze({candidate:rabbit.candidate,duration:rabbit.duration,scale:rabbit.scale,initialBounds:rabbit.initialBounds});
+  }
+  function drawFirstPartyRabbit(t){
+    if(disposed||!rabbit?.firstParty||!Number.isFinite(t))throw Error('HARVEST_FIRST_PARTY_NOT_ATTACHED');
+    time=clamp(t,0,rabbit.duration)*1000;frameNo=Math.round(time*.12);
+    const sample=rabbit.frame(time/1000);render();return sample;
+  }
   function attachPrivateArticulated284(source,placement){
     if(disposed||rabbit||!illustrationMode)throw Error('PRIVATE_ARTICULATED_BINDING_NOT_AVAILABLE');
     const attachment=createArticulated284({device,library,scene,source,ground,shadowShaders:privateV6PawShadowShaders,directPrograms:privateV4DirectEyes,ID,placement});
@@ -708,9 +804,9 @@ export function createHarvestScene(canvas,{backend='AUTO',reducedMotion=false,on
   }
   function dispose(){if(disposed)return;pause();disposed=true;scene.dispose();library.dispose();device.dispose();}
   report();
-  return Object.freeze({backend:device.backend,resize,render,pause,play,attachPrivateArticulated284,drawArticulated284,attachPrivateA4,attachPrivateM13V4,drawPrivateM13V4Frame,setPrivateContactShadowVisible,dispose,
+  return Object.freeze({backend:device.backend,resize,render,pause,play,attachFirstPartyRabbit,drawFirstPartyRabbit,attachPrivateArticulated284,drawArticulated284,attachPrivateA4,attachPrivateM13V4,drawPrivateM13V4Frame,setPrivateContactShadowVisible,dispose,
     status:()=>Object.freeze({backend:device.backend,playing,frames:renderCount,privateRabbitAttached:Boolean(rabbit),
-      artisticAcceptance:'HOLD',sceneType:illustrationMode?'SOURCE_ART_HYBRID_NATIVE_CHARACTER_V10':'NATIVE_PASTORAL_V9_C1_DERIVED_TRIAL',publicationAuthorized:false})});
+      artisticAcceptance:rabbit?.firstParty?'OWNER_KEEP_SOURCE_INTEGRATED_QUALIFICATION_PENDING':'HOLD',candidate:rabbit?.candidate??null,sceneType:illustrationMode?'SOURCE_ART_HYBRID_NATIVE_CHARACTER_V10':'NATIVE_PASTORAL_V9_C1_DERIVED_TRIAL',publicationAuthorized:false})});
 }
 
 

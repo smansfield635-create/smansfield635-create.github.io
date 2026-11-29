@@ -1,4 +1,4 @@
-import {createReferenceProgram,bindEnvironment} from './behavior-program.v1.mjs';
+import {createReferenceProgram,createVerticalProgram,bindEnvironment,bindP2Investigation} from './behavior-program.v1.mjs';
 import {createSkeleton} from '../../assets/engine/dgb.native-character-skeleton.v1.mjs';
 import {createSkinnedMesh} from '../../assets/engine/dgb.native-character-skinning.v1.mjs';
 import {createHingeClip} from '../../assets/engine/dgb.native-character-clips.v1.mjs';
@@ -620,9 +620,9 @@ function createFirstPartyAttachment(args){
 
 function createFirstPartyAttachmentGPU({device,library,scene,mod,ground,shadowShaders,directPrograms,placement,program}){
   const {orient,buildRabbit,makeRabbitRig,continuousInfluences,buildGaitBind,makeSoleAdapter,makeCycle,buildOcularGlobe,buildRabbitVibrissae,buildSurfaceAtlas,bodyPigment,eyePigment,vibrissaPigment}=mod;
-  const body=orient(buildRabbit()),orig=makeRabbitRig(body,createSkeleton,createHarvestCachedSkin),o={...orig,influences:continuousInfluences(orig.vertices)},b=buildGaitBind(o,createSkeleton,createHarvestCachedSkin,createTwoBoneIK,IKMath),sole=makeSoleAdapter(o,b,createSkeleton,createHarvestCachedSkin,IKMath),cycle=createReferenceProgram(makeCycle(b,sole,createHingeClip,createGaitCoordinator));
-  if(cycle.duration!==30.8||body.positions.length/3!==9556||body.triangles.length/3!==19108)throw Error('HARVEST_FIRST_PARTY_LAYOUT');
-  const rest=cycle.sample(5.5),N=rest.p.length;
+  const body=orient(buildRabbit()),orig=makeRabbitRig(body,createSkeleton,createHarvestCachedSkin),o={...orig,influences:continuousInfluences(orig.vertices)},b=buildGaitBind(o,createSkeleton,createHarvestCachedSkin,createTwoBoneIK,IKMath),sole=makeSoleAdapter(o,b,createSkeleton,createHarvestCachedSkin,IKMath),referenceCycle=makeCycle(b,sole,createHingeClip,createGaitCoordinator),p2Forced=placement.behaviorMode==='P2_FORCED',cycle=p2Forced?createVerticalProgram(referenceCycle,b.skeleton,sole):createReferenceProgram(referenceCycle);
+  if(referenceCycle.duration!==30.8||body.positions.length/3!==9556||body.triangles.length/3!==19108)throw Error('HARVEST_FIRST_PARTY_LAYOUT');
+  const rest=referenceCycle.sample(5.5),N=rest.p.length;
   const initialBounds=[Infinity,Infinity,Infinity,-Infinity,-Infinity,-Infinity];
   for(const q of rest.p){const v=[q[2],q[1]+sole.offset,-q[0]];for(let j=0;j<3;j++){initialBounds[j]=Math.min(initialBounds[j],v[j]);initialBounds[j+3]=Math.max(initialBounds[j+3],v[j]);}}
   // Measured prior source starting-pose world height and base; uniform scale only.
@@ -675,7 +675,7 @@ function createFirstPartyAttachmentGPU({device,library,scene,mod,ground,shadowSh
   function frame(t){
     if(!Number.isFinite(t))throw Error('HARVEST_FIRST_PARTY_TIME_INVALID');t=Math.max(0,Math.min(cycle.duration,t));
     const reference=cycle.resolve(t),staticKey=reference.cacheKey;
-    const reuse=staticKey!==null&&staticKey===lastStaticKey,baseSample=reuse?lastSample:cycle.sample(t);const signals=staticKey===null?[0,0,0,0]:livingRestSignals(t),sameLiving=signals.every((v,i)=>v===livingSignals[i]);livingSignals=signals;livingYaw=Math.cos(baseSample.body.yaw);const sample=living.apply(baseSample,signals);
+    const reuse=staticKey!==null&&staticKey===lastStaticKey,baseSample=reuse?lastSample:cycle.sample(t);const signals=staticKey===null?[0,0,0,0]:livingRestSignals(reference.signalTime??t).map((v,i)=>v*(reference.microMask?.[i]??1)),sameLiving=signals.every((v,i)=>v===livingSignals[i]);livingSignals=signals;livingYaw=Math.cos(baseSample.body.yaw);const sample=living.apply(baseSample,signals);
     const co=Math.cos(sample.body.yaw),si=Math.sin(sample.body.yaw),pos=sample.body.position,rootX=startX+pos[2]*scale,rootZ=startZ-pos[0]*scale;
     const phase=sample.phase;
     if(reuse&&sameLiving){last={...last,time:t,phase,reusedStatic:true,reusedRestPose:true};return last;}
@@ -713,14 +713,14 @@ function createFirstPartyAttachmentGPU({device,library,scene,mod,ground,shadowSh
     last={time:t,phase,root:[rootX,offsetY,rootZ],minBody,paws:pawReports,reusedStatic:false,reusedRestPose:reuse,livingRest:signals};return last;
   }
   frame(0);
-  return {firstParty:true,candidate:'A7/R8b/C13m2-GH1-RS1-LR1/M8-L5S1-P4c-C1',duration:cycle.duration,scale,initialBounds,environment,frame,shadowNode,castNode,inspect:()=>last};
+  return {firstParty:true,candidate:'A7/R8b/C13m2-GH1-RS1-LR1/M8-L5S1-P4c-C1',duration:cycle.duration,scale,initialBounds,environment,p2Binding:p2Forced?{mode:'P2_FORCED',sampler:'createVerticalProgram',version:'P2-target-revision-v2',investigation:bindP2Investigation(environment)}:null,frame,shadowNode,castNode,inspect:()=>last};
 }
 
 function createFirstPartyAttachmentCPU({device,library,scene,mod,ground,shadowShaders,directPrograms,placement}){
   const {orient,buildRabbit,makeRabbitRig,continuousInfluences,buildGaitBind,makeSoleAdapter,makeCycle,buildOcularGlobe,buildRabbitVibrissae,buildSurfaceAtlas,bodyPigment,eyePigment,vibrissaPigment}=mod;
-  const body=orient(buildRabbit()),orig=makeRabbitRig(body,createSkeleton,createHarvestCachedSkin),o={...orig,influences:continuousInfluences(orig.vertices)},b=buildGaitBind(o,createSkeleton,createHarvestCachedSkin,createTwoBoneIK,IKMath),sole=makeSoleAdapter(o,b,createSkeleton,createHarvestCachedSkin,IKMath),cycle=createReferenceProgram(makeCycle(b,sole,createHingeClip,createGaitCoordinator));
-  if(cycle.duration!==30.8||body.positions.length/3!==9556||body.triangles.length/3!==19108)throw Error('HARVEST_FIRST_PARTY_LAYOUT');
-  const rest=cycle.sample(5.5),N=rest.p.length;
+  const body=orient(buildRabbit()),orig=makeRabbitRig(body,createSkeleton,createHarvestCachedSkin),o={...orig,influences:continuousInfluences(orig.vertices)},b=buildGaitBind(o,createSkeleton,createHarvestCachedSkin,createTwoBoneIK,IKMath),sole=makeSoleAdapter(o,b,createSkeleton,createHarvestCachedSkin,IKMath),referenceCycle=makeCycle(b,sole,createHingeClip,createGaitCoordinator),p2Forced=placement.behaviorMode==='P2_FORCED',cycle=p2Forced?createVerticalProgram(referenceCycle,b.skeleton,sole):createReferenceProgram(referenceCycle);
+  if(referenceCycle.duration!==30.8||body.positions.length/3!==9556||body.triangles.length/3!==19108)throw Error('HARVEST_FIRST_PARTY_LAYOUT');
+  const rest=referenceCycle.sample(5.5),N=rest.p.length;
   const initialBounds=[Infinity,Infinity,Infinity,-Infinity,-Infinity,-Infinity];
   for(const q of rest.p){const v=[q[2],q[1]+sole.offset,-q[0]];for(let j=0;j<3;j++){initialBounds[j]=Math.min(initialBounds[j],v[j]);initialBounds[j+3]=Math.max(initialBounds[j+3],v[j]);}}
   // Measured prior source starting-pose world height and base; uniform scale only.
@@ -770,7 +770,7 @@ function createFirstPartyAttachmentCPU({device,library,scene,mod,ground,shadowSh
   function frame(t){
     if(!Number.isFinite(t))throw Error('HARVEST_FIRST_PARTY_TIME_INVALID');t=Math.max(0,Math.min(cycle.duration,t));
     const reference=cycle.resolve(t),staticKey=reference.cacheKey;
-    const reuse=staticKey!==null&&staticKey===lastStaticKey,baseSample=reuse?lastSample:cycle.sample(t);const signals=staticKey===null?[0,0,0,0]:livingRestSignals(t),sameLiving=signals.every((v,i)=>v===livingSignals[i]);livingSignals=signals;livingYaw=Math.cos(baseSample.body.yaw);const sample=living.apply(baseSample,signals);
+    const reuse=staticKey!==null&&staticKey===lastStaticKey,baseSample=reuse?lastSample:cycle.sample(t);const signals=staticKey===null?[0,0,0,0]:livingRestSignals(reference.signalTime??t).map((v,i)=>v*(reference.microMask?.[i]??1)),sameLiving=signals.every((v,i)=>v===livingSignals[i]);livingSignals=signals;livingYaw=Math.cos(baseSample.body.yaw);const sample=living.apply(baseSample,signals);
     const co=Math.cos(sample.body.yaw),si=Math.sin(sample.body.yaw),pos=sample.body.position,rootX=startX+pos[2]*scale,rootZ=startZ-pos[0]*scale;
     const phase=sample.phase;
     if(reuse&&sameLiving){last={...last,time:t,phase,reusedStatic:true,reusedRestPose:true};return last;}
@@ -808,7 +808,7 @@ function createFirstPartyAttachmentCPU({device,library,scene,mod,ground,shadowSh
     last={time:t,phase,root:[rootX,offsetY,rootZ],minBody,paws:pawReports,reusedStatic:false,reusedRestPose:reuse,livingRest:signals};return last;
   }
   frame(0);
-  return {firstParty:true,candidate:'A7/R8b/C13m2-GH1-RS1-LR1/M8-L5S1-P4c-C1',duration:cycle.duration,scale,initialBounds,environment,frame,shadowNode,castNode,inspect:()=>last};
+  return {firstParty:true,candidate:'A7/R8b/C13m2-GH1-RS1-LR1/M8-L5S1-P4c-C1',duration:cycle.duration,scale,initialBounds,environment,p2Binding:p2Forced?{mode:'P2_FORCED',sampler:'createVerticalProgram',version:'P2-target-revision-v2',investigation:bindP2Investigation(environment)}:null,frame,shadowNode,castNode,inspect:()=>last};
 }
 
 export function createHarvestScene(canvas,{backend='AUTO',reducedMotion=false,onStatus=()=>{},illustrationMode=false}={}){
@@ -915,7 +915,7 @@ export function createHarvestScene(canvas,{backend='AUTO',reducedMotion=false,on
   function attachFirstPartyRabbit(mod,placement){
     if(disposed||rabbit||!illustrationMode)throw Error('HARVEST_FIRST_PARTY_BINDING_NOT_AVAILABLE');
     rabbit=createFirstPartyAttachment({device,library,scene,mod,ground,shadowShaders:privateV6PawShadowShaders,directPrograms:privateV4DirectEyes,placement});
-    time=0;frameNo=0;render();report();return Object.freeze({candidate:rabbit.candidate,duration:rabbit.duration,scale:rabbit.scale,initialBounds:rabbit.initialBounds,environment:{sniffWorld:rabbit.environment.sniffWorld,sniffGround:rabbit.environment.sniffGround,anchors:rabbit.environment.anchors},implementation:rabbit.implementation,fallbackReason:rabbit.fallbackReason});
+    time=0;frameNo=0;render();report();return Object.freeze({candidate:rabbit.candidate,duration:rabbit.duration,scale:rabbit.scale,initialBounds:rabbit.initialBounds,environment:{sniffWorld:rabbit.environment.sniffWorld,sniffGround:rabbit.environment.sniffGround,anchors:rabbit.environment.anchors},implementation:rabbit.implementation,fallbackReason:rabbit.fallbackReason,p2Binding:rabbit.p2Binding});
   }
   function drawFirstPartyRabbit(t){
     if(disposed||!rabbit?.firstParty||!Number.isFinite(t))throw Error('HARVEST_FIRST_PARTY_NOT_ATTACHED');

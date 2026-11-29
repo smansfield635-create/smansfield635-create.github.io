@@ -269,10 +269,10 @@
     "Prior negative evidence; no new engine, dependencies, rig extension, terrain reconstruction or interim release"
   ],
   "checkpoint": {
-    "completed": "P1_ACTION_TRANSITION_CONTRACTS_ENVIRONMENT_AND_FORCED_REPLAY",
-    "current": "P2_TARGET_REVISED_MECHANICAL_PASS_NATIVE_REVIEW_PENDING",
-    "next": "P2 exact forced-slice native normal-speed review and direct renderer binding verification; no P3",
-    "qualification": "P1 bounded PASS; revised P2 forced sampler mechanical and sampled crossing PASS; native and artistic review pending",
+    "completed": "P2_ATTENTION_FORWARD_INVESTIGATION_VIGILANCE_RELAXATION_BOUNDED_QUALIFIED",
+    "current": "P2_PASS_BOUNDED_FORCED_NATIVE_SOFTWARE_ARTISTIC_REVIEW",
+    "next": "STOP_AT_P2; P3 not started and requires separate owner continuation.",
+    "qualification": "P0–P1 complete; P2 revised forced slice mechanically qualified in prior checkpoint, now native direct binding and bounded artistic review PASS; physical-device acceptance and integrated P5 release not asserted.",
     "programRelease": "HOLD_UNTIL_P5_FRESH_KEEP"
   },
   "p1": {
@@ -321,7 +321,7 @@
     "manifestBinding": "Final candidate version, hashes, runtime dependency and publication assertions to be rebound at P5; no interim release."
   },
   "p2": {
-    "status": "HELD_NONADJACENT_MESH_CROSSINGS",
+    "status": "P2_REVISED_FORWARD_INVESTIGATION_NATIVE_ARTISTIC_PASS_BOUNDED",
     "admittedActions": [],
     "preservedP1Head": "38756011c6d4b8a1ddfac2a4d3c8dfd95e5a4c18",
     "referenceReceipt": 7261117527,
@@ -393,7 +393,7 @@
         "preview": "1cb203a188e24735dbf2e9829f91d022c92184a8ac8fb833c0f4777749fd3670"
       }
     },
-    "next": "P2 exact forced-slice native normal-speed review and direct renderer binding verification; no P3",
+    "next": "STOP_AT_P2; P3 not started and requires separate owner continuation.",
     "coupledRepair": {
       "status": "ONE_BOUNDED_COUPLED_POSE_REPAIR_REJECTED",
       "ownerResumeReceipt": 7261239730,
@@ -492,7 +492,7 @@
       "next": "Stop at P2 HOLD; no P3, rig extension, target relocation or publication."
     },
     "targetRevision": {
-      "status": "P2_REVISED_FORWARD_INVESTIGATION_MECHANICAL_PASS_NATIVE_REVIEW_PENDING",
+      "status": "P2_REVISED_FORWARD_INVESTIGATION_NATIVE_ARTISTIC_PASS_BOUNDED",
       "parent": "dd39aea829ac620f4f41c9f8576c135395c56e54",
       "authorization": "Owner instruction: one bounded investigation-target revision; retain prior failures",
       "priorTarget": {
@@ -609,9 +609,91 @@
         "test": "0b02002926c88c6b681723783eef7096c328fb07",
         "meta": "9e36742a8868a3ae6d2d929bbdbc6bf5b27b5501"
       },
-      "nativeReview": "PENDING: exact production-landscape normal-speed rendering has not been executed for revised target; prior rejected footage is not qualification of new bytes.",
+      "nativeReview": "P2_PASS_BOUNDED_FORCED_NATIVE_SOFTWARE_ARTISTIC_REVIEW; see p2.nativeArtisticQualification",
       "admittedAutonomousActions": [],
       "scope": "P2 forced sampler only; no default renderer or preview mutation, no P3, no chewing, no publication."
+    },
+    "preRevisionHoldStatus": "HELD_NONADJACENT_MESH_CROSSINGS",
+    "nativeArtisticQualification": {
+      "schema": "HARVEST_GEN3506_P2_NATIVE_ARTISTIC_QUALIFICATION_v1",
+      "parent": "d16f5e65951c6365792a1bf35f68b6b1a85e410b",
+      "disposition": "P2_PASS_BOUNDED_FORCED_NATIVE_SOFTWARE_ARTISTIC_REVIEW",
+      "archive": {
+        "url": "https://drive.google.com/file/d/1IXrRjToDlISRQFJVWhuDvAyxd6dym--X/view?usp=drivesdk",
+        "fileId": "1IXrRjToDlISRQFJVWhuDvAyxd6dym--X",
+        "bytes": 7449200,
+        "sha256": "e37ab6892d7825426ad76fd85a05b3c05db3741adc94988c1098b2d7aa5d6402",
+        "verifiedMembers": 47,
+        "qualificationSHA256": "6e975de6be9fa560ec2f54e546da420a04033459aeeb139e6cfef58fad818ed9",
+        "driveSizeAndParentReadback": true
+      },
+      "video": {
+        "filename": "Harvest-P2-revised-normal-speed.mp4",
+        "sha256": "5f8c0c03f509732195ee6d747d7884011e41aeceb036b0713dd1164cbb3d46ea",
+        "bytes": 324727,
+        "width": 540,
+        "height": 960,
+        "durationSeconds": 10,
+        "fps": 24,
+        "frames": 240
+      },
+      "reviewSheet": {
+        "filename": "Harvest-P2-revised-artistic-review.jpg",
+        "sha256": "b42647f17d20e919a1194c87ad059f388ae12660a10bb88ca9b0841de6151d2b",
+        "frames": 20
+      },
+      "directBinding": {
+        "sampler": "createVerticalProgram(referenceCycle,b.skeleton,sole)",
+        "samplerGitBlob": "cd76792ef3542c2c43cb6a7169ea679f99cf314e",
+        "rendererGitBlob": "a80af9d8e739f1f56cf49a641a42996669c93c28",
+        "previewGitBlob": "7a77114f1830d2e86e61a8b0e223660141f38d54",
+        "artSHA256": "781e76003713549ab63a91e5afbd09fbed5d0fddb13ac6f359b413eadcdcc2e5",
+        "target": "HOME_FORWARD_AIR_SNIFF_V2",
+        "world": [
+          8.386616061642673,
+          0.8227992599932029,
+          6.590983878879916
+        ],
+        "default": "Gen3505 reference cycle remains default; explicit P2_FORCED opt-in; no production release or autonomous admission.",
+        "sourceTransportDoc": "https://docs.google.com/document/d/17Q8sOaod2WhBgGmA723Kql-GvYJzLiPJOxCrHpIwWTU/edit",
+        "all16OriginalSourceBlobsVerified": true
+      },
+      "native": {
+        "samples": 260,
+        "webgl2": {
+          "implementation": "P4",
+          "samples": 240,
+          "receiptSHA256": "bdd5c081b3c474318ae9fc96cc91b65e3b8970937a6248ad0f4e3e3cb57512f3"
+        },
+        "webgl1": {
+          "implementation": "P4",
+          "samples": 10,
+          "receiptSHA256": "f669c8bcf6351474d46ce0d6629d64f3b5e10383cf2f06b4749797f860a2dd1b"
+        },
+        "forcedFallback": {
+          "implementation": "P3s",
+          "samples": 10,
+          "receiptSHA256": "007d2f8c71e67f233fa51fd663e4472e74733d9130e27ecc8a3e2bbd4e4fe036"
+        },
+        "glErrors": 0,
+        "pageErrors": 0,
+        "allEightPhasesObserved": true,
+        "rootAndPawXZDrift": 0
+      },
+      "review": {
+        "anatomicalContinuity": "PASS: reviewed native frames show no visible collapse, splitting or abrupt silhouette changes in chest/foreleg; four planted paws and compact torso retained.",
+        "naturalness": "PASS_BOUNDED: asymmetric ear orientation, modest coordinated head lowering, quiet investigation hold, head/ear lift and resurvey, return to rest. Stationary torso is appropriate to seated air investigation.",
+        "behavioralCredibility": "PASS_BOUNDED: attention, investigation, vigilance and relaxation are legible; no ground grazing, bite or consumption claimed.",
+        "transitions": "PASS_BOUNDED: 20 temporally ordered actual native crops plus 10 supplementary backend crops reviewed; normal-speed 240-frame sequence preserved for independent playback. No continuous real-time playback perception claim by assistant."
+      },
+      "limitations": [
+        "Headless Chromium initially failed WebGL2 initialization; headed Xvfb software Chromium with SwiftShader completed.",
+        "Local import-URL and boot bypass are preview transport only; P5 final manifest/hash/dependency and authenticated startup rebind remain pending.",
+        "No physical hardware or runtime playback performance proof; no independent human KEEP.",
+        "Completed mechanical tests and prior negative evidence preserved, not repeated; no rig or target mutation."
+      ],
+      "admittedAutonomousActions": [],
+      "scope": "P2 only"
     }
   }
 }

@@ -1,4 +1,5 @@
 import {createReferenceProgram,createVerticalProgram,bindEnvironment,bindP2Investigation} from './behavior-program.v1.mjs';
+import {createAutonomousProgram} from './behavior-autonomy.v1.mjs';
 import {createSkeleton} from '../../assets/engine/dgb.native-character-skeleton.v1.mjs';
 import {createSkinnedMesh} from '../../assets/engine/dgb.native-character-skinning.v1.mjs';
 import {createHingeClip} from '../../assets/engine/dgb.native-character-clips.v1.mjs';
@@ -620,7 +621,7 @@ function createFirstPartyAttachment(args){
 
 function createFirstPartyAttachmentGPU({device,library,scene,mod,ground,shadowShaders,directPrograms,placement,program}){
   const {orient,buildRabbit,makeRabbitRig,continuousInfluences,buildGaitBind,makeSoleAdapter,makeCycle,buildOcularGlobe,buildRabbitVibrissae,buildSurfaceAtlas,bodyPigment,eyePigment,vibrissaPigment}=mod;
-  const body=orient(buildRabbit()),orig=makeRabbitRig(body,createSkeleton,createHarvestCachedSkin),o={...orig,influences:continuousInfluences(orig.vertices)},b=buildGaitBind(o,createSkeleton,createHarvestCachedSkin,createTwoBoneIK,IKMath),sole=makeSoleAdapter(o,b,createSkeleton,createHarvestCachedSkin,IKMath),referenceCycle=makeCycle(b,sole,createHingeClip,createGaitCoordinator),p2Forced=placement.behaviorMode==='P2_FORCED',cycle=p2Forced?createVerticalProgram(referenceCycle,b.skeleton,sole):createReferenceProgram(referenceCycle);
+  const body=orient(buildRabbit()),orig=makeRabbitRig(body,createSkeleton,createHarvestCachedSkin),o={...orig,influences:continuousInfluences(orig.vertices)},b=buildGaitBind(o,createSkeleton,createHarvestCachedSkin,createTwoBoneIK,IKMath),sole=makeSoleAdapter(o,b,createSkeleton,createHarvestCachedSkin,IKMath),referenceCycle=makeCycle(b,sole,createHingeClip,createGaitCoordinator),p2Forced=placement.behaviorMode==='P2_FORCED',p3Auto=placement.behaviorMode==='P3_AUTONOMY',cycle=p3Auto?createAutonomousProgram(referenceCycle,b.skeleton,sole,placement.autonomy):p2Forced?createVerticalProgram(referenceCycle,b.skeleton,sole):createReferenceProgram(referenceCycle);
   if(referenceCycle.duration!==30.8||body.positions.length/3!==9556||body.triangles.length/3!==19108)throw Error('HARVEST_FIRST_PARTY_LAYOUT');
   const rest=referenceCycle.sample(5.5),N=rest.p.length;
   const initialBounds=[Infinity,Infinity,Infinity,-Infinity,-Infinity,-Infinity];
@@ -678,7 +679,7 @@ function createFirstPartyAttachmentGPU({device,library,scene,mod,ground,shadowSh
     const reuse=staticKey!==null&&staticKey===lastStaticKey,baseSample=reuse?lastSample:cycle.sample(t);const signals=staticKey===null?[0,0,0,0]:livingRestSignals(reference.signalTime??t).map((v,i)=>v*(reference.microMask?.[i]??1)),sameLiving=signals.every((v,i)=>v===livingSignals[i]);livingSignals=signals;livingYaw=Math.cos(baseSample.body.yaw);const sample=living.apply(baseSample,signals);
     const co=Math.cos(sample.body.yaw),si=Math.sin(sample.body.yaw),pos=sample.body.position,rootX=startX+pos[2]*scale,rootZ=startZ-pos[0]*scale;
     const phase=sample.phase;
-    if(reuse&&sameLiving){last={...last,time:t,phase,reusedStatic:true,reusedRestPose:true};return last;}
+    if(reuse&&sameLiving){last={...last,time:t,phase,autonomy:reference.autonomy??null,reusedStatic:true,reusedRestPose:true};return last;}
     const eyeP=reuse?[]:eyeSkins.map(s=>s.deform(sample.r.pose).map(v=>[v[0]*co+v[2]*si+pos[0],v[1]+pos[1],-v[0]*si+v[2]*co+pos[2]]));
     const ps=[sample.p,...eyeP];if(!reuse)setMatrices(sample);
     for(let j=0;j<ps.length;j++){const e=expansions[j];e.fill(ps[j]);device.updateMeshAttribute(parts[j],'aNormal',e.nout);}
@@ -710,15 +711,15 @@ function createFirstPartyAttachmentGPU({device,library,scene,mod,ground,shadowSh
     device.updateMeshAttribute(shadowMesh,'aPosition',packedShadow(shadowP,opacity));
 
     lastStaticKey=staticKey;lastSample=baseSample;
-    last={time:t,phase,root:[rootX,offsetY,rootZ],minBody,paws:pawReports,reusedStatic:false,reusedRestPose:reuse,livingRest:signals};return last;
+    last={time:t,phase,autonomy:reference.autonomy??null,root:[rootX,offsetY,rootZ],minBody,paws:pawReports,reusedStatic:false,reusedRestPose:reuse,livingRest:signals};return last;
   }
   frame(0);
-  return {firstParty:true,candidate:'A7/R8b/C13m2-GH1-RS1-LR1/M8-L5S1-P4c-C1',duration:cycle.duration,scale,initialBounds,environment,p2Binding:p2Forced?{mode:'P2_FORCED',sampler:'createVerticalProgram',version:'P2-target-revision-v2',investigation:bindP2Investigation(environment)}:null,frame,shadowNode,castNode,inspect:()=>last};
+  return {firstParty:true,candidate:'A7/R8b/C13m2-GH1-RS1-LR1/M8-L5S1-P4c-C1',duration:cycle.duration,scale,initialBounds,environment,p3Binding:p3Auto?{mode:'P3_AUTONOMY',sampler:'createAutonomousProgram',version:cycle.plan.version,seed:cycle.plan.seed,plan:cycle.plan}:null,p2Binding:p2Forced?{mode:'P2_FORCED',sampler:'createVerticalProgram',version:'P2-target-revision-v2',investigation:bindP2Investigation(environment)}:null,frame,shadowNode,castNode,inspect:()=>last};
 }
 
 function createFirstPartyAttachmentCPU({device,library,scene,mod,ground,shadowShaders,directPrograms,placement}){
   const {orient,buildRabbit,makeRabbitRig,continuousInfluences,buildGaitBind,makeSoleAdapter,makeCycle,buildOcularGlobe,buildRabbitVibrissae,buildSurfaceAtlas,bodyPigment,eyePigment,vibrissaPigment}=mod;
-  const body=orient(buildRabbit()),orig=makeRabbitRig(body,createSkeleton,createHarvestCachedSkin),o={...orig,influences:continuousInfluences(orig.vertices)},b=buildGaitBind(o,createSkeleton,createHarvestCachedSkin,createTwoBoneIK,IKMath),sole=makeSoleAdapter(o,b,createSkeleton,createHarvestCachedSkin,IKMath),referenceCycle=makeCycle(b,sole,createHingeClip,createGaitCoordinator),p2Forced=placement.behaviorMode==='P2_FORCED',cycle=p2Forced?createVerticalProgram(referenceCycle,b.skeleton,sole):createReferenceProgram(referenceCycle);
+  const body=orient(buildRabbit()),orig=makeRabbitRig(body,createSkeleton,createHarvestCachedSkin),o={...orig,influences:continuousInfluences(orig.vertices)},b=buildGaitBind(o,createSkeleton,createHarvestCachedSkin,createTwoBoneIK,IKMath),sole=makeSoleAdapter(o,b,createSkeleton,createHarvestCachedSkin,IKMath),referenceCycle=makeCycle(b,sole,createHingeClip,createGaitCoordinator),p2Forced=placement.behaviorMode==='P2_FORCED',p3Auto=placement.behaviorMode==='P3_AUTONOMY',cycle=p3Auto?createAutonomousProgram(referenceCycle,b.skeleton,sole,placement.autonomy):p2Forced?createVerticalProgram(referenceCycle,b.skeleton,sole):createReferenceProgram(referenceCycle);
   if(referenceCycle.duration!==30.8||body.positions.length/3!==9556||body.triangles.length/3!==19108)throw Error('HARVEST_FIRST_PARTY_LAYOUT');
   const rest=referenceCycle.sample(5.5),N=rest.p.length;
   const initialBounds=[Infinity,Infinity,Infinity,-Infinity,-Infinity,-Infinity];
@@ -773,7 +774,7 @@ function createFirstPartyAttachmentCPU({device,library,scene,mod,ground,shadowSh
     const reuse=staticKey!==null&&staticKey===lastStaticKey,baseSample=reuse?lastSample:cycle.sample(t);const signals=staticKey===null?[0,0,0,0]:livingRestSignals(reference.signalTime??t).map((v,i)=>v*(reference.microMask?.[i]??1)),sameLiving=signals.every((v,i)=>v===livingSignals[i]);livingSignals=signals;livingYaw=Math.cos(baseSample.body.yaw);const sample=living.apply(baseSample,signals);
     const co=Math.cos(sample.body.yaw),si=Math.sin(sample.body.yaw),pos=sample.body.position,rootX=startX+pos[2]*scale,rootZ=startZ-pos[0]*scale;
     const phase=sample.phase;
-    if(reuse&&sameLiving){last={...last,time:t,phase,reusedStatic:true,reusedRestPose:true};return last;}
+    if(reuse&&sameLiving){last={...last,time:t,phase,autonomy:reference.autonomy??null,reusedStatic:true,reusedRestPose:true};return last;}
     const eyeP=reuse?[]:eyeSkins.map(s=>s.deform(sample.r.pose).map(v=>[v[0]*co+v[2]*si+pos[0],v[1]+pos[1],-v[0]*si+v[2]*co+pos[2]]));
     const ps=[sample.p,...eyeP];
     for(let j=0;j<ps.length;j++){const e=expansions[j];e.fill(ps[j]);device.updateMeshAttribute(parts[j],'aPosition',e.pout);device.updateMeshAttribute(parts[j],'aNormal',e.nout);}
@@ -805,10 +806,10 @@ function createFirstPartyAttachmentCPU({device,library,scene,mod,ground,shadowSh
     device.updateMeshAttribute(shadowMesh,'aPosition',packedShadow(shadowP,opacity));
 
     lastStaticKey=staticKey;lastSample=baseSample;
-    last={time:t,phase,root:[rootX,offsetY,rootZ],minBody,paws:pawReports,reusedStatic:false,reusedRestPose:reuse,livingRest:signals};return last;
+    last={time:t,phase,autonomy:reference.autonomy??null,root:[rootX,offsetY,rootZ],minBody,paws:pawReports,reusedStatic:false,reusedRestPose:reuse,livingRest:signals};return last;
   }
   frame(0);
-  return {firstParty:true,candidate:'A7/R8b/C13m2-GH1-RS1-LR1/M8-L5S1-P4c-C1',duration:cycle.duration,scale,initialBounds,environment,p2Binding:p2Forced?{mode:'P2_FORCED',sampler:'createVerticalProgram',version:'P2-target-revision-v2',investigation:bindP2Investigation(environment)}:null,frame,shadowNode,castNode,inspect:()=>last};
+  return {firstParty:true,candidate:'A7/R8b/C13m2-GH1-RS1-LR1/M8-L5S1-P4c-C1',duration:cycle.duration,scale,initialBounds,environment,p3Binding:p3Auto?{mode:'P3_AUTONOMY',sampler:'createAutonomousProgram',version:cycle.plan.version,seed:cycle.plan.seed,plan:cycle.plan}:null,p2Binding:p2Forced?{mode:'P2_FORCED',sampler:'createVerticalProgram',version:'P2-target-revision-v2',investigation:bindP2Investigation(environment)}:null,frame,shadowNode,castNode,inspect:()=>last};
 }
 
 export function createHarvestScene(canvas,{backend='AUTO',reducedMotion=false,onStatus=()=>{},illustrationMode=false}={}){
@@ -900,7 +901,7 @@ export function createHarvestScene(canvas,{backend='AUTO',reducedMotion=false,on
       scene.setTransform(birds[k],{position:[-4.5+k*1.05+drift,4+k*.32+v*.11,-14-k*.5],
         rotation:[0,0,Math.sin(v*.18),Math.cos(v*.18)]});
     }
-    if(rabbit?.firstParty){const t=(time/1000)%rabbit.duration;frameNo=Math.round(t*120);rabbit.frame(t);render();raf=requestAnimationFrame(tick);return;}
+    if(rabbit?.firstParty){const t=rabbit.p3Binding?Math.min(time/1000,rabbit.duration):(time/1000)%rabbit.duration;frameNo=Math.round(t*120);rabbit.frame(t);render();if(rabbit.p3Binding&&t>=rabbit.duration){pause();return;}raf=requestAnimationFrame(tick);return;}
     if(rabbit?.articulated284){
       frameNo=Math.min(168,time*.12);rabbit.frame(frameNo);render();if(frameNo>=168){playing=false;raf=0;report();return;}raf=requestAnimationFrame(tick);return;
     }
@@ -915,7 +916,7 @@ export function createHarvestScene(canvas,{backend='AUTO',reducedMotion=false,on
   function attachFirstPartyRabbit(mod,placement){
     if(disposed||rabbit||!illustrationMode)throw Error('HARVEST_FIRST_PARTY_BINDING_NOT_AVAILABLE');
     rabbit=createFirstPartyAttachment({device,library,scene,mod,ground,shadowShaders:privateV6PawShadowShaders,directPrograms:privateV4DirectEyes,placement});
-    time=0;frameNo=0;render();report();return Object.freeze({candidate:rabbit.candidate,duration:rabbit.duration,scale:rabbit.scale,initialBounds:rabbit.initialBounds,environment:{sniffWorld:rabbit.environment.sniffWorld,sniffGround:rabbit.environment.sniffGround,anchors:rabbit.environment.anchors},implementation:rabbit.implementation,fallbackReason:rabbit.fallbackReason,p2Binding:rabbit.p2Binding});
+    time=0;frameNo=0;render();report();return Object.freeze({candidate:rabbit.candidate,duration:rabbit.duration,scale:rabbit.scale,initialBounds:rabbit.initialBounds,environment:{sniffWorld:rabbit.environment.sniffWorld,sniffGround:rabbit.environment.sniffGround,anchors:rabbit.environment.anchors},implementation:rabbit.implementation,fallbackReason:rabbit.fallbackReason,p2Binding:rabbit.p2Binding,p3Binding:rabbit.p3Binding});
   }
   function drawFirstPartyRabbit(t){
     if(disposed||!rabbit?.firstParty||!Number.isFinite(t))throw Error('HARVEST_FIRST_PARTY_NOT_ATTACHED');

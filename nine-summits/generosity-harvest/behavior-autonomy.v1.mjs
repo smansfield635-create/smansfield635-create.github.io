@@ -1,0 +1,34 @@
+// Gen3506 P3: finite event-driven composition of qualified, closed HOME phrases.
+// No skeletal, pose, environmental, or render policy in the decision scheduler.
+import {REFERENCE_DURATION,REFERENCE_ACTIONS,VERTICAL_ACTIONS,createReferenceProgram,createVerticalProgram,P2_INVESTIGATION_TARGET} from './behavior-program.v1.mjs';
+export const VERSION='P3-home-graph-v1';
+const freeze=o=>{if(o&&typeof o==='object'&&!Object.isFrozen(o)){Object.values(o).forEach(freeze);Object.freeze(o);}return o;};
+const REST_MS=1200, P2_MS=10000, ROUTE_MS=30800;
+export const GRAPH=freeze({anchor:'HOME_A',support:'FOUR_STANCE',heading:0,actions:[{id:'REST',durationMs:REST_MS,receipt:7261788371},{id:'INVESTIGATE',durationMs:P2_MS,receipt:7261788371,actions:VERTICAL_ACTIONS.map(a=>a.id)},{id:'ROUTE',durationMs:ROUTE_MS,receipt:7260880308,actions:REFERENCE_ACTIONS.map(a=>a.id)}],edges:['REST','INVESTIGATE','ROUTE'].flatMap(a=>['REST','INVESTIGATE','ROUTE'].map(b=>({id:a+'->'+b,guard:'HOME rest, four stance, heading modulo 2pi',from:a,to:b}))),boundary:'Only full qualified HOME phrase exits; no interruption at an incompatible internal posture.'});
+const types=new Set(['opportunity','constraints','interrupt']);
+export function planAutonomy({seed,events=[],durationMs=60000}={}){
+ if(!Number.isInteger(seed)||seed<0||seed>0xffffffff||!Number.isInteger(durationMs)||durationMs<1200||durationMs>600000||!Array.isArray(events)||events.length>1000)throw Error('P3_INPUT');
+ const ordered=events.map((e,i)=>{if(!e||!Number.isInteger(e.at)||e.at<0||e.at>=durationMs||!types.has(e.type))throw Error('P3_EVENT');if(e.type==='opportunity'&&(!['INVESTIGATE','ROUTE'].includes(e.action)||!Number.isFinite(e.strength)||e.strength<0||e.strength>1))throw Error('P3_OPPORTUNITY');if(e.type==='constraints'&&(!['reachable','corridor','support'].every(k=>e[k]===undefined||typeof e[k]==='boolean')))throw Error('P3_CONSTRAINT');return {...e,i};}).sort((a,b)=>a.at-b.at||a.i-b.i);
+ let rng=seed>>>0;const random=()=>{rng=(Math.imul(rng,1664525)+1013904223)>>>0;return rng/4294967296;};
+ const trace=[],segments=[],history=[],pending=new Map(),cooldown={INVESTIGATE:0,ROUTE:0};let t=0,ix=0,previous='REST',reachable=true,corridor=true,support=true,interrupt=false,attention=0,relaxation=1,dirty=false;
+ const dwell=()=>REST_MS*(3+Math.floor(random()*4));let readyAt=dwell();
+ const record=(kind,at,fields={})=>trace.push({version:VERSION,seed,at,kind,rng,...fields});
+ function receive(e,active,exit){if(e.type==='opportunity'){pending.set(e.action,e.strength);attention=Math.max(attention,e.strength);dirty=true;}else if(e.type==='constraints'){if(e.reachable!==undefined)reachable=e.reachable;if(e.corridor!==undefined)corridor=e.corridor;if(e.support!==undefined)support=e.support;dirty=true;}else{interrupt=true;pending.clear();dirty=true;}
+ record('EVENT',e.at,{event:e,active,exit,disposition:e.type==='interrupt'?(e.at<exit&&active!=='REST'?'DEFER_TO_QUALIFIED_HOME_EXIT':'AT_REST_OR_EXIT'):'INPUT_RECORDED'});}
+ function decide(){const veto={},scores={};const state={attention,relaxation,reachable,corridor,support,readyAt,cooldown:{...cooldown},recent:history.slice(-4),opportunities:Object.fromEntries(pending),interrupt};
+ for(const a of GRAPH.actions){const id=a.id;const reasons=[];if(id!=='REST'){if(!pending.has(id))reasons.push('NO_OPPORTUNITY');if(!support)reasons.push('SUPPORT_GATE');if(id==='INVESTIGATE'&&!reachable)reasons.push('UNREACHABLE_PROXY');if(id==='ROUTE'&&!corridor)reasons.push('CORRIDOR_GATE');if(t<cooldown[id])reasons.push('COOLDOWN');if(interrupt)reasons.push('INTERRUPT_PENDING');if(t<readyAt)reasons.push('DWELL');if(t+a.durationMs>durationMs)reasons.push('HORIZON');}else if(!support)reasons.push('SUPPORT_GATE');if(reasons.length)veto[id]=reasons;}
+ // All vetoes are computed before any PRNG scoring; REST remains a legitimate competitor.
+ for(const a of GRAPH.actions){const id=a.id;if(veto[id])continue;const novelty=(random()-.5)*.10;const repetition=history.slice(-3).filter(x=>x===id).length*.08;scores[id]=id==='REST'?.60+.20*relaxation+novelty:pending.get(id)*1.65+.15*attention-.15*relaxation-repetition+novelty;}
+ const eligible=Object.keys(scores).sort((a,b)=>scores[b]-scores[a]||a.localeCompare(b));const selected=eligible[0]??'REST';record('DECISION',t,{state,veto,scores,selected,edge:previous+'->'+selected,target:selected==='INVESTIGATE'?P2_INVESTIGATION_TARGET.id:selected==='ROUTE'?'ACCEPTED_CORRIDOR':'ACCEPTED_SUPPORT',reason:eligible.length===0?'NO_ELIGIBLE_CONTINUE_SAFE_REST':interrupt?'INTERRUPTION_AT_QUALIFIED_EXIT':selected==='REST'?'REST_WINS_OR_ONLY_ELIGIBLE':'UTILITY_SELECTION'});interrupt=false;dirty=false;pending.clear();return selected;}
+ while(t<durationMs){while(ix<ordered.length&&ordered[ix].at<=t)receive(ordered[ix++],previous,t);let id='REST';if(dirty&&(t>=readyAt||interrupt||!support||!reachable||!corridor))id=decide();else if(dirty&&t<readyAt){record('DWELL',t,{until:readyAt});}
+ const action=GRAPH.actions.find(a=>a.id===id),end=Math.min(durationMs,t+action.durationMs);const segment={id,start:t,end,edge:previous+'->'+id};segments.push(segment);if(id!=='REST'){record('ENTER',t,{action:id,exit:end,edge:segment.edge});relaxation=.2;history.push(id);}
+ while(ix<ordered.length&&ordered[ix].at<end)receive(ordered[ix++],id,end);
+ t=end;previous=id;if(id!=='REST'){record('EXIT',t,{action:id,anchor:'HOME_A',support:'FOUR_STANCE'});cooldown[id]=t+REST_MS*(5+Math.floor(random()*5));readyAt=t+dwell();attention*=.4;relaxation=.65;if(interrupt)dirty=true;}else{relaxation=Math.min(1,relaxation+.12);attention*=.85;}
+ }
+ return freeze({version:VERSION,seed,durationMs,events:ordered,segments,trace});
+}
+// Pure seek over the immutable plan. Render sampling cannot change the decision trace.
+export function resolveAutonomy(plan,t){if(!Number.isFinite(t))throw Error('P3_TIME');const ms=Math.max(0,Math.min(plan.durationMs,t*1000));const s=plan.segments.find(x=>ms<x.end)??plan.segments.at(-1);const local=(ms-s.start)/1000;return {segment:s,local,ms};}
+export function createAutonomousProgram(cycle,skeleton,sole,config){const plan=planAutonomy(config),ref=createReferenceProgram(cycle),p2=createVerticalProgram(cycle,skeleton,sole);function pick(t){const {segment:s,local}=resolveAutonomy(plan,t);const source=s.id==='ROUTE'?ref:p2;const r=s.id==='REST'?{...p2.resolve(0),localTime:local,signalTime:local,microMask:[1,1,1,1].map(()=>local>=1.2?0:Math.sin(Math.PI*local/1.2)**2)}:source.resolve(local);return {s,source,local,r};}
+ return Object.freeze({duration:plan.durationMs/1000,plan,fallback:cycle,resolve(t){const {s,local,r}=pick(t);return {...r,cacheKey:r.cacheKey===null?null:s.id+':'+r.cacheKey,signalTime:r.signalTime??local,autonomy:{action:s.id,edge:s.edge,segmentStartMs:s.start}};},sample(t){const {s,source,local}=pick(t);return source.sample(s.id==='REST'?0:local);}});
+}

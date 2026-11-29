@@ -269,10 +269,10 @@
     "Prior negative evidence; no new engine, dependencies, rig extension, terrain reconstruction or interim release"
   ],
   "checkpoint": {
-    "completed": "P2_ATTENTION_FORWARD_INVESTIGATION_VIGILANCE_RELAXATION_BOUNDED_QUALIFIED",
-    "current": "P2_PASS_BOUNDED_FORCED_NATIVE_SOFTWARE_ARTISTIC_REVIEW",
-    "next": "STOP_AT_P2; P3 not started and requires separate owner continuation.",
-    "qualification": "P0–P1 complete; P2 revised forced slice mechanically qualified in prior checkpoint, now native direct binding and bounded artistic review PASS; physical-device acceptance and integrated P5 release not asserted.",
+    "completed": "P3_BOUNDED_SEEDED_AUTONOMY_FROZEN_SCENARIOS_AND_NATIVE_WITNESS",
+    "current": "P3_PASS_BOUNDED_FROZEN_EVENT_STREAM_NATIVE_SOFTWARE",
+    "next": "STOP_AT_P3; P4 repertoire expansion requires separate owner-directed continuation. P5 integration/release held.",
+    "qualification": "P0–P2 completed and preserved; P3 five frozen event-stream scenarios PASS, exact native software renderer traces and six new composition seams verified. No final integrated release/physical device entitlement.",
     "programRelease": "HOLD_UNTIL_P5_FRESH_KEEP"
   },
   "p1": {
@@ -695,5 +695,190 @@
       "admittedAutonomousActions": [],
       "scope": "P2 only"
     }
+  },
+  "p3": {
+    "schema": "HARVEST_GEN3506_P3_BOUNDED_AUTONOMY_QUALIFICATION_v1",
+    "status": "P3_PASS_BOUNDED_FROZEN_EVENT_STREAM_NATIVE_SOFTWARE",
+    "parent": "a5b86832a1a7b0f917cd7b088176e60ee668d4c1",
+    "specReceipt": 7260737449,
+    "priorP2Receipt": 7261788371,
+    "source": {
+      "behavior-autonomy.v1.mjs": {
+        "gitBlob": "09019320d4ef883950d7dd012705eba834418184",
+        "sha256": "9f92ff786d82e7eb2e3a4c1da713849eeb3327ceb372f9b308a0a509ed5ece18"
+      },
+      "behavior-autonomy.scenarios.v1.json": {
+        "gitBlob": "9ac6dfeb547ec8dd42daa10e008b29e7ba32d269",
+        "sha256": "6ddcb95e5c52f2dd53c258a026ea45fe412cdbcbd0a53cbf686fbe788ab5f4e7"
+      },
+      "behavior-autonomy.v1.test.mjs": {
+        "gitBlob": "98d488dcfe9f82baaadffcc3dce9c1128d86f829",
+        "sha256": "7ff8f00188a8bfbe30e18eb11edd25eea799bf6ee83421563a5fbed80f47aceb"
+      },
+      "harvest.motion.js": {
+        "gitBlob": "f22c0a0e4548d577a696aa0f92d19689cd3a571b",
+        "sha256": "d6d5e7c793c9918460acf1e64abba9fe875a57e45ad849785f78589372822981"
+      },
+      "preview.mjs": {
+        "gitBlob": "bf71f57616173b13604ee287ff6cbd03903cf49e",
+        "sha256": "fc9d4e939025f268fb8d940c4bf0b054a98da4cc32503efb31f0e28576af4bba"
+      }
+    },
+    "binding": {
+      "mode": "P3_AUTONOMY",
+      "sampler": "createAutonomousProgram",
+      "version": "P3-home-graph-v1",
+      "default": "Existing accepted Gen3505 reference cycle unchanged and remains default/fallback; P2_FORCED unchanged; P3 explicit qualification opt-in only",
+      "sourceCustody": "https://drive.google.com/file/d/1NnNgnHNmsicPyb3R7tWUiNSaaqFB-Qsu/view",
+      "preservedSamplerGitBlob": "cd76792ef3542c2c43cb6a7169ea679f99cf314e",
+      "artGitBlob": "7fa299dfe4977fea9ca5def66db8aa791eb4e64c",
+      "artSHA256": "781e76003713549ab63a91e5afbd09fbed5d0fddb13ac6f359b413eadcdcc2e5"
+    },
+    "decisionContract": {
+      "scheduler": "Integer-ms authored-event stream with seeded dwell, cooldowns, recent history, attention, relaxation, pre-score vetoes and stable tie break. Immutable trace and pure render-time seek; no per-frame randomness or timer-forced action.",
+      "graph": "Conservative closed HOME phrases REST, qualified P2 investigation, and accepted 30.8s reference out-and-back route including FAR site. Only five exercised edges (REST->REST, REST->INVESTIGATE, INVESTIGATE->REST, REST->ROUTE, ROUTE->REST); direct non-rest reselection prevented by positive dwell. No new internal motion or transition.",
+      "interruption": "Requests mid-route deferred to qualified HOME rest exit; not an interruption at arbitrary intermediate pose.",
+      "clock": "P3 preview clamped finite schedule, no modulo wrap, bounded frame delta; existing lifecycle/boot preserved; not final integrated lifecycle qualification."
+    },
+    "scenarios": [
+      {
+        "id": "S02_LONG_REST",
+        "seed": 350603,
+        "status": "PASS",
+        "occupancyMs": {
+          "REST": 36000
+        },
+        "decisions": 3,
+        "traceSHA256": "b6c3306308bc4d0886ebee757605e2f0c6c5e09870a70a93bdd2a837ffcd8996"
+      },
+      {
+        "id": "S04_UNREACHABLE",
+        "seed": 350603,
+        "status": "PASS",
+        "occupancyMs": {
+          "REST": 18000
+        },
+        "decisions": 1,
+        "traceSHA256": "e82b890534856254baed532dd021e13dff3e59f6266c7d103b5629a490f3bf20"
+      },
+      {
+        "id": "S05_NO_ELIGIBLE",
+        "seed": 350604,
+        "status": "PASS",
+        "occupancyMs": {
+          "REST": 18000
+        },
+        "decisions": 2,
+        "traceSHA256": "bbb62df30736de6480f99dd26ea58d70b4e8b2a2fea1fbdc79487eeffc14e457"
+      },
+      {
+        "id": "S06_REPLAY_CADENCE",
+        "seed": 350603,
+        "status": "PASS",
+        "occupancyMs": {
+          "REST": 31200,
+          "INVESTIGATE": 10000,
+          "ROUTE": 30800
+        },
+        "decisions": 4,
+        "traceSHA256": "7f6fc0077220319803f2b322560c71b53e9ae217eca045082c269d5a26bc8e0e",
+        "cadences": [
+          {
+            "fps": 24,
+            "samples": 1729
+          },
+          {
+            "fps": 30,
+            "samples": 2161
+          },
+          {
+            "fps": 60,
+            "samples": 4321
+          },
+          {
+            "fps": "jittered",
+            "samples": 2223
+          }
+        ],
+        "identicalTrace": true,
+        "cooldownVeto": true
+      },
+      {
+        "id": "S07_INTERRUPTION",
+        "seed": 350604,
+        "status": "PASS",
+        "occupancyMs": {
+          "REST": 17200,
+          "ROUTE": 30800
+        },
+        "decisions": 2,
+        "traceSHA256": "2cbb8edb5fa4457585dcc589e251e149bcb4f1a579a09f62a12933dfb7806821",
+        "routeStartMs": 3600,
+        "midHopRequestMs": 9500,
+        "qualifiedExitMs": 34400,
+        "exitAction": "REST"
+      }
+    ],
+    "newCompositionJoins": {
+      "count": 6,
+      "maxMeshDelta": 3.434752482434078e-16,
+      "maxRootDelta": 0,
+      "maxHeadingDelta": 2.4492935982947064e-16,
+      "maxPawDelta": 0,
+      "allFourStance": true
+    },
+    "native": {
+      "webgl2P4": {
+        "scenarios": 5,
+        "stillSamples": 113,
+        "normalSpeedClipFrames": 180,
+        "total": 293
+      },
+      "forcedWebgl1P3s": {
+        "scenarios": 2,
+        "samples": 18
+      },
+      "total": 311,
+      "glErrors": 0,
+      "pageErrors": 0,
+      "exactRenderedPlanMatchesDecisionTrace": true,
+      "review": "18 selected actual native crops, original full scene screenshots, normal-speed selected-action excerpts; no continuous real-time human playback or hardware performance claim."
+    },
+    "archive": {
+      "url": "https://drive.google.com/file/d/18DwqW5Rd7bZvq9QopbA8IrxcZT7GzbeQ/view?usp=drivesdk",
+      "fileId": "18DwqW5Rd7bZvq9QopbA8IrxcZT7GzbeQ",
+      "bytes": 22354868,
+      "sha256": "083ec07c44a8eb443f3a98aea0e46e21117031bdd4221ff26bab0ae06322cfc6",
+      "verifiedMembers": 157,
+      "qualificationSHA256": "9d78a1c9fa675b9c60231b53cf8efc55070cb8c5e23be6c0e21d8b1ee29e2d4d",
+      "driveSizeAndParentReadback": true
+    },
+    "visual": {
+      "investigation": {
+        "filename": "Harvest-P3-autonomous-investigation.mp4",
+        "frames": 120,
+        "fps": 12,
+        "durationSeconds": 10,
+        "sha256": "a5a9bad27f20b6396167a924a316c5b81bfcadda29e090f2fa6c0b3d6b4b32ee"
+      },
+      "interruption": {
+        "filename": "Harvest-P3-committed-hop.mp4",
+        "frames": 60,
+        "fps": 12,
+        "durationSeconds": 5,
+        "sha256": "6242d4768c0fd833dad4f314dc2cbd62fcd57b45e37868939906fd7592807f1d"
+      },
+      "review": {
+        "filename": "Harvest-P3-native-review.jpg",
+        "sha256": "7e9a312fa3f0f45e68e0e85096a765f6d5e2d9b7c651f4d328ce9a1dcdef221e"
+      }
+    },
+    "negativeEvidence": "P0–P2 receipts untouched. P3 pre-fix terminal rest classification inherited ATTEND at exact 1.2s endpoint despite preserved rest geometry. Original source, native trace and representative endpoint frames retained; exact REST classification corrected and five native scenarios rerun.",
+    "limitations": [
+      "Finite authored event stream, not continuous live sensor ingestion; closed phrase decisions, not independent selection of intermediate P2 poses.",
+      "Native software Chromium/SwiftShader, local preview import transport and boot bypass; hardware, production authenticated manifest/startup, long-horizon unseen replay and integrated lifecycle remain later gates.",
+      "No new dependencies, geometry or engine mutation; no P4 repertoire, publication, or repetition of completed P0–P2 qualification."
+    ],
+    "next": "STOP_AT_P3; P4 repertoire expansion requires separate owner-directed continuation. P5 integration/release held."
   }
 }

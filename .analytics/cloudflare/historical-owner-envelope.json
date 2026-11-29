@@ -1,9 +1,9 @@
 {
   "schema": "DGB_HISTORICAL_OWNER_ENVELOPE_V1",
-  "generatedAt": "2026-11-29T15:24:25Z",
+  "generatedAt": "2026-11-29T16:24:38Z",
   "window": {
-    "start": "2026-08-31T15:24:25Z",
-    "end": "2026-11-29T15:24:25Z"
+    "start": "2026-08-31T16:24:38Z",
+    "end": "2026-11-29T16:24:38Z"
   },
   "knownOwnerFootprint": {
     "country": "US",
@@ -17,22 +17,26 @@
   },
   "interpretation": "Upper bound only: traffic outside this intersection is definitely not from the three known owner devices; traffic inside remains owner-compatible, not owner-proven.",
   "candidate": {
-    "pageLoads": 2340,
-    "visits": 660,
+    "pageLoads": 2330,
+    "visits": 650,
     "byDevice": {
       "tablet": {
-        "pageLoads": 2340,
-        "visits": 660
+        "pageLoads": 2330,
+        "visits": 650
       }
     },
     "byPath": {
       "/": {
-        "pageLoads": 410,
-        "visits": 310
+        "pageLoads": 400,
+        "visits": 300
       },
       "/characters/": {
         "pageLoads": 60,
         "visits": 30
+      },
+      "/campaigns/consider-the-energy/jen-leney/": {
+        "pageLoads": 10,
+        "visits": 0
       },
       "/characters/legacy-dossiers.html": {
         "pageLoads": 10,
@@ -61,10 +65,6 @@
       "/showroom/globe/audralia/": {
         "pageLoads": 50,
         "visits": 10
-      },
-      "/campaigns/consider-the-energy/jen-leney/": {
-        "pageLoads": 10,
-        "visits": 0
       },
       "/campaigns/consider-the-energy/secret-of-life-edition/": {
         "pageLoads": 10,
@@ -134,13 +134,13 @@
         "pageLoads": 10,
         "visits": 0
       },
-      "/products/on-your-side-ai/native-chat/": {
-        "pageLoads": 40,
-        "visits": 30
-      },
       "/campaigns/rob/": {
         "pageLoads": 10,
         "visits": 0
+      },
+      "/products/on-your-side-ai/native-chat/": {
+        "pageLoads": 40,
+        "visits": 30
       },
       "/products/on-your-side-ai/": {
         "pageLoads": 30,
@@ -205,8 +205,8 @@
     },
     "byReferer": {
       "www.google.com": {
-        "pageLoads": 290,
-        "visits": 290
+        "pageLoads": 280,
+        "visits": 280
       },
       "diamondgatebridge.com": {
         "pageLoads": 1680,

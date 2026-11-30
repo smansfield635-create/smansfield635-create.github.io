@@ -1,9 +1,9 @@
 {
   "schema": "DGB_HISTORICAL_OWNER_ENVELOPE_V1",
-  "generatedAt": "2026-11-30T05:27:50Z",
+  "generatedAt": "2026-11-30T06:47:45Z",
   "window": {
-    "start": "2026-09-01T05:27:50Z",
-    "end": "2026-11-30T05:27:50Z"
+    "start": "2026-09-01T06:47:45Z",
+    "end": "2026-11-30T06:47:45Z"
   },
   "knownOwnerFootprint": {
     "country": "US",
@@ -17,12 +17,12 @@
   },
   "interpretation": "Upper bound only: traffic outside this intersection is definitely not from the three known owner devices; traffic inside remains owner-compatible, not owner-proven.",
   "candidate": {
-    "pageLoads": 2290,
-    "visits": 670,
+    "pageLoads": 2260,
+    "visits": 620,
     "byDevice": {
       "tablet": {
-        "pageLoads": 2290,
-        "visits": 670
+        "pageLoads": 2260,
+        "visits": 620
       }
     },
     "byPath": {
@@ -35,8 +35,8 @@
         "visits": 0
       },
       "/": {
-        "pageLoads": 420,
-        "visits": 320
+        "pageLoads": 370,
+        "visits": 280
       },
       "/showroom/globe/audralia/": {
         "pageLoads": 50,
@@ -68,7 +68,7 @@
       },
       "/characters/": {
         "pageLoads": 40,
-        "visits": 30
+        "visits": 20
       },
       "/showroom/globe/h-earth/": {
         "pageLoads": 50,
@@ -87,6 +87,14 @@
         "visits": 0
       },
       "/preview/compass/holographic-orientation-v1/full/": {
+        "pageLoads": 10,
+        "visits": 0
+      },
+      "/prelude/": {
+        "pageLoads": 20,
+        "visits": 0
+      },
+      "/governance/": {
         "pageLoads": 10,
         "visits": 0
       },
@@ -110,10 +118,6 @@
         "pageLoads": 10,
         "visits": 0
       },
-      "/prelude/": {
-        "pageLoads": 10,
-        "visits": 0
-      },
       "/build/": {
         "pageLoads": 10,
         "visits": 0
@@ -126,13 +130,13 @@
         "pageLoads": 10,
         "visits": 0
       },
-      "/campaigns/rob/": {
-        "pageLoads": 10,
-        "visits": 0
-      },
       "/products/on-your-side-ai/native-chat/": {
         "pageLoads": 40,
         "visits": 30
+      },
+      "/campaigns/rob/": {
+        "pageLoads": 10,
+        "visits": 0
       },
       "/products/on-your-side-ai/": {
         "pageLoads": 30,
@@ -197,16 +201,16 @@
     },
     "byReferer": {
       "diamondgatebridge.com": {
-        "pageLoads": 1620,
+        "pageLoads": 1640,
         "visits": 0
       },
       "www.google.com": {
-        "pageLoads": 300,
-        "visits": 300
+        "pageLoads": 260,
+        "visits": 260
       },
       "(none)": {
-        "pageLoads": 370,
-        "visits": 370
+        "pageLoads": 360,
+        "visits": 360
       }
     }
   }

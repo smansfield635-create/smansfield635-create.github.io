@@ -1,9 +1,9 @@
 {
   "schema": "DGB_CLOUDFLARE_RUM_COMPOSITION_V2",
-  "generatedAt": "2026-11-29T23:24:31Z",
+  "generatedAt": "2026-11-30T00:48:12Z",
   "window": {
-    "start": "2026-10-30T23:24:31Z",
-    "end": "2026-11-29T23:24:31Z"
+    "start": "2026-10-31T00:48:12Z",
+    "end": "2026-11-30T00:48:12Z"
   },
   "dimensions": {
     "requestPath": [
@@ -73,12 +73,12 @@
         "visits": 0
       },
       {
-        "value": "/products/archcoin/allocation/",
+        "value": "/products/archcoin/payable/overview/",
         "pageLoads": 10,
         "visits": 10
       },
       {
-        "value": "/products/archcoin/payable/overview/",
+        "value": "/products/archcoin/allocation/",
         "pageLoads": 10,
         "visits": 10
       },
@@ -133,11 +133,6 @@
         "visits": 2
       },
       {
-        "value": "/methods/",
-        "pageLoads": 1,
-        "visits": 1
-      },
-      {
         "value": "/showroom/",
         "pageLoads": 1,
         "visits": 1
@@ -166,8 +161,8 @@
     "refererHost": [
       {
         "value": "(none)",
-        "pageLoads": 1042,
-        "visits": 1042
+        "pageLoads": 1041,
+        "visits": 1041
       },
       {
         "value": "diamondgatebridge.com",
@@ -188,8 +183,8 @@
     "countryName": [
       {
         "value": "US",
-        "pageLoads": 1168,
-        "visits": 1055
+        "pageLoads": 1147,
+        "visits": 1044
       },
       {
         "value": "CN",
@@ -205,13 +200,13 @@
     "deviceType": [
       {
         "value": "desktop",
-        "pageLoads": 1084,
-        "visits": 972
+        "pageLoads": 1094,
+        "visits": 992
       },
       {
         "value": "mobile",
-        "pageLoads": 110,
-        "visits": 109
+        "pageLoads": 109,
+        "visits": 108
       }
     ],
     "userAgentBrowser": [
@@ -249,28 +244,18 @@
         "value": "MobileSafari",
         "pageLoads": 5,
         "visits": 5
-      },
-      {
-        "value": "MobileSafariWebview",
-        "pageLoads": 1,
-        "visits": 1
       }
     ],
     "userAgentOS": [
       {
         "value": "Linux",
-        "pageLoads": 788,
-        "visits": 776
+        "pageLoads": 778,
+        "visits": 766
       },
       {
         "value": "Windows",
-        "pageLoads": 224,
-        "visits": 124
-      },
-      {
-        "value": "Android",
-        "pageLoads": 85,
-        "visits": 85
+        "pageLoads": 204,
+        "visits": 114
       },
       {
         "value": "Unknown",
@@ -278,33 +263,38 @@
         "visits": 46
       },
       {
+        "value": "Android",
+        "pageLoads": 45,
+        "visits": 45
+      },
+      {
         "value": "MacOSX",
-        "pageLoads": 41,
-        "visits": 41
+        "pageLoads": 31,
+        "visits": 31
       },
       {
         "value": "iOS",
-        "pageLoads": 10,
-        "visits": 9
+        "pageLoads": 9,
+        "visits": 8
       }
     ],
     "bot": [
       {
         "value": "1",
-        "pageLoads": 703,
-        "visits": 691
+        "pageLoads": 723,
+        "visits": 711
       },
       {
         "value": "0",
-        "pageLoads": 491,
-        "visits": 390
+        "pageLoads": 490,
+        "visits": 399
       }
     ],
     "navigationType": [
       {
         "value": "navigate",
-        "pageLoads": 1104,
-        "visits": 1081
+        "pageLoads": 1123,
+        "visits": 1100
       },
       {
         "value": "routing-apis",
@@ -315,8 +305,8 @@
     "deliveryType": [
       {
         "value": "unknown",
-        "pageLoads": 1183,
-        "visits": 1080
+        "pageLoads": 1182,
+        "visits": 1079
       },
       {
         "value": "cache",
@@ -327,15 +317,15 @@
     "requestHost": [
       {
         "value": "diamondgatebridge.com",
-        "pageLoads": 1194,
-        "visits": 1081
+        "pageLoads": 1193,
+        "visits": 1080
       }
     ],
     "siteTag": [
       {
         "value": "2599e14d0b404cc095e40d92300679b7",
-        "pageLoads": 1194,
-        "visits": 1081
+        "pageLoads": 1193,
+        "visits": 1080
       }
     ]
   }

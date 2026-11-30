@@ -1,15 +1,11 @@
 {
   "schema": "DGB_PUBLIC_ANALYTICS_V1",
-  "generatedAt": "2026-11-29T23:24:31Z",
+  "generatedAt": "2026-11-30T00:48:12Z",
   "window30d": {
-    "start": "2026-10-30T23:24:31Z",
-    "end": "2026-11-29T23:24:31Z"
+    "start": "2026-10-31T00:48:12Z",
+    "end": "2026-11-30T00:48:12Z"
   },
   "daily": [
-    {
-      "date": "2026-10-31",
-      "pageLoads": 10
-    },
     {
       "date": "2026-11-01",
       "pageLoads": 10
@@ -92,11 +88,11 @@
     },
     {
       "date": "2026-11-21",
-      "pageLoads": 41
+      "pageLoads": 40
     },
     {
       "date": "2026-11-22",
-      "pageLoads": 45
+      "pageLoads": 44
     },
     {
       "date": "2026-11-23",
@@ -124,19 +120,23 @@
     },
     {
       "date": "2026-11-29",
-      "pageLoads": 60
+      "pageLoads": 61
+    },
+    {
+      "date": "2026-11-30",
+      "pageLoads": 0
     }
   ],
   "summary": {
-    "pageLoads": 1194,
-    "botPageLoads": 703,
-    "nonBotPageLoads": 491
+    "pageLoads": 1213,
+    "botPageLoads": 723,
+    "nonBotPageLoads": 490
   },
   "referrers": [
     {
       "host": "(none)",
-      "pageLoads": 1042,
-      "visits": 1042
+      "pageLoads": 1041,
+      "visits": 1041
     },
     {
       "host": "diamondgatebridge.com",

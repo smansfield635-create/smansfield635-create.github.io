@@ -1,9 +1,9 @@
 {
   "schema": "DGB_CLOUDFLARE_RUM_BRIDGE_V3",
-  "generatedAt": "2026-11-30T19:24:12Z",
+  "generatedAt": "2026-11-30T20:25:19Z",
   "window": {
-    "start": "2026-09-01T19:24:12Z",
-    "end": "2026-11-30T19:24:12Z"
+    "start": "2026-09-01T20:25:19Z",
+    "end": "2026-11-30T20:25:19Z"
   },
   "chunkDays": 1,
   "accounts": [
@@ -288,91 +288,61 @@
           }
         },
         {
-          "count": 10,
+          "count": 30,
           "dimensions": {
             "datetimeHour": "2026-09-07T21:00:00Z"
           }
         },
         {
-          "count": 10,
-          "dimensions": {
-            "datetimeHour": "2026-09-07T22:00:00Z"
-          }
-        },
-        {
-          "count": 10,
-          "dimensions": {
-            "datetimeHour": "2026-09-07T23:00:00Z"
-          }
-        },
-        {
-          "count": 10,
-          "dimensions": {
-            "datetimeHour": "2026-09-08T00:00:00Z"
-          }
-        },
-        {
-          "count": 10,
-          "dimensions": {
-            "datetimeHour": "2026-09-08T16:00:00Z"
-          }
-        },
-        {
-          "count": 10,
+          "count": 30,
           "dimensions": {
             "datetimeHour": "2026-09-08T18:00:00Z"
           }
         },
         {
-          "count": 30,
+          "count": 90,
           "dimensions": {
             "datetimeHour": "2026-09-08T19:00:00Z"
           }
         },
         {
-          "count": 50,
+          "count": 130,
           "dimensions": {
             "datetimeHour": "2026-09-08T20:00:00Z"
           }
         },
         {
-          "count": 30,
+          "count": 40,
           "dimensions": {
             "datetimeHour": "2026-09-08T21:00:00Z"
           }
         },
         {
-          "count": 50,
+          "count": 20,
           "dimensions": {
             "datetimeHour": "2026-09-08T22:00:00Z"
           }
         },
         {
-          "count": 40,
+          "count": 30,
           "dimensions": {
             "datetimeHour": "2026-09-08T23:00:00Z"
           }
         },
         {
-          "count": 40,
-          "dimensions": {
-            "datetimeHour": "2026-09-09T00:00:00Z"
-          }
-        },
-        {
-          "count": 20,
+          "count": 10,
           "dimensions": {
             "datetimeHour": "2026-09-09T01:00:00Z"
           }
         },
         {
-          "count": 10,
+          "count": 30,
           "dimensions": {
             "datetimeHour": "2026-09-09T02:00:00Z"
           }
         },
         {
-          "count": 30,
+          "count": 60,
           "dimensions": {
             "datetimeHour": "2026-09-09T03:00:00Z"
           }
@@ -380,19 +350,13 @@
         {
           "count": 20,
           "dimensions": {
-            "datetimeHour": "2026-09-09T04:00:00Z"
-          }
-        },
-        {
-          "count": 10,
-          "dimensions": {
             "datetimeHour": "2026-09-09T05:00:00Z"
           }
         },
         {
           "count": 10,
           "dimensions": {
-            "datetimeHour": "2026-09-09T16:00:00Z"
+            "datetimeHour": "2026-09-09T14:00:00Z"
           }
         },
         {
@@ -402,13 +366,19 @@
           }
         },
         {
-          "count": 80,
+          "count": 10,
           "dimensions": {
             "datetimeHour": "2026-09-09T18:00:00Z"
           }
         },
         {
           "count": 30,
+          "dimensions": {
+            "datetimeHour": "2026-09-09T19:00:00Z"
+          }
+        },
+        {
+          "count": 40,
           "dimensions": {
             "datetimeHour": "2026-09-09T20:00:00Z"
           }
@@ -1460,25 +1430,7 @@
         {
           "count": 10,
           "dimensions": {
-            "datetimeHour": "2026-09-28T20:00:00Z"
-          }
-        },
-        {
-          "count": 10,
-          "dimensions": {
-            "datetimeHour": "2026-09-28T22:00:00Z"
-          }
-        },
-        {
-          "count": 10,
-          "dimensions": {
-            "datetimeHour": "2026-09-29T00:00:00Z"
-          }
-        },
-        {
-          "count": 10,
-          "dimensions": {
-            "datetimeHour": "2026-09-29T03:00:00Z"
+            "datetimeHour": "2026-09-28T23:00:00Z"
           }
         },
         {
@@ -1490,13 +1442,7 @@
         {
           "count": 10,
           "dimensions": {
-            "datetimeHour": "2026-09-29T13:00:00Z"
-          }
-        },
-        {
-          "count": 10,
-          "dimensions": {
-            "datetimeHour": "2026-09-29T18:00:00Z"
+            "datetimeHour": "2026-09-29T06:00:00Z"
           }
         },
         {
@@ -1508,11 +1454,17 @@
         {
           "count": 10,
           "dimensions": {
-            "datetimeHour": "2026-09-29T23:00:00Z"
+            "datetimeHour": "2026-09-29T20:00:00Z"
           }
         },
         {
           "count": 10,
+          "dimensions": {
+            "datetimeHour": "2026-09-29T21:00:00Z"
+          }
+        },
+        {
+          "count": 60,
           "dimensions": {
             "datetimeHour": "2026-09-30T01:00:00Z"
           }
@@ -1520,13 +1472,25 @@
         {
           "count": 10,
           "dimensions": {
-            "datetimeHour": "2026-09-30T07:00:00Z"
+            "datetimeHour": "2026-09-30T12:00:00Z"
           }
         },
         {
           "count": 10,
           "dimensions": {
-            "datetimeHour": "2026-09-30T15:00:00Z"
+            "datetimeHour": "2026-09-30T13:00:00Z"
+          }
+        },
+        {
+          "count": 10,
+          "dimensions": {
+            "datetimeHour": "2026-09-30T14:00:00Z"
+          }
+        },
+        {
+          "count": 20,
+          "dimensions": {
+            "datetimeHour": "2026-09-30T17:00:00Z"
           }
         },
         {
@@ -1772,7 +1736,13 @@
         {
           "count": 10,
           "dimensions": {
-            "datetimeHour": "2026-10-09T06:00:00Z"
+            "datetimeHour": "2026-10-09T02:00:00Z"
+          }
+        },
+        {
+          "count": 20,
+          "dimensions": {
+            "datetimeHour": "2026-10-09T10:00:00Z"
           }
         },
         {
@@ -1890,7 +1860,7 @@
           }
         },
         {
-          "count": 10,
+          "count": 20,
           "dimensions": {
             "datetimeHour": "2026-10-12T22:00:00Z"
           }
@@ -1898,13 +1868,7 @@
         {
           "count": 10,
           "dimensions": {
-            "datetimeHour": "2026-10-13T01:00:00Z"
-          }
-        },
-        {
-          "count": 10,
-          "dimensions": {
-            "datetimeHour": "2026-10-13T18:00:00Z"
+            "datetimeHour": "2026-10-13T17:00:00Z"
           }
         },
         {
@@ -1916,31 +1880,13 @@
         {
           "count": 10,
           "dimensions": {
-            "datetimeHour": "2026-10-13T22:00:00Z"
-          }
-        },
-        {
-          "count": 10,
-          "dimensions": {
-            "datetimeHour": "2026-10-14T02:00:00Z"
-          }
-        },
-        {
-          "count": 10,
-          "dimensions": {
             "datetimeHour": "2026-10-14T03:00:00Z"
           }
         },
         {
           "count": 10,
           "dimensions": {
-            "datetimeHour": "2026-10-14T08:00:00Z"
-          }
-        },
-        {
-          "count": 10,
-          "dimensions": {
-            "datetimeHour": "2026-10-14T14:00:00Z"
+            "datetimeHour": "2026-10-14T04:00:00Z"
           }
         },
         {
@@ -2342,7 +2288,7 @@
         {
           "count": 10,
           "dimensions": {
-            "datetimeHour": "2026-11-01T20:00:00Z"
+            "datetimeHour": "2026-11-01T23:00:00Z"
           }
         },
         {
@@ -2354,25 +2300,31 @@
         {
           "count": 10,
           "dimensions": {
-            "datetimeHour": "2026-11-02T10:00:00Z"
+            "datetimeHour": "2026-11-02T13:00:00Z"
+          }
+        },
+        {
+          "count": 20,
+          "dimensions": {
+            "datetimeHour": "2026-11-02T23:00:00Z"
           }
         },
         {
           "count": 10,
           "dimensions": {
-            "datetimeHour": "2026-11-02T22:00:00Z"
+            "datetimeHour": "2026-11-03T05:00:00Z"
           }
         },
         {
           "count": 10,
           "dimensions": {
-            "datetimeHour": "2026-11-03T01:00:00Z"
+            "datetimeHour": "2026-11-03T14:00:00Z"
           }
         },
         {
           "count": 10,
           "dimensions": {
-            "datetimeHour": "2026-11-03T06:00:00Z"
+            "datetimeHour": "2026-11-03T17:00:00Z"
           }
         },
         {
@@ -2514,9 +2466,27 @@
           }
         },
         {
-          "count": 50,
+          "count": 10,
           "dimensions": {
             "datetimeHour": "2026-11-08T01:00:00Z"
+          }
+        },
+        {
+          "count": 10,
+          "dimensions": {
+            "datetimeHour": "2026-11-08T05:00:00Z"
+          }
+        },
+        {
+          "count": 10,
+          "dimensions": {
+            "datetimeHour": "2026-11-08T07:00:00Z"
+          }
+        },
+        {
+          "count": 10,
+          "dimensions": {
+            "datetimeHour": "2026-11-08T10:00:00Z"
           }
         },
         {
@@ -2769,12 +2739,6 @@
           "count": 10,
           "dimensions": {
             "datetimeHour": "2026-11-22T17:00:00Z"
-          }
-        },
-        {
-          "count": 4,
-          "dimensions": {
-            "datetimeHour": "2026-11-22T19:00:00Z"
           }
         },
         {
@@ -3903,6 +3867,18 @@
           "count": 1,
           "dimensions": {
             "datetimeHour": "2026-11-30T18:00:00Z"
+          }
+        },
+        {
+          "count": 1,
+          "dimensions": {
+            "datetimeHour": "2026-11-30T19:00:00Z"
+          }
+        },
+        {
+          "count": 2,
+          "dimensions": {
+            "datetimeHour": "2026-11-30T20:00:00Z"
           }
         }
       ]

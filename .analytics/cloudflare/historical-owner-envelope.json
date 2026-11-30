@@ -1,9 +1,9 @@
 {
   "schema": "DGB_HISTORICAL_OWNER_ENVELOPE_V1",
-  "generatedAt": "2026-11-30T07:30:43Z",
+  "generatedAt": "2026-11-30T08:33:02Z",
   "window": {
-    "start": "2026-09-01T07:30:43Z",
-    "end": "2026-11-30T07:30:43Z"
+    "start": "2026-09-01T08:33:02Z",
+    "end": "2026-11-30T08:33:02Z"
   },
   "knownOwnerFootprint": {
     "country": "US",
@@ -17,12 +17,12 @@
   },
   "interpretation": "Upper bound only: traffic outside this intersection is definitely not from the three known owner devices; traffic inside remains owner-compatible, not owner-proven.",
   "candidate": {
-    "pageLoads": 2250,
-    "visits": 610,
+    "pageLoads": 2260,
+    "visits": 620,
     "byDevice": {
       "tablet": {
-        "pageLoads": 2250,
-        "visits": 610
+        "pageLoads": 2260,
+        "visits": 620
       }
     },
     "byPath": {
@@ -190,6 +190,10 @@
         "pageLoads": 20,
         "visits": 0
       },
+      "/prototypes/abc-roofing/": {
+        "pageLoads": 10,
+        "visits": 10
+      },
       "/about-this-underdog/": {
         "pageLoads": 10,
         "visits": 0
@@ -205,8 +209,8 @@
         "visits": 260
       },
       "(none)": {
-        "pageLoads": 350,
-        "visits": 350
+        "pageLoads": 360,
+        "visits": 360
       }
     }
   }

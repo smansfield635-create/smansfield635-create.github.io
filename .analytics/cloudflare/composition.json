@@ -1,9 +1,9 @@
 {
   "schema": "DGB_CLOUDFLARE_RUM_COMPOSITION_V2",
-  "generatedAt": "2026-11-30T07:30:43Z",
+  "generatedAt": "2026-11-30T08:33:02Z",
   "window": {
-    "start": "2026-10-31T07:30:43Z",
-    "end": "2026-11-30T07:30:43Z"
+    "start": "2026-10-31T08:33:02Z",
+    "end": "2026-11-30T08:33:02Z"
   },
   "dimensions": {
     "requestPath": [
@@ -108,17 +108,17 @@
         "visits": 2
       },
       {
+        "value": "/coherence-diagnostic/",
+        "pageLoads": 2,
+        "visits": 2
+      },
+      {
         "value": "/nine-summits-of-love/",
         "pageLoads": 2,
         "visits": 2
       },
       {
         "value": "/showroom/globe/",
-        "pageLoads": 2,
-        "visits": 2
-      },
-      {
-        "value": "/coherence-diagnostic/",
         "pageLoads": 2,
         "visits": 2
       },
@@ -138,12 +138,12 @@
         "visits": 1
       },
       {
-        "value": "/laws/",
+        "value": "/site-guide/",
         "pageLoads": 1,
         "visits": 1
       },
       {
-        "value": "/site-guide/",
+        "value": "/laws/",
         "pageLoads": 1,
         "visits": 1
       },
@@ -249,23 +249,23 @@
     "userAgentOS": [
       {
         "value": "Linux",
-        "pageLoads": 757,
-        "visits": 745
+        "pageLoads": 797,
+        "visits": 785
       },
       {
         "value": "Windows",
-        "pageLoads": 254,
+        "pageLoads": 224,
         "visits": 124
       },
       {
         "value": "Android",
-        "pageLoads": 95,
-        "visits": 95
+        "pageLoads": 85,
+        "visits": 85
       },
       {
         "value": "Unknown",
-        "pageLoads": 56,
-        "visits": 56
+        "pageLoads": 46,
+        "visits": 46
       },
       {
         "value": "MacOSX",
@@ -324,8 +324,8 @@
     "siteTag": [
       {
         "value": "2599e14d0b404cc095e40d92300679b7",
-        "pageLoads": 1233,
-        "visits": 1120
+        "pageLoads": 1203,
+        "visits": 1090
       }
     ]
   }

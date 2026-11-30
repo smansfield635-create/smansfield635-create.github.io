@@ -1,9 +1,9 @@
 {
   "schema": "DGB_PUBLIC_ANALYTICS_V1",
-  "generatedAt": "2026-11-30T14:27:13Z",
+  "generatedAt": "2026-11-30T15:24:54Z",
   "window30d": {
-    "start": "2026-10-31T14:27:13Z",
-    "end": "2026-11-30T14:27:13Z"
+    "start": "2026-10-31T15:24:54Z",
+    "end": "2026-11-30T15:24:54Z"
   },
   "daily": [
     {
@@ -20,7 +20,7 @@
     },
     {
       "date": "2026-11-04",
-      "pageLoads": 60
+      "pageLoads": 70
     },
     {
       "date": "2026-11-05",
@@ -56,7 +56,7 @@
     },
     {
       "date": "2026-11-13",
-      "pageLoads": 10
+      "pageLoads": 30
     },
     {
       "date": "2026-11-14",
@@ -72,11 +72,11 @@
     },
     {
       "date": "2026-11-17",
-      "pageLoads": 70
+      "pageLoads": 50
     },
     {
       "date": "2026-11-18",
-      "pageLoads": 50
+      "pageLoads": 40
     },
     {
       "date": "2026-11-19",
@@ -124,19 +124,19 @@
     },
     {
       "date": "2026-11-30",
-      "pageLoads": 15
+      "pageLoads": 16
     }
   ],
   "summary": {
-    "pageLoads": 1204,
-    "botPageLoads": 713,
+    "pageLoads": 1205,
+    "botPageLoads": 714,
     "nonBotPageLoads": 491
   },
   "referrers": [
     {
       "host": "(none)",
-      "pageLoads": 1032,
-      "visits": 1032
+      "pageLoads": 1053,
+      "visits": 1053
     },
     {
       "host": "diamondgatebridge.com",
@@ -157,8 +157,8 @@
   "topPages": [
     {
       "path": "/analytics/",
-      "pageLoads": 606,
-      "visits": 606
+      "pageLoads": 607,
+      "visits": 607
     },
     {
       "path": "/showroom/globe/h-earth/",
@@ -187,8 +187,8 @@
     },
     {
       "path": "/nine-summits/universe/",
-      "pageLoads": 32,
-      "visits": 32
+      "pageLoads": 42,
+      "visits": 42
     },
     {
       "path": "/graphics-engine/sculpt-lab/",

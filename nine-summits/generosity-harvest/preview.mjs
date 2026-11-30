@@ -5,18 +5,13 @@ const REFERENCE_DURATION=30.8;
 // Frozen source coordinates: x=[1045,1280], y=[380,439], horizontal |dx| <= 3px, base y=439.
 // Three feathered sections of one region, each sheared about the same fixed base (not a translated crop).
 function createWheatMotion(view,art,canvas){
- const ns='http://www.w3.org/2000/svg', make=(tag,attrs)=>{const el=document.createElementNS(ns,tag);for(const [k,v] of Object.entries(attrs))el.setAttribute(k,String(v));return el};
- const layer=make('svg',{viewBox:'0 0 1672 941',preserveAspectRatio:'none','aria-hidden':'true','data-harvest-wheat':'v1',focusable:'false'});
- Object.assign(layer.style,{position:'absolute',inset:'0',width:'100%',height:'100%',pointerEvents:'none',overflow:'hidden',visibility:'hidden'});
- const defs=make('defs',{});layer.append(defs);
- const source=make('image',{id:'harvest-wheat-original-v1',href:art.src,x:0,y:0,width:1672,height:941,preserveAspectRatio:'none'});defs.append(source);
- const fade=make('radialGradient',{id:'harvest-wheat-feather-v1',cx:'50%',cy:'50%',r:'50%'});
- for(const [offset,opacity] of [[0,1],[.64,1],[.83,.55],[1,0]])fade.append(make('stop',{offset,'stop-color':'white','stop-opacity':opacity}));defs.append(fade);
- const sections=[[1045,1124,2.7,0],[1124,1201,3,1.7],[1201,1280,2.4,3.2]];
- const uses=sections.map(([left,right,amplitude,phase],i)=>{
-  const id='harvest-wheat-mask-v1-'+i,mask=make('mask',{id,maskUnits:'userSpaceOnUse',maskContentUnits:'userSpaceOnUse',x:left,y:380,width:right-left,height:59,'mask-type':'alpha'});
-  mask.append(make('rect',{x:left,y:380,width:right-left,height:59,fill:'url(#harvest-wheat-feather-v1)'}));defs.append(mask);
-  const group=make('g',{mask:'url(#'+id+')'}),use=make('use',{href:'#harvest-wheat-original-v1'});group.append(use);layer.append(group);return {use,amplitude,phase};
+ const layer=document.createElement('div');layer.setAttribute('aria-hidden','true');layer.setAttribute('data-harvest-wheat','v1');
+ Object.assign(layer.style,{position:'absolute',left:`${1045/1672*100}%`,top:`${380/941*100}%`,width:`${235/1672*100}%`,height:`${59/941*100}%`,pointerEvents:'none',overflow:'hidden',visibility:'hidden'});
+ const sections=[[1045,1124,2.7,0],[1124,1201,3,1.7],[1201,1280,2.4,3.2]].map(([left,right,amplitude,phase])=>{
+  const width=right-left,pad=4,cropWidth=width+2*pad,mask=document.createElement('div'),crop=document.createElement('div');
+  Object.assign(mask.style,{position:'absolute',left:`${(left-1045)/235*100}%`,top:'0',width:`${width/235*100}%`,height:'100%',overflow:'hidden',maskImage:'radial-gradient(ellipse closest-side at center,white 0%,white 64%,rgba(255,255,255,.55) 83%,transparent 100%)',maskMode:'alpha'});
+  Object.assign(crop.style,{position:'absolute',left:`${-pad/width*100}%`,top:'0',width:`${cropWidth/width*100}%`,height:'100%',backgroundImage:`url("${art.src}")`,backgroundSize:`${1672/cropWidth*100}% ${941/59*100}%`,backgroundPosition:`${(left-pad)/(1672-cropWidth)*100}% ${380/(941-59)*100}%`,backgroundRepeat:'no-repeat',transformOrigin:'0 100%',willChange:'transform'});
+  mask.append(crop);layer.append(mask);return {crop,amplitude,phase};
  });
  view.insertBefore(layer,canvas);
  let previous=-1,visible=false;
@@ -24,10 +19,11 @@ function createWheatMotion(view,art,canvas){
   const show=enabled&&seconds>0;
   if(show!==visible){layer.style.visibility=show?'visible':'hidden';visible=show;}
   if(!show||seconds===previous)return;
-  previous=seconds;
-  // Two low-frequency waves with different phase per section; the onset is continuous at t=0.
-  const onset=Math.min(1,seconds/1.5);
-  for(const {use,amplitude,phase} of uses){const dx=amplitude*onset*(.72*Math.sin(1.48*seconds+phase)+.28*Math.sin(.69*seconds+phase*.53));const shear=-dx/59;use.setAttribute('transform',`matrix(1 0 ${shear} 1 ${-439*shear} 0)`);}
+  previous=seconds;const onset=Math.min(1,seconds/1.5);
+  for(const {crop,amplitude,phase} of sections){
+   const dx=amplitude*onset*(.72*Math.sin(1.48*seconds+phase)+.28*Math.sin(.69*seconds+phase*.53)),shear=-dx/59;
+   crop.style.transform=`matrix(1,0,${shear},1,0,0)`;
+  }
  };
 }
 

@@ -1,6 +1,6 @@
 // Gen3501: authenticate exact first-party module and unchanged artwork before attachment.
 // Legacy loader is retained only for the existing rollback consumer.
-const manifestHash='30a4836fefa19cd668753fe54abfe57340480cae995473af5ccb31b18269962c';
+const manifestHash='a6e13ef5977cc11f8591c14816f000e45e1e9848b227ebcc85e9fcbcbf11064a';
 const modulePaths=['preview.mjs','harvest.motion.js','behavior-program.v1.mjs','behavior-autonomy.v1.mjs','behavior-repertoire.v1.mjs','behavior-encounter.v1.mjs','articulated284-adapter.refined.private.mjs','../../assets/engine/dgb.native-character-clips.v1.mjs','../../assets/engine/dgb.native-character-gait-coordinator.v1.mjs','../../assets/engine/dgb.native-character-ik-contact.v1.mjs','../../assets/engine/dgb.native-character-pose-composer.v1.mjs','../../assets/engine/dgb.native-character-skeleton.v1.mjs','../../assets/engine/dgb.native-character-skinning.v1.mjs','../../assets/engine/dgb.native-frame-pipeline.v1.mjs','../../assets/engine/dgb.native-material-light.v1.mjs','../../assets/engine/dgb.native-scene-spatial.v1.mjs','../../assets/engine/dgb.native-webgl-device.v1.mjs'];
 const legacyAllowed=['art.png','hop-poses.json','source/scene.gltf','source/scene.bin','source/textures/Main_baseColor.png'];
 const fail=(why)=>{throw Error('HARVEST_ASSET_'+why)};

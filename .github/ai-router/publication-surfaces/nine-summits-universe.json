@@ -102,7 +102,7 @@
       "path": "/nine-summits/generosity-harvest/integrity.mjs",
       "includes": [
         "authenticateFirstPartyAssets",
-        "30a4836fefa19cd668753fe54abfe57340480cae995473af5ccb31b18269962c",
+        "a6e13ef5977cc11f8591c14816f000e45e1e9848b227ebcc85e9fcbcbf11064a",
         "DEPENDENCY_HASH_"
       ],
       "excludes": []

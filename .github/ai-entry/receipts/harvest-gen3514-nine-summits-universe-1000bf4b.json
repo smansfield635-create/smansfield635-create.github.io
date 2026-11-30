@@ -1,0 +1,25 @@
+{
+  "schema": "AI_ENTRY_WORKFLOW_DISPATCH_RECEIPT_v1",
+  "result": "NATIVE_WORKFLOW_DISPATCH_ACCEPTED_AND_RUN_RESOLVED",
+  "requestId": "harvest-gen3514-nine-summits-universe-1000bf4b",
+  "capabilityId": "PUBLICATION_FAST_PREFLIGHT",
+  "repository": "smansfield635-create/smansfield635-create.github.io",
+  "transportPullRequest": 7736,
+  "requestBranch": "ai-dispatch-request-harvest-gen3514-nine-summits-universe-1000bf4b",
+  "requestCommit": "c487568c93df591a13ad324bb4ebc3391e149951",
+  "requestCommitParent": "c57a1f8d595347e0aa7fd12f2cca382090b3fe52",
+  "requestParentWasCurrent": true,
+  "currentMainSha": "c57a1f8d595347e0aa7fd12f2cca382090b3fe52",
+  "workflow": "publication-preflight-v1.yml",
+  "ref": "main",
+  "inputs": {
+    "target_sha": "1000bf4bba7892560ad300d2ff1d51a36fc640fa",
+    "surface_id": "nine-summits-universe"
+  },
+  "bridgeRunId": "46533247804",
+  "dispatchedRunId": 46533335123,
+  "dispatchedRunUrl": "https://github.com/smansfield635-create/smansfield635-create.github.io/actions/runs/46533335123",
+  "dispatchedRunHeadSha": "c57a1f8d595347e0aa7fd12f2cca382090b3fe52",
+  "dispatchedAt": "2026-11-30T23:05:16.777Z",
+  "resolvedAt": "2026-11-30T23:05:23.936Z"
+}

@@ -7,9 +7,11 @@ const REFERENCE_DURATION=30.8;
 function createWheatMotion(view,art,canvas){
  const layer=document.createElement('div');layer.setAttribute('aria-hidden','true');layer.setAttribute('data-harvest-wheat','v1');
  Object.assign(layer.style,{position:'absolute',left:`${1045/1672*100}%`,top:`${380/941*100}%`,width:`${235/1672*100}%`,height:`${59/941*100}%`,pointerEvents:'none',overflow:'hidden',visibility:'hidden'});
+ const feather='radial-gradient(ellipse closest-side at center,white 0%,white 64%,rgba(255,255,255,.55) 83%,transparent 98%,transparent 100%)';
+ Object.assign(layer.style,{maskImage:[feather,feather,feather].join(','),maskSize:`${79/235*100}% 100%,${77/235*100}% 100%,${79/235*100}% 100%`,maskPosition:'0% 0%,50% 0%,100% 0%',maskRepeat:'no-repeat',maskMode:'alpha'});
  const sections=[[1045,1124,2.7,0],[1124,1201,3,1.7],[1201,1280,2.4,3.2]].map(([left,right,amplitude,phase])=>{
   const width=right-left,pad=4,cropWidth=width+2*pad,mask=document.createElement('div'),crop=document.createElement('div');
-  Object.assign(mask.style,{position:'absolute',left:`${(left-1045)/235*100}%`,top:'0',width:`${width/235*100}%`,height:'100%',overflow:'hidden',maskImage:'radial-gradient(ellipse closest-side at center,white 0%,white 64%,rgba(255,255,255,.55) 83%,transparent 100%)',maskMode:'alpha'});
+  Object.assign(mask.style,{position:'absolute',left:`${(left-1045)/235*100}%`,top:'0',width:`${width/235*100}%`,height:'100%',overflow:'hidden'});
   Object.assign(crop.style,{position:'absolute',left:`${-pad/width*100}%`,top:'0',width:`${cropWidth/width*100}%`,height:'100%',backgroundImage:`url("${art.src}")`,backgroundSize:`${1672/cropWidth*100}% ${941/59*100}%`,backgroundPosition:`${(left-pad)/(1672-cropWidth)*100}% ${380/(941-59)*100}%`,backgroundRepeat:'no-repeat',transformOrigin:'0 100%',willChange:'transform'});
   mask.append(crop);layer.append(mask);return {crop,amplitude,phase};
  });

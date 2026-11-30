@@ -3446,6 +3446,50 @@
       "scopeHash": "14ee2a45e72793f4571d96741046903537a355701e63863da289d39a3f865a57",
       "state": "ADMITTED_LOCKED"
     },
+    "15273b3b01287f5134204a3d262aaf697a9e906481efa0b31388944d991f5ef9": {
+      "authorityProvenance": {
+        "authorityIdentity": {
+          "governingHead": "fb5a401a9c512d2cc1b78907542c17cc37653bd8",
+          "lockGeneration": 3511,
+          "lockScope": "NINE_SUMMITS:GENEROSITY_HARVEST:ENVIRONMENTAL_VITALITY:FOREGROUND_FOLIAGE_DAYLIGHT",
+          "operationId": "DGB_HARVEST_ENVIRONMENTAL_VITALITY_FOLIAGE_DAYLIGHT_20261130_001",
+          "procedureLocatorDigest": "73bc0342b702afe0e383108389e06d6d6ecf15fdd1e0a29d01b7a8c9c3cdeece",
+          "requestDigest": "6520cef3d4242645b210742ef1898716031478076cf3e986c0ffa626f7153172",
+          "scopeHash": "15273b3b01287f5134204a3d262aaf697a9e906481efa0b31388944d991f5ef9"
+        },
+        "bindingDigest": "3f29f6c9b69c1e1a368ac741f194242bf6be5b949c7a449d69cf3930f88f02a8",
+        "invocation": {
+          "commentAuthorAssociation": "OWNER",
+          "commentAuthorLogin": "smansfield635-create",
+          "commentBodySha256": "9524f70347c5ac58ac9b4a9ca15c4646bfe7bc0fb1180b5cbd752970bdca5373",
+          "commentId": 7267787967,
+          "dispatchActorLogin": "github-actions[bot]",
+          "eventAction": "dispatched",
+          "eventName": "workflow_dispatch",
+          "issueNumber": 7163,
+          "marker": "CANONICAL_OPERATION_INTAKE_REQUEST_V1",
+          "repository": "smansfield635-create/smansfield635-create.github.io",
+          "schema": "REPOSITORY_OPERATION_AUTHORITY_INVOCATION_v1",
+          "workflowRef": "smansfield635-create/smansfield635-create.github.io/.github/workflows/canonical-operation-intake-transport-v1.yml@refs/heads/main",
+          "workflowRunAttempt": 1,
+          "workflowRunId": 46346348610,
+          "workflowSha": "fb5a401a9c512d2cc1b78907542c17cc37653bd8"
+        },
+        "lineageAnchorCommitSha": "ad6e504e3467058fde9b0daacafa783c52c743b2",
+        "origin": "CANONICAL_INTAKE",
+        "schema": "REPOSITORY_OPERATION_AUTHORITY_PROVENANCE_v1"
+      },
+      "governingHead": "fb5a401a9c512d2cc1b78907542c17cc37653bd8",
+      "lockGeneration": 3511,
+      "lockScope": "NINE_SUMMITS:GENEROSITY_HARVEST:ENVIRONMENTAL_VITALITY:FOREGROUND_FOLIAGE_DAYLIGHT",
+      "operationId": "DGB_HARVEST_ENVIRONMENTAL_VITALITY_FOLIAGE_DAYLIGHT_20261130_001",
+      "procedureLocatorDigest": "73bc0342b702afe0e383108389e06d6d6ecf15fdd1e0a29d01b7a8c9c3cdeece",
+      "released": false,
+      "requestDigest": "6520cef3d4242645b210742ef1898716031478076cf3e986c0ffa626f7153172",
+      "schema": "REPOSITORY_OPERATION_LOCK_v1",
+      "scopeHash": "15273b3b01287f5134204a3d262aaf697a9e906481efa0b31388944d991f5ef9",
+      "state": "ADMITTED_LOCKED"
+    },
     "1559d75062df8a40b3ef12b71793346c9a87053597d1ff75209723a4217668a8": {
       "governingHead": "86db4bdf2b1efdedc5b7af1a222f28578ef30311",
       "lockGeneration": 657,
@@ -41246,7 +41290,7 @@
   "allowedChangedPaths": [
     ".github/operation-intake/active-operation-ledger.v1.json"
   ],
-  "lockGeneration": 3510,
+  "lockGeneration": 3511,
   "lockRef": "refs/heads/operation-locks/repository-operation-intake-v1",
   "schema": "REPOSITORY_ACTIVE_OPERATION_LEDGER_v1",
   "terminalHistory": [

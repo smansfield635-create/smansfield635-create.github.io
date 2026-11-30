@@ -1,9 +1,9 @@
 {
   "schema": "DGB_PUBLIC_ANALYTICS_V1",
-  "generatedAt": "2026-11-30T18:30:06Z",
+  "generatedAt": "2026-11-30T19:24:12Z",
   "window30d": {
-    "start": "2026-10-31T18:30:06Z",
-    "end": "2026-11-30T18:30:06Z"
+    "start": "2026-10-31T19:24:12Z",
+    "end": "2026-11-30T19:24:12Z"
   },
   "daily": [
     {
@@ -12,11 +12,11 @@
     },
     {
       "date": "2026-11-02",
-      "pageLoads": 50
+      "pageLoads": 30
     },
     {
       "date": "2026-11-03",
-      "pageLoads": 30
+      "pageLoads": 20
     },
     {
       "date": "2026-11-04",
@@ -36,7 +36,7 @@
     },
     {
       "date": "2026-11-08",
-      "pageLoads": 50
+      "pageLoads": 60
     },
     {
       "date": "2026-11-09",
@@ -92,7 +92,7 @@
     },
     {
       "date": "2026-11-22",
-      "pageLoads": 42
+      "pageLoads": 37
     },
     {
       "date": "2026-11-23",
@@ -124,23 +124,23 @@
     },
     {
       "date": "2026-11-30",
-      "pageLoads": 19
+      "pageLoads": 20
     }
   ],
   "summary": {
-    "pageLoads": 1200,
-    "botPageLoads": 710,
+    "pageLoads": 1226,
+    "botPageLoads": 736,
     "nonBotPageLoads": 490
   },
   "referrers": [
     {
       "host": "(none)",
-      "pageLoads": 1048,
-      "visits": 1048
+      "pageLoads": 954,
+      "visits": 954
     },
     {
       "host": "diamondgatebridge.com",
-      "pageLoads": 113,
+      "pageLoads": 103,
       "visits": 0
     },
     {
@@ -149,29 +149,34 @@
       "visits": 36
     },
     {
+      "host": "www.facebook.com",
+      "pageLoads": 10,
+      "visits": 10
+    },
+    {
       "host": "www.google.com",
-      "pageLoads": 3,
-      "visits": 3
+      "pageLoads": 2,
+      "visits": 2
     }
   ],
   "topPages": [
     {
       "path": "/analytics/",
-      "pageLoads": 608,
-      "visits": 608
+      "pageLoads": 578,
+      "visits": 578
     },
     {
       "path": "/showroom/globe/h-earth/",
-      "pageLoads": 180,
-      "visits": 90
+      "pageLoads": 200,
+      "visits": 110
     },
     {
-      "path": "/products/education/personal-training/course.html",
+      "path": "/products/education/personal-training/",
       "pageLoads": 80,
       "visits": 80
     },
     {
-      "path": "/products/education/personal-training/",
+      "path": "/products/education/personal-training/course.html",
       "pageLoads": 80,
       "visits": 80
     },
@@ -187,13 +192,13 @@
     },
     {
       "path": "/nine-summits/universe/",
-      "pageLoads": 32,
-      "visits": 32
+      "pageLoads": 22,
+      "visits": 22
     },
     {
-      "path": "/graphics-engine/sculpt-lab/",
-      "pageLoads": 14,
-      "visits": 14
+      "path": "/showroom/globe/earth/",
+      "pageLoads": 20,
+      "visits": 20
     }
   ],
   "ownerMeasurement": {

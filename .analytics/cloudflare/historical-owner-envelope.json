@@ -1,9 +1,9 @@
 {
   "schema": "DGB_HISTORICAL_OWNER_ENVELOPE_V1",
-  "generatedAt": "2026-11-30T21:24:46Z",
+  "generatedAt": "2026-11-30T22:26:36Z",
   "window": {
-    "start": "2026-09-01T21:24:46Z",
-    "end": "2026-11-30T21:24:46Z"
+    "start": "2026-09-01T22:26:36Z",
+    "end": "2026-11-30T22:26:36Z"
   },
   "knownOwnerFootprint": {
     "country": "US",
@@ -17,12 +17,12 @@
   },
   "interpretation": "Upper bound only: traffic outside this intersection is definitely not from the three known owner devices; traffic inside remains owner-compatible, not owner-proven.",
   "candidate": {
-    "pageLoads": 2180,
-    "visits": 620,
+    "pageLoads": 2190,
+    "visits": 610,
     "byDevice": {
       "tablet": {
-        "pageLoads": 2180,
-        "visits": 620
+        "pageLoads": 2190,
+        "visits": 610
       }
     },
     "byPath": {
@@ -35,8 +35,8 @@
         "visits": 0
       },
       "/": {
-        "pageLoads": 380,
-        "visits": 290
+        "pageLoads": 360,
+        "visits": 270
       },
       "/h-earth-live-6d18e158/showroom/globe/h-earth/index.html": {
         "pageLoads": 10,
@@ -71,7 +71,7 @@
         "visits": 0
       },
       "/showroom/globe/audralia/": {
-        "pageLoads": 50,
+        "pageLoads": 40,
         "visits": 10
       },
       "/showroom/story/invitation/": {
@@ -107,8 +107,16 @@
         "visits": 0
       },
       "/campaigns/consider-the-energy/": {
-        "pageLoads": 190,
-        "visits": 10
+        "pageLoads": 200,
+        "visits": 20
+      },
+      "/showroom/globe/hearth/": {
+        "pageLoads": 20,
+        "visits": 0
+      },
+      "/showroom/globe/h-earth/diagnostic/": {
+        "pageLoads": 10,
+        "visits": 0
       },
       "/campaigns/rob/": {
         "pageLoads": 10,
@@ -118,16 +126,16 @@
         "pageLoads": 40,
         "visits": 30
       },
+      "/products/on-your-side-ai/": {
+        "pageLoads": 30,
+        "visits": 0
+      },
       "/products/": {
         "pageLoads": 30,
         "visits": 10
       },
       "/evidence/": {
         "pageLoads": 10,
-        "visits": 0
-      },
-      "/products/on-your-side-ai/": {
-        "pageLoads": 30,
         "visits": 0
       },
       "/products/archcoin/receivable/": {
@@ -181,16 +189,16 @@
     },
     "byReferer": {
       "diamondgatebridge.com": {
-        "pageLoads": 1560,
+        "pageLoads": 1580,
         "visits": 0
       },
       "www.google.com": {
-        "pageLoads": 270,
-        "visits": 270
+        "pageLoads": 250,
+        "visits": 250
       },
       "(none)": {
-        "pageLoads": 350,
-        "visits": 350
+        "pageLoads": 360,
+        "visits": 360
       }
     }
   }

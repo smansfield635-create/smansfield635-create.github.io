@@ -1,0 +1,25 @@
+{
+  "schema": "AI_ENTRY_WORKFLOW_DISPATCH_RECEIPT_v1",
+  "result": "NATIVE_WORKFLOW_DISPATCH_ACCEPTED_AND_RUN_RESOLVED",
+  "requestId": "harvest-gen3513-preflight-bce6c59f",
+  "capabilityId": "PUBLICATION_FAST_PREFLIGHT",
+  "repository": "smansfield635-create/smansfield635-create.github.io",
+  "transportPullRequest": 7731,
+  "requestBranch": "ai-dispatch-request-harvest-gen3513-preflight-bce6c59f",
+  "requestCommit": "fb23a495a9fb7f66f9c3f75f35b54c5fd1cb52b1",
+  "requestCommitParent": "bce6c59f315d994eae3a4c5651dc304f9af3a6f7",
+  "requestParentWasCurrent": true,
+  "currentMainSha": "bce6c59f315d994eae3a4c5651dc304f9af3a6f7",
+  "workflow": "publication-preflight-v1.yml",
+  "ref": "main",
+  "inputs": {
+    "target_sha": "ab3107c9924a16fb91d4ac14abbf20d5b525523e",
+    "surface_id": "generosity-harvest"
+  },
+  "bridgeRunId": "46500792873",
+  "dispatchedRunId": 46500820234,
+  "dispatchedRunUrl": "https://github.com/smansfield635-create/smansfield635-create.github.io/actions/runs/46500820234",
+  "dispatchedRunHeadSha": "bce6c59f315d994eae3a4c5651dc304f9af3a6f7",
+  "dispatchedAt": "2026-11-30T19:57:18.306Z",
+  "resolvedAt": "2026-11-30T19:57:27.640Z"
+}

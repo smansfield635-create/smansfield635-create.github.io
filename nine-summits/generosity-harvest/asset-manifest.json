@@ -162,8 +162,8 @@
       "sha256": "34b7a346bab2b44fdea2ba981bd3327a54330bfcc6d820c0f9671eb876720d6c"
     },
     "harvest.motion.js": {
-      "bytes": 488170,
-      "sha256": "881a4a1ab9a5d97888049af65349250ec9aff4492379a088eecf5660055110f1"
+      "bytes": 488650,
+      "sha256": "3751a030b400f22650f0dcbff46510524fe525645ad813364169e9471a44843d"
     },
     "behavior-program.v1.mjs": {
       "bytes": 10964,

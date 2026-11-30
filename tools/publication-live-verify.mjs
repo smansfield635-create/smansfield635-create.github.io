@@ -136,7 +136,7 @@ export const runDeclaredInteractions=async(page,interactions)=>{
           if(!stage||!world||!hud||!frame||!view)return {ok:false,reason:'MISSING_LAYOUT'};
           const r=stage.getBoundingClientRect(),w=world.getBoundingClientRect(),f=frame.getBoundingClientRect(),c=view.getBoundingClientRect(),h=hud.getBoundingClientRect(),eps=2;
           const fills=(a,b)=>Math.abs(a.left-b.left)<=eps&&Math.abs(a.top-b.top)<=eps&&Math.abs(a.width-b.width)<=eps&&Math.abs(a.height-b.height)<=eps;
-          const portrait=f.width<=f.height;const cover=c.left<=eps&&c.right>=f.width-eps&&c.bottom>=f.height-eps&&(portrait?c.height>=.77*f.height&&c.height<=.81*f.height:c.top<=eps);const sky=doc.defaultView.getComputedStyle(doc.querySelector('main'),'::before');const backdrop=portrait?sky.backgroundImage.includes('art.png')&&sky.filter==='none':true;const compact=h.height<=.12*w.height&&hud.dataset.collapsed==='true'&&!document.querySelector('#harvest-motion-toggle');
+          const portrait=f.width<=f.height;const cover=c.left<=eps&&c.right>=f.width-eps&&c.bottom>=f.height-eps&&c.top<=eps;const sky=doc.defaultView.getComputedStyle(doc.querySelector('main'),'::before');const backdrop=portrait?sky.backgroundImage==='none':true;const compact=h.height<=.12*w.height&&hud.dataset.collapsed==='true'&&!document.querySelector('#harvest-motion-toggle');
           const fixedAspect=Math.abs(c.width/c.height-1672/941)<.005;
           const overlay=getComputedStyle(hud).position==='absolute'&&h.left>=w.left-eps&&h.right<=w.right+eps&&h.top>=w.top-eps&&h.bottom<=w.bottom+eps;
           const hidden=doc.defaultView.getComputedStyle(doc.querySelector('.controls')).display==='none';

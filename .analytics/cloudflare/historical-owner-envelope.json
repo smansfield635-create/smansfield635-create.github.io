@@ -1,9 +1,9 @@
 {
   "schema": "DGB_HISTORICAL_OWNER_ENVELOPE_V1",
-  "generatedAt": "2026-11-30T22:26:36Z",
+  "generatedAt": "2026-11-30T23:24:57Z",
   "window": {
-    "start": "2026-09-01T22:26:36Z",
-    "end": "2026-11-30T22:26:36Z"
+    "start": "2026-09-01T23:24:57Z",
+    "end": "2026-11-30T23:24:57Z"
   },
   "knownOwnerFootprint": {
     "country": "US",
@@ -17,17 +17,17 @@
   },
   "interpretation": "Upper bound only: traffic outside this intersection is definitely not from the three known owner devices; traffic inside remains owner-compatible, not owner-proven.",
   "candidate": {
-    "pageLoads": 2190,
-    "visits": 610,
+    "pageLoads": 2330,
+    "visits": 600,
     "byDevice": {
       "tablet": {
-        "pageLoads": 2190,
-        "visits": 610
+        "pageLoads": 2330,
+        "visits": 600
       }
     },
     "byPath": {
       "/about/": {
-        "pageLoads": 40,
+        "pageLoads": 60,
         "visits": 0
       },
       "/door/": {
@@ -35,28 +35,24 @@
         "visits": 0
       },
       "/": {
-        "pageLoads": 360,
-        "visits": 270
+        "pageLoads": 320,
+        "visits": 260
+      },
+      "/showroom/": {
+        "pageLoads": 10,
+        "visits": 0
       },
       "/h-earth-live-6d18e158/showroom/globe/h-earth/index.html": {
         "pageLoads": 10,
         "visits": 0
       },
       "/characters/": {
-        "pageLoads": 40,
+        "pageLoads": 50,
         "visits": 20
       },
       "/showroom/globe/h-earth/": {
-        "pageLoads": 50,
+        "pageLoads": 70,
         "visits": 10
-      },
-      "/evidence/agentic-frontier/": {
-        "pageLoads": 30,
-        "visits": 0
-      },
-      "/showroom/": {
-        "pageLoads": 10,
-        "visits": 0
       },
       "/index.html": {
         "pageLoads": 30,
@@ -66,12 +62,20 @@
         "pageLoads": 10,
         "visits": 0
       },
+      "/build/": {
+        "pageLoads": 20,
+        "visits": 0
+      },
       "/preview/compass/holographic-orientation-v1/full/": {
         "pageLoads": 10,
         "visits": 0
       },
+      "/evidence/agentic-frontier/": {
+        "pageLoads": 10,
+        "visits": 0
+      },
       "/showroom/globe/audralia/": {
-        "pageLoads": 40,
+        "pageLoads": 70,
         "visits": 10
       },
       "/showroom/story/invitation/": {
@@ -99,11 +103,7 @@
         "visits": 0
       },
       "/showroom/globe/h-earth/awards/": {
-        "pageLoads": 460,
-        "visits": 0
-      },
-      "/build/": {
-        "pageLoads": 10,
+        "pageLoads": 580,
         "visits": 0
       },
       "/campaigns/consider-the-energy/": {
@@ -119,23 +119,15 @@
         "visits": 0
       },
       "/campaigns/rob/": {
-        "pageLoads": 10,
+        "pageLoads": 30,
         "visits": 0
       },
       "/products/on-your-side-ai/native-chat/": {
-        "pageLoads": 40,
+        "pageLoads": 50,
         "visits": 30
       },
       "/products/on-your-side-ai/": {
-        "pageLoads": 30,
-        "visits": 0
-      },
-      "/products/": {
-        "pageLoads": 30,
-        "visits": 10
-      },
-      "/evidence/": {
-        "pageLoads": 10,
+        "pageLoads": 20,
         "visits": 0
       },
       "/products/archcoin/receivable/": {
@@ -145,6 +137,10 @@
       "/products/archcoin/contract/": {
         "pageLoads": 40,
         "visits": 0
+      },
+      "/products/": {
+        "pageLoads": 20,
+        "visits": 10
       },
       "/products/archcoin/allocation/": {
         "pageLoads": 10,
@@ -181,20 +177,16 @@
       "/prototypes/abc-roofing/": {
         "pageLoads": 10,
         "visits": 10
-      },
-      "/about-this-underdog/": {
-        "pageLoads": 10,
-        "visits": 0
       }
     },
     "byReferer": {
       "diamondgatebridge.com": {
-        "pageLoads": 1580,
+        "pageLoads": 1730,
         "visits": 0
       },
       "www.google.com": {
-        "pageLoads": 250,
-        "visits": 250
+        "pageLoads": 240,
+        "visits": 240
       },
       "(none)": {
         "pageLoads": 360,

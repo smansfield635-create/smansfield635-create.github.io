@@ -25347,6 +25347,50 @@
       "scopeHash": "9fb3ff1bf7ac8a538f8430f010bb57b87352852e8d9f61f11ef4d679ad67b4f1",
       "state": "ADMITTED_LOCKED"
     },
+    "9fe455532c6e7147c557d0e9ab7023855ed94976878184488d682960bc6114f2": {
+      "authorityProvenance": {
+        "authorityIdentity": {
+          "governingHead": "f8d49b74f2da6b6139b85fe50db83fd5dbd65d2c",
+          "lockGeneration": 3513,
+          "lockScope": "NINE_SUMMITS:GENEROSITY_HARVEST:ENVIRONMENTAL_VITALITY:INTEGRATED_ATMOSPHERE_CLOUD_FLOCK",
+          "operationId": "DGB_HARVEST_INTEGRATED_ATMOSPHERE_CLOUD_FLOCK_20261130_001",
+          "procedureLocatorDigest": "2d824ed09073c341254a5bb5f9cb3646474619288f90068f873c6faac5cba931",
+          "requestDigest": "e0d7e6c5003b9cecbef5c92d18afe31251303aafaf3cff1c344b2a108a148af7",
+          "scopeHash": "9fe455532c6e7147c557d0e9ab7023855ed94976878184488d682960bc6114f2"
+        },
+        "bindingDigest": "0776be685d97c607dc86f146512d4ff7765259f90678796c735e41f85afe79df",
+        "invocation": {
+          "commentAuthorAssociation": "OWNER",
+          "commentAuthorLogin": "smansfield635-create",
+          "commentBodySha256": "5ac591457d2a523be643b280ce32f20424b5acdb59e69ec8a6f31baa7f2beccc",
+          "commentId": 7285866712,
+          "dispatchActorLogin": "github-actions[bot]",
+          "eventAction": "dispatched",
+          "eventName": "workflow_dispatch",
+          "issueNumber": 7163,
+          "marker": "CANONICAL_OPERATION_INTAKE_REQUEST_V1",
+          "repository": "smansfield635-create/smansfield635-create.github.io",
+          "schema": "REPOSITORY_OPERATION_AUTHORITY_INVOCATION_v1",
+          "workflowRef": "smansfield635-create/smansfield635-create.github.io/.github/workflows/canonical-operation-intake-transport-v1.yml@refs/heads/main",
+          "workflowRunAttempt": 1,
+          "workflowRunId": 46470572167,
+          "workflowSha": "f8d49b74f2da6b6139b85fe50db83fd5dbd65d2c"
+        },
+        "lineageAnchorCommitSha": "071e379171239e1b2c89d37a1c25de80ea5687ca",
+        "origin": "CANONICAL_INTAKE",
+        "schema": "REPOSITORY_OPERATION_AUTHORITY_PROVENANCE_v1"
+      },
+      "governingHead": "f8d49b74f2da6b6139b85fe50db83fd5dbd65d2c",
+      "lockGeneration": 3513,
+      "lockScope": "NINE_SUMMITS:GENEROSITY_HARVEST:ENVIRONMENTAL_VITALITY:INTEGRATED_ATMOSPHERE_CLOUD_FLOCK",
+      "operationId": "DGB_HARVEST_INTEGRATED_ATMOSPHERE_CLOUD_FLOCK_20261130_001",
+      "procedureLocatorDigest": "2d824ed09073c341254a5bb5f9cb3646474619288f90068f873c6faac5cba931",
+      "released": false,
+      "requestDigest": "e0d7e6c5003b9cecbef5c92d18afe31251303aafaf3cff1c344b2a108a148af7",
+      "schema": "REPOSITORY_OPERATION_LOCK_v1",
+      "scopeHash": "9fe455532c6e7147c557d0e9ab7023855ed94976878184488d682960bc6114f2",
+      "state": "ADMITTED_LOCKED"
+    },
     "a00f8c7583764651868e983199f8d52eceeda006104a8b0323aeee610bdd5dac": {
       "authorityProvenance": {
         "authorityIdentity": {
@@ -41246,7 +41290,7 @@
   "allowedChangedPaths": [
     ".github/operation-intake/active-operation-ledger.v1.json"
   ],
-  "lockGeneration": 3512,
+  "lockGeneration": 3513,
   "lockRef": "refs/heads/operation-locks/repository-operation-intake-v1",
   "schema": "REPOSITORY_ACTIVE_OPERATION_LEDGER_v1",
   "terminalHistory": [

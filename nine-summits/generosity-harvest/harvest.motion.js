@@ -834,14 +834,15 @@ function createHarvestCloudPass(device, art) {
   const webgl2=device.backend==='WEBGL2',header=webgl2?'#version 300 es\n':'',vin=webgl2?'in':'attribute',vout=webgl2?'out':'varying',fin=webgl2?'in':'varying',sample=webgl2?'texture':'texture2D',output=webgl2?'out vec4 fragColor;':'',color=webgl2?'fragColor':'gl_FragColor';
   const program=device.createProgram({vertexSource:header+`${vin} vec2 aArtPixel;${vout} vec2 vArtPixel;
     void main(){vArtPixel=aArtPixel;vec2 q=aArtPixel/vec2(1672.,941.)-vec2(.18,.01);gl_Position=vec4(q.x*2.-1.,1.-q.y*2.,.9998,1.);}`,
-    fragmentSource:header+`precision highp float;${fin} vec2 vArtPixel;${output} uniform sampler2D uArt;uniform float uTime;
+    fragmentSource:header+`precision highp float;${fin} vec2 vArtPixel;${output} uniform sampler2D uArt;uniform float uTime;uniform vec2 uFlockShift;
     vec3 artAt(vec2 p){return ${sample}(uArt,p/vec2(1672.,1219.)).rgb;}
     float lum(vec3 c){return dot(c,vec3(.299,.587,.114));}
     // Each field is a painted colour residual, never a displaced mountain or foreground pixel.
     vec4 atmosphericField(vec2 p,float layer){
       if(p.x<=900.5||p.x>=1615.5||p.y<.5||p.y>=244.5)return vec4(0.);
       vec4 encoded=${sample}(uArt,vec2(p.x-900.+layer*716.,974.+p.y)/vec2(1672.,1219.));
-      return vec4((encoded.rgb*255.-128.)/240.,encoded.a);
+      float feather=smoothstep(900.5,918.5,p.x)*(1.-smoothstep(1584.,1605.,p.x))*smoothstep(.5,18.5,p.y)*(1.-smoothstep(226.5,244.5,p.y));
+       return vec4((encoded.rgb*255.-128.)/240.*feather,encoded.a*feather);
     }
     vec3 advectedFormation(vec2 p,float layer,float phase,vec2 travel){
       float deformation=(sin(p.y*.043+p.x*.010+phase*3.5)-sin(p.y*.043+p.x*.010))*mix(3.8,2.4,layer)*phase;
@@ -873,7 +874,7 @@ function createHarvestCloudPass(device, art) {
       flight+=vec2(2.*(sin(t*.25+phase)-sin(phase)),1.5*(sin(t*.33+phase)-sin(phase)));
       float depth=(.91+.09*cos(arc))/(.91+.09*cos(offset));
       float heading=cos(arc),width=(.48+.52*abs(heading))/(.48+.52*abs(cos(offset)));
-      float bank=.16*(sin(arc)-sin(offset));vec2 d=p-pivot-flight;
+      float bank=.16*(sin(arc)-sin(offset));vec2 d=p-pivot-flight-uFlockShift;
       vec2 q=pivot+vec2((cos(bank)*d.x+sin(bank)*d.y)/(depth*width),(-sin(bank)*d.x+cos(bank)*d.y)/depth);
       float cadence=9.4+.25*phase,env=smoothstep(-.10,.68,sin(t*.60+phase)),env0=smoothstep(-.10,.68,sin(phase));
       float wing=sin(t*cadence+phase)*env-sin(phase)*env0*exp(-t*1.8);
@@ -887,7 +888,8 @@ function createHarvestCloudPass(device, art) {
       // soft formation transitions and retained stationary scenery underneath.
       vec3 cloudDelta=cloudStratum(p,0.,70.,vec2(64.,-5.),.84)+cloudStratum(p,1.,43.,vec2(76.,-2.),1.);
       vec3 flockDelta=vec3(0.);
-      if(p.x>495.&&p.x<790.&&p.y>95.&&p.y<242.){
+      vec2 flockP=p-uFlockShift;
+       if((p.x>495.&&p.x<790.&&p.y>95.&&p.y<242.)||(flockP.x>495.&&flockP.x<790.&&flockP.y>95.&&flockP.y<242.)){
         flockDelta+=flock(p,vec4(552.,158.,43.,31.),vec2(575.,177.),.3,1.,uTime);
         flockDelta+=flock(p,vec4(622.,137.,47.,25.),vec2(647.,154.),1.7,46.,uTime);
         flockDelta+=flock(p,vec4(601.,178.,35.,23.),vec2(621.,193.),2.9,95.,uTime);
@@ -898,12 +900,12 @@ function createHarvestCloudPass(device, art) {
       ${color}=vec4(clamp(original+delta,0.,1.),1.);
     }`});
   let uploaded=null,priorTexture=null,priorUnit=null;
-  return {submit(pipeline,t){if(t<=0)return;pipeline.submit({mesh,program,pass:'TRANSPARENT',depthKey:100000,cull:'NONE',
+  return {submit(pipeline,t){const portrait=typeof matchMedia==='function'&&matchMedia('(max-aspect-ratio: 1/1)').matches;if(t<=0&&!portrait)return;pipeline.submit({mesh,program,pass:'TRANSPARENT',depthKey:100000,cull:'NONE',
       beforeDraw:(g,handle)=>{priorUnit=g.getParameter(g.ACTIVE_TEXTURE);g.activeTexture(g.TEXTURE0);priorTexture=g.getParameter(g.TEXTURE_BINDING_2D);g.bindTexture(g.TEXTURE_2D,texture.gpu);
         // The already authenticated and decoded HTML image is uploaded in the same E1 context.
         // Re-upload on device context restoration (the owned GPU handle changes).
         if(uploaded!==texture.gpu){const flip=g.getParameter(g.UNPACK_FLIP_Y_WEBGL);try{g.pixelStorei(g.UNPACK_FLIP_Y_WEBGL,false);g.texSubImage2D(g.TEXTURE_2D,0,0,0,g.RGBA,g.UNSIGNED_BYTE,art);g.texSubImage2D(g.TEXTURE_2D,0,0,H,atlasWidth,atlasHeight,g.RGBA,g.UNSIGNED_BYTE,atlasBytes);g.texSubImage2D(g.TEXTURE_2D,0,0,H+atlasHeight,atmosphericWidth,atmosphericHeight,g.RGBA,g.UNSIGNED_BYTE,atmosphereBytes);}finally{g.pixelStorei(g.UNPACK_FLIP_Y_WEBGL,flip);}const error=g.getError();if(error!==g.NO_ERROR)throw Error('HARVEST_CLOUD_TEXTURE_UPLOAD_'+error);uploaded=texture.gpu;}
-        g.uniform1i(g.getUniformLocation(handle,'uArt'),0);g.uniform1f(g.getUniformLocation(handle,'uTime'),t);},
+        g.uniform1i(g.getUniformLocation(handle,'uArt'),0);g.uniform1f(g.getUniformLocation(handle,'uTime'),t);g.uniform2f(g.getUniformLocation(handle,'uFlockShift'),portrait?520:0,portrait?-85:0);},
       afterDraw:g=>{g.bindTexture(g.TEXTURE_2D,priorTexture);g.activeTexture(priorUnit);}});}};
 }
 

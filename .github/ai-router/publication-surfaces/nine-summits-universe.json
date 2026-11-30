@@ -51,7 +51,7 @@
         "harvest-encounter",
         "boot.mjs?v=harvest-gen3506-p5-v1",
         "width:max(100cqw,177.6833156217cqh)",
-        "138.593cqh",
+        "translateX(-76%)",
         "A7/R8b/C13m2-GH1-RS1-LR1/M8-L5S1-P4c-C1",
         "harvest-embedded"
       ],
@@ -102,7 +102,7 @@
       "path": "/nine-summits/generosity-harvest/integrity.mjs",
       "includes": [
         "authenticateFirstPartyAssets",
-        "612cd5e375bb7c8f967c64c8c4af682d5ace78fda4c57922cdd0893d7daff154",
+        "06e4006fe9b134e8c77f5b4f3ce415b0fb01ed4d1404fcc60776f931f6efc43d",
         "DEPENDENCY_HASH_"
       ],
       "excludes": []

@@ -38797,50 +38797,6 @@
       "scopeHash": "ecf6fe891448b7c28a26f1601c3788d073882ae2d6fa9f037db24a5bd1893534",
       "state": "ADMITTED_LOCKED"
     },
-    "ed14c3c38acab8ab578b9a5ab1e2fdea6edc8d391a4d78116700668ebb974da4": {
-      "authorityProvenance": {
-        "authorityIdentity": {
-          "governingHead": "2b79219e0974817a6d7438c042da651ba82dd03c",
-          "lockGeneration": 3512,
-          "lockScope": "NINE_SUMMITS:GENEROSITY_HARVEST:ENVIRONMENTAL_VITALITY:NATIVE_CLOUD_ANIMATION",
-          "operationId": "DGB_HARVEST_NATIVE_CLOUD_ANIMATION_20261130_001",
-          "procedureLocatorDigest": "c944e8f277fe78b8bd808b8f3f93cf0800bd3342a1781cab7eca7dffbc9a9da5",
-          "requestDigest": "a1b8ce9837b2250af25d4f9fb7cd84931d0b9d893269773c474a8a3f9cadf822",
-          "scopeHash": "ed14c3c38acab8ab578b9a5ab1e2fdea6edc8d391a4d78116700668ebb974da4"
-        },
-        "bindingDigest": "488499f64952b8a536066d9e6cc05a51fab6842da6acd07ac580bd0fd3e26717",
-        "invocation": {
-          "commentAuthorAssociation": "OWNER",
-          "commentAuthorLogin": "smansfield635-create",
-          "commentBodySha256": "b5914bbfcb1563e835a25d7ee332395eaee6d3b9b10901c8bd17811a6de7e143",
-          "commentId": 7284229998,
-          "dispatchActorLogin": "github-actions[bot]",
-          "eventAction": "dispatched",
-          "eventName": "workflow_dispatch",
-          "issueNumber": 7163,
-          "marker": "CANONICAL_OPERATION_INTAKE_REQUEST_V1",
-          "repository": "smansfield635-create/smansfield635-create.github.io",
-          "schema": "REPOSITORY_OPERATION_AUTHORITY_INVOCATION_v1",
-          "workflowRef": "smansfield635-create/smansfield635-create.github.io/.github/workflows/canonical-operation-intake-transport-v1.yml@refs/heads/main",
-          "workflowRunAttempt": 1,
-          "workflowRunId": 46458842768,
-          "workflowSha": "2b79219e0974817a6d7438c042da651ba82dd03c"
-        },
-        "lineageAnchorCommitSha": "b039f15f80eb16a9ca203708763efd5420729a2d",
-        "origin": "CANONICAL_INTAKE",
-        "schema": "REPOSITORY_OPERATION_AUTHORITY_PROVENANCE_v1"
-      },
-      "governingHead": "2b79219e0974817a6d7438c042da651ba82dd03c",
-      "lockGeneration": 3512,
-      "lockScope": "NINE_SUMMITS:GENEROSITY_HARVEST:ENVIRONMENTAL_VITALITY:NATIVE_CLOUD_ANIMATION",
-      "operationId": "DGB_HARVEST_NATIVE_CLOUD_ANIMATION_20261130_001",
-      "procedureLocatorDigest": "c944e8f277fe78b8bd808b8f3f93cf0800bd3342a1781cab7eca7dffbc9a9da5",
-      "released": false,
-      "requestDigest": "a1b8ce9837b2250af25d4f9fb7cd84931d0b9d893269773c474a8a3f9cadf822",
-      "schema": "REPOSITORY_OPERATION_LOCK_v1",
-      "scopeHash": "ed14c3c38acab8ab578b9a5ab1e2fdea6edc8d391a4d78116700668ebb974da4",
-      "state": "ADMITTED_LOCKED"
-    },
     "ed161f009641122c8b9503f216874b3fcb64f20b220b0c9793d956eec3daeea6": {
       "authorityProvenance": {
         "authorityIdentity": {
@@ -116141,6 +116097,51 @@
       "scopeHash": "15273b3b01287f5134204a3d262aaf697a9e906481efa0b31388944d991f5ef9",
       "state": "TERMINAL",
       "terminalDisposition": "REJECTED_CLOSED"
+    },
+    {
+      "authorityProvenance": {
+        "authorityIdentity": {
+          "governingHead": "2b79219e0974817a6d7438c042da651ba82dd03c",
+          "lockGeneration": 3512,
+          "lockScope": "NINE_SUMMITS:GENEROSITY_HARVEST:ENVIRONMENTAL_VITALITY:NATIVE_CLOUD_ANIMATION",
+          "operationId": "DGB_HARVEST_NATIVE_CLOUD_ANIMATION_20261130_001",
+          "procedureLocatorDigest": "c944e8f277fe78b8bd808b8f3f93cf0800bd3342a1781cab7eca7dffbc9a9da5",
+          "requestDigest": "a1b8ce9837b2250af25d4f9fb7cd84931d0b9d893269773c474a8a3f9cadf822",
+          "scopeHash": "ed14c3c38acab8ab578b9a5ab1e2fdea6edc8d391a4d78116700668ebb974da4"
+        },
+        "bindingDigest": "488499f64952b8a536066d9e6cc05a51fab6842da6acd07ac580bd0fd3e26717",
+        "invocation": {
+          "commentAuthorAssociation": "OWNER",
+          "commentAuthorLogin": "smansfield635-create",
+          "commentBodySha256": "b5914bbfcb1563e835a25d7ee332395eaee6d3b9b10901c8bd17811a6de7e143",
+          "commentId": 7284229998,
+          "dispatchActorLogin": "github-actions[bot]",
+          "eventAction": "dispatched",
+          "eventName": "workflow_dispatch",
+          "issueNumber": 7163,
+          "marker": "CANONICAL_OPERATION_INTAKE_REQUEST_V1",
+          "repository": "smansfield635-create/smansfield635-create.github.io",
+          "schema": "REPOSITORY_OPERATION_AUTHORITY_INVOCATION_v1",
+          "workflowRef": "smansfield635-create/smansfield635-create.github.io/.github/workflows/canonical-operation-intake-transport-v1.yml@refs/heads/main",
+          "workflowRunAttempt": 1,
+          "workflowRunId": 46458842768,
+          "workflowSha": "2b79219e0974817a6d7438c042da651ba82dd03c"
+        },
+        "lineageAnchorCommitSha": "b039f15f80eb16a9ca203708763efd5420729a2d",
+        "origin": "CANONICAL_INTAKE",
+        "schema": "REPOSITORY_OPERATION_AUTHORITY_PROVENANCE_v1"
+      },
+      "governingHead": "2b79219e0974817a6d7438c042da651ba82dd03c",
+      "lockGeneration": 3512,
+      "lockScope": "NINE_SUMMITS:GENEROSITY_HARVEST:ENVIRONMENTAL_VITALITY:NATIVE_CLOUD_ANIMATION",
+      "operationId": "DGB_HARVEST_NATIVE_CLOUD_ANIMATION_20261130_001",
+      "procedureLocatorDigest": "c944e8f277fe78b8bd808b8f3f93cf0800bd3342a1781cab7eca7dffbc9a9da5",
+      "released": true,
+      "requestDigest": "a1b8ce9837b2250af25d4f9fb7cd84931d0b9d893269773c474a8a3f9cadf822",
+      "schema": "REPOSITORY_OPERATION_LOCK_v1",
+      "scopeHash": "ed14c3c38acab8ab578b9a5ab1e2fdea6edc8d391a4d78116700668ebb974da4",
+      "state": "TERMINAL",
+      "terminalDisposition": "WITHDRAWN"
     }
   ]
 }

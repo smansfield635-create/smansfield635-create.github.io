@@ -1,9 +1,9 @@
 {
   "schema": "DGB_CLOUDFLARE_RUM_COMPOSITION_V2",
-  "generatedAt": "2026-11-30T11:26:22Z",
+  "generatedAt": "2026-11-30T12:32:28Z",
   "window": {
-    "start": "2026-10-31T11:26:22Z",
-    "end": "2026-11-30T11:26:22Z"
+    "start": "2026-10-31T12:32:28Z",
+    "end": "2026-11-30T12:32:28Z"
   },
   "dimensions": {
     "requestPath": [
@@ -305,8 +305,8 @@
     "deliveryType": [
       {
         "value": "unknown",
-        "pageLoads": 1193,
-        "visits": 1090
+        "pageLoads": 1153,
+        "visits": 1060
       },
       {
         "value": "cache",

@@ -1,9 +1,9 @@
 {
   "schema": "DGB_CLOUDFLARE_RUM_COMPOSITION_V2",
-  "generatedAt": "2026-11-30T08:33:02Z",
+  "generatedAt": "2026-11-30T09:31:17Z",
   "window": {
-    "start": "2026-10-31T08:33:02Z",
-    "end": "2026-11-30T08:33:02Z"
+    "start": "2026-10-31T09:31:17Z",
+    "end": "2026-11-30T09:31:17Z"
   },
   "dimensions": {
     "requestPath": [
@@ -53,17 +53,17 @@
         "visits": 13
       },
       {
+        "value": "/showroom/globe/earth/",
+        "pageLoads": 10,
+        "visits": 10
+      },
+      {
         "value": "/about/",
         "pageLoads": 10,
         "visits": 10
       },
       {
         "value": "/characters/",
-        "pageLoads": 10,
-        "visits": 10
-      },
-      {
-        "value": "/showroom/globe/earth/",
         "pageLoads": 10,
         "visits": 10
       },
@@ -108,17 +108,17 @@
         "visits": 2
       },
       {
-        "value": "/coherence-diagnostic/",
-        "pageLoads": 2,
-        "visits": 2
-      },
-      {
         "value": "/nine-summits-of-love/",
         "pageLoads": 2,
         "visits": 2
       },
       {
         "value": "/showroom/globe/",
+        "pageLoads": 2,
+        "visits": 2
+      },
+      {
+        "value": "/coherence-diagnostic/",
         "pageLoads": 2,
         "visits": 2
       },

@@ -1,9 +1,9 @@
 {
   "schema": "DGB_HISTORICAL_OWNER_ENVELOPE_V1",
-  "generatedAt": "2026-11-30T04:30:21Z",
+  "generatedAt": "2026-11-30T05:27:50Z",
   "window": {
-    "start": "2026-09-01T04:30:21Z",
-    "end": "2026-11-30T04:30:21Z"
+    "start": "2026-09-01T05:27:50Z",
+    "end": "2026-11-30T05:27:50Z"
   },
   "knownOwnerFootprint": {
     "country": "US",
@@ -17,12 +17,12 @@
   },
   "interpretation": "Upper bound only: traffic outside this intersection is definitely not from the three known owner devices; traffic inside remains owner-compatible, not owner-proven.",
   "candidate": {
-    "pageLoads": 2260,
-    "visits": 620,
+    "pageLoads": 2290,
+    "visits": 670,
     "byDevice": {
       "tablet": {
-        "pageLoads": 2260,
-        "visits": 620
+        "pageLoads": 2290,
+        "visits": 670
       }
     },
     "byPath": {
@@ -35,8 +35,8 @@
         "visits": 0
       },
       "/": {
-        "pageLoads": 370,
-        "visits": 280
+        "pageLoads": 420,
+        "visits": 320
       },
       "/showroom/globe/audralia/": {
         "pageLoads": 50,
@@ -68,7 +68,7 @@
       },
       "/characters/": {
         "pageLoads": 40,
-        "visits": 20
+        "visits": 30
       },
       "/showroom/globe/h-earth/": {
         "pageLoads": 50,
@@ -90,14 +90,6 @@
         "pageLoads": 10,
         "visits": 0
       },
-      "/prelude/": {
-        "pageLoads": 20,
-        "visits": 0
-      },
-      "/governance/": {
-        "pageLoads": 10,
-        "visits": 0
-      },
       "/door/canonical-object.html": {
         "pageLoads": 10,
         "visits": 0
@@ -115,6 +107,10 @@
         "visits": 0
       },
       "/laws/categories/reality/": {
+        "pageLoads": 10,
+        "visits": 0
+      },
+      "/prelude/": {
         "pageLoads": 10,
         "visits": 0
       },
@@ -146,12 +142,12 @@
         "pageLoads": 30,
         "visits": 10
       },
-      "/evidence/": {
-        "pageLoads": 10,
-        "visits": 0
-      },
       "/products/archcoin/receivable/": {
         "pageLoads": 50,
+        "visits": 0
+      },
+      "/evidence/": {
+        "pageLoads": 10,
         "visits": 0
       },
       "/products/archcoin/contract/": {
@@ -201,16 +197,16 @@
     },
     "byReferer": {
       "diamondgatebridge.com": {
-        "pageLoads": 1640,
+        "pageLoads": 1620,
         "visits": 0
       },
       "www.google.com": {
-        "pageLoads": 260,
-        "visits": 260
+        "pageLoads": 300,
+        "visits": 300
       },
       "(none)": {
-        "pageLoads": 360,
-        "visits": 360
+        "pageLoads": 370,
+        "visits": 370
       }
     }
   }

@@ -1,9 +1,9 @@
 {
   "schema": "DGB_HISTORICAL_OWNER_ENVELOPE_V1",
-  "generatedAt": "2026-11-30T13:27:48Z",
+  "generatedAt": "2026-11-30T14:27:13Z",
   "window": {
-    "start": "2026-09-01T13:27:48Z",
-    "end": "2026-11-30T13:27:48Z"
+    "start": "2026-09-01T14:27:13Z",
+    "end": "2026-11-30T14:27:13Z"
   },
   "knownOwnerFootprint": {
     "country": "US",
@@ -17,29 +17,25 @@
   },
   "interpretation": "Upper bound only: traffic outside this intersection is definitely not from the three known owner devices; traffic inside remains owner-compatible, not owner-proven.",
   "candidate": {
-    "pageLoads": 2260,
-    "visits": 620,
+    "pageLoads": 2220,
+    "visits": 550,
     "byDevice": {
       "tablet": {
-        "pageLoads": 2260,
-        "visits": 620
+        "pageLoads": 2220,
+        "visits": 550
       }
     },
     "byPath": {
-      "/campaigns/consider-the-energy/": {
-        "pageLoads": 220,
-        "visits": 20
-      },
       "/door/": {
         "pageLoads": 20,
         "visits": 0
       },
       "/": {
-        "pageLoads": 370,
-        "visits": 280
+        "pageLoads": 380,
+        "visits": 270
       },
       "/showroom/globe/audralia/": {
-        "pageLoads": 50,
+        "pageLoads": 60,
         "visits": 10
       },
       "/campaigns/consider-the-energy/jen-leney/": {
@@ -47,16 +43,16 @@
         "visits": 0
       },
       "/about/": {
-        "pageLoads": 40,
+        "pageLoads": 30,
         "visits": 0
       },
       "/campaigns/consider-the-energy/secret-of-life-edition/": {
-        "pageLoads": 10,
+        "pageLoads": 20,
         "visits": 0
       },
-      "/campaigns/wave/": {
-        "pageLoads": 10,
-        "visits": 0
+      "/campaigns/consider-the-energy/": {
+        "pageLoads": 210,
+        "visits": 20
       },
       "/showroom/": {
         "pageLoads": 10,
@@ -71,7 +67,7 @@
         "visits": 20
       },
       "/showroom/globe/h-earth/": {
-        "pageLoads": 50,
+        "pageLoads": 60,
         "visits": 10
       },
       "/evidence/agentic-frontier/": {
@@ -103,22 +99,14 @@
         "visits": 0
       },
       "/showroom/globe/h-earth/awards/": {
-        "pageLoads": 460,
-        "visits": 0
-      },
-      "/showroom/story/invitation/": {
-        "pageLoads": 20,
-        "visits": 0
-      },
-      "/showroom/story/timeline/": {
-        "pageLoads": 10,
-        "visits": 0
-      },
-      "/laws/categories/reality/": {
-        "pageLoads": 10,
+        "pageLoads": 480,
         "visits": 0
       },
       "/build/": {
+        "pageLoads": 30,
+        "visits": 0
+      },
+      "/explore/frontier/": {
         "pageLoads": 10,
         "visits": 0
       },
@@ -127,14 +115,10 @@
         "visits": 0
       },
       "/showroom/globe/h-earth/diagnostic/": {
-        "pageLoads": 10,
+        "pageLoads": 20,
         "visits": 0
       },
-      "/products/on-your-side-ai/native-chat/": {
-        "pageLoads": 40,
-        "visits": 30
-      },
-      "/campaigns/rob/": {
+      "/campaigns/wave/mr-lee/": {
         "pageLoads": 10,
         "visits": 0
       },
@@ -153,6 +137,10 @@
       "/evidence/": {
         "pageLoads": 10,
         "visits": 0
+      },
+      "/products/on-your-side-ai/native-chat/": {
+        "pageLoads": 20,
+        "visits": 10
       },
       "/products/archcoin/contract/": {
         "pageLoads": 40,
@@ -179,15 +167,15 @@
         "visits": 10
       },
       "/governance-bridge/": {
-        "pageLoads": 150,
-        "visits": 120
+        "pageLoads": 90,
+        "visits": 80
       },
       "/analytics/": {
-        "pageLoads": 40,
+        "pageLoads": 60,
         "visits": 0
       },
       "/governance-bridge/governance/": {
-        "pageLoads": 20,
+        "pageLoads": 10,
         "visits": 0
       },
       "/prototypes/abc-roofing/": {
@@ -201,16 +189,16 @@
     },
     "byReferer": {
       "diamondgatebridge.com": {
-        "pageLoads": 1640,
+        "pageLoads": 1670,
         "visits": 0
       },
       "www.google.com": {
-        "pageLoads": 260,
-        "visits": 260
+        "pageLoads": 250,
+        "visits": 250
       },
       "(none)": {
-        "pageLoads": 360,
-        "visits": 360
+        "pageLoads": 300,
+        "visits": 300
       }
     }
   }

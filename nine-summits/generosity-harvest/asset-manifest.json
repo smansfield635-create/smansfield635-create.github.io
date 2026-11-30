@@ -158,8 +158,8 @@
   },
   "dependencies": {
     "preview.mjs": {
-      "bytes": 3649,
-      "sha256": "1916ba391bab32f70c01c5c3851763121d31e242e56339ed21cb75cff3044e31"
+      "bytes": 5173,
+      "sha256": "84f69e1f3edf840626dd9593170850fd487a86c35ab36c3a992661af4dbe613e"
     },
     "harvest.motion.js": {
       "bytes": 121723,

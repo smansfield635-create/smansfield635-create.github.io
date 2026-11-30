@@ -158,12 +158,12 @@
   },
   "dependencies": {
     "preview.mjs": {
-      "bytes": 3649,
-      "sha256": "1916ba391bab32f70c01c5c3851763121d31e242e56339ed21cb75cff3044e31"
+      "bytes": 3749,
+      "sha256": "34b7a346bab2b44fdea2ba981bd3327a54330bfcc6d820c0f9671eb876720d6c"
     },
     "harvest.motion.js": {
-      "bytes": 121723,
-      "sha256": "6fa518fe24543eb3da9e17abd45f8adacb28e9f1c4ff065451ce92377a9b9bd8"
+      "bytes": 125913,
+      "sha256": "885158dda742414aa4b276fa6456312321dff907115264dc1fd2c6d9a6620855"
     },
     "behavior-program.v1.mjs": {
       "bytes": 10964,

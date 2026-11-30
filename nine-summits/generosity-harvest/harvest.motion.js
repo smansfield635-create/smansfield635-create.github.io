@@ -812,13 +812,53 @@ function createFirstPartyAttachmentCPU({device,library,scene,mod,ground,shadowSh
   return {firstParty:true,candidate:'A7/R8b/C13m2-GH1-RS1-LR1/M8-L5S1-P4c-C1',duration:cycle.duration,scale,initialBounds,environment,p3Binding:p3Auto?{mode:placement.behaviorMode,sampler:'createAutonomousProgram',version:cycle.plan.version,seed:cycle.plan.seed,plan:cycle.plan}:null,p2Binding:p2Forced?{mode:'P2_FORCED',sampler:'createVerticalProgram',version:'P2-target-revision-v2',investigation:bindP2Investigation(environment)}:null,frame,shadowNode,castNode,inspect:()=>last};
 }
 
-export function createHarvestScene(canvas,{backend='AUTO',reducedMotion=false,onStatus=()=>{},illustrationMode=false}={}){
+// Gen3512: source-native cloud advection inside the existing E1/E2 frame.
+// Source-pixel regions are deliberately interior to observed cloud wisps.
+// The accepted rabbit overlay CSS translation remains untouched.
+function createHarvestCloudPass(device, art) {
+  if (art.naturalWidth!==1672 || art.naturalHeight!==941) throw Error('HARVEST_CLOUD_ART_DIMENSIONS');
+  const W=1672,H=941,gl=device.gl;
+  const texture=device.createTexture2D({width:W,height:H,filter:'LINEAR'});
+  const mesh=device.createMesh({vertexCount:6,attributes:[{name:'aArtPixel',size:2,data:new Float32Array([900,12,1570,12,900,215,900,215,1570,12,1570,215])}]});
+  const webgl2=device.backend==='WEBGL2',header=webgl2?'#version 300 es\n':'',vin=webgl2?'in':'attribute',vout=webgl2?'out':'varying',fin=webgl2?'in':'varying',sample=webgl2?'texture':'texture2D',output=webgl2?'out vec4 fragColor;':'',color=webgl2?'fragColor':'gl_FragColor';
+  const program=device.createProgram({vertexSource:header+`${vin} vec2 aArtPixel;${vout} vec2 vArtPixel;
+    void main(){vArtPixel=aArtPixel;vec2 q=aArtPixel/vec2(1672.,941.)-vec2(.18,.01);gl_Position=vec4(q.x*2.-1.,1.-q.y*2.,.9998,1.);}`,
+    fragmentSource:header+`precision highp float;${fin} vec2 vArtPixel;${output} uniform sampler2D uArt;uniform float uTime;
+    float cloudRegion(vec2 p,vec2 c,vec2 r){return 1.-smoothstep(.32,1.,length((p-c)/r));}
+    void main(){vec2 p=vArtPixel;vec2 size=vec2(1672.,941.);vec3 original=${sample}(uArt,p/size).rgb;
+      float support=max(max(cloudRegion(p,vec2(1245.,53.),vec2(35.,17.)),cloudRegion(p,vec2(1335.,35.),vec2(41.,23.))),max(cloudRegion(p,vec2(1441.,44.),vec2(55.,33.)),cloudRegion(p,vec2(1510.,31.),vec2(43.,18.))));
+      support=max(support,max(cloudRegion(p,vec2(953.,190.),vec2(42.,10.)),cloudRegion(p,vec2(1010.,176.),vec2(34.,9.))));
+      support=max(support,max(cloudRegion(p,vec2(1220.,146.),vec2(45.,8.)),cloudRegion(p,vec2(1311.,133.),vec2(43.,12.))));
+      support=max(support,cloudRegion(p,vec2(1483.,125.),vec2(48.,7.)));
+      // Source-derived luminance/color protection, with fixed destination support.
+      float luma=dot(original,vec3(.299,.587,.114));float cloud=smoothstep(.53,.72,luma)*smoothstep(-.10,.09,original.r-original.b);
+      float alpha=support*cloud;if(alpha<.004)discard;
+      // About's two divergent low-frequency phase fields; zero displacement at t=0.
+      float t=uTime*.25;float a=p.y*.040+p.x*.013,b=p.x*.037-p.y*.022;
+      vec2 shift=vec2((sin(a+t*.75)-sin(a))*5.0+(sin(b-t*.41)-sin(b))*3.8,(sin(b*.75+t*.52)-sin(b*.75))*1.4+(sin(a*.5-t*.63)-sin(a*.5))*1.1);
+      vec3 moved=${sample}(uArt,(p+shift*support)/size).rgb;
+      float vapor=(sin(a*.58+t*.62)-sin(a*.58))*.075+(sin(b*.43-t*.37)-sin(b*.43))*.035;
+      ${color}=vec4(clamp(moved*(1.+vapor),0.,1.),alpha*smoothstep(0.,2.,uTime)*.88);
+    }`});
+  let uploaded=null,priorTexture=null,priorUnit=null;
+  return {submit(pipeline,t){if(t<=0)return;pipeline.submit({mesh,program,pass:'TRANSPARENT',depthKey:100000,cull:'NONE',
+      beforeDraw:(g,handle)=>{priorUnit=g.getParameter(g.ACTIVE_TEXTURE);g.activeTexture(g.TEXTURE0);priorTexture=g.getParameter(g.TEXTURE_BINDING_2D);g.bindTexture(g.TEXTURE_2D,texture.gpu);
+        // The already authenticated and decoded HTML image is uploaded in the same E1 context.
+        // Re-upload on device context restoration (the owned GPU handle changes).
+        if(uploaded!==texture.gpu){const flip=g.getParameter(g.UNPACK_FLIP_Y_WEBGL);try{g.pixelStorei(g.UNPACK_FLIP_Y_WEBGL,false);g.texSubImage2D(g.TEXTURE_2D,0,0,0,g.RGBA,g.UNSIGNED_BYTE,art);}finally{g.pixelStorei(g.UNPACK_FLIP_Y_WEBGL,flip);}const error=g.getError();if(error!==g.NO_ERROR)throw Error('HARVEST_CLOUD_TEXTURE_UPLOAD_'+error);uploaded=texture.gpu;}
+        g.uniform1i(g.getUniformLocation(handle,'uArt'),0);g.uniform1f(g.getUniformLocation(handle,'uTime'),t);},
+      afterDraw:g=>{g.bindTexture(g.TEXTURE_2D,priorTexture);g.activeTexture(priorUnit);}});}};
+}
+
+export function createHarvestScene(canvas,{backend='AUTO',reducedMotion=false,onStatus=()=>{},illustrationMode=false,cloudArt=null}={}){
   if(!canvas||typeof canvas.getContext!=='function'||!['AUTO','WEBGL1','WEBGL2'].includes(backend)||typeof onStatus!=='function')
     throw new TypeError('HARVEST_OPTIONS_INVALID');
   let device;
   if(backend==='AUTO'){try{device=createNativeWebGLDevice(canvas,{backend:'WEBGL2'});}catch{device=createNativeWebGLDevice(canvas,{backend:'WEBGL1'});}}
   else device=createNativeWebGLDevice(canvas,{backend});
   const pipeline=createNativeFramePipeline(device),scene=createNativeSpatialScene(),library=createNativeMaterialLibrary(device);
+  const cloudPass=illustrationMode&&cloudArt?createHarvestCloudPass(device,cloudArt):null;
+  let cloudVisible=true;
   const cameraPosition=[14.8,5.9,19.1];
   const yaw=.54,pitch=-.12;
   const cameraRotation=[Math.sin(pitch/2)*Math.cos(yaw/2),Math.cos(pitch/2)*Math.sin(yaw/2),-Math.sin(pitch/2)*Math.sin(yaw/2),Math.cos(pitch/2)*Math.cos(yaw/2)];
@@ -889,6 +929,7 @@ export function createHarvestScene(canvas,{backend='AUTO',reducedMotion=false,on
       pipeline.submit({mesh:cmd.mesh,program:draw.program,first:cmd.first,count:cmd.count,pass:cmd.pass,cull:cmd.cull,
         beforeDraw:draw.beforeDraw,afterDraw:draw.afterDraw});
     }
+    if(cloudVisible&&cloudPass)cloudPass.submit(pipeline,time/1000);
     pipeline.endFrame();renderCount++;
   }
   function tick(now){
@@ -918,10 +959,10 @@ export function createHarvestScene(canvas,{backend='AUTO',reducedMotion=false,on
     rabbit=createFirstPartyAttachment({device,library,scene,mod,ground,shadowShaders:privateV6PawShadowShaders,directPrograms:privateV4DirectEyes,placement});
     time=0;frameNo=0;render();report();return Object.freeze({candidate:rabbit.candidate,duration:rabbit.duration,scale:rabbit.scale,initialBounds:rabbit.initialBounds,environment:{sniffWorld:rabbit.environment.sniffWorld,sniffGround:rabbit.environment.sniffGround,anchors:rabbit.environment.anchors},implementation:rabbit.implementation,fallbackReason:rabbit.fallbackReason,p2Binding:rabbit.p2Binding,p3Binding:rabbit.p3Binding});
   }
-  function drawFirstPartyRabbit(t){
+  function drawFirstPartyRabbit(t,showClouds=true){
     if(disposed||!rabbit?.firstParty||!Number.isFinite(t))throw Error('HARVEST_FIRST_PARTY_NOT_ATTACHED');
     time=clamp(t,0,rabbit.duration)*1000;frameNo=Math.round(time*.12);
-    const sample=rabbit.frame(time/1000);render();return sample;
+    cloudVisible=showClouds;const sample=rabbit.frame(time/1000);render();return sample;
   }
   function attachPrivateArticulated284(source,placement){
     if(disposed||rabbit||!illustrationMode)throw Error('PRIVATE_ARTICULATED_BINDING_NOT_AVAILABLE');

@@ -1,9 +1,9 @@
 {
   "schema": "DGB_HISTORICAL_OWNER_ENVELOPE_V1",
-  "generatedAt": "2026-11-30T20:25:19Z",
+  "generatedAt": "2026-11-30T21:24:46Z",
   "window": {
-    "start": "2026-09-01T20:25:19Z",
-    "end": "2026-11-30T20:25:19Z"
+    "start": "2026-09-01T21:24:46Z",
+    "end": "2026-11-30T21:24:46Z"
   },
   "knownOwnerFootprint": {
     "country": "US",
@@ -17,12 +17,12 @@
   },
   "interpretation": "Upper bound only: traffic outside this intersection is definitely not from the three known owner devices; traffic inside remains owner-compatible, not owner-proven.",
   "candidate": {
-    "pageLoads": 1990,
-    "visits": 590,
+    "pageLoads": 2180,
+    "visits": 620,
     "byDevice": {
       "tablet": {
-        "pageLoads": 1990,
-        "visits": 590
+        "pageLoads": 2180,
+        "visits": 620
       }
     },
     "byPath": {
@@ -35,15 +35,15 @@
         "visits": 0
       },
       "/": {
-        "pageLoads": 350,
-        "visits": 260
+        "pageLoads": 380,
+        "visits": 290
       },
       "/h-earth-live-6d18e158/showroom/globe/h-earth/index.html": {
         "pageLoads": 10,
         "visits": 0
       },
       "/characters/": {
-        "pageLoads": 50,
+        "pageLoads": 40,
         "visits": 20
       },
       "/showroom/globe/h-earth/": {
@@ -59,7 +59,7 @@
         "visits": 0
       },
       "/index.html": {
-        "pageLoads": 40,
+        "pageLoads": 30,
         "visits": 0
       },
       "/showroom/globe/hearth/jeeves/": {
@@ -74,6 +74,10 @@
         "pageLoads": 50,
         "visits": 10
       },
+      "/showroom/story/invitation/": {
+        "pageLoads": 20,
+        "visits": 0
+      },
       "/prelude/": {
         "pageLoads": 20,
         "visits": 0
@@ -82,19 +86,11 @@
         "pageLoads": 10,
         "visits": 0
       },
-      "/door/canonical-object.html": {
+      "/showroom/story/timeline/": {
         "pageLoads": 10,
         "visits": 0
       },
-      "/showroom/globe/h-earth/awards/": {
-        "pageLoads": 330,
-        "visits": 0
-      },
-      "/showroom/story/invitation/": {
-        "pageLoads": 20,
-        "visits": 0
-      },
-      "/showroom/story/timeline/": {
+      "/door/canonical-object.html": {
         "pageLoads": 10,
         "visits": 0
       },
@@ -102,21 +98,17 @@
         "pageLoads": 10,
         "visits": 0
       },
+      "/showroom/globe/h-earth/awards/": {
+        "pageLoads": 460,
+        "visits": 0
+      },
       "/build/": {
         "pageLoads": 10,
         "visits": 0
       },
       "/campaigns/consider-the-energy/": {
-        "pageLoads": 200,
-        "visits": 20
-      },
-      "/showroom/globe/hearth/": {
-        "pageLoads": 20,
-        "visits": 0
-      },
-      "/showroom/globe/h-earth/diagnostic/": {
-        "pageLoads": 10,
-        "visits": 0
+        "pageLoads": 190,
+        "visits": 10
       },
       "/campaigns/rob/": {
         "pageLoads": 10,
@@ -127,7 +119,7 @@
         "visits": 30
       },
       "/products/": {
-        "pageLoads": 40,
+        "pageLoads": 30,
         "visits": 10
       },
       "/evidence/": {
@@ -151,20 +143,12 @@
         "visits": 0
       },
       "/products/education/": {
-        "pageLoads": 170,
-        "visits": 60
+        "pageLoads": 260,
+        "visits": 70
       },
       "/analytics-owner-device/": {
-        "pageLoads": 10,
-        "visits": 10
-      },
-      "/products/archcoin/": {
-        "pageLoads": 10,
-        "visits": 10
-      },
-      "/campaigns/consider-the-energy/secret-of-life-edition/": {
-        "pageLoads": 10,
-        "visits": 10
+        "pageLoads": 30,
+        "visits": 30
       },
       "/meet-sean-mansfield/": {
         "pageLoads": 10,
@@ -189,16 +173,20 @@
       "/prototypes/abc-roofing/": {
         "pageLoads": 10,
         "visits": 10
+      },
+      "/about-this-underdog/": {
+        "pageLoads": 10,
+        "visits": 0
       }
     },
     "byReferer": {
       "diamondgatebridge.com": {
-        "pageLoads": 1400,
+        "pageLoads": 1560,
         "visits": 0
       },
       "www.google.com": {
-        "pageLoads": 240,
-        "visits": 240
+        "pageLoads": 270,
+        "visits": 270
       },
       "(none)": {
         "pageLoads": 350,

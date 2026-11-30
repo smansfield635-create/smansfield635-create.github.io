@@ -37836,50 +37836,6 @@
       "scopeHash": "e7d48ca20af6673aac8d944d30fa0faa4a42c0b4c02ec79df0656dd979aca9ad",
       "state": "ADMITTED_LOCKED"
     },
-    "e80068cf35f42d21019d90be2beb74e530df9a592056d84fc9dd0f6bbb0a5421": {
-      "authorityProvenance": {
-        "authorityIdentity": {
-          "governingHead": "df4f00baef31689e217f9245a568accf0084fc66",
-          "lockGeneration": 3510,
-          "lockScope": "NINE_SUMMITS:GENEROSITY_HARVEST:ENVIRONMENTAL_VITALITY:LOCAL_WHEAT",
-          "operationId": "DGB_HARVEST_ENVIRONMENTAL_VITALITY_WHEAT_20261129_001",
-          "procedureLocatorDigest": "50485736f498ad3c81d11ad8bf6d2f1273ac18ffaaa037df10cb40783ea14c71",
-          "requestDigest": "c578a189889b73387cb40646698df9ba758a4ce5ba4b8b8614597481ff99c28a",
-          "scopeHash": "e80068cf35f42d21019d90be2beb74e530df9a592056d84fc9dd0f6bbb0a5421"
-        },
-        "bindingDigest": "006db7bc3a0beb095382c803a3f059e1d25fc47426181a37e0ca203e7a233a2e",
-        "invocation": {
-          "commentAuthorAssociation": "OWNER",
-          "commentAuthorLogin": "smansfield635-create",
-          "commentBodySha256": "a3615f69edc0e65ca5f54a2629f0df4277be153f31f9e64e820d08dcedbdfe9d",
-          "commentId": 7264879269,
-          "dispatchActorLogin": "github-actions[bot]",
-          "eventAction": "dispatched",
-          "eventName": "workflow_dispatch",
-          "issueNumber": 7163,
-          "marker": "CANONICAL_OPERATION_INTAKE_REQUEST_V1",
-          "repository": "smansfield635-create/smansfield635-create.github.io",
-          "schema": "REPOSITORY_OPERATION_AUTHORITY_INVOCATION_v1",
-          "workflowRef": "smansfield635-create/smansfield635-create.github.io/.github/workflows/canonical-operation-intake-transport-v1.yml@refs/heads/main",
-          "workflowRunAttempt": 1,
-          "workflowRunId": 46326258361,
-          "workflowSha": "df4f00baef31689e217f9245a568accf0084fc66"
-        },
-        "lineageAnchorCommitSha": "e7246f6380128886e451583fa6cf53bc47af2d6e",
-        "origin": "CANONICAL_INTAKE",
-        "schema": "REPOSITORY_OPERATION_AUTHORITY_PROVENANCE_v1"
-      },
-      "governingHead": "df4f00baef31689e217f9245a568accf0084fc66",
-      "lockGeneration": 3510,
-      "lockScope": "NINE_SUMMITS:GENEROSITY_HARVEST:ENVIRONMENTAL_VITALITY:LOCAL_WHEAT",
-      "operationId": "DGB_HARVEST_ENVIRONMENTAL_VITALITY_WHEAT_20261129_001",
-      "procedureLocatorDigest": "50485736f498ad3c81d11ad8bf6d2f1273ac18ffaaa037df10cb40783ea14c71",
-      "released": false,
-      "requestDigest": "c578a189889b73387cb40646698df9ba758a4ce5ba4b8b8614597481ff99c28a",
-      "schema": "REPOSITORY_OPERATION_LOCK_v1",
-      "scopeHash": "e80068cf35f42d21019d90be2beb74e530df9a592056d84fc9dd0f6bbb0a5421",
-      "state": "ADMITTED_LOCKED"
-    },
     "e80c7122ae7ab821faac311cf8c1ff067c6ff2be01154c366ed5faed3af41b99": {
       "authorityProvenance": {
         "authorityIdentity": {
@@ -116051,6 +116007,51 @@
       "scopeHash": "751c3a83ac183d2e454b4f97b651597166a4afd6ad2fe51e2bd339329108c913",
       "state": "TERMINAL",
       "terminalDisposition": "PASS_CLOSED"
+    },
+    {
+      "authorityProvenance": {
+        "authorityIdentity": {
+          "governingHead": "df4f00baef31689e217f9245a568accf0084fc66",
+          "lockGeneration": 3510,
+          "lockScope": "NINE_SUMMITS:GENEROSITY_HARVEST:ENVIRONMENTAL_VITALITY:LOCAL_WHEAT",
+          "operationId": "DGB_HARVEST_ENVIRONMENTAL_VITALITY_WHEAT_20261129_001",
+          "procedureLocatorDigest": "50485736f498ad3c81d11ad8bf6d2f1273ac18ffaaa037df10cb40783ea14c71",
+          "requestDigest": "c578a189889b73387cb40646698df9ba758a4ce5ba4b8b8614597481ff99c28a",
+          "scopeHash": "e80068cf35f42d21019d90be2beb74e530df9a592056d84fc9dd0f6bbb0a5421"
+        },
+        "bindingDigest": "006db7bc3a0beb095382c803a3f059e1d25fc47426181a37e0ca203e7a233a2e",
+        "invocation": {
+          "commentAuthorAssociation": "OWNER",
+          "commentAuthorLogin": "smansfield635-create",
+          "commentBodySha256": "a3615f69edc0e65ca5f54a2629f0df4277be153f31f9e64e820d08dcedbdfe9d",
+          "commentId": 7264879269,
+          "dispatchActorLogin": "github-actions[bot]",
+          "eventAction": "dispatched",
+          "eventName": "workflow_dispatch",
+          "issueNumber": 7163,
+          "marker": "CANONICAL_OPERATION_INTAKE_REQUEST_V1",
+          "repository": "smansfield635-create/smansfield635-create.github.io",
+          "schema": "REPOSITORY_OPERATION_AUTHORITY_INVOCATION_v1",
+          "workflowRef": "smansfield635-create/smansfield635-create.github.io/.github/workflows/canonical-operation-intake-transport-v1.yml@refs/heads/main",
+          "workflowRunAttempt": 1,
+          "workflowRunId": 46326258361,
+          "workflowSha": "df4f00baef31689e217f9245a568accf0084fc66"
+        },
+        "lineageAnchorCommitSha": "e7246f6380128886e451583fa6cf53bc47af2d6e",
+        "origin": "CANONICAL_INTAKE",
+        "schema": "REPOSITORY_OPERATION_AUTHORITY_PROVENANCE_v1"
+      },
+      "governingHead": "df4f00baef31689e217f9245a568accf0084fc66",
+      "lockGeneration": 3510,
+      "lockScope": "NINE_SUMMITS:GENEROSITY_HARVEST:ENVIRONMENTAL_VITALITY:LOCAL_WHEAT",
+      "operationId": "DGB_HARVEST_ENVIRONMENTAL_VITALITY_WHEAT_20261129_001",
+      "procedureLocatorDigest": "50485736f498ad3c81d11ad8bf6d2f1273ac18ffaaa037df10cb40783ea14c71",
+      "released": true,
+      "requestDigest": "c578a189889b73387cb40646698df9ba758a4ce5ba4b8b8614597481ff99c28a",
+      "schema": "REPOSITORY_OPERATION_LOCK_v1",
+      "scopeHash": "e80068cf35f42d21019d90be2beb74e530df9a592056d84fc9dd0f6bbb0a5421",
+      "state": "TERMINAL",
+      "terminalDisposition": "REJECTED_CLOSED"
     }
   ]
 }

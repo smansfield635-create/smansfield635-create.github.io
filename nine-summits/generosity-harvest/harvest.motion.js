@@ -812,33 +812,77 @@ function createFirstPartyAttachmentCPU({device,library,scene,mod,ground,shadowSh
   return {firstParty:true,candidate:'A7/R8b/C13m2-GH1-RS1-LR1/M8-L5S1-P4c-C1',duration:cycle.duration,scale,initialBounds,environment,p3Binding:p3Auto?{mode:placement.behaviorMode,sampler:'createAutonomousProgram',version:cycle.plan.version,seed:cycle.plan.seed,plan:cycle.plan}:null,p2Binding:p2Forced?{mode:'P2_FORCED',sampler:'createVerticalProgram',version:'P2-target-revision-v2',investigation:bindP2Investigation(environment)}:null,frame,shadowNode,castNode,inspect:()=>last};
 }
 
-// Gen3512: source-native cloud advection inside the existing E1/E2 frame.
-// Source-pixel regions are deliberately interior to observed cloud wisps.
+// Gen3513: integrated source-native atmosphere in the existing E1/E2 frame.
+// Four original painted birds are reconstructed and resampled, never overlaid as duplicates.
 // The accepted rabbit overlay CSS translation remains untouched.
 function createHarvestCloudPass(device, art) {
   if (art.naturalWidth!==1672 || art.naturalHeight!==941) throw Error('HARVEST_CLOUD_ART_DIMENSIONS');
   const W=1672,H=941,gl=device.gl;
   const texture=device.createTexture2D({width:W,height:H,filter:'LINEAR'});
-  const mesh=device.createMesh({vertexCount:6,attributes:[{name:'aArtPixel',size:2,data:new Float32Array([900,12,1570,12,900,215,900,215,1570,12,1570,215])}]});
+  const mesh=device.createMesh({vertexCount:6,attributes:[{name:'aArtPixel',size:2,data:new Float32Array([495,0,1605,0,495,245,495,245,1605,0,1605,245])}]});
   const webgl2=device.backend==='WEBGL2',header=webgl2?'#version 300 es\n':'',vin=webgl2?'in':'attribute',vout=webgl2?'out':'varying',fin=webgl2?'in':'varying',sample=webgl2?'texture':'texture2D',output=webgl2?'out vec4 fragColor;':'',color=webgl2?'fragColor':'gl_FragColor';
   const program=device.createProgram({vertexSource:header+`${vin} vec2 aArtPixel;${vout} vec2 vArtPixel;
     void main(){vArtPixel=aArtPixel;vec2 q=aArtPixel/vec2(1672.,941.)-vec2(.18,.01);gl_Position=vec4(q.x*2.-1.,1.-q.y*2.,.9998,1.);}`,
     fragmentSource:header+`precision highp float;${fin} vec2 vArtPixel;${output} uniform sampler2D uArt;uniform float uTime;
+    vec3 artAt(vec2 p){return ${sample}(uArt,p/vec2(1672.,941.)).rgb;}
+    float lum(vec3 c){return dot(c,vec3(.299,.587,.114));}
     float cloudRegion(vec2 p,vec2 c,vec2 r){return 1.-smoothstep(.32,1.,length((p-c)/r));}
-    void main(){vec2 p=vArtPixel;vec2 size=vec2(1672.,941.);vec3 original=${sample}(uArt,p/size).rgb;
-      float support=max(max(cloudRegion(p,vec2(1245.,53.),vec2(35.,17.)),cloudRegion(p,vec2(1335.,35.),vec2(41.,23.))),max(cloudRegion(p,vec2(1441.,44.),vec2(55.,33.)),cloudRegion(p,vec2(1510.,31.),vec2(43.,18.))));
-      support=max(support,max(cloudRegion(p,vec2(953.,190.),vec2(42.,10.)),cloudRegion(p,vec2(1010.,176.),vec2(34.,9.))));
-      support=max(support,max(cloudRegion(p,vec2(1220.,146.),vec2(45.,8.)),cloudRegion(p,vec2(1311.,133.),vec2(43.,12.))));
-      support=max(support,cloudRegion(p,vec2(1483.,125.),vec2(48.,7.)));
-      // Source-derived luminance/color protection, with fixed destination support.
-      float luma=dot(original,vec3(.299,.587,.114));float cloud=smoothstep(.53,.72,luma)*smoothstep(-.10,.09,original.r-original.b);
-      float alpha=support*cloud;if(alpha<.004)discard;
-      // About's two divergent low-frequency phase fields; zero displacement at t=0.
+    // Reconstruct each painted silhouette from local sky above and below its exact box.
+    // Only the luminance-deficit footprint is replaced; the rest of the source is untouched.
+    vec3 birdSky(vec2 p,vec4 b){
+      vec2 uv=(p-b.xy)/b.zw;
+      vec3 top=(artAt(vec2(p.x,b.y-2.))+artAt(vec2(p.x,b.y-4.)))*.5;
+      vec3 bottom=(artAt(vec2(p.x,b.y+b.w+2.))+artAt(vec2(p.x,b.y+b.w+4.)))*.5;
+      return mix(top,bottom,uv.y);
+    }
+    float birdEdge(vec2 uv){return smoothstep(0.,.10,uv.x)*smoothstep(0.,.10,1.-uv.x)*smoothstep(0.,.10,uv.y)*smoothstep(0.,.10,1.-uv.y);}
+    vec3 birdRestore(vec2 p,vec4 b){
+      vec2 uv=(p-b.xy)/b.zw;
+      if(uv.x<=0.||uv.x>=1.||uv.y<=0.||uv.y>=1.)return vec3(0.);
+      return (birdSky(p,b)-artAt(p))*birdEdge(uv);
+    }
+    vec4 birdPatch(vec2 p,vec4 b){
+      vec2 uv=(p-b.xy)/b.zw;
+      if(uv.x<=0.||uv.x>=1.||uv.y<=0.||uv.y>=1.)return vec4(0.);
+      vec3 src=artAt(p);
+      vec3 sky=birdSky(p,b);
+      float edge=birdEdge(uv);
+      float mask=smoothstep(.025,.085,lum(sky)-lum(src))*edge;
+      return vec4((src-sky)*mask,mask);
+    }
+    vec3 flock(vec2 p,vec4 box,vec2 pivot,float phase,float t){
+      // Exact original pose at zero; common slow glide and individually phased wing strokes.
+      vec2 flight=vec2(17.*sin(t*.19)+11.*sin(t*.075),-5.5*sin(t*.17));
+      flight+=vec2(3.2*(sin(t*.43+phase)-sin(phase)),2.6*(sin(t*.72+phase)-sin(phase)));
+      vec2 q=p-flight;
+      float wing=sin(t*4.1+phase)-sin(phase);
+      float weight=smoothstep(1.8,box.z*.43,abs(q.x-pivot.x));
+      q.y=pivot.y+(q.y-pivot.y)/(1.+.16*wing*weight)-weight*wing*1.05;
+      return birdPatch(q,box).rgb+birdRestore(p,box);
+    }
+    void main(){vec2 p=vArtPixel;vec3 original=artAt(p);
+      float support=max(max(cloudRegion(p,vec2(1245.,53.),vec2(44.,22.)),cloudRegion(p,vec2(1335.,35.),vec2(58.,30.))),max(cloudRegion(p,vec2(1441.,44.),vec2(74.,39.)),cloudRegion(p,vec2(1510.,31.),vec2(58.,24.))));
+      support=max(support,max(cloudRegion(p,vec2(953.,190.),vec2(51.,13.)),cloudRegion(p,vec2(1010.,176.),vec2(48.,12.))));
+      support=max(support,max(cloudRegion(p,vec2(1220.,146.),vec2(58.,10.)),cloudRegion(p,vec2(1311.,133.),vec2(56.,14.))));
+      support=max(support,cloudRegion(p,vec2(1483.,125.),vec2(64.,9.)));
+      float luma=lum(original);float cloud=smoothstep(.51,.73,luma)*smoothstep(-.12,.08,original.r-original.b);
+      float alpha=support*cloud;
       float t=uTime*.25;float a=p.y*.040+p.x*.013,b=p.x*.037-p.y*.022;
-      vec2 shift=vec2((sin(a+t*.75)-sin(a))*5.0+(sin(b-t*.41)-sin(b))*3.8,(sin(b*.75+t*.52)-sin(b*.75))*1.4+(sin(a*.5-t*.63)-sin(a*.5))*1.1);
-      vec3 moved=${sample}(uArt,(p+shift*support)/size).rgb;
-      float vapor=(sin(a*.58+t*.62)-sin(a*.58))*.075+(sin(b*.43-t*.37)-sin(b*.43))*.035;
-      ${color}=vec4(clamp(moved*(1.+vapor),0.,1.),alpha*smoothstep(0.,2.,uTime)*.88);
+      vec2 shift=vec2((sin(a+t*.75)-sin(a))*8.0+(sin(b-t*.41)-sin(b))*5.4,(sin(b*.75+t*.52)-sin(b*.75))*2.0+(sin(a*.5-t*.63)-sin(a*.5))*1.6);
+      vec3 moved=artAt(p+shift*support);
+      // Two depth strata move at different speeds, with subdued tonal variation rather than flashing.
+      float vapor=(sin(a*.58+t*.62)-sin(a*.58))*.032+(sin(b*.43-t*.37)-sin(b*.43))*.018;
+      vec3 cloudDelta=(clamp(moved*(1.+vapor),0.,1.)-original)*alpha*smoothstep(0.,2.,uTime)*.96;
+      vec3 flockDelta=vec3(0.);
+      if(p.x>510.&&p.x<755.&&p.y>112.&&p.y<232.){
+        flockDelta+=flock(p,vec4(552.,158.,43.,31.),vec2(575.,177.),.3,uTime);
+        flockDelta+=flock(p,vec4(622.,137.,47.,25.),vec2(647.,154.),1.7,uTime);
+        flockDelta+=flock(p,vec4(601.,178.,35.,23.),vec2(621.,193.),2.9,uTime);
+        flockDelta+=flock(p,vec4(674.,171.,39.,20.),vec2(694.,183.),4.2,uTime);
+      }
+      vec3 delta=cloudDelta+flockDelta;
+      if(max(max(abs(delta.r),abs(delta.g)),abs(delta.b))<.0015)discard;
+      ${color}=vec4(clamp(original+delta,0.,1.),1.);
     }`});
   let uploaded=null,priorTexture=null,priorUnit=null;
   return {submit(pipeline,t){if(t<=0)return;pipeline.submit({mesh,program,pass:'TRANSPARENT',depthKey:100000,cull:'NONE',

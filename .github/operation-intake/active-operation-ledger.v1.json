@@ -22769,69 +22769,6 @@
       "scopeHash": "901d67c70674e363f37738db4dfdd7db3642296b69494d566c124c16c9be142a",
       "state": "ADMITTED_LOCKED"
     },
-    "906b5e3a52f156d7a50d4a00098a2895ce2344c5bdcb8c6c95fef69157462241": {
-      "authorityProvenance": {
-        "authorityIdentity": {
-          "governingHead": "7624c9d94523de519e1b1321e138920d80021112",
-          "lockGeneration": 3517,
-          "lockScope": "PUBLICATION_VERIFICATION:HARVEST:PORTRAIT_FULL_FRAME_ASSERTIONS:GEN3514",
-          "operationId": "DGB_HARVEST_PORTRAIT_VERIFIER_GEN3515_EXACT_HEAD_CONTINUATION_20261130_001",
-          "procedureLocatorDigest": "9a731c541c1975383bf4628c77ce164fd9a3d7c40d7720eefa89b1995dc60c9f",
-          "requestDigest": "856baa4c845aad6b1c7eefe8e07de5935c66d5989616fb8d4b897b49ac032685",
-          "scopeHash": "906b5e3a52f156d7a50d4a00098a2895ce2344c5bdcb8c6c95fef69157462241"
-        },
-        "bindingDigest": "5b74937854c7d2918eb9f9afcb5297c0571791adc2daea2eb62329fb8dbeb364",
-        "invocation": {
-          "commentAuthorAssociation": "OWNER",
-          "commentAuthorLogin": "smansfield635-create",
-          "commentBodySha256": "0fdf0266c06d8c69a3d35b9f660d1b54da115601edc97c5bd3d465768fc37b20",
-          "commentId": 7295334135,
-          "eventAction": "created",
-          "eventName": "issue_comment",
-          "issueNumber": 7163,
-          "marker": "REMOTE_OPERATION_SUCCESSOR_REQUEST_V1",
-          "repository": "smansfield635-create/smansfield635-create.github.io",
-          "schema": "REPOSITORY_OPERATION_AUTHORITY_INVOCATION_v1",
-          "workflowRef": "smansfield635-create/smansfield635-create.github.io/.github/workflows/remote-operation-successor-v1.yml@refs/heads/main",
-          "workflowRunAttempt": 1,
-          "workflowRunId": 46538227707,
-          "workflowSha": "7624c9d94523de519e1b1321e138920d80021112"
-        },
-        "lineageAnchorCommitSha": "e957f020de8c5f6af317ee8b731c9fd6bf0a408d",
-        "origin": "CANONICAL_SUCCESSOR",
-        "schema": "REPOSITORY_OPERATION_AUTHORITY_PROVENANCE_v1"
-      },
-      "governingHead": "7624c9d94523de519e1b1321e138920d80021112",
-      "lockGeneration": 3517,
-      "lockScope": "PUBLICATION_VERIFICATION:HARVEST:PORTRAIT_FULL_FRAME_ASSERTIONS:GEN3514",
-      "operationId": "DGB_HARVEST_PORTRAIT_VERIFIER_GEN3515_EXACT_HEAD_CONTINUATION_20261130_001",
-      "predecessor": {
-        "authorityInherited": false,
-        "exactHeadRevalidationRequired": true,
-        "governingHead": "c57a1f8d595347e0aa7fd12f2cca382090b3fe52",
-        "lockGeneration": 3515,
-        "lockScope": "PUBLICATION_VERIFICATION:HARVEST:PORTRAIT_FULL_FRAME_ASSERTIONS:GEN3514",
-        "operationId": "DGB_HARVEST_GEN3514_PORTRAIT_VERIFIER_RECONCILIATION_20261130_001",
-        "preservedEvidenceRefs": [
-          "issue:7163#issuecomment-7294784160",
-          "issue:7163#issuecomment-7294748833",
-          "issue:7163#issuecomment-7294498029",
-          "issue:7163#issuecomment-7295087408",
-          "issue:7163#issuecomment-7295048122",
-          "pull:7737",
-          "commit:7624c9d94523de519e1b1321e138920d80021112"
-        ],
-        "schema": "REPOSITORY_OPERATION_PREDECESSOR_LINK_v1",
-        "terminalDisposition": "SUPERSEDED",
-        "transitionId": "DGB_HARVEST_PORTRAIT_VERIFIER_GEN3515_EXACT_HEAD_CONTINUATION_20261130_001_ATOMIC_REBIND"
-      },
-      "procedureLocatorDigest": "9a731c541c1975383bf4628c77ce164fd9a3d7c40d7720eefa89b1995dc60c9f",
-      "released": false,
-      "requestDigest": "856baa4c845aad6b1c7eefe8e07de5935c66d5989616fb8d4b897b49ac032685",
-      "schema": "REPOSITORY_OPERATION_LOCK_v1",
-      "scopeHash": "906b5e3a52f156d7a50d4a00098a2895ce2344c5bdcb8c6c95fef69157462241",
-      "state": "ADMITTED_LOCKED"
-    },
     "90c32484574087c2c6bde891d2e1a83643562fcdf7f4100735efbb169a894614": {
       "governingHead": "aaf3534d96f233beeab975f84eb8d3881975f921",
       "lockGeneration": 393,
@@ -116498,6 +116435,70 @@
       "requestDigest": "82e689ad74dc2c43df102b00cde5aab8260c8cfae541b631f39c1e5549bb716b",
       "schema": "REPOSITORY_OPERATION_LOCK_v1",
       "scopeHash": "c0ff14019bc1aae55b3c452e49f7204a07ab816b2a99549198888e01f2bd01ed",
+      "state": "TERMINAL",
+      "terminalDisposition": "PASS_CLOSED"
+    },
+    {
+      "authorityProvenance": {
+        "authorityIdentity": {
+          "governingHead": "7624c9d94523de519e1b1321e138920d80021112",
+          "lockGeneration": 3517,
+          "lockScope": "PUBLICATION_VERIFICATION:HARVEST:PORTRAIT_FULL_FRAME_ASSERTIONS:GEN3514",
+          "operationId": "DGB_HARVEST_PORTRAIT_VERIFIER_GEN3515_EXACT_HEAD_CONTINUATION_20261130_001",
+          "procedureLocatorDigest": "9a731c541c1975383bf4628c77ce164fd9a3d7c40d7720eefa89b1995dc60c9f",
+          "requestDigest": "856baa4c845aad6b1c7eefe8e07de5935c66d5989616fb8d4b897b49ac032685",
+          "scopeHash": "906b5e3a52f156d7a50d4a00098a2895ce2344c5bdcb8c6c95fef69157462241"
+        },
+        "bindingDigest": "5b74937854c7d2918eb9f9afcb5297c0571791adc2daea2eb62329fb8dbeb364",
+        "invocation": {
+          "commentAuthorAssociation": "OWNER",
+          "commentAuthorLogin": "smansfield635-create",
+          "commentBodySha256": "0fdf0266c06d8c69a3d35b9f660d1b54da115601edc97c5bd3d465768fc37b20",
+          "commentId": 7295334135,
+          "eventAction": "created",
+          "eventName": "issue_comment",
+          "issueNumber": 7163,
+          "marker": "REMOTE_OPERATION_SUCCESSOR_REQUEST_V1",
+          "repository": "smansfield635-create/smansfield635-create.github.io",
+          "schema": "REPOSITORY_OPERATION_AUTHORITY_INVOCATION_v1",
+          "workflowRef": "smansfield635-create/smansfield635-create.github.io/.github/workflows/remote-operation-successor-v1.yml@refs/heads/main",
+          "workflowRunAttempt": 1,
+          "workflowRunId": 46538227707,
+          "workflowSha": "7624c9d94523de519e1b1321e138920d80021112"
+        },
+        "lineageAnchorCommitSha": "e957f020de8c5f6af317ee8b731c9fd6bf0a408d",
+        "origin": "CANONICAL_SUCCESSOR",
+        "schema": "REPOSITORY_OPERATION_AUTHORITY_PROVENANCE_v1"
+      },
+      "governingHead": "7624c9d94523de519e1b1321e138920d80021112",
+      "lockGeneration": 3517,
+      "lockScope": "PUBLICATION_VERIFICATION:HARVEST:PORTRAIT_FULL_FRAME_ASSERTIONS:GEN3514",
+      "operationId": "DGB_HARVEST_PORTRAIT_VERIFIER_GEN3515_EXACT_HEAD_CONTINUATION_20261130_001",
+      "predecessor": {
+        "authorityInherited": false,
+        "exactHeadRevalidationRequired": true,
+        "governingHead": "c57a1f8d595347e0aa7fd12f2cca382090b3fe52",
+        "lockGeneration": 3515,
+        "lockScope": "PUBLICATION_VERIFICATION:HARVEST:PORTRAIT_FULL_FRAME_ASSERTIONS:GEN3514",
+        "operationId": "DGB_HARVEST_GEN3514_PORTRAIT_VERIFIER_RECONCILIATION_20261130_001",
+        "preservedEvidenceRefs": [
+          "issue:7163#issuecomment-7294784160",
+          "issue:7163#issuecomment-7294748833",
+          "issue:7163#issuecomment-7294498029",
+          "issue:7163#issuecomment-7295087408",
+          "issue:7163#issuecomment-7295048122",
+          "pull:7737",
+          "commit:7624c9d94523de519e1b1321e138920d80021112"
+        ],
+        "schema": "REPOSITORY_OPERATION_PREDECESSOR_LINK_v1",
+        "terminalDisposition": "SUPERSEDED",
+        "transitionId": "DGB_HARVEST_PORTRAIT_VERIFIER_GEN3515_EXACT_HEAD_CONTINUATION_20261130_001_ATOMIC_REBIND"
+      },
+      "procedureLocatorDigest": "9a731c541c1975383bf4628c77ce164fd9a3d7c40d7720eefa89b1995dc60c9f",
+      "released": true,
+      "requestDigest": "856baa4c845aad6b1c7eefe8e07de5935c66d5989616fb8d4b897b49ac032685",
+      "schema": "REPOSITORY_OPERATION_LOCK_v1",
+      "scopeHash": "906b5e3a52f156d7a50d4a00098a2895ce2344c5bdcb8c6c95fef69157462241",
       "state": "TERMINAL",
       "terminalDisposition": "PASS_CLOSED"
     }

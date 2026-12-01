@@ -1,9 +1,9 @@
 {
   "schema": "DGB_PUBLIC_ANALYTICS_V1",
-  "generatedAt": "2026-12-01T01:02:09Z",
+  "generatedAt": "2026-12-01T01:38:31Z",
   "window30d": {
-    "start": "2026-11-01T01:02:09Z",
-    "end": "2026-12-01T01:02:09Z"
+    "start": "2026-11-01T01:38:31Z",
+    "end": "2026-12-01T01:38:31Z"
   },
   "daily": [
     {
@@ -92,7 +92,7 @@
     },
     {
       "date": "2026-11-23",
-      "pageLoads": 44
+      "pageLoads": 43
     },
     {
       "date": "2026-11-24",
@@ -124,19 +124,19 @@
     },
     {
       "date": "2026-12-01",
-      "pageLoads": 5
+      "pageLoads": 13
     }
   ],
   "summary": {
-    "pageLoads": 1223,
-    "botPageLoads": 718,
-    "nonBotPageLoads": 505
+    "pageLoads": 1219,
+    "botPageLoads": 688,
+    "nonBotPageLoads": 531
   },
   "referrers": [
     {
       "host": "(none)",
-      "pageLoads": 1068,
-      "visits": 1068
+      "pageLoads": 1075,
+      "visits": 1075
     },
     {
       "host": "diamondgatebridge.com",
@@ -177,8 +177,8 @@
     },
     {
       "path": "/nine-summits/generosity-harvest/",
-      "pageLoads": 62,
-      "visits": 48
+      "pageLoads": 68,
+      "visits": 54
     },
     {
       "path": "/",
@@ -187,8 +187,8 @@
     },
     {
       "path": "/nine-summits/universe/",
-      "pageLoads": 36,
-      "visits": 36
+      "pageLoads": 37,
+      "visits": 37
     },
     {
       "path": "/graphics-engine/sculpt-lab/",

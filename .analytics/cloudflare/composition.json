@@ -1,9 +1,9 @@
 {
   "schema": "DGB_CLOUDFLARE_RUM_COMPOSITION_V2",
-  "generatedAt": "2026-12-01T13:33:14Z",
+  "generatedAt": "2026-12-01T14:30:51Z",
   "window": {
-    "start": "2026-11-01T13:33:14Z",
-    "end": "2026-12-01T13:33:14Z"
+    "start": "2026-11-01T14:30:51Z",
+    "end": "2026-12-01T14:30:51Z"
   },
   "dimensions": {
     "requestPath": [
@@ -244,8 +244,8 @@
     "userAgentOS": [
       {
         "value": "Linux",
-        "pageLoads": 823,
-        "visits": 809
+        "pageLoads": 932,
+        "visits": 914
       },
       {
         "value": "Windows",
@@ -258,19 +258,19 @@
         "visits": 87
       },
       {
-        "value": "Unknown",
-        "pageLoads": 46,
-        "visits": 46
-      },
-      {
         "value": "MacOSX",
         "pageLoads": 40,
         "visits": 40
       },
       {
+        "value": "Unknown",
+        "pageLoads": 26,
+        "visits": 26
+      },
+      {
         "value": "iOS",
-        "pageLoads": 9,
-        "visits": 8
+        "pageLoads": 8,
+        "visits": 7
       }
     ],
     "bot": [
@@ -281,15 +281,15 @@
       },
       {
         "value": "0",
-        "pageLoads": 515,
+        "pageLoads": 505,
         "visits": 414
       }
     ],
     "navigationType": [
       {
         "value": "navigate",
-        "pageLoads": 1152,
-        "visits": 1127
+        "pageLoads": 1102,
+        "visits": 1077
       },
       {
         "value": "routing-apis",
@@ -319,8 +319,8 @@
     "siteTag": [
       {
         "value": "2599e14d0b404cc095e40d92300679b7",
-        "pageLoads": 1182,
-        "visits": 1067
+        "pageLoads": 1242,
+        "visits": 1127
       }
     ]
   }

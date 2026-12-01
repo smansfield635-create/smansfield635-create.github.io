@@ -7819,50 +7819,6 @@
       "scopeHash": "365fa609fefe31e4ac596f643c9575a2c2ce14fc89cf643934635c98995d9d8e",
       "state": "ADMITTED_LOCKED"
     },
-    "369dbbd84d9b1648c2967e1ee4788860960f60d00fdc80277ec3f6ca6ccb5828": {
-      "authorityProvenance": {
-        "authorityIdentity": {
-          "governingHead": "0ae39ac6699262d1e12784af557cc5a64fd9d6df",
-          "lockGeneration": 3519,
-          "lockScope": "NINE_SUMMITS:GENEROSITY_HARVEST:ENVIRONMENTAL_VITALITY:PAINTED_RIVER_WATERFALL_V1",
-          "operationId": "DGB_HARVEST_PAINTED_RIVER_WATERFALL_V1_20261201_001",
-          "procedureLocatorDigest": "c72a9502203c508967a50f9652b572550340c95201f7f35d2cad2bd73af91c35",
-          "requestDigest": "22103ddb0000ebb16a0cfb719a496966e07b0eed97585efd180de22db78eaa0c",
-          "scopeHash": "369dbbd84d9b1648c2967e1ee4788860960f60d00fdc80277ec3f6ca6ccb5828"
-        },
-        "bindingDigest": "ef48f5203020a55cbdd79bd706846c7e989b1cb3cdc07519a2edf8484114fcdf",
-        "invocation": {
-          "commentAuthorAssociation": "OWNER",
-          "commentAuthorLogin": "smansfield635-create",
-          "commentBodySha256": "fd76649d6311e046d1a7edb83e283a1ff59ac9ae0ffb6fe9fec1092ce8e777ce",
-          "commentId": 7296128904,
-          "dispatchActorLogin": "github-actions[bot]",
-          "eventAction": "dispatched",
-          "eventName": "workflow_dispatch",
-          "issueNumber": 7163,
-          "marker": "CANONICAL_OPERATION_INTAKE_REQUEST_V1",
-          "repository": "smansfield635-create/smansfield635-create.github.io",
-          "schema": "REPOSITORY_OPERATION_AUTHORITY_INVOCATION_v1",
-          "workflowRef": "smansfield635-create/smansfield635-create.github.io/.github/workflows/canonical-operation-intake-transport-v1.yml@refs/heads/main",
-          "workflowRunAttempt": 1,
-          "workflowRunId": 46543776799,
-          "workflowSha": "0ae39ac6699262d1e12784af557cc5a64fd9d6df"
-        },
-        "lineageAnchorCommitSha": "5719a8596cb1dfed7ce33a9dbfd2da016cd89cec",
-        "origin": "CANONICAL_INTAKE",
-        "schema": "REPOSITORY_OPERATION_AUTHORITY_PROVENANCE_v1"
-      },
-      "governingHead": "0ae39ac6699262d1e12784af557cc5a64fd9d6df",
-      "lockGeneration": 3519,
-      "lockScope": "NINE_SUMMITS:GENEROSITY_HARVEST:ENVIRONMENTAL_VITALITY:PAINTED_RIVER_WATERFALL_V1",
-      "operationId": "DGB_HARVEST_PAINTED_RIVER_WATERFALL_V1_20261201_001",
-      "procedureLocatorDigest": "c72a9502203c508967a50f9652b572550340c95201f7f35d2cad2bd73af91c35",
-      "released": false,
-      "requestDigest": "22103ddb0000ebb16a0cfb719a496966e07b0eed97585efd180de22db78eaa0c",
-      "schema": "REPOSITORY_OPERATION_LOCK_v1",
-      "scopeHash": "369dbbd84d9b1648c2967e1ee4788860960f60d00fdc80277ec3f6ca6ccb5828",
-      "state": "ADMITTED_LOCKED"
-    },
     "36bcdc92e91a59ae7993f2806a0f1090f17bae293070cde6f68fbb014ec32efb": {
       "authorityProvenance": {
         "authorityIdentity": {
@@ -116544,6 +116500,51 @@
       "requestDigest": "12215bd605237ceb26da20773f7171f7e7084ceee645bfe672e354d21f6ca98b",
       "schema": "REPOSITORY_OPERATION_LOCK_v1",
       "scopeHash": "9fe455532c6e7147c557d0e9ab7023855ed94976878184488d682960bc6114f2",
+      "state": "TERMINAL",
+      "terminalDisposition": "PASS_CLOSED"
+    },
+    {
+      "authorityProvenance": {
+        "authorityIdentity": {
+          "governingHead": "0ae39ac6699262d1e12784af557cc5a64fd9d6df",
+          "lockGeneration": 3519,
+          "lockScope": "NINE_SUMMITS:GENEROSITY_HARVEST:ENVIRONMENTAL_VITALITY:PAINTED_RIVER_WATERFALL_V1",
+          "operationId": "DGB_HARVEST_PAINTED_RIVER_WATERFALL_V1_20261201_001",
+          "procedureLocatorDigest": "c72a9502203c508967a50f9652b572550340c95201f7f35d2cad2bd73af91c35",
+          "requestDigest": "22103ddb0000ebb16a0cfb719a496966e07b0eed97585efd180de22db78eaa0c",
+          "scopeHash": "369dbbd84d9b1648c2967e1ee4788860960f60d00fdc80277ec3f6ca6ccb5828"
+        },
+        "bindingDigest": "ef48f5203020a55cbdd79bd706846c7e989b1cb3cdc07519a2edf8484114fcdf",
+        "invocation": {
+          "commentAuthorAssociation": "OWNER",
+          "commentAuthorLogin": "smansfield635-create",
+          "commentBodySha256": "fd76649d6311e046d1a7edb83e283a1ff59ac9ae0ffb6fe9fec1092ce8e777ce",
+          "commentId": 7296128904,
+          "dispatchActorLogin": "github-actions[bot]",
+          "eventAction": "dispatched",
+          "eventName": "workflow_dispatch",
+          "issueNumber": 7163,
+          "marker": "CANONICAL_OPERATION_INTAKE_REQUEST_V1",
+          "repository": "smansfield635-create/smansfield635-create.github.io",
+          "schema": "REPOSITORY_OPERATION_AUTHORITY_INVOCATION_v1",
+          "workflowRef": "smansfield635-create/smansfield635-create.github.io/.github/workflows/canonical-operation-intake-transport-v1.yml@refs/heads/main",
+          "workflowRunAttempt": 1,
+          "workflowRunId": 46543776799,
+          "workflowSha": "0ae39ac6699262d1e12784af557cc5a64fd9d6df"
+        },
+        "lineageAnchorCommitSha": "5719a8596cb1dfed7ce33a9dbfd2da016cd89cec",
+        "origin": "CANONICAL_INTAKE",
+        "schema": "REPOSITORY_OPERATION_AUTHORITY_PROVENANCE_v1"
+      },
+      "governingHead": "0ae39ac6699262d1e12784af557cc5a64fd9d6df",
+      "lockGeneration": 3519,
+      "lockScope": "NINE_SUMMITS:GENEROSITY_HARVEST:ENVIRONMENTAL_VITALITY:PAINTED_RIVER_WATERFALL_V1",
+      "operationId": "DGB_HARVEST_PAINTED_RIVER_WATERFALL_V1_20261201_001",
+      "procedureLocatorDigest": "c72a9502203c508967a50f9652b572550340c95201f7f35d2cad2bd73af91c35",
+      "released": true,
+      "requestDigest": "22103ddb0000ebb16a0cfb719a496966e07b0eed97585efd180de22db78eaa0c",
+      "schema": "REPOSITORY_OPERATION_LOCK_v1",
+      "scopeHash": "369dbbd84d9b1648c2967e1ee4788860960f60d00fdc80277ec3f6ca6ccb5828",
       "state": "TERMINAL",
       "terminalDisposition": "PASS_CLOSED"
     }

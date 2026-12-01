@@ -211,28 +211,33 @@ function makeSoleAdapter(orig,r4,createSkeleton,createSkinnedMesh,IKMath){
 function makeCycle(r4,a,createHingeClip,createGaitCoordinator,turnLower=.025){
 const D=[-.15918126332774435,0,-.7879286816007789],distance=1.18,T=30.8,clamp=x=>Math.max(0,Math.min(1,x)),smooth=x=>{x=clamp(x);return x*x*(3-2*x);},mix=(x,y,f)=>x+(y-x)*f,rot=(p,yaw)=>[p[0]*Math.cos(yaw)+p[2]*Math.sin(yaw),p[1],-p[0]*Math.sin(yaw)+p[2]*Math.cos(yaw)],add=(p,q)=>p.map((v,i)=>v+q[i]),sub=(p,q)=>p.map((v,i)=>v-q[i]),scl=(p,f)=>p.map(v=>v*f);
 const B=[0,0,distance],C=add(B,D);
-// Retain the accepted 4.5s route window and endpoint. A look precedes two short
-// direction-changing hops; yaw and root translation occur only when all paws are off ground.
-const turnStart=2.55,turnHop=.8,turnMid=[.03,0,-.32];
+// Preserve the 4.5s route window and endpoints. Lower, coordinated turning hops
+// with staggered support, head lead and continuous stance anchors.
+const turnStart=1.30,turnHop=1.25,turnMid=[.03,0,-.32];
 const turnAnchors=[{position:[0,0,0],yaw:0},{position:turnMid,yaw:Math.PI/2},{position:D,yaw:Math.PI}];
 const turnWorld=(anchor,id)=>add(anchor.position,rot([a.bind[id].c[0],.16,a.bind[id].c[2]],anchor.yaw));
+const turnPulse=(t,s,e)=>Math.sin(Math.PI*clamp((t-s)/(e-s)))**2;
 function turnBody(t){
- const h=clamp((t-turnStart)/(2*turnHop))*2,k=Math.min(1,Math.floor(h)),u=clamp(h-k)*turnHop;
- const from=turnAnchors[k],to=turnAnchors[k+1],f=smooth((u-.18)/.25),look=t<turnStart?Math.sin(Math.PI*clamp((t-1.75)/.8))**2:0;
- const body={position:from.position.map((v,i)=>mix(v,to.position[i],f)),yaw:mix(from.yaw,to.yaw,f),rootY:t<turnStart?-.025-.035*look:hop(u).body.rootY};
+ const h=clamp((t-turnStart)/(2*turnHop))*2,k=Math.min(1,Math.floor(h)),u=clamp(h-k)*.8;
+ const from=turnAnchors[k],to=turnAnchors[k+1],f=smooth((u-.13)/.36),look=turnPulse(t,.15,turnStart),inTurn=t>=turnStart&&t<turnStart+2*turnHop;
+ const gather=turnPulse(u,.02,.18),flight=turnPulse(u,.18,.43),absorb=turnPulse(u,.43,.66),lead=turnPulse(u,.01,.43);
+ const body={position:from.position.map((v,i)=>mix(v,to.position[i],f)),yaw:mix(from.yaw,to.yaw,f),rootY:t<turnStart?-.025-.045*look:hop(u).body.rootY-.025*flight-.02*absorb};
  const plan={legs:r4.legs.map(l=>{
-   const fore=l.id.startsWith('fore'),off=fore?.105:.18,on=fore?.43:.5;
+   const fore=l.id.startsWith('fore'),off=fore?.09:.15,on=fore?.49:.56;
    const p=turnWorld(from,l.id),q=turnWorld(to,l.id),s=clamp((u-off)/(on-off)),swing=u>off&&u<on,w=swing?turnWorld(body,l.id):u>=on?q:p;
    const arc=swing?Math.sin(Math.PI*s):0,rootRise=Math.max(0,body.rootY+.043);
    const y=swing?.16+rootRise*Math.min(1,arc*4)+.045*arc*arc:.16;
    const local=rot(sub([w[0],0,w[2]],body.position),-body.yaw),center=a.bind[l.id].c;
    return {id:l.id,phase:swing?'SWING':'STANCE',target:[local[0]+l.anchor[0]-center[0],y,local[2]+l.anchor[2]-center[2]],footPitch:swing?.12*arc*arc:0};
  })};
- let controls=t<turnStart?{head:[0,Math.sin(.12*look),0,Math.cos(.12*look)],earL:[0,Math.sin(.09*look),0,Math.cos(.09*look)],earR:[0,Math.sin(.06*look),0,Math.cos(.06*look)],neck:.055*look}:hop(u).controls;
+ const qYaw=x=>[0,Math.sin(x/2),0,Math.cos(x/2)],qMul=(a,b)=>[a[3]*b[0]+a[0]*b[3]+a[1]*b[2]-a[2]*b[1],a[3]*b[1]-a[0]*b[2]+a[1]*b[3]+a[2]*b[0],a[3]*b[2]+a[0]*b[1]-a[1]*b[0]+a[2]*b[3],a[3]*b[3]-a[0]*b[0]-a[1]*b[1]-a[2]*b[2]];
+ let controls;
+ if(t<turnStart)controls={head:qYaw(.34*look),earL:qYaw(.20*look),earR:qYaw(.14*look),neck:.065*look,spine:.045*look,chest:-.035*look};
+ else if(inTurn){controls={...hop(u).controls};controls.head=qMul(qYaw(.25*lead),controls.head);controls.earL=qMul(qYaw(.12*lead),controls.earL);controls.earR=qMul(qYaw(.08*lead),controls.earR);controls.spine+=.04*gather+.03*absorb;controls.chest-=.04*gather+.035*absorb;controls.neck+=.025*lead;}
+ else controls={};
  return {body,plan,controls};
 }
-// Publish the same explicit contact schedule used by the two turning hops.
-const turnLegs=r4.legs.map(l=>{const fore=l.id.startsWith('fore'),off=fore?.105:.18,on=fore?.43:.5;return {...l,clearance:.045,contacts:[{start:0,end:turnStart+off,target:turnWorld(turnAnchors[0],l.id)},{start:turnStart+on,end:turnStart+turnHop+off,target:turnWorld(turnAnchors[1],l.id)},{start:turnStart+turnHop+on,end:4.5,target:turnWorld(turnAnchors[2],l.id)}]};});
+const turnLegs=r4.legs.map(l=>{const fore=l.id.startsWith('fore'),off=(fore?.09:.15)*turnHop/.8,on=(fore?.49:.56)*turnHop/.8;return {...l,clearance:.045,contacts:[{start:0,end:turnStart+off,target:turnWorld(turnAnchors[0],l.id)},{start:turnStart+on,end:turnStart+turnHop+off,target:turnWorld(turnAnchors[1],l.id)},{start:turnStart+turnHop+on,end:4.5,target:turnWorld(turnAnchors[2],l.id)}]};});
 function staticPlan(){return {legs:r4.legs.map(l=>({id:l.id,phase:"STANCE",target:[l.anchor[0],.16,l.anchor[2]]}))};}
 function hop(t){
  const launch=0.18000,land=0.43000,end=0.80000,foreOff=0.10500,hindOn=0.50000,accel=0.07500,brake=0.56000,H=0.12;

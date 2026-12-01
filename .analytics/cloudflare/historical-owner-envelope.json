@@ -1,9 +1,9 @@
 {
   "schema": "DGB_HISTORICAL_OWNER_ENVELOPE_V1",
-  "generatedAt": "2026-12-01T17:30:16Z",
+  "generatedAt": "2026-12-01T18:36:26Z",
   "window": {
-    "start": "2026-09-02T17:30:16Z",
-    "end": "2026-12-01T17:30:16Z"
+    "start": "2026-09-02T18:36:26Z",
+    "end": "2026-12-01T18:36:26Z"
   },
   "knownOwnerFootprint": {
     "country": "US",
@@ -30,15 +30,15 @@
         "pageLoads": 350,
         "visits": 260
       },
+      "/evidence/agentic-frontier/": {
+        "pageLoads": 30,
+        "visits": 0
+      },
       "/showroom/": {
         "pageLoads": 10,
         "visits": 0
       },
       "/index.html": {
-        "pageLoads": 30,
-        "visits": 0
-      },
-      "/evidence/agentic-frontier/": {
         "pageLoads": 30,
         "visits": 0
       },
@@ -166,12 +166,12 @@
         "pageLoads": 150,
         "visits": 120
       },
-      "/analytics/": {
-        "pageLoads": 40,
-        "visits": 0
-      },
       "/governance-bridge/governance/": {
         "pageLoads": 20,
+        "visits": 0
+      },
+      "/analytics/": {
+        "pageLoads": 40,
         "visits": 0
       },
       "/prototypes/abc-roofing/": {

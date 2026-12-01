@@ -426,10 +426,10 @@ function ensureHarvestEncodingPrerequisites(resolution, selection, toolRoot, fix
   const d = resolution.descriptor;
   if (d.descriptorId !== 'HARVEST_GEN3522_FIXED_EXACT_PLAYBACK_DESCRIPTOR_V1') return null;
   if (resolution.authorizationMode !== 'CANONICAL_ONE_HOP_SUCCESSOR' ||
-      resolution.authorizedOperationId !== 'DGB_HARVEST_GEN3522_CAPTURE_NETWORK_CORRECTION_SUCCESSOR_20261201_001' ||
-      resolution.admissionLockGeneration !== 3524 ||
-      d.exactToolingHead !== '823522f9a6659d9cf832735aa411d75e8295b395' ||
-      resolution.validatedInputs.candidateHead !== 'a872faf665cebe602ad11f5c42d521dfc0d67348' ||
+      resolution.authorizedOperationId !== 'DGB_HARVEST_GEN3529_EXACT_PLAYBACK_BINDING_20261201_001' ||
+      resolution.admissionLockGeneration !== 3530 ||
+      d.exactToolingHead !== '92bb6909824b4d05c33c3ffa0b5c9f87573e6273' ||
+      resolution.validatedInputs.candidateHead !== '06b19338a7a16283d8031742e231c58614a0b226' ||
       selection.selectedBackend !== 'GITHUB_ACTIONS_CLEAN_EXECUTION' ||
       fixed.executable !== 'node' || fixed.args[0] !== 'tools/ai-room-transport/dgb-graphics-gen3310-served-webgl12.v1.mjs') {
     fail('HARVEST_ENCODER_PROVISIONING_SCOPE_REJECTED');

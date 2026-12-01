@@ -1,9 +1,9 @@
 {
   "schema": "DGB_CLOUDFLARE_RUM_COMPOSITION_V2",
-  "generatedAt": "2026-12-01T04:35:13Z",
+  "generatedAt": "2026-12-01T05:33:43Z",
   "window": {
-    "start": "2026-11-01T04:35:13Z",
-    "end": "2026-12-01T04:35:13Z"
+    "start": "2026-11-01T05:33:43Z",
+    "end": "2026-12-01T05:33:43Z"
   },
   "dimensions": {
     "requestPath": [
@@ -39,8 +39,8 @@
       },
       {
         "value": "/nine-summits/universe/",
-        "pageLoads": 38,
-        "visits": 38
+        "pageLoads": 41,
+        "visits": 41
       },
       {
         "value": "/graphics-engine/sculpt-lab/**",
@@ -89,8 +89,8 @@
       },
       {
         "value": "/graphics-engine/sculpt-lab/",
-        "pageLoads": 10,
-        "visits": 10
+        "pageLoads": 5,
+        "visits": 5
       },
       {
         "value": "/products/five-flags/",
@@ -156,8 +156,8 @@
     "refererHost": [
       {
         "value": "(none)",
-        "pageLoads": 1086,
-        "visits": 1086
+        "pageLoads": 1083,
+        "visits": 1083
       },
       {
         "value": "diamondgatebridge.com",
@@ -166,8 +166,8 @@
       },
       {
         "value": "bing.com",
-        "pageLoads": 36,
-        "visits": 36
+        "pageLoads": 37,
+        "visits": 37
       },
       {
         "value": "www.google.com",
@@ -178,8 +178,8 @@
     "countryName": [
       {
         "value": "US",
-        "pageLoads": 1244,
-        "visits": 1139
+        "pageLoads": 1212,
+        "visits": 1097
       },
       {
         "value": "CN",
@@ -195,50 +195,45 @@
     "deviceType": [
       {
         "value": "desktop",
-        "pageLoads": 1105,
-        "visits": 991
+        "pageLoads": 1125,
+        "visits": 1011
       },
       {
         "value": "mobile",
-        "pageLoads": 105,
-        "visits": 104
+        "pageLoads": 113,
+        "visits": 112
       }
     ],
     "userAgentBrowser": [
       {
         "value": "ChromeHeadless",
-        "pageLoads": 807,
-        "visits": 793
+        "pageLoads": 727,
+        "visits": 713
       },
       {
         "value": "Chrome",
-        "pageLoads": 175,
-        "visits": 165
+        "pageLoads": 213,
+        "visits": 193
       },
       {
         "value": "ChromeMobile",
-        "pageLoads": 94,
-        "visits": 93
+        "pageLoads": 92,
+        "visits": 91
       },
       {
         "value": "Edge",
-        "pageLoads": 65,
+        "pageLoads": 85,
         "visits": 35
       },
       {
         "value": "Firefox",
-        "pageLoads": 57,
-        "visits": 37
+        "pageLoads": 69,
+        "visits": 39
       },
       {
         "value": "Unknown",
         "pageLoads": 46,
         "visits": 46
-      },
-      {
-        "value": "Safari",
-        "pageLoads": 10,
-        "visits": 10
       },
       {
         "value": "MobileSafari",
@@ -249,18 +244,18 @@
     "userAgentOS": [
       {
         "value": "Linux",
-        "pageLoads": 855,
-        "visits": 841
+        "pageLoads": 823,
+        "visits": 809
       },
       {
         "value": "Windows",
-        "pageLoads": 229,
-        "visits": 139
+        "pageLoads": 231,
+        "visits": 131
       },
       {
         "value": "Android",
-        "pageLoads": 100,
-        "visits": 90
+        "pageLoads": 88,
+        "visits": 88
       },
       {
         "value": "Unknown",
@@ -269,8 +264,8 @@
       },
       {
         "value": "MacOSX",
-        "pageLoads": 20,
-        "visits": 20
+        "pageLoads": 40,
+        "visits": 40
       },
       {
         "value": "iOS",
@@ -281,32 +276,32 @@
     "bot": [
       {
         "value": "1",
-        "pageLoads": 757,
-        "visits": 743
+        "pageLoads": 727,
+        "visits": 713
       },
       {
         "value": "0",
-        "pageLoads": 483,
-        "visits": 402
+        "pageLoads": 511,
+        "visits": 410
       }
     ],
     "navigationType": [
       {
         "value": "navigate",
-        "pageLoads": 1180,
-        "visits": 1135
+        "pageLoads": 1148,
+        "visits": 1123
       },
       {
         "value": "routing-apis",
-        "pageLoads": 80,
+        "pageLoads": 90,
         "visits": 0
       }
     ],
     "deliveryType": [
       {
         "value": "unknown",
-        "pageLoads": 1209,
-        "visits": 1104
+        "pageLoads": 1227,
+        "visits": 1122
       },
       {
         "value": "cache",
@@ -317,15 +312,15 @@
     "requestHost": [
       {
         "value": "diamondgatebridge.com",
-        "pageLoads": 1320,
-        "visits": 1195
+        "pageLoads": 1238,
+        "visits": 1123
       }
     ],
     "siteTag": [
       {
         "value": "2599e14d0b404cc095e40d92300679b7",
-        "pageLoads": 1240,
-        "visits": 1155
+        "pageLoads": 1238,
+        "visits": 1123
       }
     ]
   }

@@ -1,9 +1,9 @@
 {
   "schema": "DGB_HISTORICAL_OWNER_ENVELOPE_V1",
-  "generatedAt": "2026-12-01T04:35:13Z",
+  "generatedAt": "2026-12-01T05:33:43Z",
   "window": {
-    "start": "2026-09-02T04:35:13Z",
-    "end": "2026-12-01T04:35:13Z"
+    "start": "2026-09-02T05:33:43Z",
+    "end": "2026-12-01T05:33:43Z"
   },
   "knownOwnerFootprint": {
     "country": "US",
@@ -17,18 +17,18 @@
   },
   "interpretation": "Upper bound only: traffic outside this intersection is definitely not from the three known owner devices; traffic inside remains owner-compatible, not owner-proven.",
   "candidate": {
-    "pageLoads": 2180,
-    "visits": 620,
+    "pageLoads": 2170,
+    "visits": 610,
     "byDevice": {
       "tablet": {
-        "pageLoads": 2180,
-        "visits": 620
+        "pageLoads": 2170,
+        "visits": 610
       }
     },
     "byPath": {
       "/": {
-        "pageLoads": 370,
-        "visits": 280
+        "pageLoads": 360,
+        "visits": 270
       },
       "/showroom/": {
         "pageLoads": 10,
@@ -134,12 +134,12 @@
         "pageLoads": 30,
         "visits": 10
       },
-      "/evidence/": {
-        "pageLoads": 10,
-        "visits": 0
-      },
       "/products/archcoin/receivable/": {
         "pageLoads": 50,
+        "visits": 0
+      },
+      "/evidence/": {
+        "pageLoads": 10,
         "visits": 0
       },
       "/products/archcoin/contract/": {
@@ -189,16 +189,16 @@
     },
     "byReferer": {
       "www.google.com": {
-        "pageLoads": 270,
-        "visits": 270
+        "pageLoads": 250,
+        "visits": 250
       },
       "diamondgatebridge.com": {
         "pageLoads": 1560,
         "visits": 0
       },
       "(none)": {
-        "pageLoads": 350,
-        "visits": 350
+        "pageLoads": 360,
+        "visits": 360
       }
     }
   }

@@ -1,9 +1,9 @@
 {
   "schema": "DGB_PUBLIC_ANALYTICS_V1",
-  "generatedAt": "2026-12-01T04:35:13Z",
+  "generatedAt": "2026-12-01T05:33:43Z",
   "window30d": {
-    "start": "2026-11-01T04:35:13Z",
-    "end": "2026-12-01T04:35:13Z"
+    "start": "2026-11-01T05:33:43Z",
+    "end": "2026-12-01T05:33:43Z"
   },
   "daily": [
     {
@@ -92,7 +92,7 @@
     },
     {
       "date": "2026-11-23",
-      "pageLoads": 50
+      "pageLoads": 44
     },
     {
       "date": "2026-11-24",
@@ -124,19 +124,19 @@
     },
     {
       "date": "2026-12-01",
-      "pageLoads": 17
+      "pageLoads": 21
     }
   ],
   "summary": {
-    "pageLoads": 1240,
-    "botPageLoads": 757,
-    "nonBotPageLoads": 483
+    "pageLoads": 1238,
+    "botPageLoads": 727,
+    "nonBotPageLoads": 511
   },
   "referrers": [
     {
       "host": "(none)",
-      "pageLoads": 1086,
-      "visits": 1086
+      "pageLoads": 1083,
+      "visits": 1083
     },
     {
       "host": "diamondgatebridge.com",
@@ -145,8 +145,8 @@
     },
     {
       "host": "bing.com",
-      "pageLoads": 36,
-      "visits": 36
+      "pageLoads": 37,
+      "visits": 37
     },
     {
       "host": "www.google.com",
@@ -187,8 +187,8 @@
     },
     {
       "path": "/nine-summits/universe/",
-      "pageLoads": 38,
-      "visits": 38
+      "pageLoads": 41,
+      "visits": 41
     },
     {
       "path": "/graphics-engine/sculpt-lab/**",

@@ -29,7 +29,6 @@
   "branchCreationAuthorized": true,
   "casAttempt": 1,
   "casRetryLimit": 8,
-  "committedLedgerBlobSha": "b3d4cad51d704b24f249f5de76e654b8741f8cec",
   "contentTransport": "GIT_BLOB_FALLBACK",
   "evidencePolicy": "EXACT_HEAD_REVALIDATION_REQUIRED",
   "exactHeadRevalidationRequired": true,
@@ -39,7 +38,6 @@
   "ledgerGenerationAfter": 3524,
   "ledgerGenerationBefore": 3523,
   "liveGoverningHead": "5850e85a132a04cec599b0ac9ad9a0b0a4173f9a",
-  "observedLedgerBlobSha": "97b763e358392bf10904224a7eb3d93e379c508a",
   "observedLockRefHead": "5a4212f200baf034f0917ea9884316d35082786b",
   "oneLedgerMutationRequired": true,
   "operationStarted": true,
@@ -67,6 +65,15 @@
   "repositoryWritesAuthorized": true,
   "result": "SUCCESSOR_ADMITTED_PREDECESSOR_SUPERSEDED",
   "schema": "REPOSITORY_OPERATION_SUCCESSOR_TRANSITION_RECEIPT_v1",
+  "sourceProof": {
+    "excludedLedgerImplementationFieldCount": 2,
+    "kind": "PUBLIC_RUNTIME_AUTHORITY_PROJECTION_FROM_AUTHENTIC_NATIVE_SUCCESSOR_RECEIPT",
+    "noMutationAuthorityCreated": true,
+    "originalArtifactId": 15451075621,
+    "originalReceiptCommentId": 7300065014,
+    "originalReceiptPreservedUnchanged": true,
+    "originalReceiptSha256": "4509c9fb46abc6b955f8c0127ed16995197d79a923bb5778a9f87bd3f0197b80"
+  },
   "successor": {
     "authorityProvenanceBound": true,
     "governingHead": "5850e85a132a04cec599b0ac9ad9a0b0a4173f9a",

@@ -420,6 +420,55 @@ function failClosedReceipt(request, error, selectedBackend = null) {
   });
 }
 
+// Harvest only: provision the three encoder prerequisites in the same authorized
+// disposable execution host, before the immutable playback command starts.
+function ensureHarvestEncodingPrerequisites(resolution, selection, toolRoot, fixed) {
+  const d = resolution.descriptor;
+  if (d.descriptorId !== 'HARVEST_GEN3522_FIXED_EXACT_PLAYBACK_DESCRIPTOR_V1') return null;
+  if (resolution.authorizationMode !== 'CANONICAL_ONE_HOP_SUCCESSOR' ||
+      resolution.authorizedOperationId !== 'DGB_HARVEST_GEN3522_CAPTURE_NETWORK_CORRECTION_SUCCESSOR_20261201_001' ||
+      resolution.admissionLockGeneration !== 3524 ||
+      d.exactToolingHead !== '823522f9a6659d9cf832735aa411d75e8295b395' ||
+      resolution.validatedInputs.candidateHead !== 'a872faf665cebe602ad11f5c42d521dfc0d67348' ||
+      selection.selectedBackend !== 'GITHUB_ACTIONS_CLEAN_EXECUTION' ||
+      fixed.executable !== 'node' || fixed.args[0] !== 'tools/ai-room-transport/dgb-graphics-gen3310-served-webgl12.v1.mjs') {
+    fail('HARVEST_ENCODER_PROVISIONING_SCOPE_REJECTED');
+  }
+  const options = { cwd: toolRoot, env: safeEnvironmentForDescriptor(d, fixed) };
+  const ok = r => r.status === 0 && r.error == null;
+  const probe = () => {
+    const ffmpeg = run('ffmpeg', ['-version'], options);
+    const ffprobe = run('ffprobe', ['-version'], options);
+    const encoders = run('ffmpeg', ['-hide_banner', '-encoders'], options);
+    return { ffmpeg: ok(ffmpeg), ffprobe: ok(ffprobe),
+      libx264: ok(encoders) && /^\s*V\S*\s+libx264\s/m.test(encoders.stdout),
+      ffmpegVersion: ffmpeg.stdout.split(/\r?\n/, 1)[0], ffprobeVersion: ffprobe.stdout.split(/\r?\n/, 1)[0] };
+  };
+  const ready = p => p.ffmpeg && p.ffprobe && p.libx264;
+  const before = probe();
+  let provisioned = false;
+  if (!ready(before)) {
+    const osRelease = fs.readFileSync('/etc/os-release', 'utf8');
+    if (process.platform !== 'linux' || !/^ID="?ubuntu"?$/m.test(osRelease) || !/^VERSION_ID="?24\.04"?$/m.test(osRelease)) {
+      fail('HARVEST_ENCODER_PROVISIONING_UNSUPPORTED_OS');
+    }
+    const update = run('timeout', ['180', 'sudo', '-n', 'apt-get', 'update', '-qq'], options);
+    if (!ok(update)) fail('HARVEST_ENCODER_APT_UPDATE_FAILED', update.error || update.stderr.slice(-1500));
+    const install = run('timeout', ['300', 'sudo', '-n', 'apt-get', 'install', '-y', '--no-install-recommends', 'ffmpeg'], options);
+    if (!ok(install)) fail('HARVEST_ENCODER_APT_INSTALL_FAILED', install.error || install.stderr.slice(-1500));
+    provisioned = true;
+  }
+  const after = probe();
+  if (!ready(after)) fail('HARVEST_ENCODER_PREREQUISITES_UNAVAILABLE', JSON.stringify(after));
+  const test = run(process.execPath, [fixed.args[0], '--self-test-harvest-gen3521-playback'], options);
+  if (!ok(test) || !test.stdout.includes('HARVEST_GEN3521_PLAYBACK_SELF_TEST_PASS_SYNTHETIC_TRANSPORT_ONLY')) {
+    fail('HARVEST_ENCODER_NATIVE_PREFLIGHT_FAILED', test.error || test.stderr.slice(-1500));
+  }
+  return { schema: 'HARVEST_PLAYBACK_ENCODING_PREREQUISITE_RECEIPT_v1', result: 'PASS',
+    provisioned, package: 'ffmpeg', before, after, syntheticNativeEncodeProbePassed: true,
+    expectedFrames: 180, fps: 30, durationSeconds: 6, captureStarted: false };
+}
+
 export function dispatchLoaded({ request, registry, admissionReceipt, admissionReceiptIdentity = null, routerReceipt, root, allowCandidate = false }) {
   let selection = null;
   let cleanupTooling = null;
@@ -442,6 +491,7 @@ export function dispatchLoaded({ request, registry, admissionReceipt, admissionR
     const fixed = buildFixedCommand(descriptor, resolution.validatedInputs, payloadReceiptPath, manifestArtifactPath);
     const streamOutput = descriptor.commandSpecification?.streamOutput === true;
     if (streamOutput) console.log('AI_TOOLING_PHASE REGISTERED_COMMAND_START');
+    const encoderPrerequisites = ensureHarvestEncodingPrerequisites(resolution, selection, toolRoot, fixed);
     const execution = run(fixed.executable, fixed.args, { cwd: toolRoot, env: safeEnvironmentForDescriptor(descriptor, fixed), visible: streamOutput });
     if (streamOutput) console.log(`AI_TOOLING_PHASE REGISTERED_COMMAND_END status=${execution.status}`);
     const afterPaths = changedPaths(toolRoot);
@@ -487,6 +537,7 @@ export function dispatchLoaded({ request, registry, admissionReceipt, admissionR
       commandDigest: fixed.digest,
       inputDigest: hashObject(resolution.validatedInputs),
       outputDigests,
+      ...(encoderPrerequisites ? { encoderPrerequisites } : {}),
       commandPayloadSchema: payloadSchema,
       changedPaths: afterPaths,
       exitStatus: execution.status,

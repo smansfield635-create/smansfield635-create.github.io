@@ -2487,7 +2487,7 @@
       "authorityRouteIdentity": "RUNTIME_BOUND_VALIDATED_ROUTER_RECEIPT",
       "intakeAdmissionIdentity": "RUNTIME_BOUND_ADMITTED_AND_LOCKED_RECEIPT",
       "toolId": "HARVEST_GEN3522_FIXED_EXACT_PLAYBACK_QUALIFIER_V1",
-      "exactToolingHead": "e3147f019cde7c7a12c66a21a0d9e90ccfbb23ce",
+      "exactToolingHead": "8c3cebc28f86107ba93944813a9d41f1789f8bed",
       "toolingMaterialization": {
         "mode": "BOUNDED_SPARSE_INDEX",
         "sparsePaths": [

@@ -20936,43 +20936,65 @@
     "8416bb78c4834a30e95a061560d396381535d7400e2be96245c4fe883076e00b": {
       "authorityProvenance": {
         "authorityIdentity": {
-          "governingHead": "228139b70e9d43c01fc76584c3dd67cdfb61a29c",
-          "lockGeneration": 3529,
+          "governingHead": "7ea8ea0ef64cca1427c47e9029b7c9ae07835aed",
+          "lockGeneration": 3533,
           "lockScope": "NINE_SUMMITS:GENEROSITY_HARVEST:ENVIRONMENTAL_VITALITY:RABBIT_REORIENTATION_CLOUD_DRIFT",
-          "operationId": "DGB_HARVEST_MECHANICAL_RESOLUTION_20261201_001",
-          "procedureLocatorDigest": "05ec8dbe417ff2a9eb0efb08c79db806b0543ec341cf81c62aa0dab2342b7888",
-          "requestDigest": "9c7f69e62444be3ba48d743c14b3eec077a6c7e3295c03724bd0a12449d211f9",
+          "operationId": "DGB_HARVEST_DIRECTIONAL_HOP_ARTISTIC_RECONCILIATION_20261201_001",
+          "procedureLocatorDigest": "17361eb2d3a42e1dbdef029ec98b1b85b971916c67dac81e28c9f10c0f53fd8e",
+          "requestDigest": "c89f227ebef1a2ea4d7c1948e1fef84ae676192b114753752aa6c83ceee808d7",
           "scopeHash": "8416bb78c4834a30e95a061560d396381535d7400e2be96245c4fe883076e00b"
         },
-        "bindingDigest": "f2d79fe8b41c2a355b36eab3d95d2dada0a9ee6a9d8e323ec760b1a1da51c325",
+        "bindingDigest": "64c07d82db45f383bc4452b718ccf76ad1a24b4416d1f724f7f3f5a8244f5179",
         "invocation": {
           "commentAuthorAssociation": "OWNER",
           "commentAuthorLogin": "smansfield635-create",
-          "commentBodySha256": "061cf4c0655d644e610a76c24a87c9e8734309a3bfd8026ea289e1e2ea3e3a12",
-          "commentId": 7316428199,
-          "dispatchActorLogin": "github-actions[bot]",
-          "eventAction": "dispatched",
-          "eventName": "workflow_dispatch",
+          "commentBodySha256": "28d1c8b1157fc4662d0235de077b3bca2929406877ffcc33ba5a31301f30ffe5",
+          "commentId": 7324274822,
+          "eventAction": "created",
+          "eventName": "issue_comment",
           "issueNumber": 7163,
-          "marker": "CANONICAL_OPERATION_INTAKE_REQUEST_V1",
+          "marker": "REMOTE_OPERATION_SUCCESSOR_REQUEST_V1",
           "repository": "smansfield635-create/smansfield635-create.github.io",
           "schema": "REPOSITORY_OPERATION_AUTHORITY_INVOCATION_v1",
-          "workflowRef": "smansfield635-create/smansfield635-create.github.io/.github/workflows/canonical-operation-intake-transport-v1.yml@refs/heads/main",
+          "workflowRef": "smansfield635-create/smansfield635-create.github.io/.github/workflows/remote-operation-successor-v1.yml@refs/heads/main",
           "workflowRunAttempt": 1,
-          "workflowRunId": 46682766338,
-          "workflowSha": "228139b70e9d43c01fc76584c3dd67cdfb61a29c"
+          "workflowRunId": 46735206003,
+          "workflowSha": "7ea8ea0ef64cca1427c47e9029b7c9ae07835aed"
         },
-        "lineageAnchorCommitSha": "b1cc6c5ca73d8c06e243abd5f4e75ce0da2d7d4b",
-        "origin": "CANONICAL_INTAKE",
+        "lineageAnchorCommitSha": "be0f00caa174d9d164733bbee06b671355ed4e90",
+        "origin": "CANONICAL_SUCCESSOR",
         "schema": "REPOSITORY_OPERATION_AUTHORITY_PROVENANCE_v1"
       },
-      "governingHead": "228139b70e9d43c01fc76584c3dd67cdfb61a29c",
-      "lockGeneration": 3529,
+      "governingHead": "7ea8ea0ef64cca1427c47e9029b7c9ae07835aed",
+      "lockGeneration": 3533,
       "lockScope": "NINE_SUMMITS:GENEROSITY_HARVEST:ENVIRONMENTAL_VITALITY:RABBIT_REORIENTATION_CLOUD_DRIFT",
-      "operationId": "DGB_HARVEST_MECHANICAL_RESOLUTION_20261201_001",
-      "procedureLocatorDigest": "05ec8dbe417ff2a9eb0efb08c79db806b0543ec341cf81c62aa0dab2342b7888",
+      "operationId": "DGB_HARVEST_DIRECTIONAL_HOP_ARTISTIC_RECONCILIATION_20261201_001",
+      "predecessor": {
+        "authorityInherited": false,
+        "exactHeadRevalidationRequired": true,
+        "governingHead": "228139b70e9d43c01fc76584c3dd67cdfb61a29c",
+        "lockGeneration": 3529,
+        "lockScope": "NINE_SUMMITS:GENEROSITY_HARVEST:ENVIRONMENTAL_VITALITY:RABBIT_REORIENTATION_CLOUD_DRIFT",
+        "operationId": "DGB_HARVEST_MECHANICAL_RESOLUTION_20261201_001",
+        "preservedEvidenceRefs": [
+          "issue:7163#issuecomment-7324246253",
+          "issue:7163#issuecomment-7324002835",
+          "issue:7163#issuecomment-7296769629",
+          "issue:7163#issuecomment-7315617370",
+          "issue:7163#issuecomment-7317397971",
+          "issue:7163#issuecomment-7317579398",
+          "https://drive.google.com/file/d/1XSoNUL9CLk52pPTcKOdNhvkNM3veJKEK/view",
+          "https://github.com/smansfield635-create/smansfield635-create.github.io/actions/runs/46580022883",
+          "https://github.com/smansfield635-create/smansfield635-create.github.io/actions/runs/46710132977",
+          "https://github.com/smansfield635-create/smansfield635-create.github.io/pull/7745"
+        ],
+        "schema": "REPOSITORY_OPERATION_PREDECESSOR_LINK_v1",
+        "terminalDisposition": "SUPERSEDED",
+        "transitionId": "DGB_HARVEST_DIRECTIONAL_HOP_ARTISTIC_RECONCILIATION_20261201_001_TRANSITION"
+      },
+      "procedureLocatorDigest": "17361eb2d3a42e1dbdef029ec98b1b85b971916c67dac81e28c9f10c0f53fd8e",
       "released": false,
-      "requestDigest": "9c7f69e62444be3ba48d743c14b3eec077a6c7e3295c03724bd0a12449d211f9",
+      "requestDigest": "c89f227ebef1a2ea4d7c1948e1fef84ae676192b114753752aa6c83ceee808d7",
       "schema": "REPOSITORY_OPERATION_LOCK_v1",
       "scopeHash": "8416bb78c4834a30e95a061560d396381535d7400e2be96245c4fe883076e00b",
       "state": "ADMITTED_LOCKED"
@@ -41565,7 +41587,7 @@
   "allowedChangedPaths": [
     ".github/operation-intake/active-operation-ledger.v1.json"
   ],
-  "lockGeneration": 3532,
+  "lockGeneration": 3533,
   "lockRef": "refs/heads/operation-locks/repository-operation-intake-v1",
   "schema": "REPOSITORY_ACTIVE_OPERATION_LEDGER_v1",
   "terminalHistory": [
@@ -117322,6 +117344,74 @@
         "successorLockScope": "REPOSITORY_AI_ROUTER_INFRASTRUCTURE:HARVEST:ENCODER_PREREQUISITE_PROVISIONING_ONLY",
         "successorOperationId": "HARVEST_GEN3530_FIXED_ENCODER_GUARD_REBIND_20261201_001",
         "transitionId": "HARVEST_GEN3530_FIXED_ENCODER_GUARD_REBIND_20261201_001_TRANSITION"
+      },
+      "terminalDisposition": "SUPERSEDED"
+    },
+    {
+      "authorityProvenance": {
+        "authorityIdentity": {
+          "governingHead": "228139b70e9d43c01fc76584c3dd67cdfb61a29c",
+          "lockGeneration": 3529,
+          "lockScope": "NINE_SUMMITS:GENEROSITY_HARVEST:ENVIRONMENTAL_VITALITY:RABBIT_REORIENTATION_CLOUD_DRIFT",
+          "operationId": "DGB_HARVEST_MECHANICAL_RESOLUTION_20261201_001",
+          "procedureLocatorDigest": "05ec8dbe417ff2a9eb0efb08c79db806b0543ec341cf81c62aa0dab2342b7888",
+          "requestDigest": "9c7f69e62444be3ba48d743c14b3eec077a6c7e3295c03724bd0a12449d211f9",
+          "scopeHash": "8416bb78c4834a30e95a061560d396381535d7400e2be96245c4fe883076e00b"
+        },
+        "bindingDigest": "f2d79fe8b41c2a355b36eab3d95d2dada0a9ee6a9d8e323ec760b1a1da51c325",
+        "invocation": {
+          "commentAuthorAssociation": "OWNER",
+          "commentAuthorLogin": "smansfield635-create",
+          "commentBodySha256": "061cf4c0655d644e610a76c24a87c9e8734309a3bfd8026ea289e1e2ea3e3a12",
+          "commentId": 7316428199,
+          "dispatchActorLogin": "github-actions[bot]",
+          "eventAction": "dispatched",
+          "eventName": "workflow_dispatch",
+          "issueNumber": 7163,
+          "marker": "CANONICAL_OPERATION_INTAKE_REQUEST_V1",
+          "repository": "smansfield635-create/smansfield635-create.github.io",
+          "schema": "REPOSITORY_OPERATION_AUTHORITY_INVOCATION_v1",
+          "workflowRef": "smansfield635-create/smansfield635-create.github.io/.github/workflows/canonical-operation-intake-transport-v1.yml@refs/heads/main",
+          "workflowRunAttempt": 1,
+          "workflowRunId": 46682766338,
+          "workflowSha": "228139b70e9d43c01fc76584c3dd67cdfb61a29c"
+        },
+        "lineageAnchorCommitSha": "b1cc6c5ca73d8c06e243abd5f4e75ce0da2d7d4b",
+        "origin": "CANONICAL_INTAKE",
+        "schema": "REPOSITORY_OPERATION_AUTHORITY_PROVENANCE_v1"
+      },
+      "governingHead": "228139b70e9d43c01fc76584c3dd67cdfb61a29c",
+      "lockGeneration": 3529,
+      "lockScope": "NINE_SUMMITS:GENEROSITY_HARVEST:ENVIRONMENTAL_VITALITY:RABBIT_REORIENTATION_CLOUD_DRIFT",
+      "operationId": "DGB_HARVEST_MECHANICAL_RESOLUTION_20261201_001",
+      "procedureLocatorDigest": "05ec8dbe417ff2a9eb0efb08c79db806b0543ec341cf81c62aa0dab2342b7888",
+      "released": true,
+      "requestDigest": "9c7f69e62444be3ba48d743c14b3eec077a6c7e3295c03724bd0a12449d211f9",
+      "schema": "REPOSITORY_OPERATION_LOCK_v1",
+      "scopeHash": "8416bb78c4834a30e95a061560d396381535d7400e2be96245c4fe883076e00b",
+      "state": "TERMINAL",
+      "supersession": {
+        "authorityInherited": false,
+        "exactHeadRevalidationRequired": true,
+        "preservedEvidenceRefs": [
+          "issue:7163#issuecomment-7324246253",
+          "issue:7163#issuecomment-7324002835",
+          "issue:7163#issuecomment-7296769629",
+          "issue:7163#issuecomment-7315617370",
+          "issue:7163#issuecomment-7317397971",
+          "issue:7163#issuecomment-7317579398",
+          "https://drive.google.com/file/d/1XSoNUL9CLk52pPTcKOdNhvkNM3veJKEK/view",
+          "https://github.com/smansfield635-create/smansfield635-create.github.io/actions/runs/46580022883",
+          "https://github.com/smansfield635-create/smansfield635-create.github.io/actions/runs/46710132977",
+          "https://github.com/smansfield635-create/smansfield635-create.github.io/pull/7745"
+        ],
+        "reasonCode": "GOVERNING_HEAD_ADVANCED",
+        "schema": "REPOSITORY_OPERATION_SUPERSESSION_LINK_v1",
+        "successorGoverningHead": "7ea8ea0ef64cca1427c47e9029b7c9ae07835aed",
+        "successorLockGeneration": 3533,
+        "successorLockScope": "NINE_SUMMITS:GENEROSITY_HARVEST:ENVIRONMENTAL_VITALITY:RABBIT_REORIENTATION_CLOUD_DRIFT",
+        "successorOperationId": "DGB_HARVEST_DIRECTIONAL_HOP_ARTISTIC_RECONCILIATION_20261201_001",
+        "transitionId": "DGB_HARVEST_DIRECTIONAL_HOP_ARTISTIC_RECONCILIATION_20261201_001_TRANSITION"
       },
       "terminalDisposition": "SUPERSEDED"
     }

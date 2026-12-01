@@ -195,7 +195,7 @@ function makeSoleAdapter(orig,r4,createSkeleton,createSkinnedMesh,IKMath){
     controls[l.hipJoint]=qMul(conj(hipDef.bindRotation),qMul(conj(parent),sol.upperRotation));
     controls[l.kneeJoint]=qMul(conj(kneeDef.bindRotation),sol.kneeRotation);
     const kneeWorld=qMul(sol.upperRotation,sol.kneeRotation);
-    const footPitch=plan.legs.find(q=>q.id===l.id).footPitch||0,footWorld=[Math.sin(footPitch/2),0,0,Math.cos(footPitch/2)];
+    const footPlan=plan.legs.find(q=>q.id===l.id),footPitch=footPlan.footPitch||0,pitchWorld=[Math.sin(footPitch/2),0,0,Math.cos(footPitch/2)],footWorld=footPlan.footYaw===undefined?pitchWorld:qMul([0,Math.sin(footPlan.footYaw/2),0,Math.cos(footPlan.footYaw/2)],pitchWorld);
     controls[l.footJoint]=qMul(conj(footDef.bindRotation),qMul(conj(kneeWorld),footWorld));
    }
    pose=skeleton.samplePose({controls,rootTranslation:base.rootTranslation});p=patchSkin.deform(pose);
@@ -211,33 +211,28 @@ function makeSoleAdapter(orig,r4,createSkeleton,createSkinnedMesh,IKMath){
 function makeCycle(r4,a,createHingeClip,createGaitCoordinator,turnLower=.025){
 const D=[-.15918126332774435,0,-.7879286816007789],distance=1.18,T=30.8,clamp=x=>Math.max(0,Math.min(1,x)),smooth=x=>{x=clamp(x);return x*x*(3-2*x);},mix=(x,y,f)=>x+(y-x)*f,rot=(p,yaw)=>[p[0]*Math.cos(yaw)+p[2]*Math.sin(yaw),p[1],-p[0]*Math.sin(yaw)+p[2]*Math.cos(yaw)],add=(p,q)=>p.map((v,i)=>v+q[i]),sub=(p,q)=>p.map((v,i)=>v-q[i]),scl=(p,f)=>p.map(v=>v*f);
 const B=[0,0,distance],C=add(B,D);
-// Preserve the 4.5s route window and endpoints. Lower, coordinated turning hops
-// with staggered support, head lead and continuous stance anchors.
-const turnStart=1.30,turnHop=1.25,turnMid=[.03,0,-.32];
-const turnAnchors=[{position:[0,0,0],yaw:0},{position:turnMid,yaw:Math.PI/2},{position:D,yaw:Math.PI}];
-const turnWorld=(anchor,id)=>add(anchor.position,rot([a.bind[id].c[0],.16,a.bind[id].c[2]],anchor.yaw));
-const turnPulse=(t,s,e)=>Math.sin(Math.PI*clamp((t-s)/(e-s)))**2;
+// Three low, linked turning bounds. Angular acceleration peaks only after
+// the hind feet unload, with a nonzero progression between bounds. The
+// independently staggered fore and hind contacts retain world anchors.
+const turnStart=.62,turnEnd=3.88,turnPeriod=(turnEnd-turnStart)/3,turnPulse=(t,s,e)=>Math.sin(Math.PI*clamp((t-s)/(e-s)))**2;
+const turnQYaw=x=>[0,Math.sin(x/2),0,Math.cos(x/2)],turnQPitch=x=>[Math.sin(x/2),0,0,Math.cos(x/2)];
+const turnQMul=(a,b)=>[a[3]*b[0]+a[0]*b[3]+a[1]*b[2]-a[2]*b[1],a[3]*b[1]-a[0]*b[2]+a[1]*b[3]+a[2]*b[0],a[3]*b[2]+a[0]*b[1]-a[1]*b[0]+a[2]*b[3],a[3]*b[3]-a[0]*b[0]-a[1]*b[1]-a[2]*b[2]];
+const turnTiming={foreR:[.06,.69],foreL:[.12,.74],hindR:[.20,.82],hindL:[.26,.88]};
+const turnSteps=Object.fromEntries(r4.legs.map(l=>{const [off,on]=turnTiming[l.id];return [l.id,Array.from({length:3},(_,k)=>({off:turnStart+(k+off)*turnPeriod,on:turnStart+(k+on)*turnPeriod}))];}));
+function turnRoot(t){const x=3*clamp((t-turnStart)/(turnEnd-turnStart)),k=Math.min(2,Math.floor(x)),u=x-k,g=smooth(clamp((u-.28)/.35)),f=.992*(k+g)/3+.008*smooth(x/3),envelope=turnPulse(t,.55,4.15),active=t>turnStart&&t<turnEnd,flight=active?turnPulse(u,.27,.71):0,gather=active?turnPulse(u,0,.26):0,absorb=active?turnPulse(u,.71,1):0;
+ return {position:add(scl(D,f),rot([.012*Math.sin(2*Math.PI*u)*flight,0,.018*flight*Math.sin(Math.PI*f)],Math.PI*f)),yaw:Math.PI*f,rootY:-.025-.035*turnPulse(t,.12,.72)-.035*gather+.046*flight-.025*absorb};}
+const turnWorld=(body,id)=>add(body.position,rot([a.bind[id].c[0],.16,a.bind[id].c[2]],body.yaw));
+const turnFeet=Object.fromEntries(r4.legs.map(l=>{const steps=turnSteps[l.id];return [l.id,[{target:turnWorld(turnRoot(0),l.id),yaw:0},...steps.map((s,k)=>{const t=k===steps.length-1?4.5:(s.on+steps[k+1].off)/2,body=turnRoot(t);return {target:turnWorld(body,l.id),yaw:body.yaw};})]];}));
 function turnBody(t){
- const h=clamp((t-turnStart)/(2*turnHop))*2,k=Math.min(1,Math.floor(h)),u=clamp(h-k)*.8;
- const from=turnAnchors[k],to=turnAnchors[k+1],f=smooth((u-.13)/.36),look=turnPulse(t,.15,turnStart),inTurn=t>=turnStart&&t<turnStart+2*turnHop;
- const gather=turnPulse(u,.02,.18),flight=turnPulse(u,.18,.43),absorb=turnPulse(u,.43,.66),lead=turnPulse(u,.01,.43);
- const body={position:from.position.map((v,i)=>mix(v,to.position[i],f)),yaw:mix(from.yaw,to.yaw,f),rootY:t<turnStart?-.025-.045*look:hop(u).body.rootY-.025*flight-.02*absorb};
- const plan={legs:r4.legs.map(l=>{
-   const fore=l.id.startsWith('fore'),off=fore?.09:.15,on=fore?.49:.56;
-   const p=turnWorld(from,l.id),q=turnWorld(to,l.id),s=clamp((u-off)/(on-off)),swing=u>off&&u<on,w=swing?turnWorld(body,l.id):u>=on?q:p;
-   const arc=swing?Math.sin(Math.PI*s):0,rootRise=Math.max(0,body.rootY+.043);
-   const y=swing?.16+rootRise*Math.min(1,arc*4)+.045*arc*arc:.16;
-   const local=rot(sub([w[0],0,w[2]],body.position),-body.yaw),center=a.bind[l.id].c;
-   return {id:l.id,phase:swing?'SWING':'STANCE',target:[local[0]+l.anchor[0]-center[0],y,local[2]+l.anchor[2]-center[2]],footPitch:swing?.12*arc*arc:0};
+ const body=turnRoot(t),x=3*clamp((t-turnStart)/(turnEnd-turnStart)),u=x-Math.min(2,Math.floor(x)),envelope=turnPulse(t,.55,4.15),look=turnPulse(t,.10,1.05),active=t>turnStart&&t<turnEnd,flight=active?turnPulse(u,.27,.71):0,gather=active?turnPulse(u,0,.26):0,absorb=active?turnPulse(u,.71,1):0,plan={legs:r4.legs.map(l=>{
+   const steps=turnSteps[l.id],anchors=turnFeet[l.id];let k=0;while(k<steps.length&&t>=steps[k].on)k++;const step=steps[k],swing=!!step&&t>step.off&&t<step.on,v=swing?clamp((t-step.off)/(step.on-step.off)):0,f=smooth(v),arc=Math.sin(Math.PI*v)**2,from=anchors[k],to=anchors[Math.min(k+1,anchors.length-1)],w=from.target.map((p,i)=>mix(p,to.target[i],f)),local=rot(sub([w[0],0,w[2]],body.position),-body.yaw),center=a.bind[l.id].c;
+   return {id:l.id,phase:swing?'SWING':'STANCE',target:[local[0]+l.anchor[0]-center[0],.16+(l.id.startsWith('fore')?.075:.095)*arc+Math.max(0,body.rootY+.035)*arc,local[2]+l.anchor[2]-center[2]],footPitch:.10*arc,footYaw:mix(from.yaw,to.yaw,f)-body.yaw};
  })};
- const qYaw=x=>[0,Math.sin(x/2),0,Math.cos(x/2)],qMul=(a,b)=>[a[3]*b[0]+a[0]*b[3]+a[1]*b[2]-a[2]*b[1],a[3]*b[1]-a[0]*b[2]+a[1]*b[3]+a[2]*b[0],a[3]*b[2]+a[0]*b[1]-a[1]*b[0]+a[2]*b[3],a[3]*b[3]-a[0]*b[0]-a[1]*b[1]-a[2]*b[2]];
- let controls;
- if(t<turnStart)controls={head:qYaw(.34*look),earL:qYaw(.20*look),earR:qYaw(.14*look),neck:.065*look,spine:.045*look,chest:-.035*look};
- else if(inTurn){controls={...hop(u).controls};controls.head=qMul(qYaw(.25*lead),controls.head);controls.earL=qMul(qYaw(.12*lead),controls.earL);controls.earR=qMul(qYaw(.08*lead),controls.earR);controls.spine+=.04*gather+.03*absorb;controls.chest-=.04*gather+.035*absorb;controls.neck+=.025*lead;}
- else controls={};
+ const lead=.34*look+.17*envelope+.08*flight,lag=.08*(flight-absorb),nod=.035*(flight-absorb);
+ const controls={pelvis:turnQMul(turnQYaw(-.025*flight),turnQPitch(-nod)),spine:.045*look+.045*gather+.040*flight+.025*absorb,chest:-.035*look-.030*gather-.035*flight-.018*absorb,neck:.065*look+.024*envelope+.025*flight,head:turnQMul(turnQYaw(lead),turnQPitch(nod)),earL:turnQMul(turnQYaw(.20*look+.07*envelope),turnQPitch(lag)),earR:turnQMul(turnQYaw(.14*look+.05*envelope),turnQPitch(lag*.8))};
  return {body,plan,controls};
 }
-const turnLegs=r4.legs.map(l=>{const fore=l.id.startsWith('fore'),off=(fore?.09:.15)*turnHop/.8,on=(fore?.49:.56)*turnHop/.8;return {...l,clearance:.045,contacts:[{start:0,end:turnStart+off,target:turnWorld(turnAnchors[0],l.id)},{start:turnStart+on,end:turnStart+turnHop+off,target:turnWorld(turnAnchors[1],l.id)},{start:turnStart+turnHop+on,end:4.5,target:turnWorld(turnAnchors[2],l.id)}]};});
+const turnLegs=r4.legs.map(l=>{const steps=turnSteps[l.id],anchors=turnFeet[l.id];return {...l,clearance:l.id.startsWith('fore')?.075:.095,contacts:anchors.map((a,k)=>({start:k===0?0:steps[k-1].on,end:k===steps.length?4.5:steps[k].off,target:a.target}))};});
 function staticPlan(){return {legs:r4.legs.map(l=>({id:l.id,phase:"STANCE",target:[l.anchor[0],.16,l.anchor[2]]}))};}
 function hop(t){
  const launch=0.18000,land=0.43000,end=0.80000,foreOff=0.10500,hindOn=0.50000,accel=0.07500,brake=0.56000,H=0.12;

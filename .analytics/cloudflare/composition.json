@@ -1,16 +1,16 @@
 {
   "schema": "DGB_CLOUDFLARE_RUM_COMPOSITION_V2",
-  "generatedAt": "2026-12-01T07:37:07Z",
+  "generatedAt": "2026-12-01T08:36:34Z",
   "window": {
-    "start": "2026-11-01T07:37:07Z",
-    "end": "2026-12-01T07:37:07Z"
+    "start": "2026-11-01T08:36:34Z",
+    "end": "2026-12-01T08:36:34Z"
   },
   "dimensions": {
     "requestPath": [
       {
         "value": "/analytics/",
-        "pageLoads": 647,
-        "visits": 647
+        "pageLoads": 628,
+        "visits": 628
       },
       {
         "value": "/showroom/globe/h-earth/",
@@ -63,6 +63,11 @@
         "visits": 10
       },
       {
+        "value": "/meet-sean-mansfield/",
+        "pageLoads": 10,
+        "visits": 0
+      },
+      {
         "value": "/products/archcoin/payable/overview/",
         "pageLoads": 10,
         "visits": 10
@@ -84,8 +89,8 @@
       },
       {
         "value": "/graphics-engine/sculpt-lab/",
-        "pageLoads": 5,
-        "visits": 5
+        "pageLoads": 4,
+        "visits": 4
       },
       {
         "value": "/products/five-flags/",
@@ -98,17 +103,17 @@
         "visits": 2
       },
       {
+        "value": "/coherence-diagnostic/",
+        "pageLoads": 2,
+        "visits": 2
+      },
+      {
         "value": "/nine-summits-of-love/",
         "pageLoads": 2,
         "visits": 2
       },
       {
         "value": "/showroom/globe/",
-        "pageLoads": 2,
-        "visits": 2
-      },
-      {
-        "value": "/coherence-diagnostic/",
         "pageLoads": 2,
         "visits": 2
       },
@@ -128,12 +133,12 @@
         "visits": 1
       },
       {
-        "value": "/laws/",
+        "value": "/site-guide/",
         "pageLoads": 1,
         "visits": 1
       },
       {
-        "value": "/site-guide/",
+        "value": "/laws/",
         "pageLoads": 1,
         "visits": 1
       },
@@ -202,8 +207,8 @@
     "userAgentBrowser": [
       {
         "value": "ChromeHeadless",
-        "pageLoads": 726,
-        "visits": 712
+        "pageLoads": 727,
+        "visits": 713
       },
       {
         "value": "Chrome",
@@ -222,8 +227,8 @@
       },
       {
         "value": "Firefox",
-        "pageLoads": 69,
-        "visits": 39
+        "pageLoads": 68,
+        "visits": 38
       },
       {
         "value": "Unknown",
@@ -239,13 +244,13 @@
     "userAgentOS": [
       {
         "value": "Linux",
-        "pageLoads": 822,
-        "visits": 808
+        "pageLoads": 823,
+        "visits": 809
       },
       {
         "value": "Windows",
-        "pageLoads": 231,
-        "visits": 131
+        "pageLoads": 230,
+        "visits": 130
       },
       {
         "value": "Android",
@@ -271,20 +276,20 @@
     "bot": [
       {
         "value": "1",
-        "pageLoads": 726,
-        "visits": 712
+        "pageLoads": 727,
+        "visits": 713
       },
       {
         "value": "0",
-        "pageLoads": 511,
-        "visits": 410
+        "pageLoads": 510,
+        "visits": 409
       }
     ],
     "navigationType": [
       {
         "value": "navigate",
-        "pageLoads": 1177,
-        "visits": 1152
+        "pageLoads": 1147,
+        "visits": 1122
       },
       {
         "value": "routing-apis",
@@ -295,8 +300,8 @@
     "deliveryType": [
       {
         "value": "unknown",
-        "pageLoads": 1206,
-        "visits": 1101
+        "pageLoads": 1226,
+        "visits": 1121
       },
       {
         "value": "cache",
@@ -307,15 +312,15 @@
     "requestHost": [
       {
         "value": "diamondgatebridge.com",
-        "pageLoads": 1257,
-        "visits": 1142
+        "pageLoads": 1237,
+        "visits": 1122
       }
     ],
     "siteTag": [
       {
         "value": "2599e14d0b404cc095e40d92300679b7",
-        "pageLoads": 1257,
-        "visits": 1142
+        "pageLoads": 1237,
+        "visits": 1122
       }
     ]
   }

@@ -830,11 +830,13 @@ function createHarvestCloudPass(device, art) {
   const atmosphereBytes=new Uint8Array(atmosphericWidth*atmosphericHeight*4);
   for(let i=0,k=0;i<atmosphereRle.length;i+=6){const count=atmosphereRle.charCodeAt(i)+256*atmosphereRle.charCodeAt(i+1);for(let j=0;j<count;j++){for(let c=0;c<4;c++)atmosphereBytes[k++]=atmosphereRle.charCodeAt(i+2+c);}if(i+6===atmosphereRle.length&&k!==atmosphereBytes.length)throw Error('HARVEST_ATMOSPHERE_ATLAS_LENGTH');}
   const texture=device.createTexture2D({width:W,height:H+atlasHeight+atmosphericHeight,filter:'LINEAR'});
-  const mesh=device.createMesh({vertexCount:6,attributes:[{name:'aArtPixel',size:2,data:new Float32Array([495,0,1605,0,495,245,495,245,1605,0,1605,245])}]});
+  // Water footprints use the same authenticated artwork, native mesh, texture, pass and scene clock.
+  // Role 0 retains the published atmospheric branch. Roles 1..16 are disjoint painted water patches.
+  const mesh=device.createMesh({vertexCount:108,attributes:[{name:'aArtPixel',size:2,data:new Float32Array([495,0,1605,0,495,245,495,245,1605,0,1605,245,637,395,626,338,653,341,637,395,653,341,663,389,1207,309,1181,303,1186,276,1207,309,1186,276,1210,276,1355,268,1363,230,1382,230,1355,268,1382,230,1374,267,593,517,592,507,628,507,593,517,628,507,634,516,647,544,591,544,598,531,647,544,598,531,641,531,562,560,568,548,650,548,562,560,650,548,644,559,591,583,510,583,521,567,591,583,521,567,601,567,484,592,493,584,599,585,484,592,599,585,596,592,360,609,373,590,591,593,360,609,591,593,577,609,396,669,305,668,316,650,396,669,316,650,349,622,396,669,349,622,406,621,427,670,439,625,552,623,427,670,552,623,549,666,339,691,327,670,555,670,339,691,555,670,570,683,340,722,349,695,492,690,340,722,492,690,468,718,492,747,339,754,341,727,492,747,341,727,464,724,390,767,529,754,523,782,390,767,523,782,439,793,443,798,535,786,598,805,443,798,598,805,579,818,443,798,579,818,464,818])},{name:'aWaterRegion',size:1,data:new Float32Array([0,0,0,0,0,0,1,1,1,1,1,1,2,2,2,2,2,2,3,3,3,3,3,3,4,4,4,4,4,4,5,5,5,5,5,5,6,6,6,6,6,6,7,7,7,7,7,7,8,8,8,8,8,8,9,9,9,9,9,9,10,10,10,10,10,10,10,10,10,11,11,11,11,11,11,12,12,12,12,12,12,13,13,13,13,13,13,14,14,14,14,14,14,15,15,15,15,15,15,16,16,16,16,16,16,16,16,16])}]});
   const webgl2=device.backend==='WEBGL2',header=webgl2?'#version 300 es\n':'',vin=webgl2?'in':'attribute',vout=webgl2?'out':'varying',fin=webgl2?'in':'varying',sample=webgl2?'texture':'texture2D',output=webgl2?'out vec4 fragColor;':'',color=webgl2?'fragColor':'gl_FragColor';
-  const program=device.createProgram({vertexSource:header+`${vin} vec2 aArtPixel;${vout} vec2 vArtPixel;
-    void main(){vArtPixel=aArtPixel;vec2 q=aArtPixel/vec2(1672.,941.)-vec2(.18,.01);gl_Position=vec4(q.x*2.-1.,1.-q.y*2.,.9998,1.);}`,
-    fragmentSource:header+`precision highp float;${fin} vec2 vArtPixel;${output} uniform sampler2D uArt;uniform float uTime;uniform vec2 uFlockShift;
+  const program=device.createProgram({vertexSource:header+`${vin} vec2 aArtPixel;${vin} float aWaterRegion;${vout} vec2 vArtPixel;${vout} float vWaterRegion;
+    void main(){vArtPixel=aArtPixel;vWaterRegion=aWaterRegion;vec2 q=aArtPixel/vec2(1672.,941.)-vec2(.18,.01);gl_Position=vec4(q.x*2.-1.,1.-q.y*2.,.9998,1.);}`,
+    fragmentSource:header+`precision highp float;${fin} vec2 vArtPixel;${fin} float vWaterRegion;${output} uniform sampler2D uArt;uniform float uTime;uniform vec2 uFlockShift;
     vec3 artAt(vec2 p){return ${sample}(uArt,p/vec2(1672.,1219.)).rgb;}
     float lum(vec3 c){return dot(c,vec3(.299,.587,.114));}
     // Each field is a painted colour residual, never a displaced mountain or foreground pixel.
@@ -883,7 +885,80 @@ function createHarvestCloudPass(device, art) {
       vec2 mirror=vec2(2.*pivot.x-q.x,q.y);
       return mix(birdResidual(mirror,box,atlasX),birdResidual(q,box,atlasX),smoothstep(-.13,.13,heading))-birdResidual(p,box,atlasX);
     }
+    // Source-constrained advection: feather the destination and upstream sample independently.
+    // The stationary painted banks, cliff, bridge and rocks are never displaced. The reset of
+    // either advection phase is hidden by complementary sine-squared weighting.
+    float waterMask(vec2 p,float id){
+      if(id<1.5)return smoothstep(0.,2.500000,min(min(min(dot(p-vec2(637.000000,395.000000),vec2(0.981883,-0.189486)),dot(p-vec2(626.000000,338.000000),vec2(-0.110432,0.993884))),dot(p-vec2(653.000000,341.000000),vec2(-0.978980,0.203954))),dot(p-vec2(663.000000,389.000000),vec2(-0.224860,-0.974391)))); // western distant fall
+      if(id<2.5)return smoothstep(0.,2.000000,min(min(min(dot(p-vec2(1207.000000,309.000000),vec2(0.224860,-0.974391)),dot(p-vec2(1181.000000,303.000000),vec2(0.983282,0.182089))),dot(p-vec2(1186.000000,276.000000),vec2(0.000000,1.000000))),dot(p-vec2(1210.000000,276.000000),vec2(-0.995893,-0.090536)))); // central distant fall
+      if(id<3.5)return smoothstep(0.,2.000000,min(min(min(dot(p-vec2(1355.000000,268.000000),vec2(0.978550,0.206010)),dot(p-vec2(1363.000000,230.000000),vec2(0.000000,1.000000))),dot(p-vec2(1382.000000,230.000000),vec2(-0.977414,-0.211333))),dot(p-vec2(1374.000000,267.000000),vec2(-0.052559,-0.998618)))); // eastern viaduct fall
+      if(id<4.5)return smoothstep(0.,1.500000,min(min(min(dot(p-vec2(593.000000,517.000000),vec2(0.995037,-0.099504)),dot(p-vec2(592.000000,507.000000),vec2(0.000000,1.000000))),dot(p-vec2(628.000000,507.000000),vec2(-0.832050,0.554700))),dot(p-vec2(634.000000,516.000000),vec2(-0.024383,-0.999703)))); // upper bridge cascade
+      if(id<5.5)return smoothstep(0.,1.500000,min(min(min(dot(p-vec2(647.000000,544.000000),vec2(0.000000,-1.000000)),dot(p-vec2(591.000000,544.000000),vec2(0.880471,0.474100))),dot(p-vec2(598.000000,531.000000),vec2(0.000000,1.000000))),dot(p-vec2(641.000000,531.000000),vec2(-0.907959,0.419058)))); // second bridge cascade
+      if(id<6.5)return smoothstep(0.,1.500000,min(min(min(dot(p-vec2(562.000000,560.000000),vec2(0.894427,0.447214)),dot(p-vec2(568.000000,548.000000),vec2(0.000000,1.000000))),dot(p-vec2(650.000000,548.000000),vec2(-0.877896,-0.478852))),dot(p-vec2(644.000000,559.000000),vec2(-0.012194,-0.999926)))); // third bridge cascade
+      if(id<7.5)return smoothstep(0.,2.000000,min(min(min(dot(p-vec2(591.000000,583.000000),vec2(0.000000,-1.000000)),dot(p-vec2(510.000000,583.000000),vec2(0.824042,0.566529))),dot(p-vec2(521.000000,567.000000),vec2(0.000000,1.000000))),dot(p-vec2(601.000000,567.000000),vec2(-0.847998,-0.529999)))); // lower bridge cascade
+      if(id<8.5)return smoothstep(0.,2.000000,min(min(min(dot(p-vec2(484.000000,592.000000),vec2(0.664364,0.747409)),dot(p-vec2(493.000000,584.000000),vec2(-0.009434,0.999956))),dot(p-vec2(599.000000,585.000000),vec2(-0.919145,-0.393919))),dot(p-vec2(596.000000,592.000000),vec2(0.000000,-1.000000)))); // bridge plunge foam
+      if(id<9.5)return smoothstep(0.,3.000000,min(min(min(dot(p-vec2(360.000000,609.000000),vec2(0.825307,0.564684)),dot(p-vec2(373.000000,590.000000),vec2(-0.013760,0.999905))),dot(p-vec2(591.000000,593.000000),vec2(-0.752577,-0.658505))),dot(p-vec2(577.000000,609.000000),vec2(0.000000,-1.000000)))); // middle river pool
+      if(id<10.5)return smoothstep(0.,4.000000,min(min(min(min(dot(p-vec2(396.000000,669.000000),vec2(0.010988,-0.999940)),dot(p-vec2(305.000000,668.000000),vec2(0.853282,0.521450))),dot(p-vec2(316.000000,650.000000),vec2(0.646977,0.762509))),dot(p-vec2(349.000000,622.000000),vec2(0.017541,0.999846))),dot(p-vec2(406.000000,621.000000),vec2(-0.978980,-0.203954)))); // nearer west fall
+      if(id<11.5)return smoothstep(0.,4.000000,min(min(min(dot(p-vec2(427.000000,670.000000),vec2(0.966235,0.257663)),dot(p-vec2(439.000000,625.000000),vec2(0.017696,0.999843))),dot(p-vec2(552.000000,623.000000),vec2(-0.997575,-0.069598))),dot(p-vec2(549.000000,666.000000),vec2(-0.032769,-0.999463)))); // nearer east fall
+      if(id<12.5)return smoothstep(0.,3.000000,min(min(min(dot(p-vec2(339.000000,691.000000),vec2(0.868243,-0.496139)),dot(p-vec2(327.000000,670.000000),vec2(0.000000,1.000000))),dot(p-vec2(555.000000,670.000000),vec2(-0.654931,0.755689))),dot(p-vec2(570.000000,683.000000),vec2(-0.034611,-0.999401)))); // plunge foam
+      if(id<13.5)return smoothstep(0.,4.000000,min(min(min(dot(p-vec2(340.000000,722.000000),vec2(0.948683,0.316228)),dot(p-vec2(349.000000,695.000000),vec2(0.034944,0.999389))),dot(p-vec2(492.000000,690.000000),vec2(-0.759257,-0.650791))),dot(p-vec2(468.000000,718.000000),vec2(-0.031235,-0.999512)))); // lower left current
+      if(id<14.5)return smoothstep(0.,4.000000,min(min(min(dot(p-vec2(492.000000,747.000000),vec2(-0.045704,-0.998955)),dot(p-vec2(339.000000,754.000000),vec2(0.997268,0.073872))),dot(p-vec2(341.000000,727.000000),vec2(0.024383,0.999703))),dot(p-vec2(464.000000,724.000000),vec2(-0.634739,0.772726)))); // lower middle current
+      if(id<15.5)return smoothstep(0.,4.000000,min(min(min(dot(p-vec2(390.000000,767.000000),vec2(0.093119,0.995655)),dot(p-vec2(529.000000,754.000000),vec2(-0.977802,-0.209529))),dot(p-vec2(523.000000,782.000000),vec2(-0.129844,-0.991534))),dot(p-vec2(439.000000,793.000000),vec2(0.468716,-0.883349)))); // lower river reflection
+      if(id<16.5)return smoothstep(0.,4.000000,min(min(min(min(dot(p-vec2(443.000000,798.000000),vec2(0.129339,0.991600)),dot(p-vec2(535.000000,786.000000),vec2(-0.288742,0.957407))),dot(p-vec2(598.000000,805.000000),vec2(-0.564684,-0.825307))),dot(p-vec2(579.000000,818.000000),vec2(0.000000,-1.000000))),dot(p-vec2(464.000000,818.000000),vec2(0.689655,-0.724138)))); // lower downstream run
+      return 0.;
+    }
+    vec3 waterDetail(vec2 p,vec2 q,float id,vec2 direction,float phase){
+      float coverage=waterMask(q,id);
+      vec3 origin=artAt(p),upstream=artAt(q);
+      // Remove only the local longitudinal mean: retain fixed illumination and cliff geometry.
+      vec3 mean0=(artAt(p-direction*2.)+artAt(p+direction*2.))*.5;
+      vec3 mean1=(artAt(q-direction*2.)+artAt(q+direction*2.))*.5;
+      float support=min(waterMask(q-direction*2.,id),waterMask(q+direction*2.,id));
+      return mix(vec3(0.),(upstream-mean1)-(origin-mean0),coverage*support);
+    }
+    vec3 movingWater(vec2 p,float id){
+      vec2 direction=vec2(0.,1.);float travel=8.,kind=0.;
+      if(id<1.5){direction=vec2(0.100000,1.000000);travel=14.000000;kind=0.000000;}
+      else if(id<2.5){direction=vec2(-0.100000,1.000000);travel=10.000000;kind=0.000000;}
+      else if(id<3.5){direction=vec2(-0.150000,1.000000);travel=10.000000;kind=0.000000;}
+      else if(id<4.5){direction=vec2(0.100000,1.000000);travel=5.000000;kind=0.000000;}
+      else if(id<5.5){direction=vec2(-0.120000,1.000000);travel=6.000000;kind=0.000000;}
+      else if(id<6.5){direction=vec2(-0.200000,1.000000);travel=7.000000;kind=0.000000;}
+      else if(id<7.5){direction=vec2(-0.180000,1.000000);travel=8.000000;kind=0.000000;}
+      else if(id<8.5){direction=vec2(-0.450000,0.900000);travel=9.000000;kind=2.000000;}
+      else if(id<9.5){direction=vec2(-0.350000,1.000000);travel=10.000000;kind=1.000000;}
+      else if(id<10.5){direction=vec2(-0.350000,1.000000);travel=16.000000;kind=0.000000;}
+      else if(id<11.5){direction=vec2(-0.080000,1.000000);travel=18.000000;kind=0.000000;}
+      else if(id<12.5){direction=vec2(0.150000,1.000000);travel=13.000000;kind=2.000000;}
+      else if(id<13.5){direction=vec2(0.050000,1.000000);travel=14.000000;kind=1.000000;}
+      else if(id<14.5){direction=vec2(0.250000,1.000000);travel=15.000000;kind=1.000000;}
+      else if(id<15.5){direction=vec2(0.450000,1.000000);travel=16.000000;kind=1.000000;}
+      else if(id<16.5){direction=vec2(0.550000,1.000000);travel=16.000000;kind=1.000000;}
+      direction=normalize(direction);
+      float mask=waterMask(p,id);if(mask<=0.)return vec3(0.);
+      float period=kind<.5?1.45:(kind<1.5?2.9:1.8);
+      float a=fract(uTime/period+id*.137),b=fract(a+.5);
+      float weight=pow(sin(3.14159265*a),2.);
+      vec2 transverse=vec2(direction.y,-direction.x);
+      float stripe=dot(p,transverse),along=dot(p,direction);
+      float warp=.7*sin(stripe*.38+along*.09-uTime*2.1);
+      vec2 qa=p-direction*travel*a+transverse*warp;
+      vec2 qb=p-direction*travel*b-transverse*warp;
+      vec3 detail=mix(waterDetail(p,qb,id,direction,b),waterDetail(p,qa,id,direction,a),weight);
+      // Downward filament modulation and downstream travelling ripple/foam pulses.
+      // These are restrained modulation of existing water colour, not new white geometry.
+      float wave=sin(along*(kind<.5?.55:.29)-uTime*(kind<.5?6.6:3.5)+sin(stripe*.47)*1.6);
+      float micro=sin(along*.91-uTime*8.2+sin(stripe*.83+id)*2.0);
+      vec3 original=artAt(p);float light=lum(original);
+      float wet=smoothstep(.17,.46,light)*(1.-smoothstep(.84,1.,light));
+      float amplitude=kind<.5?.060:(kind<1.5?.035:.048);
+      vec3 glint=vec3(.88,.98,1.)*wet*amplitude*(wave*.72+micro*.28);
+      return mask*smoothstep(0.,.35,uTime)*(detail*(kind<.5?.84:.66)+glint);
+    }
     void main(){vec2 p=vArtPixel;vec3 original=artAt(p);
+      if(vWaterRegion>.5){vec3 delta=movingWater(p,vWaterRegion);
+        if(max(max(abs(delta.r),abs(delta.g)),abs(delta.b))<.0015)discard;
+        ${color}=vec4(clamp(original+delta,0.,1.),1.);return;}
       // Slow upper cloud bank and faster mountain-hugging mist: independent directional advection,
       // soft formation transitions and retained stationary scenery underneath.
       vec3 cloudDelta=cloudStratum(p,0.,70.,vec2(64.,-5.),.84)+cloudStratum(p,1.,43.,vec2(76.,-2.),1.);

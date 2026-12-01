@@ -14227,43 +14227,64 @@
     "5d1ae74f3d73fc3b47d3687b72d9bb0fd54be5fe4e4c0b897c7b5a798a646313": {
       "authorityProvenance": {
         "authorityIdentity": {
-          "governingHead": "f53e199b97781188aff42b45328eafe35ae67ffc",
-          "lockGeneration": 3522,
+          "governingHead": "5850e85a132a04cec599b0ac9ad9a0b0a4173f9a",
+          "lockGeneration": 3524,
           "lockScope": "REPOSITORY_AI_ROUTER_INFRASTRUCTURE:HARVEST_GEN3521:FIXED_EXACT_PLAYBACK_QUALIFICATION",
-          "operationId": "DGB_HARVEST_GEN3521_FIXED_EXACT_PLAYBACK_QUALIFIER_20261201_001",
-          "procedureLocatorDigest": "0c1fe3e3e21c3874ad8919c2f3074f53c7cc4cf063f4cfe024dad7f8c39c9328",
-          "requestDigest": "2da3d5f8881e5aa6f4d3326df49d4f67fc9229e68a09c3e3f252b0bd8df53bd8",
+          "operationId": "DGB_HARVEST_GEN3522_CAPTURE_NETWORK_CORRECTION_SUCCESSOR_20261201_001",
+          "procedureLocatorDigest": "26f0f27570f093b1eccb2361b9fb17c79a95942d06585c3c6855453e529890bc",
+          "requestDigest": "06aa4f97901a5972f8bb7ac13331d57b858e4f9b3e608e7fd044eec934356522",
           "scopeHash": "5d1ae74f3d73fc3b47d3687b72d9bb0fd54be5fe4e4c0b897c7b5a798a646313"
         },
-        "bindingDigest": "6d2d26db770a55bcd35af9cefb3479da8760ac66831c3f888f5d68f8673b65d2",
+        "bindingDigest": "ff4ebfeecaa7b7f3213b5d99f5d6d5999274d18cf1f7b3318bc8c66a9f871b83",
         "invocation": {
           "commentAuthorAssociation": "OWNER",
           "commentAuthorLogin": "smansfield635-create",
-          "commentBodySha256": "96a7ab22a93531db7a84f6d74516f591e9465462c84cc4088d29bbe507ee1fad",
-          "commentId": 7298222273,
-          "dispatchActorLogin": "github-actions[bot]",
-          "eventAction": "dispatched",
-          "eventName": "workflow_dispatch",
+          "commentBodySha256": "c4bb97ff36717c346ca27dc84ba06e2392692dc7bed17c8c4f4c109d457c55fb",
+          "commentId": 7300056114,
+          "eventAction": "created",
+          "eventName": "issue_comment",
           "issueNumber": 7163,
-          "marker": "CANONICAL_OPERATION_INTAKE_REQUEST_V1",
+          "marker": "REMOTE_OPERATION_SUCCESSOR_REQUEST_V1",
           "repository": "smansfield635-create/smansfield635-create.github.io",
           "schema": "REPOSITORY_OPERATION_AUTHORITY_INVOCATION_v1",
-          "workflowRef": "smansfield635-create/smansfield635-create.github.io/.github/workflows/canonical-operation-intake-transport-v1.yml@refs/heads/main",
+          "workflowRef": "smansfield635-create/smansfield635-create.github.io/.github/workflows/remote-operation-successor-v1.yml@refs/heads/main",
           "workflowRunAttempt": 1,
-          "workflowRunId": 46558427834,
-          "workflowSha": "f53e199b97781188aff42b45328eafe35ae67ffc"
+          "workflowRunId": 46571011248,
+          "workflowSha": "5850e85a132a04cec599b0ac9ad9a0b0a4173f9a"
         },
-        "lineageAnchorCommitSha": "d5a97a938997d2ca080debc667e561d9a48b10d0",
-        "origin": "CANONICAL_INTAKE",
+        "lineageAnchorCommitSha": "5a4212f200baf034f0917ea9884316d35082786b",
+        "origin": "CANONICAL_SUCCESSOR",
         "schema": "REPOSITORY_OPERATION_AUTHORITY_PROVENANCE_v1"
       },
-      "governingHead": "f53e199b97781188aff42b45328eafe35ae67ffc",
-      "lockGeneration": 3522,
+      "governingHead": "5850e85a132a04cec599b0ac9ad9a0b0a4173f9a",
+      "lockGeneration": 3524,
       "lockScope": "REPOSITORY_AI_ROUTER_INFRASTRUCTURE:HARVEST_GEN3521:FIXED_EXACT_PLAYBACK_QUALIFICATION",
-      "operationId": "DGB_HARVEST_GEN3521_FIXED_EXACT_PLAYBACK_QUALIFIER_20261201_001",
-      "procedureLocatorDigest": "0c1fe3e3e21c3874ad8919c2f3074f53c7cc4cf063f4cfe024dad7f8c39c9328",
+      "operationId": "DGB_HARVEST_GEN3522_CAPTURE_NETWORK_CORRECTION_SUCCESSOR_20261201_001",
+      "predecessor": {
+        "authorityInherited": false,
+        "exactHeadRevalidationRequired": true,
+        "governingHead": "f53e199b97781188aff42b45328eafe35ae67ffc",
+        "lockGeneration": 3522,
+        "lockScope": "REPOSITORY_AI_ROUTER_INFRASTRUCTURE:HARVEST_GEN3521:FIXED_EXACT_PLAYBACK_QUALIFICATION",
+        "operationId": "DGB_HARVEST_GEN3521_FIXED_EXACT_PLAYBACK_QUALIFIER_20261201_001",
+        "preservedEvidenceRefs": [
+          "issue:7163#issuecomment-7297995354",
+          "issue:7163#issuecomment-7297894804",
+          "issue:7163#issuecomment-7298100735",
+          "issue:7163#issuecomment-7051314861",
+          "https://github.com/smansfield635-create/smansfield635-create.github.io/pull/7551",
+          "https://github.com/smansfield635-create/smansfield635-create.github.io/pull/7745",
+          "issue:7163#issuecomment-7299426386",
+          "issue:7163#issuecomment-7299883590",
+          "issue:7163#issuecomment-7299991142"
+        ],
+        "schema": "REPOSITORY_OPERATION_PREDECESSOR_LINK_v1",
+        "terminalDisposition": "SUPERSEDED",
+        "transitionId": "DGB_HARVEST_GEN3522_CAPTURE_NETWORK_CORRECTION_SUCCESSOR_20261201_001_TRANSITION"
+      },
+      "procedureLocatorDigest": "26f0f27570f093b1eccb2361b9fb17c79a95942d06585c3c6855453e529890bc",
       "released": false,
-      "requestDigest": "2da3d5f8881e5aa6f4d3326df49d4f67fc9229e68a09c3e3f252b0bd8df53bd8",
+      "requestDigest": "06aa4f97901a5972f8bb7ac13331d57b858e4f9b3e608e7fd044eec934356522",
       "schema": "REPOSITORY_OPERATION_LOCK_v1",
       "scopeHash": "5d1ae74f3d73fc3b47d3687b72d9bb0fd54be5fe4e4c0b897c7b5a798a646313",
       "state": "ADMITTED_LOCKED"
@@ -41378,7 +41399,7 @@
   "allowedChangedPaths": [
     ".github/operation-intake/active-operation-ledger.v1.json"
   ],
-  "lockGeneration": 3523,
+  "lockGeneration": 3524,
   "lockRef": "refs/heads/operation-locks/repository-operation-intake-v1",
   "schema": "REPOSITORY_ACTIVE_OPERATION_LEDGER_v1",
   "terminalHistory": [
@@ -116724,6 +116745,73 @@
       "scopeHash": "cae4823aeefda07ff66d0682e1b1ab6c026bdee7894cdc4ff3d996e89d5923ad",
       "state": "TERMINAL",
       "terminalDisposition": "PASS_CLOSED"
+    },
+    {
+      "authorityProvenance": {
+        "authorityIdentity": {
+          "governingHead": "f53e199b97781188aff42b45328eafe35ae67ffc",
+          "lockGeneration": 3522,
+          "lockScope": "REPOSITORY_AI_ROUTER_INFRASTRUCTURE:HARVEST_GEN3521:FIXED_EXACT_PLAYBACK_QUALIFICATION",
+          "operationId": "DGB_HARVEST_GEN3521_FIXED_EXACT_PLAYBACK_QUALIFIER_20261201_001",
+          "procedureLocatorDigest": "0c1fe3e3e21c3874ad8919c2f3074f53c7cc4cf063f4cfe024dad7f8c39c9328",
+          "requestDigest": "2da3d5f8881e5aa6f4d3326df49d4f67fc9229e68a09c3e3f252b0bd8df53bd8",
+          "scopeHash": "5d1ae74f3d73fc3b47d3687b72d9bb0fd54be5fe4e4c0b897c7b5a798a646313"
+        },
+        "bindingDigest": "6d2d26db770a55bcd35af9cefb3479da8760ac66831c3f888f5d68f8673b65d2",
+        "invocation": {
+          "commentAuthorAssociation": "OWNER",
+          "commentAuthorLogin": "smansfield635-create",
+          "commentBodySha256": "96a7ab22a93531db7a84f6d74516f591e9465462c84cc4088d29bbe507ee1fad",
+          "commentId": 7298222273,
+          "dispatchActorLogin": "github-actions[bot]",
+          "eventAction": "dispatched",
+          "eventName": "workflow_dispatch",
+          "issueNumber": 7163,
+          "marker": "CANONICAL_OPERATION_INTAKE_REQUEST_V1",
+          "repository": "smansfield635-create/smansfield635-create.github.io",
+          "schema": "REPOSITORY_OPERATION_AUTHORITY_INVOCATION_v1",
+          "workflowRef": "smansfield635-create/smansfield635-create.github.io/.github/workflows/canonical-operation-intake-transport-v1.yml@refs/heads/main",
+          "workflowRunAttempt": 1,
+          "workflowRunId": 46558427834,
+          "workflowSha": "f53e199b97781188aff42b45328eafe35ae67ffc"
+        },
+        "lineageAnchorCommitSha": "d5a97a938997d2ca080debc667e561d9a48b10d0",
+        "origin": "CANONICAL_INTAKE",
+        "schema": "REPOSITORY_OPERATION_AUTHORITY_PROVENANCE_v1"
+      },
+      "governingHead": "f53e199b97781188aff42b45328eafe35ae67ffc",
+      "lockGeneration": 3522,
+      "lockScope": "REPOSITORY_AI_ROUTER_INFRASTRUCTURE:HARVEST_GEN3521:FIXED_EXACT_PLAYBACK_QUALIFICATION",
+      "operationId": "DGB_HARVEST_GEN3521_FIXED_EXACT_PLAYBACK_QUALIFIER_20261201_001",
+      "procedureLocatorDigest": "0c1fe3e3e21c3874ad8919c2f3074f53c7cc4cf063f4cfe024dad7f8c39c9328",
+      "released": true,
+      "requestDigest": "2da3d5f8881e5aa6f4d3326df49d4f67fc9229e68a09c3e3f252b0bd8df53bd8",
+      "schema": "REPOSITORY_OPERATION_LOCK_v1",
+      "scopeHash": "5d1ae74f3d73fc3b47d3687b72d9bb0fd54be5fe4e4c0b897c7b5a798a646313",
+      "state": "TERMINAL",
+      "supersession": {
+        "authorityInherited": false,
+        "exactHeadRevalidationRequired": true,
+        "preservedEvidenceRefs": [
+          "issue:7163#issuecomment-7297995354",
+          "issue:7163#issuecomment-7297894804",
+          "issue:7163#issuecomment-7298100735",
+          "issue:7163#issuecomment-7051314861",
+          "https://github.com/smansfield635-create/smansfield635-create.github.io/pull/7551",
+          "https://github.com/smansfield635-create/smansfield635-create.github.io/pull/7745",
+          "issue:7163#issuecomment-7299426386",
+          "issue:7163#issuecomment-7299883590",
+          "issue:7163#issuecomment-7299991142"
+        ],
+        "reasonCode": "GOVERNING_HEAD_ADVANCED",
+        "schema": "REPOSITORY_OPERATION_SUPERSESSION_LINK_v1",
+        "successorGoverningHead": "5850e85a132a04cec599b0ac9ad9a0b0a4173f9a",
+        "successorLockGeneration": 3524,
+        "successorLockScope": "REPOSITORY_AI_ROUTER_INFRASTRUCTURE:HARVEST_GEN3521:FIXED_EXACT_PLAYBACK_QUALIFICATION",
+        "successorOperationId": "DGB_HARVEST_GEN3522_CAPTURE_NETWORK_CORRECTION_SUCCESSOR_20261201_001",
+        "transitionId": "DGB_HARVEST_GEN3522_CAPTURE_NETWORK_CORRECTION_SUCCESSOR_20261201_001_TRANSITION"
+      },
+      "terminalDisposition": "SUPERSEDED"
     }
   ]
 }

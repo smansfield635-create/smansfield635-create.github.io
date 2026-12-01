@@ -20746,6 +20746,50 @@
       "scopeHash": "83d806e4985e80837ebb9aa0ee2146f1afcfa10fd8a31cc8d3cb00b5c932757f",
       "state": "ADMITTED_LOCKED"
     },
+    "8416bb78c4834a30e95a061560d396381535d7400e2be96245c4fe883076e00b": {
+      "authorityProvenance": {
+        "authorityIdentity": {
+          "governingHead": "c9938d259cfa2924a40e741d98ed7c376766371e",
+          "lockGeneration": 3521,
+          "lockScope": "NINE_SUMMITS:GENEROSITY_HARVEST:ENVIRONMENTAL_VITALITY:RABBIT_REORIENTATION_CLOUD_DRIFT",
+          "operationId": "DGB_HARVEST_RABBIT_REORIENTATION_CLOUD_DRIFT_20261201_001",
+          "procedureLocatorDigest": "ed3af782737717def44db613fd01db64d07e4155716544bb6a99991c9e27feb2",
+          "requestDigest": "b5fd16ce7ec51b6f898bacbdea839e0cb318aba11f1081e7f241aa3a928ca846",
+          "scopeHash": "8416bb78c4834a30e95a061560d396381535d7400e2be96245c4fe883076e00b"
+        },
+        "bindingDigest": "b4e844d5c2d20d6a75c5f82683bfa85958a18ef757bf6c6aec0701daa6f19485",
+        "invocation": {
+          "commentAuthorAssociation": "OWNER",
+          "commentAuthorLogin": "smansfield635-create",
+          "commentBodySha256": "ea186b0234c0972600146caf072c49c4364102d78d4b96ebc246150fee7f76de",
+          "commentId": 7297452762,
+          "dispatchActorLogin": "github-actions[bot]",
+          "eventAction": "dispatched",
+          "eventName": "workflow_dispatch",
+          "issueNumber": 7163,
+          "marker": "CANONICAL_OPERATION_INTAKE_REQUEST_V1",
+          "repository": "smansfield635-create/smansfield635-create.github.io",
+          "schema": "REPOSITORY_OPERATION_AUTHORITY_INVOCATION_v1",
+          "workflowRef": "smansfield635-create/smansfield635-create.github.io/.github/workflows/canonical-operation-intake-transport-v1.yml@refs/heads/main",
+          "workflowRunAttempt": 1,
+          "workflowRunId": 46553053687,
+          "workflowSha": "c9938d259cfa2924a40e741d98ed7c376766371e"
+        },
+        "lineageAnchorCommitSha": "fb9f956affa459553b8df718d31a68cf7bd6d664",
+        "origin": "CANONICAL_INTAKE",
+        "schema": "REPOSITORY_OPERATION_AUTHORITY_PROVENANCE_v1"
+      },
+      "governingHead": "c9938d259cfa2924a40e741d98ed7c376766371e",
+      "lockGeneration": 3521,
+      "lockScope": "NINE_SUMMITS:GENEROSITY_HARVEST:ENVIRONMENTAL_VITALITY:RABBIT_REORIENTATION_CLOUD_DRIFT",
+      "operationId": "DGB_HARVEST_RABBIT_REORIENTATION_CLOUD_DRIFT_20261201_001",
+      "procedureLocatorDigest": "ed3af782737717def44db613fd01db64d07e4155716544bb6a99991c9e27feb2",
+      "released": false,
+      "requestDigest": "b5fd16ce7ec51b6f898bacbdea839e0cb318aba11f1081e7f241aa3a928ca846",
+      "schema": "REPOSITORY_OPERATION_LOCK_v1",
+      "scopeHash": "8416bb78c4834a30e95a061560d396381535d7400e2be96245c4fe883076e00b",
+      "state": "ADMITTED_LOCKED"
+    },
     "8451b2b7d1af1f48c4ebc4821c5dcaf321af073260b2667573241950e520fad5": {
       "governingHead": "aa4b79c78fc259a5ac2eac32e7e9e040444d6da5",
       "lockGeneration": 934,
@@ -41246,7 +41290,7 @@
   "allowedChangedPaths": [
     ".github/operation-intake/active-operation-ledger.v1.json"
   ],
-  "lockGeneration": 3520,
+  "lockGeneration": 3521,
   "lockRef": "refs/heads/operation-locks/repository-operation-intake-v1",
   "schema": "REPOSITORY_ACTIVE_OPERATION_LEDGER_v1",
   "terminalHistory": [

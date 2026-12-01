@@ -1,0 +1,23 @@
+{
+  "schema": "REPOSITORY_AI_ENTRY_ROUTER_RECEIPT_v3",
+  "disposition": "PASS",
+  "governingHead": "f53e199b97781188aff42b45328eafe35ae67ffc",
+  "routes": [
+    {
+      "path": "tools/ai-room-transport/dgb-graphics-gen3310-served-webgl12.v1.mjs",
+      "routeClass": "ROUTER_INFRASTRUCTURE",
+      "projectId": "REPOSITORY_AI_ROUTER_INFRASTRUCTURE",
+      "disposition": "PASS"
+    }
+  ],
+  "sourceProof": {
+    "kind": "SINGLE_MATCHING_ROUTE_PROJECTION_FROM_AUTHENTIC_NATIVE_PREWRITE_RECEIPT",
+    "sourceCommentId": 7298580363,
+    "originalReceiptSha256": "4628c535cba88a9fc7804fe0f1e3488bfb802ecebc5c60f1420f82e778d4d571",
+    "originalArchiveSha256": "24d048b958d378d7d21bf0b459c6944f6a8e74ed4ae46b66031c7dd18192b89e",
+    "originalRouteCount": 2,
+    "selectedRouteIndex": 1,
+    "originalReceiptPreservedUnchanged": true,
+    "noMutationAuthorityCreated": true
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schema": "REPOSITORY_OPERATION_ADMISSION_RECEIPT_v1",
+  "result": "ADMITTED_AND_LOCKED",
+  "operationId": "DGB_HARVEST_GEN3521_FIXED_EXACT_PLAYBACK_QUALIFIER_20261201_001",
+  "projectId": "REPOSITORY_AI_ROUTER_INFRASTRUCTURE",
+  "operationStarted": true,
+  "workflowExecutionAuthorized": true,
+  "lock": {
+    "result": "ADMITTED_AND_LOCKED",
+    "operationId": "DGB_HARVEST_GEN3521_FIXED_EXACT_PLAYBACK_QUALIFIER_20261201_001",
+    "lockAcquired": true,
+    "lockGeneration": 3522
+  },
+  "sourceProof": {
+    "kind": "MINIMAL_PROJECTION_FROM_AUTHENTIC_CANONICAL_ADMISSION_RECEIPT",
+    "sourceCommentId": 7298235209,
+    "workflowRunId": 46558427834,
+    "artifactId": 15444706343,
+    "artifactSha256": "887db21db24f0926bcbdbdf8561c9a7f2909fd53df38bf6eeebcfef77e3c6121",
+    "transportReceiptSha256": "a404478fe901ab2f1258943683b0c31287a04f81a4d7c3349216808450395033",
+    "canonicalReceiptLocator": "canonicalReceiptJson",
+    "lockAcquisitionCommit": "bf59334d413f21d9d8c3abf4667d6c04b8d155c9",
+    "noIndependentAdmissionInvented": true
+  }
+}

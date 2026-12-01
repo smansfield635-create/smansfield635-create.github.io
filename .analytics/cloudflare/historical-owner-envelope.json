@@ -1,9 +1,9 @@
 {
   "schema": "DGB_HISTORICAL_OWNER_ENVELOPE_V1",
-  "generatedAt": "2026-12-01T03:38:00Z",
+  "generatedAt": "2026-12-01T04:35:13Z",
   "window": {
-    "start": "2026-09-02T03:38:00Z",
-    "end": "2026-12-01T03:38:00Z"
+    "start": "2026-09-02T04:35:13Z",
+    "end": "2026-12-01T04:35:13Z"
   },
   "knownOwnerFootprint": {
     "country": "US",
@@ -17,33 +17,37 @@
   },
   "interpretation": "Upper bound only: traffic outside this intersection is definitely not from the three known owner devices; traffic inside remains owner-compatible, not owner-proven.",
   "candidate": {
-    "pageLoads": 2210,
-    "visits": 640,
+    "pageLoads": 2180,
+    "visits": 620,
     "byDevice": {
       "tablet": {
-        "pageLoads": 2210,
-        "visits": 640
+        "pageLoads": 2180,
+        "visits": 620
       }
     },
     "byPath": {
       "/": {
-        "pageLoads": 400,
-        "visits": 310
-      },
-      "/characters/": {
-        "pageLoads": 40,
-        "visits": 10
+        "pageLoads": 370,
+        "visits": 280
       },
       "/showroom/": {
         "pageLoads": 10,
+        "visits": 0
+      },
+      "/about/": {
+        "pageLoads": 30,
         "visits": 0
       },
       "/h-earth-live-6d18e158/showroom/globe/h-earth/index.html": {
         "pageLoads": 10,
         "visits": 0
       },
+      "/characters/": {
+        "pageLoads": 40,
+        "visits": 20
+      },
       "/showroom/globe/h-earth/": {
-        "pageLoads": 60,
+        "pageLoads": 50,
         "visits": 10
       },
       "/evidence/agentic-frontier/": {
@@ -56,10 +60,6 @@
       },
       "/showroom/globe/hearth/jeeves/": {
         "pageLoads": 10,
-        "visits": 0
-      },
-      "/about/": {
-        "pageLoads": 20,
         "visits": 0
       },
       "/preview/compass/holographic-orientation-v1/full/": {
@@ -82,6 +82,10 @@
         "pageLoads": 10,
         "visits": 0
       },
+      "/showroom/globe/h-earth/awards/": {
+        "pageLoads": 460,
+        "visits": 0
+      },
       "/showroom/story/invitation/": {
         "pageLoads": 20,
         "visits": 0
@@ -96,10 +100,6 @@
       },
       "/laws/categories/reality/": {
         "pageLoads": 10,
-        "visits": 0
-      },
-      "/showroom/globe/h-earth/awards/": {
-        "pageLoads": 460,
         "visits": 0
       },
       "/build/": {
@@ -189,11 +189,11 @@
     },
     "byReferer": {
       "www.google.com": {
-        "pageLoads": 290,
-        "visits": 290
+        "pageLoads": 270,
+        "visits": 270
       },
       "diamondgatebridge.com": {
-        "pageLoads": 1570,
+        "pageLoads": 1560,
         "visits": 0
       },
       "(none)": {

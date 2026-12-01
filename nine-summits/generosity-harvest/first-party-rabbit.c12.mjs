@@ -211,17 +211,28 @@ function makeSoleAdapter(orig,r4,createSkeleton,createSkinnedMesh,IKMath){
 function makeCycle(r4,a,createHingeClip,createGaitCoordinator,turnLower=.025){
 const D=[-.15918126332774435,0,-.7879286816007789],distance=1.18,T=30.8,clamp=x=>Math.max(0,Math.min(1,x)),smooth=x=>{x=clamp(x);return x*x*(3-2*x);},mix=(x,y,f)=>x+(y-x)*f,rot=(p,yaw)=>[p[0]*Math.cos(yaw)+p[2]*Math.sin(yaw),p[1],-p[0]*Math.sin(yaw)+p[2]*Math.cos(yaw)],add=(p,q)=>p.map((v,i)=>v+q[i]),sub=(p,q)=>p.map((v,i)=>v-q[i]),scl=(p,f)=>p.map(v=>v*f);
 const B=[0,0,distance],C=add(B,D);
-function turnBody(t){const f=smooth(t/4.5);return {position:scl(D,f),yaw:Math.PI*f,rootY:-.025-turnLower*Math.sin(Math.PI*clamp(t/4.5))**2};}
-const turnClip=createHingeClip(r4.skeleton,{duration:4.5,frames:[{time:0,controls:{}},{time:4.5,controls:{}}]});
-const turnLegs=r4.legs.map((leg,i)=>{
- const center=a.bind[leg.id].c,anchorAt=t=>{const body=turnBody(t),p=add(body.position,rot([center[0]+(leg.id.startsWith("fore")?Math.sign(center[0])*0.07*Math.sin(Math.PI*clamp(t/4.5))**2:0),0,center[2]],body.yaw));return [p[0],.16,p[2]];};
- const intervals=[];let prev=0;
- for(let k=0;k<8;k++){const start=.07+i*.09+k*.56,end=start+.17;if(end>=4.5)break;intervals.push({start:prev,end:start,target:anchorAt(prev===0?0:(prev+start)/2)});prev=end;}
- intervals.push({start:prev,end:4.5,target:anchorAt(4.5)});
- return {...leg,contacts:intervals,clearance:.025};
-});
-const turnGait=createGaitCoordinator(r4.skeleton,{clip:turnClip,legs:turnLegs,groundY:.16,clearance:.025});
-function localPlan(body,worldPlan){return {legs:worldPlan.legs.map(l=>{const leg=r4.legs.find(x=>x.id===l.id),center=a.bind[l.id].c,q=rot(sub([l.target[0],0,l.target[2]],body.position),-body.yaw);return {id:l.id,phase:l.phase,target:[q[0]+leg.anchor[0]-center[0],l.target[1],q[2]+leg.anchor[2]-center[2]]};})};}
+// Retain the accepted 4.5s route window and endpoint. A look precedes two short
+// direction-changing hops; yaw and root translation occur only when all paws are off ground.
+const turnStart=2.55,turnHop=.8,turnMid=[.03,0,-.32];
+const turnAnchors=[{position:[0,0,0],yaw:0},{position:turnMid,yaw:Math.PI/2},{position:D,yaw:Math.PI}];
+const turnWorld=(anchor,id)=>add(anchor.position,rot([a.bind[id].c[0],.16,a.bind[id].c[2]],anchor.yaw));
+function turnBody(t){
+ const h=clamp((t-turnStart)/(2*turnHop))*2,k=Math.min(1,Math.floor(h)),u=clamp(h-k)*turnHop;
+ const from=turnAnchors[k],to=turnAnchors[k+1],f=smooth((u-.18)/.25),look=t<turnStart?Math.sin(Math.PI*clamp((t-1.75)/.8))**2:0;
+ const body={position:from.position.map((v,i)=>mix(v,to.position[i],f)),yaw:mix(from.yaw,to.yaw,f),rootY:t<turnStart?-.025-.035*look:hop(u).body.rootY};
+ const plan={legs:r4.legs.map(l=>{
+   const fore=l.id.startsWith('fore'),off=fore?.105:.18,on=fore?.43:.5;
+   const p=turnWorld(from,l.id),q=turnWorld(to,l.id),s=clamp((u-off)/(on-off)),swing=u>off&&u<on,w=swing?turnWorld(body,l.id):u>=on?q:p;
+   const arc=swing?Math.sin(Math.PI*s):0,rootRise=Math.max(0,body.rootY+.043);
+   const y=swing?.16+rootRise*Math.min(1,arc*4)+.045*arc*arc:.16;
+   const local=rot(sub([w[0],0,w[2]],body.position),-body.yaw),center=a.bind[l.id].c;
+   return {id:l.id,phase:swing?'SWING':'STANCE',target:[local[0]+l.anchor[0]-center[0],y,local[2]+l.anchor[2]-center[2]],footPitch:swing?.12*arc*arc:0};
+ })};
+ let controls=t<turnStart?{head:[0,Math.sin(.12*look),0,Math.cos(.12*look)],earL:[0,Math.sin(.09*look),0,Math.cos(.09*look)],earR:[0,Math.sin(.06*look),0,Math.cos(.06*look)],neck:.055*look}:hop(u).controls;
+ return {body,plan,controls};
+}
+// Publish the same explicit contact schedule used by the two turning hops.
+const turnLegs=r4.legs.map(l=>{const fore=l.id.startsWith('fore'),off=fore?.105:.18,on=fore?.43:.5;return {...l,clearance:.045,contacts:[{start:0,end:turnStart+off,target:turnWorld(turnAnchors[0],l.id)},{start:turnStart+on,end:turnStart+turnHop+off,target:turnWorld(turnAnchors[1],l.id)},{start:turnStart+turnHop+on,end:4.5,target:turnWorld(turnAnchors[2],l.id)}]};});
 function staticPlan(){return {legs:r4.legs.map(l=>({id:l.id,phase:"STANCE",target:[l.anchor[0],.16,l.anchor[2]]}))};}
 function hop(t){
  const launch=0.18000,land=0.43000,end=0.80000,foreOff=0.10500,hindOn=0.50000,accel=0.07500,brake=0.56000,H=0.12;
@@ -260,11 +271,11 @@ function sample(t){
  else if(t<5.5){phase="prepare_out";prepare((t-4.6)/.9);}
  else if(t<6.3){phase=t<5.68?"push_out":t<5.93?"hop_out":"land_out";({body,plan,controls}=hop(t-5.5));}
  else if(t<14.4){body.position=B;if(t<7.15){phase="settle_out";pose(smooth((t-6.3)/.85));}else if(t<13.65){phase="rest_far";pose(1);}else{phase="unrest_for_turn";pose(1-smooth((t-13.65)/.75));}}
- else if(t<18.9){phase="turn_out";const l=turnBody(t-14.4);plan=localPlan(l,turnGait.plan(t-14.4));body={...l,position:add(B,l.position)};}
+ else if(t<18.9){phase="turn_out";const l=turnBody(t-14.4);({plan,controls}=l);body={...l.body,position:add(B,l.body.position)};}
  else if(t<20.35){body={...body,position:C,yaw:Math.PI};if(t<19.35){phase="settle_after_turn";pose(smooth((t-18.9)/.45));}else if(t<19.65){phase="rest_before_home";pose(1);}else{phase="prepare_home";prepare((t-19.65)/.70);}}
  else if(t<21.15){phase=t<20.53?"push_home":t<20.78?"hop_home":"land_home";({body,plan,controls}=hop(t-20.35));body={...body,position:add(C,rot(body.position,Math.PI)),yaw:Math.PI};}
  else if(t<22.8){body={...body,position:D,yaw:Math.PI};if(t<21.9){phase="settle_home";pose(smooth((t-21.15)/.75));}else if(t<22.15){phase="rest_near";pose(1);}else{phase="unrest_for_turn";pose(1-smooth((t-22.15)/.65));}}
- else if(t<27.3){phase="turn_home";const l=turnBody(t-22.8);plan=localPlan(l,turnGait.plan(t-22.8));body={...l,position:add(D,rot(l.position,Math.PI)),yaw:Math.PI+l.yaw};}
+ else if(t<27.3){phase="turn_home";const l=turnBody(t-22.8);({plan,controls}=l);body={...l.body,position:add(D,rot(l.body.position,Math.PI)),yaw:Math.PI+l.body.yaw};}
  else{body.yaw=2*Math.PI;if(t<28.15){phase="settle_final";pose(smooth((t-27.3)/.85));}else{phase="rest_home";pose(1);}}
  const base=r4.skeleton.samplePose({controls,rootTranslation:[0,body.rootY,rootZ]});
  const r=a.sample(base,plan,18),p=r.p.map(v=>add(rot(v,body.yaw),body.position));return {phase,body,plan,r,p};

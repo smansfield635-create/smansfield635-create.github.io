@@ -1,9 +1,9 @@
 {
   "schema": "DGB_PUBLIC_ANALYTICS_V1",
-  "generatedAt": "2026-12-01T14:30:51Z",
+  "generatedAt": "2026-12-01T15:31:35Z",
   "window30d": {
-    "start": "2026-11-01T14:30:51Z",
-    "end": "2026-12-01T14:30:51Z"
+    "start": "2026-11-01T15:31:35Z",
+    "end": "2026-12-01T15:31:35Z"
   },
   "daily": [
     {
@@ -92,7 +92,7 @@
     },
     {
       "date": "2026-11-23",
-      "pageLoads": 39
+      "pageLoads": 38
     },
     {
       "date": "2026-11-24",
@@ -124,13 +124,13 @@
     },
     {
       "date": "2026-12-01",
-      "pageLoads": 30
+      "pageLoads": 31
     }
   ],
   "summary": {
-    "pageLoads": 1232,
+    "pageLoads": 1242,
     "botPageLoads": 727,
-    "nonBotPageLoads": 505
+    "nonBotPageLoads": 515
   },
   "referrers": [
     {
@@ -157,13 +157,18 @@
   "topPages": [
     {
       "path": "/analytics/",
-      "pageLoads": 628,
-      "visits": 628
+      "pageLoads": 608,
+      "visits": 608
     },
     {
       "path": "/showroom/globe/h-earth/",
-      "pageLoads": 180,
-      "visits": 90
+      "pageLoads": 150,
+      "visits": 70
+    },
+    {
+      "path": "/",
+      "pageLoads": 116,
+      "visits": 116
     },
     {
       "path": "/products/education/personal-training/course.html",
@@ -179,11 +184,6 @@
       "path": "/nine-summits/generosity-harvest/",
       "pageLoads": 68,
       "visits": 54
-    },
-    {
-      "path": "/",
-      "pageLoads": 46,
-      "visits": 46
     },
     {
       "path": "/nine-summits/universe/",

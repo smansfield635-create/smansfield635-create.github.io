@@ -1,21 +1,26 @@
 {
   "schema": "DGB_CLOUDFLARE_RUM_COMPOSITION_V2",
-  "generatedAt": "2026-12-01T14:30:51Z",
+  "generatedAt": "2026-12-01T15:31:35Z",
   "window": {
-    "start": "2026-11-01T14:30:51Z",
-    "end": "2026-12-01T14:30:51Z"
+    "start": "2026-11-01T15:31:35Z",
+    "end": "2026-12-01T15:31:35Z"
   },
   "dimensions": {
     "requestPath": [
       {
         "value": "/analytics/",
-        "pageLoads": 628,
-        "visits": 628
+        "pageLoads": 608,
+        "visits": 608
       },
       {
         "value": "/showroom/globe/h-earth/",
-        "pageLoads": 180,
-        "visits": 90
+        "pageLoads": 150,
+        "visits": 70
+      },
+      {
+        "value": "/",
+        "pageLoads": 116,
+        "visits": 116
       },
       {
         "value": "/products/education/personal-training/course.html",
@@ -31,11 +36,6 @@
         "value": "/nine-summits/generosity-harvest/",
         "pageLoads": 68,
         "visits": 54
-      },
-      {
-        "value": "/",
-        "pageLoads": 46,
-        "visits": 46
       },
       {
         "value": "/nine-summits/universe/",
@@ -244,8 +244,8 @@
     "userAgentOS": [
       {
         "value": "Linux",
-        "pageLoads": 932,
-        "visits": 914
+        "pageLoads": 823,
+        "visits": 809
       },
       {
         "value": "Windows",
@@ -258,19 +258,19 @@
         "visits": 87
       },
       {
+        "value": "Unknown",
+        "pageLoads": 46,
+        "visits": 46
+      },
+      {
         "value": "MacOSX",
         "pageLoads": 40,
         "visits": 40
       },
       {
-        "value": "Unknown",
-        "pageLoads": 26,
-        "visits": 26
-      },
-      {
         "value": "iOS",
-        "pageLoads": 8,
-        "visits": 7
+        "pageLoads": 9,
+        "visits": 8
       }
     ],
     "bot": [
@@ -281,15 +281,15 @@
       },
       {
         "value": "0",
-        "pageLoads": 505,
+        "pageLoads": 515,
         "visits": 414
       }
     ],
     "navigationType": [
       {
         "value": "navigate",
-        "pageLoads": 1102,
-        "visits": 1077
+        "pageLoads": 1132,
+        "visits": 1107
       },
       {
         "value": "routing-apis",

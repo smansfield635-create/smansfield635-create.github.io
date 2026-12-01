@@ -211,29 +211,54 @@ function makeSoleAdapter(orig,r4,createSkeleton,createSkinnedMesh,IKMath){
 function makeCycle(r4,a,createHingeClip,createGaitCoordinator,turnLower=.025){
 const D=[-.15918126332774435,0,-.7879286816007789],distance=1.18,T=30.8,clamp=x=>Math.max(0,Math.min(1,x)),smooth=x=>{x=clamp(x);return x*x*(3-2*x);},mix=(x,y,f)=>x+(y-x)*f,rot=(p,yaw)=>[p[0]*Math.cos(yaw)+p[2]*Math.sin(yaw),p[1],-p[0]*Math.sin(yaw)+p[2]*Math.cos(yaw)],add=(p,q)=>p.map((v,i)=>v+q[i]),sub=(p,q)=>p.map((v,i)=>v-q[i]),scl=(p,f)=>p.map(v=>v*f);
 const B=[0,0,distance],C=add(B,D);
-// Gen3529 private contact-pivot sequence: fore support remains anchored; brief rear contacts
-// use actual deformed-patch minimax pose solutions, with continuous yaw and weight transfer.
-const turnStart=.32,turnEnd=4.10,turnPulse=(t,s,e)=>Math.sin(Math.PI*clamp((t-s)/(e-s)))**2;
+// Gen3533: two low directional bounds, with independent fixed launch/landing
+// anchors and a brief advancing landing transfer. The head leads, the torso
+// compresses before takeoff and absorbs landing; heading and travel share the
+// same continuous progression. Preserve the existing route endpoints/window.
+const turnStart=.80,turnPeriod=.86,turnMid=[.03,0,-.32];
+const turnAnchors=[{position:[0,0,0],yaw:0},{position:turnMid,yaw:Math.PI/2},{position:D,yaw:Math.PI}];
+const turnPulse=(t,s,e)=>Math.sin(Math.PI*clamp((t-s)/(e-s)))**2;
 const turnQYaw=x=>[0,Math.sin(x/2),0,Math.cos(x/2)],turnQPitch=x=>[Math.sin(x/2),0,0,Math.cos(x/2)],turnQRoll=x=>[0,0,Math.sin(x/2),Math.cos(x/2)];
 const turnQMul=(a,b)=>[a[3]*b[0]+a[0]*b[3]+a[1]*b[2]-a[2]*b[1],a[3]*b[1]-a[0]*b[2]+a[1]*b[3]+a[2]*b[0],a[3]*b[2]+a[0]*b[1]-a[1]*b[0]+a[2]*b[3],a[3]*b[3]-a[0]*b[0]-a[1]*b[1]-a[2]*b[2]];
-const turnRearAngle=3,turnRearDuration=0.24,turnRearSlots=Array.from({length:8},(_,k)=>({id:k%2?'hindR':'hindL',s:0.46+k*0.44,e:0.46+k*0.44+turnRearDuration}));
-const turnTables={"hindL":[[0,[0,0,-0.025,0,0,0,0,0,0]],[0.5,[0.018721445036091584,0.015069424353740077,-0.038,0.025,-0.023658416785394744,0.01769540379145465,-0.02,-0.0005747825934553627,-0.0009943180190137854]],[1,[0.02167681806972427,0.011671969729585629,-0.038,0.025,-0.025,0.02,-0.02,-0.0012445024743157134,-0.002136980601347608]],[1.5,[0.023611188903337847,0.008176937340919796,-0.038,0.025,-0.025,0.02,-0.02,-0.0018802213746779305,-0.003321742995039419]],[2,[0.02557032854615041,0.0046729037855630816,-0.038,0.025,-0.025,0.02,-0.02,-0.00255550273595122,-0.004547540599528523]],[3,[0.02940602507951421,-0.002351255815926884,-0.038,0.025,-0.025,0.02,-0.02,-0.003910305047143374,-0.007035841796523163]],[4,[0.03312842490198654,-0.009394541563173753,-0.038,0.025,-0.025,0.02,-0.02,-0.005269005284870212,-0.009572433024217952]],[5,[0.036736347862635965,-0.016454337814658215,-0.038,0.025,-0.025,0.02,-0.02,-0.006631182322498747,-0.012159361509831355]]],"hindR":[[0,[0,0,-0.025,0,0,0,0,0,0]],[0.5,[0.013928843520532789,0.014554593944611187,-0.038,0.01594831590417855,-0.017175834270646246,0.000293821558456991,-0.02,-0.000834032019502221,-0.0007286790766439457]],[1,[0.021570141981255272,0.024187610205519485,-0.038,0.025,-0.025,-0.0004721664059311439,-0.02,-0.0016618069541031169,-0.0013348189096256307]],[1.5,[0.023667336610751783,0.027699468799298403,-0.038,0.025,-0.025,0.0010726526886316904,-0.02,-0.0025765645909436494,-0.0016895552484160674]],[2,[0.02579159937141293,0.031160496550246004,-0.038,0.025,-0.025,0.002045219379477107,-0.02,-0.0034881075301492035,-0.0020630858780042415]],[3,[0.030117036825330217,0.03793052051489152,-0.038,0.025,-0.025,0.0022930962505271608,-0.02,-0.0053018549727389935,-0.002866945216236912]],[4,[0.03453793000891784,0.04449863452966478,-0.038,0.025,-0.025,0.0003070631616147585,-0.02,-0.007103648939571408,-0.0037472930043196337]],[5,[0.03900862583071132,0.0508342127646471,-0.038,0.025,-0.025,-0.004340809856579711,-0.02,-0.00885904459885557,-0.004726665603711379]]]},turnZero=[0,0,-.025,0,0,0,0,0,0];
-const turnGapSpeed=(180-turnRearAngle*turnRearSlots.length)/(turnEnd-turnStart-turnRearSlots.length*turnRearDuration),turnRearSpeed=turnRearAngle/turnRearDuration;
-const turnYawKnots=[{t:turnStart,y:0,v:0}];let turnPrevTime=turnStart,turnPrevDeg=0;
-for(const slot of turnRearSlots){slot.startDeg=turnPrevDeg+(slot.s-turnPrevTime)*turnGapSpeed;slot.endDeg=slot.startDeg+turnRearAngle;turnYawKnots.push({t:slot.s,y:slot.startDeg,v:turnRearSpeed},{t:slot.e,y:slot.endDeg,v:turnRearSpeed});turnPrevTime=slot.e;turnPrevDeg=slot.endDeg;}turnYawKnots.push({t:turnEnd,y:180,v:0});
-function turnYawDeg(t){if(t<=turnStart)return 0;if(t>=turnEnd)return 180;let k=1;while(t>turnYawKnots[k].t)k++;const a=turnYawKnots[k-1],b=turnYawKnots[k],d=b.t-a.t,u=(t-a.t)/d,u2=u*u,u3=u2*u;return (2*u3-3*u2+1)*a.y+(u3-2*u2+u)*d*a.v+(-2*u3+3*u2)*b.y+(u3-u2)*d*b.v;}
-function turnOpt(id,deg){const q=turnTables[id];if(deg<=0)return turnZero;let k=1;while(k<q.length-1&&deg>q[k][0])k++;const f=clamp((deg-q[k-1][0])/(q[k][0]-q[k-1][0]));return q[k-1][1].map((v,j)=>mix(v,q[k][1][j],f));}
-for(const slot of turnRearSlots){slot.startPos=add(scl(D,slot.startDeg/180),slot.id==='hindL'&&Math.abs(slot.s-2.22)<1e-7?[.07,0,-.105]:[0,0,0]);slot.endOpt=turnOpt(slot.id,turnRearAngle);slot.endPos=add(slot.startPos,rot([slot.endOpt[0],0,slot.endOpt[1]],slot.startDeg*Math.PI/180));}
-function turnState(t){const yawDeg=turnYawDeg(t),yaw=yawDeg*Math.PI/180;let prev={e:turnStart,endPos:[0,0,0],endOpt:turnZero},next={s:turnEnd,startPos:D};for(const slot of turnRearSlots){if(t>=slot.s&&t<=slot.e){const x=turnOpt(slot.id,yawDeg-slot.startDeg);return {body:{position:add(slot.startPos,rot([x[0],0,x[1]],slot.startDeg*Math.PI/180)),yaw,rootY:x[2]},x,slot};}if(slot.e<t)prev=slot;else if(t<slot.s){next=slot;break;}}
- const f=smooth((t-prev.e)/(next.s-prev.e)),x=prev.endOpt.map((v,i)=>mix(v,turnZero[i],f));return {body:{position:prev.endPos.map((v,i)=>mix(v,next.startPos[i],f)),yaw,rootY:x[2]},x,slot:null};}
-const turnWorld=(body,id)=>add(body.position,rot([a.bind[id].c[0],.16,a.bind[id].c[2]],body.yaw));
-const turnContacts=Object.fromEntries(r4.legs.map(l=>{const id=l.id,fore=id.startsWith('fore');let records=[];if(fore){const first=id.endsWith('R')?.17:.43,steps=Array.from({length:8},(_,k)=>({off:first+.52*k,on:first+.52*k+.20}));records=Array.from({length:steps.length+1},(_,k)=>({s:k===0?0:steps[k-1].on,e:k===steps.length?4.5:steps[k].off,bodyTime:k===0?0:k===steps.length?4.5:(steps[k-1].on+steps[k].off)/2}));}else{records=[{s:0,e:id==='hindL'?.13:.21,bodyTime:0},...turnRearSlots.filter(q=>q.id===id).map(q=>({s:q.s,e:q.e,bodyTime:q.s,slot:q})),{s:id==='hindL'?4.23:4.32,e:4.5,bodyTime:4.5}];}return [id,records.map(r=>{const b=turnState(r.bodyTime).body;const shift=id==='foreR'&&Math.abs(r.s-1.93)<1e-7?[.07*0.85,0,-.105*0.85]:[0,0,0];return {...r,target:add(turnWorld(b,id),shift),yaw:b.yaw};})];}));
-function turnContactEnd(r){const x=r.slot?r.slot.endOpt:turnZero;return {yaw:r.yaw+x[7],pitch:x[8]};}
-function turnBody(t){const state=turnState(t),body=state.body,x=state.x,look=turnPulse(t,.05,.85),env=turnPulse(t,.3,4.2),plan={legs:r4.legs.map(l=>{const records=turnContacts[l.id];let k=0;while(k<records.length-1&&t>=records[k+1].s)k++;const r=records[k],next=records[Math.min(k+1,records.length-1)],swing=t>r.e&&k<records.length-1,v=swing?clamp((t-r.e)/(next.s-r.e)):0,f=smooth(v),arc=Math.sin(Math.PI*v)**2,from=turnContactEnd(r),w=r.target.map((p,i)=>mix(p,next.target[i],f)),local=rot(sub([w[0],0,w[2]],body.position),-body.yaw),center=a.bind[l.id].c;
- let footYaw=r.yaw,footPitch=0;if(swing){footYaw=mix(from.yaw,next.yaw,f);footPitch=mix(from.pitch,0,f)+.035*arc;}else if(r.slot){const op=turnOpt(l.id,turnYawDeg(t)-r.slot.startDeg);footYaw+=op[7];footPitch=op[8];}
- return {id:l.id,phase:swing?'SWING':'STANCE',target:[local[0]+l.anchor[0]-center[0],.16+(l.id.startsWith('fore')?.058:0.055)*arc,local[2]+l.anchor[2]-center[2]],footYaw:footYaw-body.yaw,footPitch};})};
- const controls={pelvis:turnQMul(turnQRoll(x[4]),turnQPitch(x[3])),spine:x[5],chest:x[6],neck:.028*look+.012*env,head:turnQYaw(.24*look+.08*env),earL:turnQYaw(.12*look+.035*env),earR:turnQYaw(.09*look+.025*env)};return {body,plan,controls};}
-const turnLegs=r4.legs.map(l=>({...l,clearance:l.id.startsWith('fore')?.058:0.055,contacts:turnContacts[l.id].map(r=>({start:r.s,end:r.e,target:r.target}))}));
+// Tangent-matched angular progress; the landing transfer carries four degrees
+// through the midpoint instead of stopping in an upright 90-degree pose.
+const turnKnots=[{t:.15,y:0,v:0},{t:.79,y:88,v:20},{t:.99,y:92,v:20},{t:1.63,y:180,v:0}];
+function turnProgress(t){const u=t-turnStart;if(u<=turnKnots[0].t)return 0;if(u>=turnKnots.at(-1).t)return 1;let i=1;while(u>turnKnots[i].t)i++;const a=turnKnots[i-1],b=turnKnots[i],d=b.t-a.t,x=(u-a.t)/d,x2=x*x,x3=x2*x;return ((2*x3-3*x2+1)*a.y+(x3-2*x2+x)*d*a.v+(-2*x3+3*x2)*b.y+(x3-x2)*d*b.v)/180;}
+const turnTiming={foreR:[.025,.64],foreL:[.08,.70],hindR:[.14,.75],hindL:[.195,.80]};
+const turnWorld=(anchor,id)=>add(anchor.position,rot([a.bind[id].c[0],.16,a.bind[id].c[2]],anchor.yaw));
+const turnSteps=Object.fromEntries(r4.legs.map(l=>[l.id,Array.from({length:2},(_,k)=>({off:turnStart+k*turnPeriod+turnTiming[l.id][0],on:turnStart+k*turnPeriod+turnTiming[l.id][1]}))]));
+const turnFeet=Object.fromEntries(r4.legs.map(l=>[l.id,turnAnchors.map(q=>({target:turnWorld(q,l.id),yaw:q.yaw}))]));
+function turnBody(t){
+ const f=turnProgress(t),k=f<.5?0:1,g=clamp(f*2-k),from=turnAnchors[k],to=turnAnchors[k+1],yaw=Math.PI*f;
+ const u=t-turnStart,j=Math.max(0,Math.min(1,Math.floor(u/turnPeriod))),v=u-j*turnPeriod;
+ const env=smooth((t-.12)/.66)*(1-smooth((t-2.65)/.72));
+ const gather=turnPulse(v,-.06,.20),flight=turnPulse(v,.195,.64),absorb=turnPulse(v,.64,.86),look=turnPulse(t,.05,1.03),lead=turnPulse(v,.02,.55);
+ // Keep the chest/head low throughout the directional movement, including
+ // the landing transfer, rather than extending into the seated silhouette.
+ const body={position:from.position.map((p,i)=>mix(p,to.position[i],g)),yaw,rootY:-.025-.145*env-.035*gather-.025*absorb+.105*flight};
+ const plan={legs:r4.legs.map(l=>{
+  const id=l.id,steps=turnSteps[id],anchors=turnFeet[id];let i=0;while(i<steps.length&&t>=steps[i].on)i++;
+  const step=steps[i],swing=!!step&&t>step.off&&t<step.on,w=swing?clamp((t-step.off)/(step.on-step.off)):0,h=smooth(w),arc=Math.sin(Math.PI*w)**2;
+  const p=anchors[i],q=anchors[Math.min(i+1,2)],world=p.target.map((x,n)=>mix(x,q.target[n],h));
+  // Swing endpoints are fixed world anchors, not targets attached to the
+  // rotating torso. Paw orientation follows its own swing interpolation.
+  const local=rot(sub([world[0],0,world[2]],body.position),-yaw),c=a.bind[id].c,fore=id.startsWith('fore');
+  return {id,phase:swing?'SWING':'STANCE',target:[local[0]+l.anchor[0]-c[0],.16+(fore?.105:.12)*arc+.04*flight*arc,local[2]+l.anchor[2]-c[2]],footPitch:swing?(fore?.10:.14)*arc:0,footYaw:mix(p.yaw,q.yaw,h)-yaw};
+ })};
+ // Keep the existing two-bound root trajectory and compression depth. During
+ // planted preparation/landing, partially counter the local pelvis' yaw and
+ // horizontal displacement around the stance anchor, then release during flight.
+ // The small counter-pitch protects the pelvis-blended hind sole vertices while
+ // redistributing shoulder/chest flexion keeps the folded elbow above the plane.
+ const supportWeight=t<1.15?1-smooth((t-.995)/.14):t<2.13?smooth((t-1.32)/.21)*(1-smooth((t-1.855)/.22)):smooth((t-2.18)/.21);
+ const supportAnchor=turnAnchors[t<1.15?0:t<2.13?1:2],supportBlend=.85*supportWeight;
+ const pelvisYaw=(supportAnchor.yaw-yaw)*supportBlend,pelvisPivot=[0,0,-.52];
+ const pelvisNow=add(body.position,rot(pelvisPivot,yaw)),pelvisAnchor=add(supportAnchor.position,rot(pelvisPivot,supportAnchor.yaw));
+ const rootShift=rot(scl(sub(pelvisAnchor,pelvisNow),supportBlend),-yaw);
+ const controls={pelvis:turnQMul(turnQYaw(pelvisYaw),turnQMul(turnQRoll(.035*flight*(1-supportWeight)),turnQPitch(-.12*(-.025-body.rootY)))),spine:.185*env+.025*gather+.015*absorb,chest:.04*env+.025*absorb,neck:.13*env+.02*gather,head:turnQMul(turnQYaw(.34*look+.16*lead),turnQPitch(.025*env)),earL:turnQMul(turnQYaw(.16*look+.09*lead),turnQPitch(-.32*env-.08*flight)),earR:turnQMul(turnQYaw(.12*look+.055*lead),turnQPitch(-.29*env-.06*flight)),earTipL:-.10*env,earTipR:-.085*env,tail:.05*flight-.025*absorb};
+ return {body,plan,controls,rootShift};
+}
+const turnLegs=r4.legs.map(l=>{const steps=turnSteps[l.id];return {...l,clearance:l.id.startsWith('fore')?.145:.16,contacts:turnFeet[l.id].map((q,k)=>({start:k===0?0:steps[k-1].on,end:k===steps.length?4.5:steps[k].off,target:q.target}))};});
 function staticPlan(){return {legs:r4.legs.map(l=>({id:l.id,phase:"STANCE",target:[l.anchor[0],.16,l.anchor[2]]}))};}
 function hop(t){
  const launch=0.18000,land=0.43000,end=0.80000,foreOff=0.10500,hindOn=0.50000,accel=0.07500,brake=0.56000,H=0.12;
@@ -265,20 +290,20 @@ function restingPose(amount,preparation=0){
   controls:{pelvis:q(-.16*amount-.07*preparation),spine:.10*amount+.055*preparation,chest:.055*amount,neck:.11*amount+.045*preparation,head:q(.075*amount),earL:q(.12*amount),earR:q(.10*amount),earTipL:.055*amount,earTipR:.045*amount,tail:-.035*amount}};
 }
 function sample(t){
- t=Math.max(0,Math.min(T,t));let body={position:[0,0,0],yaw:0,rootY:-.025},plan=staticPlan(),phase="rest",controls={},rootZ=0;
+ t=Math.max(0,Math.min(T,t));let body={position:[0,0,0],yaw:0,rootY:-.025},plan=staticPlan(),phase="rest",controls={},rootZ=0,rootX=0;
  function pose(amount,prep=0){const r=restingPose(amount,prep);body.rootY=r.rootY;rootZ=r.rootZ;controls=r.controls;}
  function prepare(u){const f=smooth(u);pose(1-f,Math.sin(Math.PI*clamp(u))**2);}
  if(t<4.6){phase="rest_home";pose(1);}
  else if(t<5.5){phase="prepare_out";prepare((t-4.6)/.9);}
  else if(t<6.3){phase=t<5.68?"push_out":t<5.93?"hop_out":"land_out";({body,plan,controls}=hop(t-5.5));}
  else if(t<14.4){body.position=B;if(t<7.15){phase="settle_out";pose(smooth((t-6.3)/.85));}else if(t<13.65){phase="rest_far";pose(1);}else{phase="unrest_for_turn";pose(1-smooth((t-13.65)/.75));}}
- else if(t<18.9){phase="turn_out";const l=turnBody(t-14.4);({plan,controls}=l);body={...l.body,position:add(B,l.body.position)};}
+ else if(t<18.9){phase="turn_out";const l=turnBody(t-14.4);({plan,controls}=l);rootX=l.rootShift[0];rootZ=l.rootShift[2];body={...l.body,position:add(B,l.body.position)};}
  else if(t<20.35){body={...body,position:C,yaw:Math.PI};if(t<19.35){phase="settle_after_turn";pose(smooth((t-18.9)/.45));}else if(t<19.65){phase="rest_before_home";pose(1);}else{phase="prepare_home";prepare((t-19.65)/.70);}}
  else if(t<21.15){phase=t<20.53?"push_home":t<20.78?"hop_home":"land_home";({body,plan,controls}=hop(t-20.35));body={...body,position:add(C,rot(body.position,Math.PI)),yaw:Math.PI};}
  else if(t<22.8){body={...body,position:D,yaw:Math.PI};if(t<21.9){phase="settle_home";pose(smooth((t-21.15)/.75));}else if(t<22.15){phase="rest_near";pose(1);}else{phase="unrest_for_turn";pose(1-smooth((t-22.15)/.65));}}
- else if(t<27.3){phase="turn_home";const l=turnBody(t-22.8);({plan,controls}=l);body={...l.body,position:add(D,rot(l.body.position,Math.PI)),yaw:Math.PI+l.body.yaw};}
+ else if(t<27.3){phase="turn_home";const l=turnBody(t-22.8);({plan,controls}=l);rootX=l.rootShift[0];rootZ=l.rootShift[2];body={...l.body,position:add(D,rot(l.body.position,Math.PI)),yaw:Math.PI+l.body.yaw};}
  else{body.yaw=2*Math.PI;if(t<28.15){phase="settle_final";pose(smooth((t-27.3)/.85));}else{phase="rest_home";pose(1);}}
- const base=r4.skeleton.samplePose({controls,rootTranslation:[0,body.rootY,rootZ]});
+ const base=r4.skeleton.samplePose({controls,rootTranslation:[rootX,body.rootY,rootZ]});
  const r=a.sample(base,plan,18),p=r.p.map(v=>add(rot(v,body.yaw),body.position));return {phase,body,plan,r,p};
 }
 return {duration:T,sample,turnLegs:turnLegs.map(l=>({id:l.id,contacts:l.contacts,clearance:l.clearance}))};

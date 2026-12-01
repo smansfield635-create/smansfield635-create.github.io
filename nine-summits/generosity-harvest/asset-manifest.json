@@ -29,8 +29,8 @@
       "mime": "image/png"
     },
     "first-party-rabbit.c12.mjs": {
-      "bytes": 42411,
-      "sha256": "d142c737e1986f41c8dcf5521491217666c6630ba80f4722e67796d76a3e2d56",
+      "bytes": 40501,
+      "sha256": "1191bbdf8d240d322d01430488162a47a4872b0941d4190d8d41e6e27cc53938",
       "mime": "text/javascript"
     }
   },

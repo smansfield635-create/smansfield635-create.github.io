@@ -25347,75 +25347,6 @@
       "scopeHash": "9fb3ff1bf7ac8a538f8430f010bb57b87352852e8d9f61f11ef4d679ad67b4f1",
       "state": "ADMITTED_LOCKED"
     },
-    "9fe455532c6e7147c557d0e9ab7023855ed94976878184488d682960bc6114f2": {
-      "authorityProvenance": {
-        "authorityIdentity": {
-          "governingHead": "7624c9d94523de519e1b1321e138920d80021112",
-          "lockGeneration": 3518,
-          "lockScope": "NINE_SUMMITS:GENEROSITY_HARVEST:ENVIRONMENTAL_VITALITY:INTEGRATED_ATMOSPHERE_CLOUD_FLOCK",
-          "operationId": "DGB_HARVEST_ATMOSPHERIC_GEN3514_EXACT_HEAD_CONTINUATION_20261130_001",
-          "procedureLocatorDigest": "9fe65f953bf9d52acbe336a0e0ddd5b309f17ab96cf5e18aa4a7a915b7a23cd8",
-          "requestDigest": "12215bd605237ceb26da20773f7171f7e7084ceee645bfe672e354d21f6ca98b",
-          "scopeHash": "9fe455532c6e7147c557d0e9ab7023855ed94976878184488d682960bc6114f2"
-        },
-        "bindingDigest": "3bcbd0f4596b33c91f9a10e523c9caea361c647afe389bd0b4167cb2dd851170",
-        "invocation": {
-          "commentAuthorAssociation": "OWNER",
-          "commentAuthorLogin": "smansfield635-create",
-          "commentBodySha256": "dc44ab9b3b60709c4143522391001e9764e49f1087587ddc8d09122fcdaeb3c9",
-          "commentId": 7295346068,
-          "eventAction": "created",
-          "eventName": "issue_comment",
-          "issueNumber": 7163,
-          "marker": "REMOTE_OPERATION_SUCCESSOR_REQUEST_V1",
-          "repository": "smansfield635-create/smansfield635-create.github.io",
-          "schema": "REPOSITORY_OPERATION_AUTHORITY_INVOCATION_v1",
-          "workflowRef": "smansfield635-create/smansfield635-create.github.io/.github/workflows/remote-operation-successor-v1.yml@refs/heads/main",
-          "workflowRunAttempt": 1,
-          "workflowRunId": 46538320252,
-          "workflowSha": "7624c9d94523de519e1b1321e138920d80021112"
-        },
-        "lineageAnchorCommitSha": "4e5d903c7ffa5a1b2b4dcdf2f9c6fb2d4008e770",
-        "origin": "CANONICAL_SUCCESSOR",
-        "schema": "REPOSITORY_OPERATION_AUTHORITY_PROVENANCE_v1"
-      },
-      "governingHead": "7624c9d94523de519e1b1321e138920d80021112",
-      "lockGeneration": 3518,
-      "lockScope": "NINE_SUMMITS:GENEROSITY_HARVEST:ENVIRONMENTAL_VITALITY:INTEGRATED_ATMOSPHERE_CLOUD_FLOCK",
-      "operationId": "DGB_HARVEST_ATMOSPHERIC_GEN3514_EXACT_HEAD_CONTINUATION_20261130_001",
-      "predecessor": {
-        "authorityInherited": false,
-        "exactHeadRevalidationRequired": true,
-        "governingHead": "c57a1f8d595347e0aa7fd12f2cca382090b3fe52",
-        "lockGeneration": 3514,
-        "lockScope": "NINE_SUMMITS:GENEROSITY_HARVEST:ENVIRONMENTAL_VITALITY:INTEGRATED_ATMOSPHERE_CLOUD_FLOCK",
-        "operationId": "DGB_HARVEST_ATMOSPHERIC_PRESENTATION_SUCCESSOR_20261130_001",
-        "preservedEvidenceRefs": [
-          "issue:7163#issuecomment-7293833860",
-          "issue:7163#issuecomment-7294056018",
-          "issue:7163#issuecomment-7290434877",
-          "issue:7163#issuecomment-7292546121",
-          "issue:7163#issuecomment-7293303684",
-          "issue:7163#issuecomment-7264797522",
-          "issue:7163#issuecomment-7294417132",
-          "issue:7163#issuecomment-7295087408",
-          "issue:7163#issuecomment-7295048122",
-          "issue:7163#issuecomment-7295334135",
-          "pull:7737",
-          "pull:7734",
-          "commit:7624c9d94523de519e1b1321e138920d80021112"
-        ],
-        "schema": "REPOSITORY_OPERATION_PREDECESSOR_LINK_v1",
-        "terminalDisposition": "SUPERSEDED",
-        "transitionId": "DGB_HARVEST_ATMOSPHERIC_GEN3514_EXACT_HEAD_CONTINUATION_20261130_001_ATOMIC_REBIND"
-      },
-      "procedureLocatorDigest": "9fe65f953bf9d52acbe336a0e0ddd5b309f17ab96cf5e18aa4a7a915b7a23cd8",
-      "released": false,
-      "requestDigest": "12215bd605237ceb26da20773f7171f7e7084ceee645bfe672e354d21f6ca98b",
-      "schema": "REPOSITORY_OPERATION_LOCK_v1",
-      "scopeHash": "9fe455532c6e7147c557d0e9ab7023855ed94976878184488d682960bc6114f2",
-      "state": "ADMITTED_LOCKED"
-    },
     "a00f8c7583764651868e983199f8d52eceeda006104a8b0323aeee610bdd5dac": {
       "authorityProvenance": {
         "authorityIdentity": {
@@ -116499,6 +116430,76 @@
       "requestDigest": "856baa4c845aad6b1c7eefe8e07de5935c66d5989616fb8d4b897b49ac032685",
       "schema": "REPOSITORY_OPERATION_LOCK_v1",
       "scopeHash": "906b5e3a52f156d7a50d4a00098a2895ce2344c5bdcb8c6c95fef69157462241",
+      "state": "TERMINAL",
+      "terminalDisposition": "PASS_CLOSED"
+    },
+    {
+      "authorityProvenance": {
+        "authorityIdentity": {
+          "governingHead": "7624c9d94523de519e1b1321e138920d80021112",
+          "lockGeneration": 3518,
+          "lockScope": "NINE_SUMMITS:GENEROSITY_HARVEST:ENVIRONMENTAL_VITALITY:INTEGRATED_ATMOSPHERE_CLOUD_FLOCK",
+          "operationId": "DGB_HARVEST_ATMOSPHERIC_GEN3514_EXACT_HEAD_CONTINUATION_20261130_001",
+          "procedureLocatorDigest": "9fe65f953bf9d52acbe336a0e0ddd5b309f17ab96cf5e18aa4a7a915b7a23cd8",
+          "requestDigest": "12215bd605237ceb26da20773f7171f7e7084ceee645bfe672e354d21f6ca98b",
+          "scopeHash": "9fe455532c6e7147c557d0e9ab7023855ed94976878184488d682960bc6114f2"
+        },
+        "bindingDigest": "3bcbd0f4596b33c91f9a10e523c9caea361c647afe389bd0b4167cb2dd851170",
+        "invocation": {
+          "commentAuthorAssociation": "OWNER",
+          "commentAuthorLogin": "smansfield635-create",
+          "commentBodySha256": "dc44ab9b3b60709c4143522391001e9764e49f1087587ddc8d09122fcdaeb3c9",
+          "commentId": 7295346068,
+          "eventAction": "created",
+          "eventName": "issue_comment",
+          "issueNumber": 7163,
+          "marker": "REMOTE_OPERATION_SUCCESSOR_REQUEST_V1",
+          "repository": "smansfield635-create/smansfield635-create.github.io",
+          "schema": "REPOSITORY_OPERATION_AUTHORITY_INVOCATION_v1",
+          "workflowRef": "smansfield635-create/smansfield635-create.github.io/.github/workflows/remote-operation-successor-v1.yml@refs/heads/main",
+          "workflowRunAttempt": 1,
+          "workflowRunId": 46538320252,
+          "workflowSha": "7624c9d94523de519e1b1321e138920d80021112"
+        },
+        "lineageAnchorCommitSha": "4e5d903c7ffa5a1b2b4dcdf2f9c6fb2d4008e770",
+        "origin": "CANONICAL_SUCCESSOR",
+        "schema": "REPOSITORY_OPERATION_AUTHORITY_PROVENANCE_v1"
+      },
+      "governingHead": "7624c9d94523de519e1b1321e138920d80021112",
+      "lockGeneration": 3518,
+      "lockScope": "NINE_SUMMITS:GENEROSITY_HARVEST:ENVIRONMENTAL_VITALITY:INTEGRATED_ATMOSPHERE_CLOUD_FLOCK",
+      "operationId": "DGB_HARVEST_ATMOSPHERIC_GEN3514_EXACT_HEAD_CONTINUATION_20261130_001",
+      "predecessor": {
+        "authorityInherited": false,
+        "exactHeadRevalidationRequired": true,
+        "governingHead": "c57a1f8d595347e0aa7fd12f2cca382090b3fe52",
+        "lockGeneration": 3514,
+        "lockScope": "NINE_SUMMITS:GENEROSITY_HARVEST:ENVIRONMENTAL_VITALITY:INTEGRATED_ATMOSPHERE_CLOUD_FLOCK",
+        "operationId": "DGB_HARVEST_ATMOSPHERIC_PRESENTATION_SUCCESSOR_20261130_001",
+        "preservedEvidenceRefs": [
+          "issue:7163#issuecomment-7293833860",
+          "issue:7163#issuecomment-7294056018",
+          "issue:7163#issuecomment-7290434877",
+          "issue:7163#issuecomment-7292546121",
+          "issue:7163#issuecomment-7293303684",
+          "issue:7163#issuecomment-7264797522",
+          "issue:7163#issuecomment-7294417132",
+          "issue:7163#issuecomment-7295087408",
+          "issue:7163#issuecomment-7295048122",
+          "issue:7163#issuecomment-7295334135",
+          "pull:7737",
+          "pull:7734",
+          "commit:7624c9d94523de519e1b1321e138920d80021112"
+        ],
+        "schema": "REPOSITORY_OPERATION_PREDECESSOR_LINK_v1",
+        "terminalDisposition": "SUPERSEDED",
+        "transitionId": "DGB_HARVEST_ATMOSPHERIC_GEN3514_EXACT_HEAD_CONTINUATION_20261130_001_ATOMIC_REBIND"
+      },
+      "procedureLocatorDigest": "9fe65f953bf9d52acbe336a0e0ddd5b309f17ab96cf5e18aa4a7a915b7a23cd8",
+      "released": true,
+      "requestDigest": "12215bd605237ceb26da20773f7171f7e7084ceee645bfe672e354d21f6ca98b",
+      "schema": "REPOSITORY_OPERATION_LOCK_v1",
+      "scopeHash": "9fe455532c6e7147c557d0e9ab7023855ed94976878184488d682960bc6114f2",
       "state": "TERMINAL",
       "terminalDisposition": "PASS_CLOSED"
     }

@@ -39980,6 +39980,50 @@
       "scopeHash": "f3e7d9b79038dc499fcdea2acfe643a64e9a6e372f8a9dddecf4e391eeba8dda",
       "state": "ADMITTED_LOCKED"
     },
+    "f3f4a2f054e11f636b06db1c96dbbfa727f2c0c6ad57d92d305a2436fd6a308f": {
+      "authorityProvenance": {
+        "authorityIdentity": {
+          "governingHead": "f5a4db60ecc462ff0d933f33528bc6ad25524548",
+          "lockGeneration": 3525,
+          "lockScope": "HARVEST:GEN3524:EXACT_SUCCESSOR_RECEIPT_CUSTODY",
+          "operationId": "HARVEST_GEN3524_EXACT_SUCCESSOR_RECEIPT_CUSTODY_20261201_001",
+          "procedureLocatorDigest": "75b7e2f24d3e9c6d85dff444a2eb87d8a912e23251fb7b00e2069065278f5b91",
+          "requestDigest": "c89cc5473a8fb063af432178ad7d1a60c29b6f683377b098cf243f8382fd6b22",
+          "scopeHash": "f3f4a2f054e11f636b06db1c96dbbfa727f2c0c6ad57d92d305a2436fd6a308f"
+        },
+        "bindingDigest": "08b206a81d5cf89cda42a76b22b48313e7c74cd8f4f33f0d25d4923fe4806582",
+        "invocation": {
+          "commentAuthorAssociation": "OWNER",
+          "commentAuthorLogin": "smansfield635-create",
+          "commentBodySha256": "4751020738ab01335bb652722a283bdf6fe7e36713075e63ed8ade30add578ed",
+          "commentId": 7300342351,
+          "dispatchActorLogin": "github-actions[bot]",
+          "eventAction": "dispatched",
+          "eventName": "workflow_dispatch",
+          "issueNumber": 7163,
+          "marker": "CANONICAL_OPERATION_INTAKE_REQUEST_V1",
+          "repository": "smansfield635-create/smansfield635-create.github.io",
+          "schema": "REPOSITORY_OPERATION_AUTHORITY_INVOCATION_v1",
+          "workflowRef": "smansfield635-create/smansfield635-create.github.io/.github/workflows/canonical-operation-intake-transport-v1.yml@refs/heads/main",
+          "workflowRunAttempt": 1,
+          "workflowRunId": 46573070952,
+          "workflowSha": "f5a4db60ecc462ff0d933f33528bc6ad25524548"
+        },
+        "lineageAnchorCommitSha": "d57bc2641c36ca8990d0ae1c151ab4430c8250ae",
+        "origin": "CANONICAL_INTAKE",
+        "schema": "REPOSITORY_OPERATION_AUTHORITY_PROVENANCE_v1"
+      },
+      "governingHead": "f5a4db60ecc462ff0d933f33528bc6ad25524548",
+      "lockGeneration": 3525,
+      "lockScope": "HARVEST:GEN3524:EXACT_SUCCESSOR_RECEIPT_CUSTODY",
+      "operationId": "HARVEST_GEN3524_EXACT_SUCCESSOR_RECEIPT_CUSTODY_20261201_001",
+      "procedureLocatorDigest": "75b7e2f24d3e9c6d85dff444a2eb87d8a912e23251fb7b00e2069065278f5b91",
+      "released": false,
+      "requestDigest": "c89cc5473a8fb063af432178ad7d1a60c29b6f683377b098cf243f8382fd6b22",
+      "schema": "REPOSITORY_OPERATION_LOCK_v1",
+      "scopeHash": "f3f4a2f054e11f636b06db1c96dbbfa727f2c0c6ad57d92d305a2436fd6a308f",
+      "state": "ADMITTED_LOCKED"
+    },
     "f3ff96242a47e8402a273c61b312376ff746a55fd65c9d7a3ba5d5219baa830a": {
       "governingHead": "18cda530ffb2326c855a545d01103fecb3684231",
       "lockGeneration": 1397,
@@ -41399,7 +41443,7 @@
   "allowedChangedPaths": [
     ".github/operation-intake/active-operation-ledger.v1.json"
   ],
-  "lockGeneration": 3524,
+  "lockGeneration": 3525,
   "lockRef": "refs/heads/operation-locks/repository-operation-intake-v1",
   "schema": "REPOSITORY_ACTIVE_OPERATION_LEDGER_v1",
   "terminalHistory": [

@@ -1,9 +1,9 @@
 {
   "schema": "DGB_PUBLIC_ANALYTICS_V1",
-  "generatedAt": "2026-12-01T22:29:57Z",
+  "generatedAt": "2026-12-01T23:27:13Z",
   "window30d": {
-    "start": "2026-11-01T22:29:57Z",
-    "end": "2026-12-01T22:29:57Z"
+    "start": "2026-11-01T23:27:13Z",
+    "end": "2026-12-01T23:27:13Z"
   },
   "daily": [
     {
@@ -92,7 +92,7 @@
     },
     {
       "date": "2026-11-23",
-      "pageLoads": 32
+      "pageLoads": 31
     },
     {
       "date": "2026-11-24",
@@ -124,7 +124,7 @@
     },
     {
       "date": "2026-12-01",
-      "pageLoads": 38
+      "pageLoads": 39
     }
   ],
   "summary": {
@@ -187,13 +187,13 @@
     },
     {
       "path": "/nine-summits/universe/",
-      "pageLoads": 41,
-      "visits": 41
+      "pageLoads": 31,
+      "visits": 31
     },
     {
-      "path": "/about/",
-      "pageLoads": 10,
-      "visits": 10
+      "path": "/research/testimonials/",
+      "pageLoads": 30,
+      "visits": 30
     }
   ],
   "ownerMeasurement": {

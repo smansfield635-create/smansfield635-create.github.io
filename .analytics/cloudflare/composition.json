@@ -1,9 +1,9 @@
 {
   "schema": "DGB_CLOUDFLARE_RUM_COMPOSITION_V2",
-  "generatedAt": "2026-12-01T22:29:57Z",
+  "generatedAt": "2026-12-01T23:27:13Z",
   "window": {
-    "start": "2026-11-01T22:29:57Z",
-    "end": "2026-12-01T22:29:57Z"
+    "start": "2026-11-01T23:27:13Z",
+    "end": "2026-12-01T23:27:13Z"
   },
   "dimensions": {
     "requestPath": [
@@ -39,8 +39,13 @@
       },
       {
         "value": "/nine-summits/universe/",
-        "pageLoads": 41,
-        "visits": 41
+        "pageLoads": 31,
+        "visits": 31
+      },
+      {
+        "value": "/research/testimonials/",
+        "pageLoads": 30,
+        "visits": 30
       },
       {
         "value": "/about/",
@@ -74,11 +79,6 @@
       },
       {
         "value": "/governance-bridge/governance/",
-        "pageLoads": 10,
-        "visits": 10
-      },
-      {
-        "value": "/research/industry-context/",
         "pageLoads": 10,
         "visits": 10
       },

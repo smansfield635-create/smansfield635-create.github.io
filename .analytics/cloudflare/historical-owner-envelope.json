@@ -1,9 +1,9 @@
 {
   "schema": "DGB_HISTORICAL_OWNER_ENVELOPE_V1",
-  "generatedAt": "2026-12-02T16:34:15Z",
+  "generatedAt": "2026-12-02T17:29:27Z",
   "window": {
-    "start": "2026-09-03T16:34:15Z",
-    "end": "2026-12-02T16:34:15Z"
+    "start": "2026-09-03T17:29:27Z",
+    "end": "2026-12-02T17:29:27Z"
   },
   "knownOwnerFootprint": {
     "country": "US",
@@ -17,11 +17,11 @@
   },
   "interpretation": "Upper bound only: traffic outside this intersection is definitely not from the three known owner devices; traffic inside remains owner-compatible, not owner-proven.",
   "candidate": {
-    "pageLoads": 2060,
+    "pageLoads": 2050,
     "visits": 560,
     "byDevice": {
       "tablet": {
-        "pageLoads": 2060,
+        "pageLoads": 2050,
         "visits": 560
       }
     },
@@ -34,10 +34,6 @@
         "pageLoads": 300,
         "visits": 230
       },
-      "/index.html": {
-        "pageLoads": 30,
-        "visits": 0
-      },
       "/showroom/globe/hearth/jeeves/": {
         "pageLoads": 10,
         "visits": 0
@@ -48,6 +44,10 @@
       },
       "/preview/compass/holographic-orientation-v1/full/": {
         "pageLoads": 10,
+        "visits": 0
+      },
+      "/index.html": {
+        "pageLoads": 20,
         "visits": 0
       },
       "/characters/": {
@@ -126,7 +126,15 @@
         "pageLoads": 50,
         "visits": 0
       },
+      "/products/archcoin/contract/": {
+        "pageLoads": 40,
+        "visits": 0
+      },
       "/evidence/": {
+        "pageLoads": 10,
+        "visits": 0
+      },
+      "/products/archcoin/allocation/": {
         "pageLoads": 10,
         "visits": 0
       },
@@ -137,14 +145,6 @@
       "/products/education/": {
         "pageLoads": 260,
         "visits": 70
-      },
-      "/products/archcoin/contract/": {
-        "pageLoads": 40,
-        "visits": 0
-      },
-      "/products/archcoin/allocation/": {
-        "pageLoads": 10,
-        "visits": 0
       },
       "/analytics-owner-device/": {
         "pageLoads": 30,
@@ -181,7 +181,7 @@
     },
     "byReferer": {
       "diamondgatebridge.com": {
-        "pageLoads": 1500,
+        "pageLoads": 1490,
         "visits": 0
       },
       "www.google.com": {

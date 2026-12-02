@@ -1,9 +1,9 @@
 {
   "schema": "DGB_HISTORICAL_OWNER_ENVELOPE_V1",
-  "generatedAt": "2026-12-02T14:33:47Z",
+  "generatedAt": "2026-12-02T15:30:41Z",
   "window": {
-    "start": "2026-09-03T14:33:47Z",
-    "end": "2026-12-02T14:33:47Z"
+    "start": "2026-09-03T15:30:41Z",
+    "end": "2026-12-02T15:30:41Z"
   },
   "knownOwnerFootprint": {
     "country": "US",
@@ -18,11 +18,11 @@
   "interpretation": "Upper bound only: traffic outside this intersection is definitely not from the three known owner devices; traffic inside remains owner-compatible, not owner-proven.",
   "candidate": {
     "pageLoads": 2060,
-    "visits": 550,
+    "visits": 560,
     "byDevice": {
       "tablet": {
         "pageLoads": 2060,
-        "visits": 550
+        "visits": 560
       }
     },
     "byPath": {
@@ -31,8 +31,8 @@
         "visits": 0
       },
       "/": {
-        "pageLoads": 290,
-        "visits": 220
+        "pageLoads": 300,
+        "visits": 230
       },
       "/index.html": {
         "pageLoads": 30,
@@ -42,12 +42,12 @@
         "pageLoads": 10,
         "visits": 0
       },
-      "/about/": {
-        "pageLoads": 20,
-        "visits": 0
-      },
       "/preview/compass/holographic-orientation-v1/full/": {
         "pageLoads": 10,
+        "visits": 0
+      },
+      "/about/": {
+        "pageLoads": 20,
         "visits": 0
       },
       "/characters/": {
@@ -55,7 +55,7 @@
         "visits": 10
       },
       "/showroom/globe/audralia/": {
-        "pageLoads": 50,
+        "pageLoads": 40,
         "visits": 10
       },
       "/prelude/": {
@@ -134,13 +134,13 @@
         "pageLoads": 40,
         "visits": 10
       },
-      "/products/archcoin/contract/": {
-        "pageLoads": 40,
-        "visits": 0
-      },
       "/products/education/": {
         "pageLoads": 260,
         "visits": 70
+      },
+      "/products/archcoin/contract/": {
+        "pageLoads": 40,
+        "visits": 0
       },
       "/products/archcoin/allocation/": {
         "pageLoads": 10,
@@ -181,7 +181,7 @@
     },
     "byReferer": {
       "diamondgatebridge.com": {
-        "pageLoads": 1510,
+        "pageLoads": 1500,
         "visits": 0
       },
       "www.google.com": {
@@ -189,8 +189,8 @@
         "visits": 210
       },
       "(none)": {
-        "pageLoads": 340,
-        "visits": 340
+        "pageLoads": 350,
+        "visits": 350
       }
     }
   }

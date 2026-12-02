@@ -1,26 +1,31 @@
 {
   "schema": "DGB_CLOUDFLARE_RUM_COMPOSITION_V2",
-  "generatedAt": "2026-12-02T14:33:47Z",
+  "generatedAt": "2026-12-02T15:30:41Z",
   "window": {
-    "start": "2026-11-02T14:33:47Z",
-    "end": "2026-12-02T14:33:47Z"
+    "start": "2026-11-02T15:30:41Z",
+    "end": "2026-12-02T15:30:41Z"
   },
   "dimensions": {
     "requestPath": [
       {
         "value": "/analytics/",
-        "pageLoads": 639,
-        "visits": 639
+        "pageLoads": 620,
+        "visits": 620
       },
       {
         "value": "/showroom/globe/h-earth/",
-        "pageLoads": 160,
-        "visits": 100
+        "pageLoads": 180,
+        "visits": 90
       },
       {
         "value": "/products/education/personal-training/course.html",
-        "pageLoads": 100,
-        "visits": 100
+        "pageLoads": 80,
+        "visits": 80
+      },
+      {
+        "value": "/products/education/personal-training/",
+        "pageLoads": 80,
+        "visits": 80
       },
       {
         "value": "/nine-summits/generosity-harvest/",
@@ -29,13 +34,8 @@
       },
       {
         "value": "/",
-        "pageLoads": 56,
-        "visits": 56
-      },
-      {
-        "value": "/products/education/personal-training/",
-        "pageLoads": 50,
-        "visits": 50
+        "pageLoads": 46,
+        "visits": 46
       },
       {
         "value": "/nine-summits/universe/",
@@ -63,12 +63,12 @@
         "visits": 0
       },
       {
-        "value": "/campaigns/rob/",
+        "value": "/products/archcoin/payable/overview/",
         "pageLoads": 10,
         "visits": 10
       },
       {
-        "value": "/evidence/agentic-frontier/reproduction/same-state-different-future/",
+        "value": "/products/archcoin/allocation/",
         "pageLoads": 10,
         "visits": 10
       },
@@ -156,18 +156,18 @@
     "refererHost": [
       {
         "value": "(none)",
-        "pageLoads": 1103,
-        "visits": 1103
+        "pageLoads": 1074,
+        "visits": 1074
       },
       {
         "value": "diamondgatebridge.com",
-        "pageLoads": 95,
+        "pageLoads": 115,
         "visits": 0
       },
       {
         "value": "bing.com",
-        "pageLoads": 32,
-        "visits": 32
+        "pageLoads": 42,
+        "visits": 42
       },
       {
         "value": "www.google.com",
@@ -178,8 +178,8 @@
     "countryName": [
       {
         "value": "US",
-        "pageLoads": 1176,
-        "visits": 1061
+        "pageLoads": 1207,
+        "visits": 1092
       },
       {
         "value": "CN",
@@ -200,8 +200,8 @@
     "deviceType": [
       {
         "value": "desktop",
-        "pageLoads": 1122,
-        "visits": 1008
+        "pageLoads": 1123,
+        "visits": 1009
       },
       {
         "value": "mobile",
@@ -212,8 +212,8 @@
     "userAgentBrowser": [
       {
         "value": "ChromeHeadless",
-        "pageLoads": 718,
-        "visits": 704
+        "pageLoads": 719,
+        "visits": 705
       },
       {
         "value": "Chrome",
@@ -249,8 +249,8 @@
     "userAgentOS": [
       {
         "value": "Linux",
-        "pageLoads": 835,
-        "visits": 821
+        "pageLoads": 816,
+        "visits": 802
       },
       {
         "value": "Windows",
@@ -281,32 +281,32 @@
     "bot": [
       {
         "value": "1",
-        "pageLoads": 728,
-        "visits": 714
+        "pageLoads": 719,
+        "visits": 705
       },
       {
         "value": "0",
-        "pageLoads": 475,
-        "visits": 374
+        "pageLoads": 515,
+        "visits": 414
       }
     ],
     "navigationType": [
       {
         "value": "navigate",
-        "pageLoads": 1123,
-        "visits": 1068
+        "pageLoads": 1114,
+        "visits": 1089
       },
       {
         "value": "routing-apis",
-        "pageLoads": 90,
+        "pageLoads": 70,
         "visits": 0
       }
     ],
     "deliveryType": [
       {
         "value": "unknown",
-        "pageLoads": 1242,
-        "visits": 1127
+        "pageLoads": 1223,
+        "visits": 1118
       },
       {
         "value": "cache",
@@ -317,15 +317,15 @@
     "requestHost": [
       {
         "value": "diamondgatebridge.com",
-        "pageLoads": 1243,
-        "visits": 1128
+        "pageLoads": 1234,
+        "visits": 1119
       }
     ],
     "siteTag": [
       {
         "value": "2599e14d0b404cc095e40d92300679b7",
-        "pageLoads": 1233,
-        "visits": 1118
+        "pageLoads": 1234,
+        "visits": 1119
       }
     ]
   }

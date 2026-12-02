@@ -135,7 +135,7 @@
         "name": "Explore carousel ArrowRight moves under single page authority",
         "action": {"type": "key", "selector": "[data-explore-carousel]", "key": "ArrowRight"},
         "assertions": [
-          {"type": "attributeEquals", "selector": "[data-explore-carousel]", "name": "data-carousel-key-moved", "value": "true"},
+          {"type": "scrollLeftDelta", "selector": "[data-explore-carousel]", "direction": "right"},
           {"type": "attributeEquals", "selector": "[data-explore-carousel]", "name": "data-carousel-authority", "value": "page-bound-v1"}
         ],
         "timeoutMs": 1500

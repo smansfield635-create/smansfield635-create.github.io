@@ -58,6 +58,48 @@ const failingResult=await runDeclaredInteractions(failingPage,validClick);
 assert.equal(failingResult[0].ok,false);
 assert.match(failingResult[0].error,/assertion failed/);
 
+// Exercise the actual verifier callback against changing scroll positions. Focus
+// moves the element first: the baseline must be sampled after focus, before key.
+const scrollInteraction=(direction='right')=>[{name:'directional carousel movement',action:{type:'key',selector:'#carousel',key:direction==='right'?'ArrowRight':'ArrowLeft'},assertions:[{type:'scrollLeftDelta',selector:'#carousel',direction},{type:'attributeEquals',selector:'#carousel',name:'data-carousel-authority',value:'page-bound-v1'}],timeoutMs:1500}];
+const scrollPage=({before=200,samples=[200,200,601],authority='page-bound-v1',flag='false',missingBaseline=false,missingAfter=false}={})=>{
+  const page=makePage();let current=0,focused=false,keyed=false;
+  const element={get scrollLeft(){return current;},getAttribute:name=>name==='data-carousel-authority'?authority:name==='data-carousel-key-moved'?flag:null};
+  const withDocument=async fn=>{const old=globalThis.document;try{globalThis.document={querySelector:selector=>selector==='#carousel'&&!(missingBaseline&&!keyed)&&!(missingAfter&&keyed)?element:null};return await fn();}finally{if(old===undefined)delete globalThis.document;else globalThis.document=old;}};
+  page.focus=async()=>{focused=true;current=before;page.calls.push(['focus','#carousel']);};
+  page.keyboard.press=async key=>{assert.equal(focused,true);keyed=true;page.calls.push(['key',key]);};
+  page.evaluate=async(fn,...args)=>withDocument(()=>fn(...args));
+  page.waitForFunction=async(fn,options,...args)=>{assert.equal(keyed,true);assert.equal(options.timeout,1500);for(const value of samples){current=value;const result=await withDocument(()=>fn(...args));if(result)return {jsonValue:async()=>result,dispose:async()=>{}};}throw Error('directional assertion timeout');};
+  return page;
+};
+const scrollCases=[
+  ['SCROLL_DELAYED_RIGHT_FLAG_FALSE_PASS',{},'right',true,401],
+  ['SCROLL_IMMEDIATE_RIGHT_PASS',{samples:[601]},'right',true,401],
+  ['SCROLL_WRONG_DIRECTION_REJECTED',{samples:[199,0]},'right',false,-200],
+  ['SCROLL_STALE_TRUE_FLAG_NO_MOVEMENT_REJECTED',{samples:[200,200],flag:'true'},'right',false,0],
+  ['SCROLL_ONE_PIXEL_REJECTED',{samples:[201]},'right',false,1],
+  ['SCROLL_MISSING_AUTHORITY_REJECTED',{authority:null},'right',false,401],
+  ['SCROLL_WRONG_AUTHORITY_REJECTED',{authority:'other'},'right',false,401],
+  ['SCROLL_MISSING_BASELINE_REJECTED',{missingBaseline:true},'right',false,null],
+  ['SCROLL_MISSING_TARGET_AFTER_KEY_REJECTED',{missingAfter:true},'right',false,null],
+  ['SCROLL_LEFT_PASS',{before:601,samples:[601,200]},'left',true,-401],
+  ['SCROLL_LEFT_WRONG_DIRECTION_REJECTED',{before:200,samples:[601]},'left',false,401]
+];
+for(const [name,options,direction,ok,delta] of scrollCases){
+  const [result]=await runDeclaredInteractions(scrollPage(options),scrollInteraction(direction));
+  assert.equal(result.ok,ok,name+' '+JSON.stringify(result));
+  assert.equal(result.scrollEvidence.delta,delta,name);
+  assert.equal(result.scrollEvidence.before,options.missingBaseline?null:options.before??200,name);
+  assert.equal(result.scrollEvidence.direction,direction,name);
+}
+for(const alter of [
+  q=>{q.action={type:'click',selector:'#carousel'};},
+  q=>{q.action.key='ArrowLeft';},
+  q=>{q.assertions[0].selector='#other';},
+  q=>{q.assertions[0].direction='any';},
+  q=>{q.assertions[0].script='return true';},
+  q=>{q.assertions.push({...q.assertions[0]});}
+]){const q=scrollInteraction();alter(q[0]);assert.throws(()=>validateDeclaredInteractions(q),/INTERACTION_CONTRACT_INVALID/);}
+
 // Execute the actual declared-interaction layout callback against deterministic DOM rectangles.
 // Do not duplicate its implementation or mock its pass/fail verdict.
 const harvestInteraction=[{name:'Switch to Generosity and Love',action:{type:'click',selector:'#love'},assertions:[{type:'exists',selector:'#harvest-stage'}]}];
@@ -117,6 +159,8 @@ console.log(JSON.stringify({
     'EXECUTABLE_ACTION_REJECTED',
     'LEGACY_NO_INTERACTIONS_ACCEPTED',
     'EVIDENCE_INTERACTION_COMPATIBILITY_PRESERVED',
+    ...scrollCases.map(([name])=>name),
+    'SCROLL_INVALID_DECLARATIONS_REJECTED',
     ...harvestCases.map(([name])=>name)
   ]
 },null,2));

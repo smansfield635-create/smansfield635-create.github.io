@@ -1,9 +1,9 @@
 {
   "schema": "DGB_HISTORICAL_OWNER_ENVELOPE_V1",
-  "generatedAt": "2026-12-01T23:27:13Z",
+  "generatedAt": "2026-12-02T00:57:05Z",
   "window": {
-    "start": "2026-09-02T23:27:13Z",
-    "end": "2026-12-01T23:27:13Z"
+    "start": "2026-09-03T00:57:05Z",
+    "end": "2026-12-02T00:57:05Z"
   },
   "knownOwnerFootprint": {
     "country": "US",
@@ -58,14 +58,6 @@
         "pageLoads": 40,
         "visits": 10
       },
-      "/showroom/story/invitation/": {
-        "pageLoads": 20,
-        "visits": 0
-      },
-      "/door/": {
-        "pageLoads": 10,
-        "visits": 0
-      },
       "/prelude/": {
         "pageLoads": 20,
         "visits": 0
@@ -74,11 +66,19 @@
         "pageLoads": 10,
         "visits": 0
       },
-      "/showroom/story/timeline/": {
+      "/door/canonical-object.html": {
         "pageLoads": 10,
         "visits": 0
       },
-      "/door/canonical-object.html": {
+      "/showroom/story/invitation/": {
+        "pageLoads": 20,
+        "visits": 0
+      },
+      "/door/": {
+        "pageLoads": 10,
+        "visits": 0
+      },
+      "/showroom/story/timeline/": {
         "pageLoads": 10,
         "visits": 0
       },

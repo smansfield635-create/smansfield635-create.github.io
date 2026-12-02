@@ -1,9 +1,9 @@
 {
   "schema": "DGB_PUBLIC_ANALYTICS_V1",
-  "generatedAt": "2026-12-02T07:37:11Z",
+  "generatedAt": "2026-12-02T08:37:18Z",
   "window30d": {
-    "start": "2026-11-02T07:37:11Z",
-    "end": "2026-12-02T07:37:11Z"
+    "start": "2026-11-02T08:37:18Z",
+    "end": "2026-12-02T08:37:18Z"
   },
   "daily": [
     {
@@ -36,11 +36,11 @@
     },
     {
       "date": "2026-11-10",
-      "pageLoads": 50
+      "pageLoads": 30
     },
     {
       "date": "2026-11-11",
-      "pageLoads": 60
+      "pageLoads": 50
     },
     {
       "date": "2026-11-12",
@@ -92,7 +92,7 @@
     },
     {
       "date": "2026-11-24",
-      "pageLoads": 25
+      "pageLoads": 24
     },
     {
       "date": "2026-11-25",
@@ -124,12 +124,12 @@
     },
     {
       "date": "2026-12-02",
-      "pageLoads": 7
+      "pageLoads": 8
     }
   ],
   "summary": {
-    "pageLoads": 1272,
-    "botPageLoads": 758,
+    "pageLoads": 1262,
+    "botPageLoads": 748,
     "nonBotPageLoads": 514
   },
   "referrers": [
@@ -157,28 +157,28 @@
   "topPages": [
     {
       "path": "/analytics/",
-      "pageLoads": 599,
-      "visits": 599
+      "pageLoads": 619,
+      "visits": 619
     },
     {
       "path": "/showroom/globe/h-earth/",
-      "pageLoads": 190,
+      "pageLoads": 180,
       "visits": 90
     },
     {
       "path": "/products/education/personal-training/course.html",
-      "pageLoads": 100,
-      "visits": 100
+      "pageLoads": 80,
+      "visits": 80
+    },
+    {
+      "path": "/products/education/personal-training/",
+      "pageLoads": 80,
+      "visits": 80
     },
     {
       "path": "/nine-summits/generosity-harvest/",
       "pageLoads": 68,
       "visits": 54
-    },
-    {
-      "path": "/products/education/personal-training/",
-      "pageLoads": 50,
-      "visits": 50
     },
     {
       "path": "/",
@@ -191,9 +191,9 @@
       "visits": 41
     },
     {
-      "path": "/research/testimonials/",
-      "pageLoads": 30,
-      "visits": 30
+      "path": "/about/",
+      "pageLoads": 10,
+      "visits": 10
     }
   ],
   "ownerMeasurement": {

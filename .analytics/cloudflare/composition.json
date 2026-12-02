@@ -1,20 +1,20 @@
 {
   "schema": "DGB_CLOUDFLARE_RUM_COMPOSITION_V2",
-  "generatedAt": "2026-12-02T04:35:58Z",
+  "generatedAt": "2026-12-02T05:33:12Z",
   "window": {
-    "start": "2026-11-02T04:35:58Z",
-    "end": "2026-12-02T04:35:58Z"
+    "start": "2026-11-02T05:33:12Z",
+    "end": "2026-12-02T05:33:12Z"
   },
   "dimensions": {
     "requestPath": [
       {
         "value": "/analytics/",
-        "pageLoads": 619,
-        "visits": 619
+        "pageLoads": 639,
+        "visits": 639
       },
       {
         "value": "/showroom/globe/h-earth/",
-        "pageLoads": 180,
+        "pageLoads": 170,
         "visits": 90
       },
       {
@@ -34,8 +34,8 @@
       },
       {
         "value": "/",
-        "pageLoads": 46,
-        "visits": 46
+        "pageLoads": 56,
+        "visits": 56
       },
       {
         "value": "/nine-summits/universe/",
@@ -151,18 +151,18 @@
     "refererHost": [
       {
         "value": "(none)",
-        "pageLoads": 1072,
-        "visits": 1072
+        "pageLoads": 1102,
+        "visits": 1102
       },
       {
         "value": "diamondgatebridge.com",
-        "pageLoads": 115,
+        "pageLoads": 125,
         "visits": 0
       },
       {
         "value": "bing.com",
-        "pageLoads": 42,
-        "visits": 42
+        "pageLoads": 52,
+        "visits": 52
       },
       {
         "value": "www.google.com",

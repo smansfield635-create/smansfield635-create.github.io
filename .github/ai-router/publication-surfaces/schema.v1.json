@@ -282,6 +282,16 @@
                     },
                     {
                       "type": "object",
+                      "required": ["type", "selector", "direction"],
+                      "properties": {
+                        "type": {"const": "scrollLeftDelta"},
+                        "selector": {"type": "string", "minLength": 1, "maxLength": 240},
+                        "direction": {"enum": ["right", "left"]}
+                      },
+                      "additionalProperties": false
+                    },
+                    {
+                      "type": "object",
                       "required": [
                         "type",
                         "selector",

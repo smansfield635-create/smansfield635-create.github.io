@@ -94,6 +94,11 @@ export const validateDeclaredInteractions=interactions=>{
         validateSelector(assertion.selector,`${assertionLabel}.selector`);
         assertBoundedString(assertion.name,`${assertionLabel}.name`,{max:MAX_NAME_LENGTH});
         assertBoundedString(assertion.value,`${assertionLabel}.value`,{min:0,max:MAX_VALUE_LENGTH});
+      }else if(assertion.type==='scrollLeftDelta'){
+        assertExactKeys(assertion,['type','selector','direction'],['type','selector','direction'],assertionLabel);
+        validateSelector(assertion.selector,`${assertionLabel}.selector`);
+        if(!['right','left'].includes(assertion.direction)||action.type!=='key'||action.selector!==assertion.selector||action.key!==(assertion.direction==='right'?'ArrowRight':'ArrowLeft'))throw new Error(`INTERACTION_CONTRACT_INVALID ${assertionLabel} scroll direction/key/selector binding`);
+        if(interaction.assertions.filter(item=>item?.type==='scrollLeftDelta').length!==1)throw new Error(`INTERACTION_CONTRACT_INVALID ${assertionLabel} one scroll delta assertion permitted`);
       }else if(assertion.type==='textContains'){
         assertExactKeys(assertion,['type','selector','value'],['type','selector','value'],assertionLabel);
         validateSelector(assertion.selector,`${assertionLabel}.selector`);
@@ -111,6 +116,8 @@ export const runDeclaredInteractions=async(page,interactions)=>{
   const results=[];
   for(const interaction of declared){
     const started=Date.now();
+    const scrollAssertion=interaction.assertions.find(assertion=>assertion.type==='scrollLeftDelta');
+    let scrollEvidence=scrollAssertion?{selector:scrollAssertion.selector,direction:scrollAssertion.direction,before:null,after:null,delta:null}:null;
     try{
       const timeout=interaction.timeoutMs||5000;
       await page.waitForSelector(interaction.action.selector,{timeout});
@@ -118,17 +125,40 @@ export const runDeclaredInteractions=async(page,interactions)=>{
         await page.click(interaction.action.selector);
       }else{
         await page.focus(interaction.action.selector);
+        if(scrollEvidence){
+          const before=await page.evaluate(selector=>{const element=document.querySelector(selector);return element&&Number.isFinite(element.scrollLeft)?element.scrollLeft:null;},scrollEvidence.selector);
+          if(!Number.isFinite(before))throw new Error('SCROLL_DELTA_BASELINE_MISSING');
+          scrollEvidence.before=before;
+        }
         await page.keyboard.press(interaction.action.key);
       }
-      await page.waitForFunction(assertions=>assertions.every(assertion=>{
-        const element=document.querySelector(assertion.selector);
-        if(assertion.type==='exists')return Boolean(element);
-        if(!element)return false;
-        if(assertion.type==='attributeEquals')return String(element.getAttribute(assertion.name)||'')===assertion.value;
-        if(assertion.type==='attributeContains')return String(element.getAttribute(assertion.name)||'').includes(assertion.value);
-        if(assertion.type==='textContains')return String(element.textContent||'').includes(assertion.value);
-        return false;
-      }),{timeout},interaction.assertions);
+      const observed=await page.waitForFunction((assertions,baseline)=>{
+        let movement=null;
+        const passed=assertions.every(assertion=>{
+          const element=document.querySelector(assertion.selector);
+          if(assertion.type==='exists')return Boolean(element);
+          if(!element)return false;
+          if(assertion.type==='attributeEquals')return String(element.getAttribute(assertion.name)||'')===assertion.value;
+          if(assertion.type==='attributeContains')return String(element.getAttribute(assertion.name)||'').includes(assertion.value);
+          if(assertion.type==='textContains')return String(element.textContent||'').includes(assertion.value);
+          if(assertion.type==='scrollLeftDelta'){
+            const after=element.scrollLeft;
+            if(!Number.isFinite(baseline)||!Number.isFinite(after))return false;
+            const delta=after-baseline;
+            movement={selector:assertion.selector,direction:assertion.direction,before:baseline,after,delta};
+            return assertion.direction==='right'?delta>1:delta< -1;
+          }
+          return false;
+        });
+        // Return the actual sample that satisfied every assertion, not a later read.
+        return passed?(movement||true):false;
+      },{timeout},interaction.assertions,scrollEvidence?.before??null);
+      if(scrollEvidence){
+        const sample=await observed.jsonValue();
+        if(!sample||sample.selector!==scrollEvidence.selector||sample.direction!==scrollEvidence.direction||sample.before!==scrollEvidence.before||!Number.isFinite(sample.after)||sample.delta!==sample.after-sample.before||(sample.direction==='right'?sample.delta<=1:sample.delta>=-1))throw new Error('SCROLL_DELTA_EVIDENCE_INVALID');
+        scrollEvidence=sample;
+        await observed.dispose();
+      }
       let harvestLayout;
       if(interaction.name==='Switch to Generosity and Love'){
         harvestLayout=await page.evaluate(()=>{
@@ -148,10 +178,14 @@ export const runDeclaredInteractions=async(page,interactions)=>{
         const expanded=await page.evaluate(()=>{const hud=document.querySelector('#love-world-hud'),b=hud.getBoundingClientRect(),links=[...hud.querySelectorAll('button,a')].filter(el=>el.getClientRects().length);return links.every(el=>{const r=el.getBoundingClientRect();return r.top>=b.top-1&&r.bottom<=b.bottom+1&&r.left>=b.left-1&&r.right<=b.right+1;});});
         if(!expanded)throw Error('HARVEST_REFLECTION_CONTROLS_CLIPPED');
       }
-      results.push({name:interaction.name,action:interaction.action.type,ok:true,elapsedMs:Date.now()-started,...(harvestLayout?{harvestLayout}:{})});
+      results.push({name:interaction.name,action:interaction.action.type,ok:true,elapsedMs:Date.now()-started,...(harvestLayout?{harvestLayout}:{}),...(scrollEvidence?{scrollEvidence}:{})});
     }catch(error){
+      if(scrollEvidence){
+        const after=await page.evaluate(selector=>{const element=document.querySelector(selector);return element&&Number.isFinite(element.scrollLeft)?element.scrollLeft:null;},scrollEvidence.selector).catch(()=>null);
+        scrollEvidence={...scrollEvidence,after,delta:Number.isFinite(scrollEvidence.before)&&Number.isFinite(after)?after-scrollEvidence.before:null};
+      }
       const harvestState=await page.evaluate(()=>{const stage=document.querySelector('#harvest-stage');if(!stage)return null;const frame=stage.querySelector('iframe'),doc=frame?.contentDocument,view=doc?.querySelector('#view');return {stage:document.querySelector('#universe-scene')?.dataset.stage,arrival:stage.dataset.state,playing:stage.dataset.playing??null,sceneNote:document.querySelector('#scene-note')?.textContent,visible:stage.getBoundingClientRect().toJSON(),frame:frame?.getBoundingClientRect().toJSON(),childStatus:doc?.querySelector('#status')?.textContent,childView: view?.getBoundingClientRect().toJSON(),childMode:doc?.documentElement.className,readback:globalThis.DGB_UNIVERSE?.readback?.()};}).catch(()=>null);
-      results.push({name:interaction.name,action:interaction.action.type,ok:false,elapsedMs:Date.now()-started,error:String(error?.stack||error),...(harvestState?{harvestState}:{})});
+      results.push({name:interaction.name,action:interaction.action.type,ok:false,elapsedMs:Date.now()-started,error:String(error?.stack||error),...(harvestState?{harvestState}:{}),...(scrollEvidence?{scrollEvidence}:{})});
     }
   }
   return results;

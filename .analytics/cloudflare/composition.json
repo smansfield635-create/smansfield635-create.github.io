@@ -1,36 +1,36 @@
 {
   "schema": "DGB_CLOUDFLARE_RUM_COMPOSITION_V2",
-  "generatedAt": "2026-12-02T05:33:12Z",
+  "generatedAt": "2026-12-02T06:47:52Z",
   "window": {
-    "start": "2026-11-02T05:33:12Z",
-    "end": "2026-12-02T05:33:12Z"
+    "start": "2026-11-02T06:47:52Z",
+    "end": "2026-12-02T06:47:52Z"
   },
   "dimensions": {
     "requestPath": [
       {
         "value": "/analytics/",
-        "pageLoads": 639,
-        "visits": 639
+        "pageLoads": 609,
+        "visits": 609
       },
       {
         "value": "/showroom/globe/h-earth/",
-        "pageLoads": 170,
-        "visits": 90
-      },
-      {
-        "value": "/products/education/personal-training/course.html",
-        "pageLoads": 80,
-        "visits": 80
+        "pageLoads": 180,
+        "visits": 110
       },
       {
         "value": "/products/education/personal-training/",
-        "pageLoads": 80,
-        "visits": 80
+        "pageLoads": 70,
+        "visits": 70
       },
       {
         "value": "/nine-summits/generosity-harvest/",
         "pageLoads": 68,
         "visits": 54
+      },
+      {
+        "value": "/products/education/personal-training/course.html",
+        "pageLoads": 60,
+        "visits": 60
       },
       {
         "value": "/",
@@ -151,8 +151,8 @@
     "refererHost": [
       {
         "value": "(none)",
-        "pageLoads": 1102,
-        "visits": 1102
+        "pageLoads": 1062,
+        "visits": 1062
       },
       {
         "value": "diamondgatebridge.com",
@@ -173,7 +173,7 @@
     "countryName": [
       {
         "value": "US",
-        "pageLoads": 1206,
+        "pageLoads": 1196,
         "visits": 1091
       },
       {
@@ -202,13 +202,13 @@
     "userAgentBrowser": [
       {
         "value": "ChromeHeadless",
-        "pageLoads": 718,
-        "visits": 704
+        "pageLoads": 738,
+        "visits": 724
       },
       {
         "value": "Chrome",
-        "pageLoads": 220,
-        "visits": 200
+        "pageLoads": 210,
+        "visits": 190
       },
       {
         "value": "ChromeMobile",
@@ -222,7 +222,7 @@
       },
       {
         "value": "Firefox",
-        "pageLoads": 68,
+        "pageLoads": 48,
         "visits": 38
       },
       {

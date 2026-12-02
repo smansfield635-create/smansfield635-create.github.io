@@ -1,16 +1,16 @@
 {
   "schema": "DGB_CLOUDFLARE_RUM_COMPOSITION_V2",
-  "generatedAt": "2026-12-02T01:39:29Z",
+  "generatedAt": "2026-12-02T02:38:26Z",
   "window": {
-    "start": "2026-11-02T01:39:29Z",
-    "end": "2026-12-02T01:39:29Z"
+    "start": "2026-11-02T02:38:26Z",
+    "end": "2026-12-02T02:38:26Z"
   },
   "dimensions": {
     "requestPath": [
       {
         "value": "/analytics/",
-        "pageLoads": 618,
-        "visits": 618
+        "pageLoads": 619,
+        "visits": 619
       },
       {
         "value": "/showroom/globe/h-earth/",
@@ -128,11 +128,6 @@
         "visits": 2
       },
       {
-        "value": "/showroom/",
-        "pageLoads": 1,
-        "visits": 1
-      },
-      {
         "value": "/site-guide/",
         "pageLoads": 1,
         "visits": 1
@@ -207,8 +202,8 @@
     "userAgentBrowser": [
       {
         "value": "ChromeHeadless",
-        "pageLoads": 717,
-        "visits": 703
+        "pageLoads": 718,
+        "visits": 704
       },
       {
         "value": "Chrome",
@@ -232,8 +227,8 @@
       },
       {
         "value": "Unknown",
-        "pageLoads": 46,
-        "visits": 46
+        "pageLoads": 45,
+        "visits": 45
       },
       {
         "value": "MobileSafari",
@@ -244,8 +239,8 @@
     "userAgentOS": [
       {
         "value": "Linux",
-        "pageLoads": 813,
-        "visits": 799
+        "pageLoads": 814,
+        "visits": 800
       },
       {
         "value": "Windows",
@@ -259,8 +254,8 @@
       },
       {
         "value": "Unknown",
-        "pageLoads": 46,
-        "visits": 46
+        "pageLoads": 45,
+        "visits": 45
       },
       {
         "value": "MacOSX",
@@ -276,13 +271,13 @@
     "bot": [
       {
         "value": "1",
-        "pageLoads": 717,
-        "visits": 703
+        "pageLoads": 718,
+        "visits": 704
       },
       {
         "value": "0",
-        "pageLoads": 515,
-        "visits": 414
+        "pageLoads": 514,
+        "visits": 413
       }
     ],
     "navigationType": [

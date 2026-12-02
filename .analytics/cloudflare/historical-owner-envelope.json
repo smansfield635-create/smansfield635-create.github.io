@@ -1,9 +1,9 @@
 {
   "schema": "DGB_HISTORICAL_OWNER_ENVELOPE_V1",
-  "generatedAt": "2026-12-02T06:47:52Z",
+  "generatedAt": "2026-12-02T07:37:11Z",
   "window": {
-    "start": "2026-09-03T06:47:52Z",
-    "end": "2026-12-02T06:47:52Z"
+    "start": "2026-09-03T07:37:11Z",
+    "end": "2026-12-02T07:37:11Z"
   },
   "knownOwnerFootprint": {
     "country": "US",
@@ -17,12 +17,12 @@
   },
   "interpretation": "Upper bound only: traffic outside this intersection is definitely not from the three known owner devices; traffic inside remains owner-compatible, not owner-proven.",
   "candidate": {
-    "pageLoads": 2070,
-    "visits": 560,
+    "pageLoads": 2080,
+    "visits": 570,
     "byDevice": {
       "tablet": {
-        "pageLoads": 2070,
-        "visits": 560
+        "pageLoads": 2080,
+        "visits": 570
       }
     },
     "byPath": {
@@ -31,8 +31,8 @@
         "visits": 0
       },
       "/": {
-        "pageLoads": 310,
-        "visits": 230
+        "pageLoads": 370,
+        "visits": 280
       },
       "/index.html": {
         "pageLoads": 30,
@@ -50,12 +50,12 @@
         "pageLoads": 10,
         "visits": 0
       },
-      "/characters/": {
-        "pageLoads": 30,
-        "visits": 10
-      },
       "/showroom/globe/audralia/": {
         "pageLoads": 40,
+        "visits": 10
+      },
+      "/characters/": {
+        "pageLoads": 20,
         "visits": 10
       },
       "/prelude/": {
@@ -103,7 +103,7 @@
         "visits": 0
       },
       "/showroom/globe/h-earth/diagnostic/": {
-        "pageLoads": 10,
+        "pageLoads": 20,
         "visits": 0
       },
       "/products/on-your-side-ai/native-chat/": {
@@ -159,15 +159,15 @@
         "visits": 10
       },
       "/governance-bridge/": {
-        "pageLoads": 150,
-        "visits": 120
+        "pageLoads": 90,
+        "visits": 80
       },
       "/analytics/": {
-        "pageLoads": 40,
+        "pageLoads": 60,
         "visits": 0
       },
       "/governance-bridge/governance/": {
-        "pageLoads": 20,
+        "pageLoads": 10,
         "visits": 0
       },
       "/prototypes/abc-roofing/": {
@@ -185,12 +185,12 @@
         "visits": 0
       },
       "www.google.com": {
-        "pageLoads": 210,
-        "visits": 210
+        "pageLoads": 260,
+        "visits": 260
       },
       "(none)": {
-        "pageLoads": 350,
-        "visits": 350
+        "pageLoads": 310,
+        "visits": 310
       }
     }
   }

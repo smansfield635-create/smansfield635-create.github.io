@@ -1,9 +1,9 @@
 {
   "schema": "DGB_HISTORICAL_OWNER_ENVELOPE_V1",
-  "generatedAt": "2026-12-02T13:32:36Z",
+  "generatedAt": "2026-12-02T14:33:47Z",
   "window": {
-    "start": "2026-09-03T13:32:36Z",
-    "end": "2026-12-02T13:32:36Z"
+    "start": "2026-09-03T14:33:47Z",
+    "end": "2026-12-02T14:33:47Z"
   },
   "knownOwnerFootprint": {
     "country": "US",
@@ -17,12 +17,12 @@
   },
   "interpretation": "Upper bound only: traffic outside this intersection is definitely not from the three known owner devices; traffic inside remains owner-compatible, not owner-proven.",
   "candidate": {
-    "pageLoads": 2030,
-    "visits": 540,
+    "pageLoads": 2060,
+    "visits": 550,
     "byDevice": {
       "tablet": {
-        "pageLoads": 2030,
-        "visits": 540
+        "pageLoads": 2060,
+        "visits": 550
       }
     },
     "byPath": {
@@ -32,14 +32,18 @@
       },
       "/": {
         "pageLoads": 290,
-        "visits": 210
+        "visits": 220
       },
       "/index.html": {
-        "pageLoads": 20,
+        "pageLoads": 30,
         "visits": 0
       },
       "/showroom/globe/hearth/jeeves/": {
         "pageLoads": 10,
+        "visits": 0
+      },
+      "/about/": {
+        "pageLoads": 20,
         "visits": 0
       },
       "/preview/compass/holographic-orientation-v1/full/": {
@@ -51,7 +55,7 @@
         "visits": 10
       },
       "/showroom/globe/audralia/": {
-        "pageLoads": 40,
+        "pageLoads": 50,
         "visits": 10
       },
       "/prelude/": {
@@ -99,10 +103,6 @@
         "visits": 0
       },
       "/showroom/globe/h-earth/diagnostic/": {
-        "pageLoads": 10,
-        "visits": 0
-      },
-      "/about/": {
         "pageLoads": 10,
         "visits": 0
       },
@@ -181,16 +181,16 @@
     },
     "byReferer": {
       "diamondgatebridge.com": {
-        "pageLoads": 1490,
+        "pageLoads": 1510,
         "visits": 0
       },
       "www.google.com": {
-        "pageLoads": 190,
-        "visits": 190
+        "pageLoads": 210,
+        "visits": 210
       },
       "(none)": {
-        "pageLoads": 350,
-        "visits": 350
+        "pageLoads": 340,
+        "visits": 340
       }
     }
   }

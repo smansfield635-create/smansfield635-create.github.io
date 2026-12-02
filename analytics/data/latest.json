@@ -1,9 +1,9 @@
 {
   "schema": "DGB_PUBLIC_ANALYTICS_V1",
-  "generatedAt": "2026-12-02T20:30:59Z",
+  "generatedAt": "2026-12-02T21:30:59Z",
   "window30d": {
-    "start": "2026-11-02T20:30:59Z",
-    "end": "2026-12-02T20:30:59Z"
+    "start": "2026-11-02T21:30:59Z",
+    "end": "2026-12-02T21:30:59Z"
   },
   "daily": [
     {
@@ -28,11 +28,11 @@
     },
     {
       "date": "2026-11-08",
-      "pageLoads": 60
+      "pageLoads": 50
     },
     {
       "date": "2026-11-09",
-      "pageLoads": 40
+      "pageLoads": 10
     },
     {
       "date": "2026-11-10",
@@ -124,23 +124,23 @@
     },
     {
       "date": "2026-12-02",
-      "pageLoads": 21
+      "pageLoads": 22
     }
   ],
   "summary": {
-    "pageLoads": 1264,
-    "botPageLoads": 728,
-    "nonBotPageLoads": 536
+    "pageLoads": 1235,
+    "botPageLoads": 719,
+    "nonBotPageLoads": 516
   },
   "referrers": [
     {
       "host": "(none)",
-      "pageLoads": 1043,
-      "visits": 1043
+      "pageLoads": 1074,
+      "visits": 1074
     },
     {
       "host": "diamondgatebridge.com",
-      "pageLoads": 125,
+      "pageLoads": 115,
       "visits": 0
     },
     {
@@ -157,13 +157,13 @@
   "topPages": [
     {
       "path": "/analytics/",
-      "pageLoads": 539,
-      "visits": 539
+      "pageLoads": 620,
+      "visits": 620
     },
     {
       "path": "/showroom/globe/h-earth/",
-      "pageLoads": 210,
-      "visits": 130
+      "pageLoads": 180,
+      "visits": 90
     },
     {
       "path": "/products/education/personal-training/course.html",
@@ -176,14 +176,14 @@
       "visits": 80
     },
     {
-      "path": "/",
-      "pageLoads": 76,
-      "visits": 66
-    },
-    {
       "path": "/nine-summits/generosity-harvest/",
       "pageLoads": 68,
       "visits": 54
+    },
+    {
+      "path": "/",
+      "pageLoads": 46,
+      "visits": 46
     },
     {
       "path": "/nine-summits/universe/",
@@ -191,9 +191,9 @@
       "visits": 41
     },
     {
-      "path": "/showroom/globe/earth/",
-      "pageLoads": 20,
-      "visits": 20
+      "path": "/about/",
+      "pageLoads": 10,
+      "visits": 10
     }
   ],
   "ownerMeasurement": {

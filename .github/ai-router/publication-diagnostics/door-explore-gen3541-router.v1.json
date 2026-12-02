@@ -1,0 +1,23 @@
+{
+  "schema": "REPOSITORY_AI_ENTRY_ROUTER_RECEIPT_v3",
+  "disposition": "PASS",
+  "governingHead": "35ef7345a39a3a3cce6f615beabcf6555db3b22e",
+  "routes": [
+    {
+      "path": "tools/ai-room-transport/door-explore-gen3541-live-differential.v1.mjs",
+      "routeClass": "ROUTER_INFRASTRUCTURE",
+      "projectId": "REPOSITORY_AI_ROUTER_INFRASTRUCTURE",
+      "disposition": "PASS"
+    }
+  ],
+  "sourceProof": {
+    "kind": "SINGLE_MATCHING_ROUTE_PROJECTION_FROM_AUTHENTIC_NATIVE_EXACT_CANDIDATE_RECEIPT",
+    "originalReceiptSha256": "3a2d84a6e624c4d64cca6e617fafaf3fd1951a1889362ba3addf51ca61700dbf",
+    "allFivePathsReceiptSha256": "2ec2b18c0d5cd9acb1b74eb3a8a5e15342bd2a033d15fff0d2e276bd45d9e93f",
+    "negativeNeighborReceiptSha256": "d38701ff2b361e555a4ebcae835d3e415bebd850222a20929228ea8b0bbcd21f",
+    "originalRouteCount": 1,
+    "selectedRouteIndex": 0,
+    "originalReceiptPreservedUnchanged": true,
+    "noMutationAuthorityCreated": true
+  }
+}

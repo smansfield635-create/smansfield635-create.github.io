@@ -1,0 +1,27 @@
+{
+  "schema": "REPOSITORY_OPERATION_ADMISSION_RECEIPT_v1",
+  "result": "ADMITTED_AND_LOCKED",
+  "operationId": "DOOR_EXPLORE_GEN3543_EXACT_ROUTED_DIAGNOSTIC_AND_CUSTODY_20261202_001",
+  "projectId": "REPOSITORY_AI_ROUTER_INFRASTRUCTURE",
+  "operationStarted": true,
+  "workflowExecutionAuthorized": true,
+  "requestDigest": "8f4e4d7223bce68a584d99ac86c223512b82126b463104c1cbbc7767231a43dc",
+  "procedureLocatorDigest": "6a0377b7bb19087d447b7b8e8a128508b997f920ba845cb8c3df51abc162921a",
+  "lock": {
+    "schema": "REPOSITORY_OPERATION_REMOTE_LOCK_RECEIPT_v1",
+    "operationId": "DOOR_EXPLORE_GEN3543_EXACT_ROUTED_DIAGNOSTIC_AND_CUSTODY_20261202_001",
+    "result": "ADMITTED_AND_LOCKED",
+    "lockAcquired": true,
+    "lockGeneration": 3544,
+    "lockScope": "REPOSITORY_AI_ROUTER_INFRASTRUCTURE:PUBLICATION:DOOR_EXPLORE_GEN3541_LIVE_DIFFERENTIAL_DIAGNOSTIC:V1"
+  },
+  "sourceProof": {
+    "kind": "PUBLIC_RUNTIME_AUTHORITY_PROJECTION_FROM_AUTHENTIC_NATIVE_ADMISSION_RECEIPT",
+    "originalArtifactId": 15665528205,
+    "originalReceiptCommentId": 7361947820,
+    "originalArchiveSha256": "6cf56e37c07c8c24640667bcd08b988858e61ad330389be17b09cf81868326af",
+    "originalTransportReceiptSha256": "68343baecf755e1879ff70383317da40b1277d5a42f1659e77ecab4e8a715427",
+    "originalReceiptPreservedUnchanged": true,
+    "noMutationAuthorityCreated": true
+  }
+}

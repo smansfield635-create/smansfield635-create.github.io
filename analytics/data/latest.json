@@ -1,9 +1,9 @@
 {
   "schema": "DGB_PUBLIC_ANALYTICS_V1",
-  "generatedAt": "2026-12-02T08:37:18Z",
+  "generatedAt": "2026-12-02T09:33:41Z",
   "window30d": {
-    "start": "2026-11-02T08:37:18Z",
-    "end": "2026-12-02T08:37:18Z"
+    "start": "2026-11-02T09:33:41Z",
+    "end": "2026-12-02T09:33:41Z"
   },
   "daily": [
     {
@@ -92,7 +92,7 @@
     },
     {
       "date": "2026-11-24",
-      "pageLoads": 24
+      "pageLoads": 23
     },
     {
       "date": "2026-11-25",
@@ -124,12 +124,12 @@
     },
     {
       "date": "2026-12-02",
-      "pageLoads": 8
+      "pageLoads": 9
     }
   ],
   "summary": {
-    "pageLoads": 1262,
-    "botPageLoads": 748,
+    "pageLoads": 1232,
+    "botPageLoads": 718,
     "nonBotPageLoads": 514
   },
   "referrers": [
@@ -191,7 +191,7 @@
       "visits": 41
     },
     {
-      "path": "/about/",
+      "path": "/showroom/globe/earth/",
       "pageLoads": 10,
       "visits": 10
     }

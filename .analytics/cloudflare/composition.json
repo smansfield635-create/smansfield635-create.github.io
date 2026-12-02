@@ -1,9 +1,9 @@
 {
   "schema": "DGB_CLOUDFLARE_RUM_COMPOSITION_V2",
-  "generatedAt": "2026-12-02T08:37:18Z",
+  "generatedAt": "2026-12-02T09:33:41Z",
   "window": {
-    "start": "2026-11-02T08:37:18Z",
-    "end": "2026-12-02T08:37:18Z"
+    "start": "2026-11-02T09:33:41Z",
+    "end": "2026-12-02T09:33:41Z"
   },
   "dimensions": {
     "requestPath": [
@@ -43,17 +43,17 @@
         "visits": 41
       },
       {
+        "value": "/showroom/globe/earth/",
+        "pageLoads": 10,
+        "visits": 10
+      },
+      {
         "value": "/about/",
         "pageLoads": 10,
         "visits": 10
       },
       {
         "value": "/characters/",
-        "pageLoads": 10,
-        "visits": 10
-      },
-      {
-        "value": "/showroom/globe/earth/",
         "pageLoads": 10,
         "visits": 10
       },
@@ -103,17 +103,17 @@
         "visits": 2
       },
       {
-        "value": "/coherence-diagnostic/",
-        "pageLoads": 2,
-        "visits": 2
-      },
-      {
         "value": "/nine-summits-of-love/",
         "pageLoads": 2,
         "visits": 2
       },
       {
         "value": "/showroom/globe/",
+        "pageLoads": 2,
+        "visits": 2
+      },
+      {
+        "value": "/coherence-diagnostic/",
         "pageLoads": 2,
         "visits": 2
       },
@@ -190,8 +190,8 @@
     "deviceType": [
       {
         "value": "desktop",
-        "pageLoads": 1131,
-        "visits": 1017
+        "pageLoads": 1121,
+        "visits": 1007
       },
       {
         "value": "mobile",
@@ -202,13 +202,13 @@
     "userAgentBrowser": [
       {
         "value": "ChromeHeadless",
-        "pageLoads": 698,
-        "visits": 684
+        "pageLoads": 718,
+        "visits": 704
       },
       {
         "value": "Chrome",
-        "pageLoads": 240,
-        "visits": 220
+        "pageLoads": 220,
+        "visits": 200
       },
       {
         "value": "ChromeMobile",
@@ -216,14 +216,14 @@
         "visits": 90
       },
       {
+        "value": "Edge",
+        "pageLoads": 85,
+        "visits": 35
+      },
+      {
         "value": "Firefox",
         "pageLoads": 68,
         "visits": 38
-      },
-      {
-        "value": "Edge",
-        "pageLoads": 65,
-        "visits": 25
       },
       {
         "value": "Unknown",
@@ -239,13 +239,13 @@
     "userAgentOS": [
       {
         "value": "Linux",
-        "pageLoads": 844,
-        "visits": 830
+        "pageLoads": 814,
+        "visits": 800
       },
       {
         "value": "Windows",
-        "pageLoads": 227,
-        "visits": 147
+        "pageLoads": 237,
+        "visits": 137
       },
       {
         "value": "Android",
@@ -271,8 +271,8 @@
     "bot": [
       {
         "value": "1",
-        "pageLoads": 748,
-        "visits": 734
+        "pageLoads": 718,
+        "visits": 704
       },
       {
         "value": "0",
@@ -283,8 +283,8 @@
     "navigationType": [
       {
         "value": "navigate",
-        "pageLoads": 1152,
-        "visits": 1137
+        "pageLoads": 1142,
+        "visits": 1117
       },
       {
         "value": "routing-apis",
@@ -295,8 +295,8 @@
     "deliveryType": [
       {
         "value": "unknown",
-        "pageLoads": 1211,
-        "visits": 1076
+        "pageLoads": 1221,
+        "visits": 1116
       },
       {
         "value": "cache",
@@ -307,15 +307,15 @@
     "requestHost": [
       {
         "value": "diamondgatebridge.com",
-        "pageLoads": 1252,
-        "visits": 1137
+        "pageLoads": 1232,
+        "visits": 1117
       }
     ],
     "siteTag": [
       {
         "value": "2599e14d0b404cc095e40d92300679b7",
-        "pageLoads": 1182,
-        "visits": 1077
+        "pageLoads": 1232,
+        "visits": 1117
       }
     ]
   }

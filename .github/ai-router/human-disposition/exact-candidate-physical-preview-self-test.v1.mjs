@@ -147,8 +147,8 @@ assert(gap.coordinationIssue === 3464, 'GAP_REGISTRY', 'coordination issue');
 const exceptionKey = 'H_EARTH_GEN3273_PR7399_20261114';
 const contractExceptions = contract.ownerDirectedProductionReviewExceptions || {};
 const applicabilityExceptions = applicability.ownerDirectedProductionReviewExceptions || {};
-assert(Object.keys(contractExceptions).length === 1, 'H_EARTH_EXCEPTION', 'one exact exception only');
-assert(Object.keys(applicabilityExceptions).length === 1, 'H_EARTH_EXCEPTION', 'one exact applicability exception only');
+assert(Object.keys(contractExceptions).includes(exceptionKey), 'H_EARTH_EXCEPTION', 'original exact exception retained');
+assert(Object.keys(applicabilityExceptions).includes(exceptionKey), 'H_EARTH_EXCEPTION', 'original exact applicability exception retained');
 const exception = contractExceptions[exceptionKey];
 assert(Boolean(exception), 'H_EARTH_EXCEPTION', 'missing one-time exception');
 assert(JSON.stringify(exception) === JSON.stringify(applicabilityExceptions[exceptionKey]), 'H_EARTH_EXCEPTION', 'contract/applicability identity drift');
@@ -162,5 +162,25 @@ assert(exception.experienceAnchorHardGateRequired === true && exception.sourceIn
 assert(exception.liveExactHeadVerificationRequired === true && exception.explicitExactHeadPagesDeploymentRequired === true, 'H_EARTH_EXCEPTION', 'exact Pages proof required');
 assert(exception.grassRootCount === 3805291 && exception.grassGpuBytes === 60884656, 'H_EARTH_EXCEPTION', 'grass source identity drift');
 assert(contract.transport.productionDeploymentAsPreviewWorkaroundAllowed === false && applicability.productionDeploymentAsPreviewWorkaroundAllowed === false, 'H_EARTH_EXCEPTION', 'default prohibition remains');
+
+// Gen3536 one-time exception: independent exact candidate; no inherited exception authority.
+const doorExploreExceptionKey = 'DOOR_EXPLORE_GEN3536_PR7765_20261202';
+const doorExploreException = contractExceptions[doorExploreExceptionKey];
+assert(Object.keys(contractExceptions).sort().join('|') === [exceptionKey, doorExploreExceptionKey].sort().join('|'), 'DOOR_EXPLORE_EXCEPTION', 'only two explicitly bound exception records');
+assert(Object.keys(applicabilityExceptions).sort().join('|') === [exceptionKey, doorExploreExceptionKey].sort().join('|'), 'DOOR_EXPLORE_EXCEPTION', 'applicability allowlist');
+assert(Boolean(doorExploreException), 'DOOR_EXPLORE_EXCEPTION', 'missing record');
+assert(JSON.stringify(doorExploreException) === JSON.stringify(applicabilityExceptions[doorExploreExceptionKey]), 'DOOR_EXPLORE_EXCEPTION', 'contract/applicability identity drift');
+assert(doorExploreException.schema === 'EXACT_CANDIDATE_OWNER_DIRECTED_PRODUCTION_REVIEW_EXCEPTION_v1' && doorExploreException.status === 'AUTHORIZED_ONE_TIME_PENDING_RELEASE_GATES', 'DOOR_EXPLORE_EXCEPTION', 'schema/status');
+assert(doorExploreException.scope === 'DOOR_EXPLORE_SPATIAL' && doorExploreException.product.pullRequest === 7765 && doorExploreException.product.headSha === 'fa7947d0a07029724525d057b98a958ed2905183', 'DOOR_EXPLORE_EXCEPTION', 'exact scope/PR/head');
+assert(doorExploreException.canonicalAdmission.issue === 2910 && doorExploreException.canonicalAdmission.commentId === 7358485873 && doorExploreException.canonicalAdmission.lockGeneration === 3537 && doorExploreException.ownerAuthorization.commentId === 7358390427, 'DOOR_EXPLORE_EXCEPTION', 'admission and owner binding');
+assert(JSON.stringify(doorExploreException.product.preparedGitObjects) === JSON.stringify({"assets/door-explore/earth-instrument-v2.mjs":"0e4c7ea68b386bc57fa2300e09118560588a9070","door/index.html":"0e8f2f3fd8daf4ff8d5e34c9ce2a97ff61c05327","explore/index.html":"75cc528f760c0822bad253d52ab4d3fafef1537c"}), 'DOOR_EXPLORE_EXCEPTION', 'prepared product object identities');
+assert(doorExploreException.appliesToOtherProducts === false && doorExploreException.createsPrecedent === false, 'DOOR_EXPLORE_EXCEPTION', 'no inherited or general exception');
+assert(doorExploreException.ownerVisualDisposition === 'PENDING_OWNER_REVIEW' && doorExploreException.artisticKeepDeclared === false && doorExploreException.physicalDeviceAcceptanceClaimed === false, 'DOOR_EXPLORE_EXCEPTION', 'no false acceptance');
+assert(doorExploreException.globalPreviewDefaultUnchanged === true && contract.transport.productionDeploymentAsPreviewWorkaroundAllowed === false && applicability.productionDeploymentAsPreviewWorkaroundAllowed === false, 'DOOR_EXPLORE_EXCEPTION', 'global prohibition unchanged');
+assert(doorExploreException.applicableProductGatesRequired === true && doorExploreException.sourceIntegrityAndAssetGatesRequired === true && doorExploreException.selectedPreflightPassBeforeDeploymentRequired === true, 'DOOR_EXPLORE_EXCEPTION', 'all product gates remain');
+assert(doorExploreException.retainedPreflight.runId === 46962502700 && doorExploreException.retainedPreflight.artifactId === 15648967094 && doorExploreException.retainedPreflight.targetHead === 'fa7947d0a07029724525d057b98a958ed2905183', 'DOOR_EXPLORE_EXCEPTION', 'retained exact-head preflight');
+assert(doorExploreException.explicitExactHeadPagesDeploymentRequired === true && doorExploreException.liveExactHeadVerificationRequired === true && doorExploreException.releaseAuthorityCreatedByException === false && doorExploreException.finalizationRequiresSeparateCanonicalAdmission === true, 'DOOR_EXPLORE_EXCEPTION', 'separate release gate');
+assert(doorExploreException.rollback.originalProductParent === '497bd30e7428b83fc0aeea3ebf969ee0ed6e52da' && JSON.stringify(doorExploreException.rollback.originalProductGitObjects) === JSON.stringify({"assets/door-explore/earth-instrument-v2.mjs":"a733f481ba0344be52c3779590a08db56f926629","door/index.html":"9ae444da718a2d3512b0915058a8cf7efb5db44b","explore/index.html":"bd5b09ae62b99cf93dd9c3c901eb671aae9b4be1"}), 'DOOR_EXPLORE_EXCEPTION', 'reversible original product identity');
+assert(doorExploreException.experimentalDisposition === 'HOLD_COLD_TAIL_QUALIFICATION', 'DOOR_EXPLORE_EXCEPTION', 'hold preserved');
 
 console.log('EXACT_CANDIDATE_PHYSICAL_PREVIEW_SELF_TEST_PASS');

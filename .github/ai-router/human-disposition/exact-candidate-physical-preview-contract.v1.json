@@ -130,6 +130,60 @@
       "finalizationRequiresSeparateCanonicalAdmission": true,
       "rollback": "Existing governed exact-head release process; no automatic revert or replacement",
       "endCondition": "Owner decides KEEP, ONE_REPAIR, or REJECT for the deployed exact Gen3273 correction, after genuine live review"
+    },
+    "DOOR_EXPLORE_GEN3536_PR7765_20261202": {
+      "schema": "EXACT_CANDIDATE_OWNER_DIRECTED_PRODUCTION_REVIEW_EXCEPTION_v1",
+      "status": "AUTHORIZED_ONE_TIME_PENDING_RELEASE_GATES",
+      "scope": "DOOR_EXPLORE_SPATIAL",
+      "operationId": "DOOR_EXPLORE_GEN3536_ONE_TIME_PRODUCTION_REVIEW_POLICY_EXCEPTION_20261202_001",
+      "canonicalAdmission": {
+        "issue": 2910,
+        "commentId": 7358485873,
+        "lockGeneration": 3537
+      },
+      "ownerAuthorization": {
+        "issue": 2910,
+        "commentId": 7358390427
+      },
+      "product": {
+        "pullRequest": 7765,
+        "headSha": "fa7947d0a07029724525d057b98a958ed2905183",
+        "preparedGitObjects": {
+          "assets/door-explore/earth-instrument-v2.mjs": "0e4c7ea68b386bc57fa2300e09118560588a9070",
+          "door/index.html": "0e8f2f3fd8daf4ff8d5e34c9ce2a97ff61c05327",
+          "explore/index.html": "75cc528f760c0822bad253d52ab4d3fafef1537c"
+        }
+      },
+      "purpose": "One owner-directed, reversible production review of the exact Gen3536 single-pass Earth optimization on Door and Explore, solely for direct owner perceptual inspection after unavailable immutable preview transport.",
+      "appliesToOtherProducts": false,
+      "createsPrecedent": false,
+      "ownerVisualDisposition": "PENDING_OWNER_REVIEW",
+      "artisticKeepDeclared": false,
+      "globalPreviewDefaultUnchanged": true,
+      "applicableProductGatesRequired": true,
+      "sourceIntegrityAndAssetGatesRequired": true,
+      "selectedPreflightPassBeforeDeploymentRequired": true,
+      "retainedPreflight": {
+        "runId": 46962502700,
+        "artifactId": 15648967094,
+        "targetHead": "fa7947d0a07029724525d057b98a958ed2905183"
+      },
+      "explicitExactHeadPagesDeploymentRequired": true,
+      "liveExactHeadVerificationRequired": true,
+      "physicalDeviceAcceptanceClaimed": false,
+      "releaseAuthorityCreatedByException": false,
+      "finalizationRequiresSeparateCanonicalAdmission": true,
+      "rollback": {
+        "method": "Existing governed exact-head release process; no automatic revert or replacement",
+        "originalProductParent": "497bd30e7428b83fc0aeea3ebf969ee0ed6e52da",
+        "originalProductGitObjects": {
+          "assets/door-explore/earth-instrument-v2.mjs": "a733f481ba0344be52c3779590a08db56f926629",
+          "door/index.html": "9ae444da718a2d3512b0915058a8cf7efb5db44b",
+          "explore/index.html": "bd5b09ae62b99cf93dd9c3c901eb671aae9b4be1"
+        }
+      },
+      "endCondition": "Owner decides KEEP, ONE_REPAIR, or REJECT for the deployed exact Gen3536 correction after genuine live review; further mutation requires applicable canonical authority.",
+      "experimentalDisposition": "HOLD_COLD_TAIL_QUALIFICATION"
     }
   },
   "standingBoundary": {

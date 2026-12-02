@@ -1,9 +1,9 @@
 {
   "schema": "DGB_HISTORICAL_OWNER_ENVELOPE_V1",
-  "generatedAt": "2026-12-02T18:37:44Z",
+  "generatedAt": "2026-12-02T20:30:59Z",
   "window": {
-    "start": "2026-09-03T18:37:44Z",
-    "end": "2026-12-02T18:37:44Z"
+    "start": "2026-09-03T20:30:59Z",
+    "end": "2026-12-02T20:30:59Z"
   },
   "knownOwnerFootprint": {
     "country": "US",
@@ -17,11 +17,11 @@
   },
   "interpretation": "Upper bound only: traffic outside this intersection is definitely not from the three known owner devices; traffic inside remains owner-compatible, not owner-proven.",
   "candidate": {
-    "pageLoads": 2010,
+    "pageLoads": 2000,
     "visits": 560,
     "byDevice": {
       "tablet": {
-        "pageLoads": 2010,
+        "pageLoads": 2000,
         "visits": 560
       }
     },
@@ -30,20 +30,16 @@
         "pageLoads": 290,
         "visits": 230
       },
+      "/index.html": {
+        "pageLoads": 20,
+        "visits": 0
+      },
       "/about/": {
         "pageLoads": 20,
         "visits": 0
       },
       "/preview/compass/holographic-orientation-v1/full/": {
         "pageLoads": 10,
-        "visits": 0
-      },
-      "/evidence/agentic-frontier/": {
-        "pageLoads": 10,
-        "visits": 0
-      },
-      "/index.html": {
-        "pageLoads": 20,
         "visits": 0
       },
       "/characters/": {
@@ -110,6 +106,14 @@
         "pageLoads": 40,
         "visits": 30
       },
+      "/products/": {
+        "pageLoads": 30,
+        "visits": 10
+      },
+      "/evidence/": {
+        "pageLoads": 10,
+        "visits": 0
+      },
       "/products/on-your-side-ai/": {
         "pageLoads": 30,
         "visits": 0
@@ -118,16 +122,8 @@
         "pageLoads": 50,
         "visits": 0
       },
-      "/products/": {
-        "pageLoads": 30,
-        "visits": 10
-      },
       "/products/archcoin/contract/": {
         "pageLoads": 40,
-        "visits": 0
-      },
-      "/evidence/": {
-        "pageLoads": 10,
         "visits": 0
       },
       "/products/archcoin/allocation/": {
@@ -181,7 +177,7 @@
         "visits": 210
       },
       "diamondgatebridge.com": {
-        "pageLoads": 1450,
+        "pageLoads": 1440,
         "visits": 0
       },
       "(none)": {

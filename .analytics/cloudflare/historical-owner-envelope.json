@@ -1,9 +1,9 @@
 {
   "schema": "DGB_HISTORICAL_OWNER_ENVELOPE_V1",
-  "generatedAt": "2026-12-02T15:30:41Z",
+  "generatedAt": "2026-12-02T16:34:15Z",
   "window": {
-    "start": "2026-09-03T15:30:41Z",
-    "end": "2026-12-02T15:30:41Z"
+    "start": "2026-09-03T16:34:15Z",
+    "end": "2026-12-02T16:34:15Z"
   },
   "knownOwnerFootprint": {
     "country": "US",
@@ -42,12 +42,12 @@
         "pageLoads": 10,
         "visits": 0
       },
-      "/preview/compass/holographic-orientation-v1/full/": {
-        "pageLoads": 10,
-        "visits": 0
-      },
       "/about/": {
         "pageLoads": 20,
+        "visits": 0
+      },
+      "/preview/compass/holographic-orientation-v1/full/": {
+        "pageLoads": 10,
         "visits": 0
       },
       "/characters/": {
@@ -106,13 +106,13 @@
         "pageLoads": 10,
         "visits": 0
       },
-      "/products/on-your-side-ai/native-chat/": {
-        "pageLoads": 40,
-        "visits": 30
-      },
       "/campaigns/rob/": {
         "pageLoads": 10,
         "visits": 0
+      },
+      "/products/on-your-side-ai/native-chat/": {
+        "pageLoads": 40,
+        "visits": 30
       },
       "/products/on-your-side-ai/": {
         "pageLoads": 30,

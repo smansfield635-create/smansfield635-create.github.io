@@ -21885,50 +21885,6 @@
       "scopeHash": "88a29052bda5c7ccc0d609c948f2fa60ddbf17efcfa957afb2edcb5ffba39412",
       "state": "ADMITTED_LOCKED"
     },
-    "88f9fe3e88716e4b9bdc89b37ac9c563653ec36c6145c34fdc9ae31312ebe695": {
-      "authorityProvenance": {
-        "authorityIdentity": {
-          "governingHead": "86f14ef34db873160c07a79a9569cda6371960e7",
-          "lockGeneration": 3544,
-          "lockScope": "REPOSITORY_AI_ROUTER_INFRASTRUCTURE:PUBLICATION:DOOR_EXPLORE_GEN3541_LIVE_DIFFERENTIAL_DIAGNOSTIC:V1",
-          "operationId": "DOOR_EXPLORE_GEN3543_EXACT_ROUTED_DIAGNOSTIC_AND_CUSTODY_20261202_001",
-          "procedureLocatorDigest": "6a0377b7bb19087d447b7b8e8a128508b997f920ba845cb8c3df51abc162921a",
-          "requestDigest": "8f4e4d7223bce68a584d99ac86c223512b82126b463104c1cbbc7767231a43dc",
-          "scopeHash": "88f9fe3e88716e4b9bdc89b37ac9c563653ec36c6145c34fdc9ae31312ebe695"
-        },
-        "bindingDigest": "b77e967a8fd18ae52d79fa43ead9242ae11de2c161276a48e7c018f6ad05b50d",
-        "invocation": {
-          "commentAuthorAssociation": "OWNER",
-          "commentAuthorLogin": "smansfield635-create",
-          "commentBodySha256": "75e71121783d548030d27b0454a9cf3f5f69f597433b48646c2a8b61ea40f0e0",
-          "commentId": 7361935892,
-          "dispatchActorLogin": "github-actions[bot]",
-          "eventAction": "dispatched",
-          "eventName": "workflow_dispatch",
-          "issueNumber": 2910,
-          "marker": "CANONICAL_OPERATION_INTAKE_REQUEST_V1",
-          "repository": "smansfield635-create/smansfield635-create.github.io",
-          "schema": "REPOSITORY_OPERATION_AUTHORITY_INVOCATION_v1",
-          "workflowRef": "smansfield635-create/smansfield635-create.github.io/.github/workflows/canonical-operation-intake-transport-v1.yml@refs/heads/main",
-          "workflowRunAttempt": 1,
-          "workflowRunId": 46994221461,
-          "workflowSha": "86f14ef34db873160c07a79a9569cda6371960e7"
-        },
-        "lineageAnchorCommitSha": "f1044611abfc9c2cd4bc69c129290b16b7891fc9",
-        "origin": "CANONICAL_INTAKE",
-        "schema": "REPOSITORY_OPERATION_AUTHORITY_PROVENANCE_v1"
-      },
-      "governingHead": "86f14ef34db873160c07a79a9569cda6371960e7",
-      "lockGeneration": 3544,
-      "lockScope": "REPOSITORY_AI_ROUTER_INFRASTRUCTURE:PUBLICATION:DOOR_EXPLORE_GEN3541_LIVE_DIFFERENTIAL_DIAGNOSTIC:V1",
-      "operationId": "DOOR_EXPLORE_GEN3543_EXACT_ROUTED_DIAGNOSTIC_AND_CUSTODY_20261202_001",
-      "procedureLocatorDigest": "6a0377b7bb19087d447b7b8e8a128508b997f920ba845cb8c3df51abc162921a",
-      "released": false,
-      "requestDigest": "8f4e4d7223bce68a584d99ac86c223512b82126b463104c1cbbc7767231a43dc",
-      "schema": "REPOSITORY_OPERATION_LOCK_v1",
-      "scopeHash": "88f9fe3e88716e4b9bdc89b37ac9c563653ec36c6145c34fdc9ae31312ebe695",
-      "state": "ADMITTED_LOCKED"
-    },
     "89102dc3f441b35d4d3c4cce45c80eaf7b337d776a7999f7ff76dc42c83de313": {
       "authorityProvenance": {
         "authorityIdentity": {
@@ -117957,6 +117913,51 @@
       "procedureLocatorDigest": "ed66523b061fd2efb3d5bcc2a6c8ed158fc1ebfb1113a1fc683f69b67a40f47f",
       "released": true,
       "requestDigest": "7c9077342e1202e0b152fe622f85cf42d0599b0a50959da959875b61b93bebb8",
+      "schema": "REPOSITORY_OPERATION_LOCK_v1",
+      "scopeHash": "88f9fe3e88716e4b9bdc89b37ac9c563653ec36c6145c34fdc9ae31312ebe695",
+      "state": "TERMINAL",
+      "terminalDisposition": "FAIL_CLOSED"
+    },
+    {
+      "authorityProvenance": {
+        "authorityIdentity": {
+          "governingHead": "86f14ef34db873160c07a79a9569cda6371960e7",
+          "lockGeneration": 3544,
+          "lockScope": "REPOSITORY_AI_ROUTER_INFRASTRUCTURE:PUBLICATION:DOOR_EXPLORE_GEN3541_LIVE_DIFFERENTIAL_DIAGNOSTIC:V1",
+          "operationId": "DOOR_EXPLORE_GEN3543_EXACT_ROUTED_DIAGNOSTIC_AND_CUSTODY_20261202_001",
+          "procedureLocatorDigest": "6a0377b7bb19087d447b7b8e8a128508b997f920ba845cb8c3df51abc162921a",
+          "requestDigest": "8f4e4d7223bce68a584d99ac86c223512b82126b463104c1cbbc7767231a43dc",
+          "scopeHash": "88f9fe3e88716e4b9bdc89b37ac9c563653ec36c6145c34fdc9ae31312ebe695"
+        },
+        "bindingDigest": "b77e967a8fd18ae52d79fa43ead9242ae11de2c161276a48e7c018f6ad05b50d",
+        "invocation": {
+          "commentAuthorAssociation": "OWNER",
+          "commentAuthorLogin": "smansfield635-create",
+          "commentBodySha256": "75e71121783d548030d27b0454a9cf3f5f69f597433b48646c2a8b61ea40f0e0",
+          "commentId": 7361935892,
+          "dispatchActorLogin": "github-actions[bot]",
+          "eventAction": "dispatched",
+          "eventName": "workflow_dispatch",
+          "issueNumber": 2910,
+          "marker": "CANONICAL_OPERATION_INTAKE_REQUEST_V1",
+          "repository": "smansfield635-create/smansfield635-create.github.io",
+          "schema": "REPOSITORY_OPERATION_AUTHORITY_INVOCATION_v1",
+          "workflowRef": "smansfield635-create/smansfield635-create.github.io/.github/workflows/canonical-operation-intake-transport-v1.yml@refs/heads/main",
+          "workflowRunAttempt": 1,
+          "workflowRunId": 46994221461,
+          "workflowSha": "86f14ef34db873160c07a79a9569cda6371960e7"
+        },
+        "lineageAnchorCommitSha": "f1044611abfc9c2cd4bc69c129290b16b7891fc9",
+        "origin": "CANONICAL_INTAKE",
+        "schema": "REPOSITORY_OPERATION_AUTHORITY_PROVENANCE_v1"
+      },
+      "governingHead": "86f14ef34db873160c07a79a9569cda6371960e7",
+      "lockGeneration": 3544,
+      "lockScope": "REPOSITORY_AI_ROUTER_INFRASTRUCTURE:PUBLICATION:DOOR_EXPLORE_GEN3541_LIVE_DIFFERENTIAL_DIAGNOSTIC:V1",
+      "operationId": "DOOR_EXPLORE_GEN3543_EXACT_ROUTED_DIAGNOSTIC_AND_CUSTODY_20261202_001",
+      "procedureLocatorDigest": "6a0377b7bb19087d447b7b8e8a128508b997f920ba845cb8c3df51abc162921a",
+      "released": true,
+      "requestDigest": "8f4e4d7223bce68a584d99ac86c223512b82126b463104c1cbbc7767231a43dc",
       "schema": "REPOSITORY_OPERATION_LOCK_v1",
       "scopeHash": "88f9fe3e88716e4b9bdc89b37ac9c563653ec36c6145c34fdc9ae31312ebe695",
       "state": "TERMINAL",

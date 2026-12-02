@@ -21885,6 +21885,50 @@
       "scopeHash": "88a29052bda5c7ccc0d609c948f2fa60ddbf17efcfa957afb2edcb5ffba39412",
       "state": "ADMITTED_LOCKED"
     },
+    "88f9fe3e88716e4b9bdc89b37ac9c563653ec36c6145c34fdc9ae31312ebe695": {
+      "authorityProvenance": {
+        "authorityIdentity": {
+          "governingHead": "9d1ee140777d80bd1c4f6f8db05ee6cac55bc696",
+          "lockGeneration": 3545,
+          "lockScope": "REPOSITORY_AI_ROUTER_INFRASTRUCTURE:PUBLICATION:DOOR_EXPLORE_GEN3541_LIVE_DIFFERENTIAL_DIAGNOSTIC:V1",
+          "operationId": "DOOR_EXPLORE_GEN3544_EXACT_ANALYTICS_MARKER_RECOVERY_20261202_001",
+          "procedureLocatorDigest": "1fb850ea8601d4d22afa4d9cdd2680523bf8c9d8550f26e8132fb1c3bf0b235a",
+          "requestDigest": "46a7e234172ede237b4e1a1b35f0a4c1c483d05d81e893493b5e16ea095e3d85",
+          "scopeHash": "88f9fe3e88716e4b9bdc89b37ac9c563653ec36c6145c34fdc9ae31312ebe695"
+        },
+        "bindingDigest": "42d6b38a734daa0ea58d29f42c03256d7c228719249fbc1734bae8852e5cd761",
+        "invocation": {
+          "commentAuthorAssociation": "OWNER",
+          "commentAuthorLogin": "smansfield635-create",
+          "commentBodySha256": "2f5925ce25045d30ba00d2541d4416674f3886426de19e846a5552807e6e28cb",
+          "commentId": 7362398865,
+          "dispatchActorLogin": "github-actions[bot]",
+          "eventAction": "dispatched",
+          "eventName": "workflow_dispatch",
+          "issueNumber": 2910,
+          "marker": "CANONICAL_OPERATION_INTAKE_REQUEST_V1",
+          "repository": "smansfield635-create/smansfield635-create.github.io",
+          "schema": "REPOSITORY_OPERATION_AUTHORITY_INVOCATION_v1",
+          "workflowRef": "smansfield635-create/smansfield635-create.github.io/.github/workflows/canonical-operation-intake-transport-v1.yml@refs/heads/main",
+          "workflowRunAttempt": 1,
+          "workflowRunId": 46997584794,
+          "workflowSha": "9d1ee140777d80bd1c4f6f8db05ee6cac55bc696"
+        },
+        "lineageAnchorCommitSha": "856ce5ecccda99be8d0c5ee0c689ef68afa94195",
+        "origin": "CANONICAL_INTAKE",
+        "schema": "REPOSITORY_OPERATION_AUTHORITY_PROVENANCE_v1"
+      },
+      "governingHead": "9d1ee140777d80bd1c4f6f8db05ee6cac55bc696",
+      "lockGeneration": 3545,
+      "lockScope": "REPOSITORY_AI_ROUTER_INFRASTRUCTURE:PUBLICATION:DOOR_EXPLORE_GEN3541_LIVE_DIFFERENTIAL_DIAGNOSTIC:V1",
+      "operationId": "DOOR_EXPLORE_GEN3544_EXACT_ANALYTICS_MARKER_RECOVERY_20261202_001",
+      "procedureLocatorDigest": "1fb850ea8601d4d22afa4d9cdd2680523bf8c9d8550f26e8132fb1c3bf0b235a",
+      "released": false,
+      "requestDigest": "46a7e234172ede237b4e1a1b35f0a4c1c483d05d81e893493b5e16ea095e3d85",
+      "schema": "REPOSITORY_OPERATION_LOCK_v1",
+      "scopeHash": "88f9fe3e88716e4b9bdc89b37ac9c563653ec36c6145c34fdc9ae31312ebe695",
+      "state": "ADMITTED_LOCKED"
+    },
     "89102dc3f441b35d4d3c4cce45c80eaf7b337d776a7999f7ff76dc42c83de313": {
       "authorityProvenance": {
         "authorityIdentity": {
@@ -41702,7 +41746,7 @@
   "allowedChangedPaths": [
     ".github/operation-intake/active-operation-ledger.v1.json"
   ],
-  "lockGeneration": 3544,
+  "lockGeneration": 3545,
   "lockRef": "refs/heads/operation-locks/repository-operation-intake-v1",
   "schema": "REPOSITORY_ACTIVE_OPERATION_LEDGER_v1",
   "terminalHistory": [

@@ -32,31 +32,48 @@ function project(p,cx,cy,scale){const depth=4.5-p[2],k=scale/depth;return[cx+p[0
 function normal(a,b,c){const ux=b[0]-a[0],uy=b[1]-a[1],uz=b[2]-a[2],vx=c[0]-a[0],vy=c[1]-a[1],vz=c[2]-a[2],nx=uy*vz-uz*vy,ny=uz*vx-ux*vz,nz=ux*vy-uy*vx,l=Math.hypot(nx,ny,nz)||1;return[nx/l,ny/l,nz/l]}
 function spherePoint(lat,lon,r=1){const cl=Math.cos(lat);return[cl*Math.cos(lon)*r,Math.sin(lat)*r,cl*Math.sin(lon)*r]}
 function latticeSample(lat,lon){const api=globalThis.DGBEarthLattice256;if(!api?.sample)throw new Error('EARTH_LATTICE_256_UNAVAILABLE');return api.sample(lat,lon,{timeSeconds:0,cloudPhase:0})}
+// Consumer-local cache; populate in the original first-frame traversal.
+// Keep projection, transform, lighting, culling and depth order per frame.
+let surfaceCache=null,measurementPoint=null,measurementCache=null;
+function getMeasurementSample(){
+  const api=globalThis.DGBEarthLattice256;if(!api?.sample)throw new Error('EARTH_LATTICE_256_UNAVAILABLE');
+  if(measurementCache?.api===api&&measurementCache.sample===api.sample)return measurementCache.value;
+  const {stateId,biome}=latticeSample(SAMPLE_LAT,SAMPLE_LON),value={stateId,biome};
+  measurementCache={api,sample:api.sample,value};return value;
+}
 function buildSurface(state,variant,cx,cy,scale){
-  const tris=[];
-  for(let i=0;i<LAT_SEG;i++){
-    const lat0=-Math.PI/2+i*Math.PI/LAT_SEG,lat1=-Math.PI/2+(i+1)*Math.PI/LAT_SEG;
-    for(let j=0;j<LON_SEG;j++){
-      const lon0=-Math.PI+j*Math.PI*2/LON_SEG,lon1=-Math.PI+(j+1)*Math.PI*2/LON_SEG;
-      const base=[spherePoint(lat0,lon0),spherePoint(lat0,lon1),spherePoint(lat1,lon1),spherePoint(lat1,lon0)];
+  const api=globalThis.DGBEarthLattice256;if(!api?.sample)throw new Error('EARTH_LATTICE_256_UNAVAILABLE');
+  const prior=surfaceCache?.cells,ready=surfaceCache?.api===api&&surfaceCache.sample===api.sample;
+  const cells=ready?prior:[],tris=[];
+  for(let index=0;index<LAT_SEG*LON_SEG;index++){
+      let base,lat,lon;
+      if(ready)base=cells[index].base;
+      else {
+        const i=Math.floor(index/LON_SEG),j=index%LON_SEG;
+        const lat0=-Math.PI/2+i*Math.PI/LAT_SEG,lat1=-Math.PI/2+(i+1)*Math.PI/LAT_SEG;
+        const lon0=-Math.PI+j*Math.PI*2/LON_SEG,lon1=-Math.PI+(j+1)*Math.PI*2/LON_SEG;
+        base=prior?.[index]?.base??[spherePoint(lat0,lon0),spherePoint(lat0,lon1),spherePoint(lat1,lon1),spherePoint(lat1,lon0)];
+        lat=(lat0+lat1)/2;lon=(lon0+lon1)/2;
+      }
       const world=base.map(p=>transformPoint(p,state,variant,true));
-      const sample=latticeSample((lat0+lat1)/2,(lon0+lon1)/2);
+      const color=ready?cells[index].color:latticeSample(lat,lon).color||[35,90,110];
+      if(!ready)cells.push({base,color});
       for(const f of [[0,1,2],[0,2,3]]){
         const a=world[f[0]],b=world[f[1]],c=world[f[2]],n=normal(a,b,c);if(n[2]>.25)continue;
-        const light=clamp(.28+Math.max(0,-n[0]*.35+n[1]*.42-n[2]*.78)*.9,.18,1),color=sample.color||[35,90,110];
+        const light=clamp(.28+Math.max(0,-n[0]*.35+n[1]*.42-n[2]*.78)*.9,.18,1);
         tris.push({z:(a[2]+b[2]+c[2])/3,p:[project(a,cx,cy,scale),project(b,cx,cy,scale),project(c,cx,cy,scale)],color,light});
       }
-    }
   }
+  if(!ready)surfaceCache={api,sample:api.sample,cells};
   tris.sort((a,b)=>a.z-b.z);return tris;
 }
 function drawTriangle(ctx,t,alpha){const p=t.p;ctx.beginPath();ctx.moveTo(p[0][0],p[0][1]);ctx.lineTo(p[1][0],p[1][1]);ctx.lineTo(p[2][0],p[2][1]);ctx.closePath();const c=t.color.map(v=>Math.round(v*(.72+.42*t.light)));ctx.fillStyle=`rgba(${c[0]},${c[1]},${c[2]},${alpha})`;ctx.fill()}
 function drawRing(ctx,state,variant,cx,cy,scale){const pts=[];for(let i=0;i<=80;i++){const a=i/80*Math.PI*2;let p=[Math.cos(a)*1.15,0,Math.sin(a)*1.15];p=transformPoint(p,state,variant,false);pts.push(project(p,cx,cy,scale))}ctx.save();ctx.strokeStyle=`rgba(139,230,255,${.14+.34*state.orient})`;ctx.lineWidth=1.1;ctx.beginPath();pts.forEach((p,i)=>i?ctx.lineTo(p[0],p[1]):ctx.moveTo(p[0],p[1]));ctx.stroke();ctx.restore()}
 function drawMeasurement(ctx,state,variant,cx,cy,scale){
   if(state.measure<=.02)return;
-  const p0=transformPoint(spherePoint(SAMPLE_LAT,SAMPLE_LON,1.03),state,variant,true),p=project(p0,cx,cy,scale);
+  const p0=transformPoint(measurementPoint??(measurementPoint=spherePoint(SAMPLE_LAT,SAMPLE_LON,1.03)),state,variant,true),p=project(p0,cx,cy,scale);
   ctx.save();ctx.globalCompositeOperation='lighter';ctx.fillStyle=`rgba(243,200,111,${.25+.7*state.measure})`;ctx.shadowColor='rgba(243,200,111,.9)';ctx.shadowBlur=10;ctx.beginPath();ctx.arc(p[0],p[1],3.2+2*state.read,0,Math.PI*2);ctx.fill();ctx.shadowBlur=0;
-  const sample=latticeSample(SAMPLE_LAT,SAMPLE_LON);
+  const sample=getMeasurementSample();
   if(variant==='measurement'){
     const y=.12,corners=[[-1.35,y,-1.35],[1.35,y,-1.35],[1.35,y,1.35],[-1.35,y,1.35]].map(q=>project(transformPoint(q,state,variant,false),cx,cy,scale));
     ctx.fillStyle=`rgba(185,156,255,${.03+.13*state.reference})`;ctx.strokeStyle=`rgba(185,156,255,${.15+.5*state.reference})`;ctx.lineWidth=1;ctx.beginPath();corners.forEach((q,i)=>i?ctx.lineTo(q[0],q[1]):ctx.moveTo(q[0],q[1]));ctx.closePath();ctx.fill();ctx.stroke();

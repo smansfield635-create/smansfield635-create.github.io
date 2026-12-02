@@ -599,6 +599,18 @@
       ],
       "entrypoint": ".github/ai-router/projects/diamond-gate-graphics-engine/entrypoint.v1.json",
       "priority": 100
+    },
+    {
+      "projectId": "DOOR_EXPLORE_SPATIAL",
+      "status": "ACTIVE_REGISTERED_PROJECT",
+      "ownedPathPrefixes": [],
+      "ownedExactPaths": [
+        "assets/door-explore/earth-instrument-v2.mjs",
+        "door/index.html",
+        "explore/index.html"
+      ],
+      "entrypoint": ".github/ai-router/projects/door-explore/entrypoint.v1.json",
+      "priority": 100
     }
   ],
   "unregisteredPathPolicy": {

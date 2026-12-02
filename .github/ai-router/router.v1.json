@@ -73,7 +73,8 @@
       "tools/publication-live-verify.mjs",
       "tools/publication-live-verify.interactions.self-test.mjs",
       ".github/ai-toolset-transport/authorized-toolset-registry.audralia-execution-succession.v1.json",
-      "tools/ai-room-transport/dgb-graphics-c2c-gen3323-live-router.v1.mjs"
+      "tools/ai-room-transport/dgb-graphics-c2c-gen3323-live-router.v1.mjs",
+      "tools/ai-room-transport/door-explore-gen3541-live-differential.v1.mjs"
     ],
     "ownedPathPrefixes": [
       ".github/ai-router/",

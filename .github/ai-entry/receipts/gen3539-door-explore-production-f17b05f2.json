@@ -1,0 +1,25 @@
+{
+  "schema": "AI_ENTRY_WORKFLOW_DISPATCH_RECEIPT_v1",
+  "result": "NATIVE_WORKFLOW_DISPATCH_ACCEPTED_AND_RUN_RESOLVED",
+  "requestId": "gen3539-door-explore-production-f17b05f2",
+  "capabilityId": "PAGES_EXACT_HEAD_DEPLOY",
+  "repository": "smansfield635-create/smansfield635-create.github.io",
+  "transportPullRequest": 7768,
+  "requestBranch": "ai-dispatch-request-gen3539-door-explore-production-f17b05f2",
+  "requestCommit": "28611e0643977d4d85f387fab99611a3f7a3ec27",
+  "requestCommitParent": "f17b05f2f104ebeabf9b6ec3733a84a9bf3eb180",
+  "requestParentWasCurrent": true,
+  "currentMainSha": "f17b05f2f104ebeabf9b6ec3733a84a9bf3eb180",
+  "workflow": "pages-exact-head-deploy-v3.yml",
+  "ref": "main",
+  "inputs": {
+    "target_sha": "f17b05f2f104ebeabf9b6ec3733a84a9bf3eb180",
+    "surface_id": "door-explore"
+  },
+  "bridgeRunId": "46974043468",
+  "dispatchedRunId": 46974075451,
+  "dispatchedRunUrl": "https://github.com/smansfield635-create/smansfield635-create.github.io/actions/runs/46974075451",
+  "dispatchedRunHeadSha": "f17b05f2f104ebeabf9b6ec3733a84a9bf3eb180",
+  "dispatchedAt": "2026-12-02T21:24:56.558Z",
+  "resolvedAt": "2026-12-02T21:25:04.279Z"
+}

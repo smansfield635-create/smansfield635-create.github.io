@@ -177,6 +177,66 @@
       },
       "endCondition": "Owner decides KEEP, ONE_REPAIR, or REJECT for the deployed exact Gen3536 correction after genuine live review; further mutation requires applicable canonical authority.",
       "experimentalDisposition": "HOLD_COLD_TAIL_QUALIFICATION"
+    },
+    "DOOR_EXPLORE_GEN3546_PR7776_20261202": {
+      "schema": "EXACT_CANDIDATE_OWNER_DIRECTED_PRODUCTION_REVIEW_EXCEPTION_v1",
+      "status": "AUTHORIZED_ONE_TIME_PENDING_RELEASE_GATES",
+      "scope": "DOOR_EXPLORE_SPATIAL",
+      "operationId": "DOOR_EXPLORE_GEN3546_ONE_TIME_PRODUCTION_REVIEW_POLICY_EXCEPTION_20261202_001",
+      "canonicalAdmission": {
+        "issue": 2910,
+        "commentId": 7365292344,
+        "lockGeneration": 3547
+      },
+      "ownerAuthorization": {
+        "issue": 2910,
+        "commentId": 7364355350
+      },
+      "product": {
+        "pullRequest": 7776,
+        "headSha": "ab00d69e7c3abc65b81cdaf7fdb5e1c6dda080af",
+        "preparedGitObjects": {
+          "assets/door-explore/earth-instrument-v2.mjs": "0e4c7ea68b386bc57fa2300e09118560588a9070",
+          "door/index.html": "0e8f2f3fd8daf4ff8d5e34c9ce2a97ff61c05327",
+          "explore/index.html": "4367d62c6d117c3a56623d6a05662230e055f2b3"
+        }
+      },
+      "purpose": "One owner-directed, reversible production review of the exact Gen3546 single-literal Explore early keyboard correction, solely for direct owner perceptual inspection after unavailable controlled immutable preview transport; preserve Gen3536 computational improvements.",
+      "appliesToOtherProducts": false,
+      "createsPrecedent": false,
+      "ownerVisualDisposition": "PENDING_OWNER_REVIEW",
+      "artisticKeepDeclared": false,
+      "globalPreviewDefaultUnchanged": true,
+      "applicableProductGatesRequired": true,
+      "sourceIntegrityAndAssetGatesRequired": true,
+      "selectedPreflightPassBeforeDeploymentRequired": true,
+      "retainedPreflight": {
+        "runId": 47005236042,
+        "artifactId": 15671832616,
+        "targetHead": "ab00d69e7c3abc65b81cdaf7fdb5e1c6dda080af",
+        "stage": "STAGED_NOT_LIVE",
+        "directionalMovementCssPx": 401,
+        "elapsedMs": 34,
+        "interactionTimeoutMs": 1500
+      },
+      "explicitExactHeadPagesDeploymentRequired": true,
+      "liveExactHeadVerificationRequired": true,
+      "physicalDeviceAcceptanceClaimed": false,
+      "releaseAuthorityCreatedByException": false,
+      "finalizationRequiresSeparateCanonicalAdmission": true,
+      "rollback": {
+        "method": "Existing governed exact-head release process; no automatic revert or replacement; restore only the Explore single-literal delta, preserving adopted computational improvements",
+        "originalProductParent": "f19cf4b311c2e378a053f2b8ae609eacb2363c46",
+        "originalProductGitObjects": {
+          "assets/door-explore/earth-instrument-v2.mjs": "0e4c7ea68b386bc57fa2300e09118560588a9070",
+          "door/index.html": "0e8f2f3fd8daf4ff8d5e34c9ce2a97ff61c05327",
+          "explore/index.html": "75cc528f760c0822bad253d52ab4d3fafef1537c"
+        }
+      },
+      "endCondition": "Owner decides KEEP, ONE_REPAIR, or REJECT for the deployed exact Gen3546 correction after genuine live review; further mutation requires applicable canonical authority.",
+      "experimentalDisposition": "HOLD_COLD_TAIL_QUALIFICATION",
+      "actualLiveEarlyNormalMotionDirectionalMovementRequired": true,
+      "liveInteractionTimeoutMs": 1500
     }
   },
   "oneRepairBoundary": {

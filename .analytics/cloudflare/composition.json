@@ -1,9 +1,9 @@
 {
   "schema": "DGB_CLOUDFLARE_RUM_COMPOSITION_V2",
-  "generatedAt": "2026-12-03T15:32:36Z",
+  "generatedAt": "2026-12-03T16:35:17Z",
   "window": {
-    "start": "2026-11-03T15:32:36Z",
-    "end": "2026-12-03T15:32:36Z"
+    "start": "2026-11-03T16:35:17Z",
+    "end": "2026-12-03T16:35:17Z"
   },
   "dimensions": {
     "requestPath": [
@@ -18,12 +18,12 @@
         "visits": 90
       },
       {
-        "value": "/products/education/personal-training/course.html",
+        "value": "/products/education/personal-training/",
         "pageLoads": 81,
         "visits": 81
       },
       {
-        "value": "/products/education/personal-training/",
+        "value": "/products/education/personal-training/course.html",
         "pageLoads": 81,
         "visits": 81
       },
@@ -324,8 +324,8 @@
     "siteTag": [
       {
         "value": "2599e14d0b404cc095e40d92300679b7",
-        "pageLoads": 1248,
-        "visits": 1133
+        "pageLoads": 1266,
+        "visits": 1151
       }
     ]
   }

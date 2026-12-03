@@ -1,9 +1,9 @@
 {
   "schema": "DGB_HISTORICAL_OWNER_ENVELOPE_V1",
-  "generatedAt": "2026-12-03T11:29:55Z",
+  "generatedAt": "2026-12-03T12:40:50Z",
   "window": {
-    "start": "2026-09-04T11:29:55Z",
-    "end": "2026-12-03T11:29:55Z"
+    "start": "2026-09-04T12:40:50Z",
+    "end": "2026-12-03T12:40:50Z"
   },
   "knownOwnerFootprint": {
     "country": "US",
@@ -17,11 +17,11 @@
   },
   "interpretation": "Upper bound only: traffic outside this intersection is definitely not from the three known owner devices; traffic inside remains owner-compatible, not owner-proven.",
   "candidate": {
-    "pageLoads": 2000,
+    "pageLoads": 2160,
     "visits": 560,
     "byDevice": {
       "tablet": {
-        "pageLoads": 2000,
+        "pageLoads": 2160,
         "visits": 560
       }
     },
@@ -47,7 +47,7 @@
         "visits": 10
       },
       "/showroom/globe/audralia/": {
-        "pageLoads": 40,
+        "pageLoads": 50,
         "visits": 10
       },
       "/prelude/": {
@@ -63,7 +63,7 @@
         "visits": 0
       },
       "/showroom/globe/h-earth/awards/": {
-        "pageLoads": 460,
+        "pageLoads": 580,
         "visits": 0
       },
       "/showroom/story/invitation/": {
@@ -87,8 +87,12 @@
         "visits": 0
       },
       "/campaigns/consider-the-energy/": {
-        "pageLoads": 200,
+        "pageLoads": 220,
         "visits": 20
+      },
+      "/showroom/globe/h-earth/": {
+        "pageLoads": 50,
+        "visits": 10
       },
       "/showroom/globe/hearth/": {
         "pageLoads": 20,
@@ -121,10 +125,6 @@
       "/evidence/": {
         "pageLoads": 10,
         "visits": 0
-      },
-      "/showroom/globe/h-earth/": {
-        "pageLoads": 40,
-        "visits": 10
       },
       "/products/archcoin/contract/": {
         "pageLoads": 40,
@@ -177,7 +177,7 @@
         "visits": 210
       },
       "diamondgatebridge.com": {
-        "pageLoads": 1440,
+        "pageLoads": 1600,
         "visits": 0
       },
       "(none)": {

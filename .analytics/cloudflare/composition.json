@@ -1,9 +1,9 @@
 {
   "schema": "DGB_CLOUDFLARE_RUM_COMPOSITION_V2",
-  "generatedAt": "2026-12-03T19:27:33Z",
+  "generatedAt": "2026-12-03T20:30:57Z",
   "window": {
-    "start": "2026-11-03T19:27:33Z",
-    "end": "2026-12-03T19:27:33Z"
+    "start": "2026-11-03T20:30:57Z",
+    "end": "2026-12-03T20:30:57Z"
   },
   "dimensions": {
     "requestPath": [
@@ -18,12 +18,12 @@
         "visits": 90
       },
       {
-        "value": "/products/education/personal-training/",
+        "value": "/products/education/personal-training/course.html",
         "pageLoads": 81,
         "visits": 81
       },
       {
-        "value": "/products/education/personal-training/course.html",
+        "value": "/products/education/personal-training/",
         "pageLoads": 81,
         "visits": 81
       },
@@ -34,8 +34,8 @@
       },
       {
         "value": "/",
-        "pageLoads": 44,
-        "visits": 44
+        "pageLoads": 45,
+        "visits": 45
       },
       {
         "value": "/explore/",
@@ -121,8 +121,8 @@
     "refererHost": [
       {
         "value": "(none)",
-        "pageLoads": 1070,
-        "visits": 1070
+        "pageLoads": 1071,
+        "visits": 1071
       },
       {
         "value": "diamondgatebridge.com",
@@ -143,8 +143,8 @@
     "countryName": [
       {
         "value": "US",
-        "pageLoads": 1207,
-        "visits": 1092
+        "pageLoads": 1208,
+        "visits": 1093
       },
       {
         "value": "CN",
@@ -170,8 +170,8 @@
       },
       {
         "value": "mobile",
-        "pageLoads": 120,
-        "visits": 119
+        "pageLoads": 121,
+        "visits": 120
       }
     ],
     "userAgentBrowser": [
@@ -207,8 +207,8 @@
       },
       {
         "value": "MobileSafari",
-        "pageLoads": 5,
-        "visits": 5
+        "pageLoads": 6,
+        "visits": 6
       },
       {
         "value": "Safari",
@@ -244,8 +244,8 @@
       },
       {
         "value": "iOS",
-        "pageLoads": 18,
-        "visits": 17
+        "pageLoads": 19,
+        "visits": 18
       }
     ],
     "bot": [
@@ -256,15 +256,15 @@
       },
       {
         "value": "0",
-        "pageLoads": 527,
-        "visits": 426
+        "pageLoads": 528,
+        "visits": 427
       }
     ],
     "navigationType": [
       {
         "value": "navigate",
-        "pageLoads": 1141,
-        "visits": 1116
+        "pageLoads": 1142,
+        "visits": 1117
       },
       {
         "value": "routing-apis",
@@ -275,8 +275,8 @@
     "deliveryType": [
       {
         "value": "unknown",
-        "pageLoads": 1220,
-        "visits": 1115
+        "pageLoads": 1221,
+        "visits": 1116
       },
       {
         "value": "cache",
@@ -287,15 +287,15 @@
     "requestHost": [
       {
         "value": "diamondgatebridge.com",
-        "pageLoads": 1231,
-        "visits": 1116
+        "pageLoads": 1232,
+        "visits": 1117
       }
     ],
     "siteTag": [
       {
         "value": "2599e14d0b404cc095e40d92300679b7",
-        "pageLoads": 1231,
-        "visits": 1116
+        "pageLoads": 1232,
+        "visits": 1117
       }
     ]
   }

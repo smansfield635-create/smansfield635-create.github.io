@@ -1,9 +1,9 @@
 {
   "schema": "DGB_HISTORICAL_OWNER_ENVELOPE_V1",
-  "generatedAt": "2026-12-03T03:35:45Z",
+  "generatedAt": "2026-12-03T04:34:26Z",
   "window": {
-    "start": "2026-09-04T03:35:45Z",
-    "end": "2026-12-03T03:35:45Z"
+    "start": "2026-09-04T04:34:26Z",
+    "end": "2026-12-03T04:34:26Z"
   },
   "knownOwnerFootprint": {
     "country": "US",
@@ -62,6 +62,10 @@
         "pageLoads": 10,
         "visits": 0
       },
+      "/showroom/globe/h-earth/awards/": {
+        "pageLoads": 460,
+        "visits": 0
+      },
       "/showroom/story/invitation/": {
         "pageLoads": 20,
         "visits": 0
@@ -76,10 +80,6 @@
       },
       "/laws/categories/reality/": {
         "pageLoads": 10,
-        "visits": 0
-      },
-      "/showroom/globe/h-earth/awards/": {
-        "pageLoads": 460,
         "visits": 0
       },
       "/build/": {
@@ -118,6 +118,10 @@
         "pageLoads": 10,
         "visits": 0
       },
+      "/showroom/globe/h-earth/": {
+        "pageLoads": 40,
+        "visits": 10
+      },
       "/products/archcoin/receivable/": {
         "pageLoads": 50,
         "visits": 0
@@ -133,10 +137,6 @@
       "/products/archcoin/allocation/": {
         "pageLoads": 10,
         "visits": 0
-      },
-      "/showroom/globe/h-earth/": {
-        "pageLoads": 40,
-        "visits": 10
       },
       "/analytics-owner-device/": {
         "pageLoads": 30,

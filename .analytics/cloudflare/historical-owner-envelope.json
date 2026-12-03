@@ -1,9 +1,9 @@
 {
   "schema": "DGB_HISTORICAL_OWNER_ENVELOPE_V1",
-  "generatedAt": "2026-12-03T06:47:52Z",
+  "generatedAt": "2026-12-03T07:37:14Z",
   "window": {
-    "start": "2026-09-04T06:47:52Z",
-    "end": "2026-12-03T06:47:52Z"
+    "start": "2026-09-04T07:37:14Z",
+    "end": "2026-12-03T07:37:14Z"
   },
   "knownOwnerFootprint": {
     "country": "US",
@@ -17,18 +17,18 @@
   },
   "interpretation": "Upper bound only: traffic outside this intersection is definitely not from the three known owner devices; traffic inside remains owner-compatible, not owner-proven.",
   "candidate": {
-    "pageLoads": 2000,
-    "visits": 560,
+    "pageLoads": 2020,
+    "visits": 590,
     "byDevice": {
       "tablet": {
-        "pageLoads": 2000,
-        "visits": 560
+        "pageLoads": 2020,
+        "visits": 590
       }
     },
     "byPath": {
       "/": {
-        "pageLoads": 290,
-        "visits": 230
+        "pageLoads": 310,
+        "visits": 250
       },
       "/index.html": {
         "pageLoads": 20,
@@ -43,20 +43,12 @@
         "visits": 0
       },
       "/characters/": {
-        "pageLoads": 30,
-        "visits": 10
+        "pageLoads": 40,
+        "visits": 20
       },
       "/showroom/globe/audralia/": {
         "pageLoads": 40,
         "visits": 10
-      },
-      "/prelude/": {
-        "pageLoads": 20,
-        "visits": 0
-      },
-      "/governance/": {
-        "pageLoads": 10,
-        "visits": 0
       },
       "/door/canonical-object.html": {
         "pageLoads": 10,
@@ -79,6 +71,10 @@
         "visits": 0
       },
       "/laws/categories/reality/": {
+        "pageLoads": 10,
+        "visits": 0
+      },
+      "/prelude/": {
         "pageLoads": 10,
         "visits": 0
       },
@@ -155,7 +151,7 @@
         "visits": 120
       },
       "/analytics/": {
-        "pageLoads": 40,
+        "pageLoads": 50,
         "visits": 0
       },
       "/governance-bridge/governance/": {
@@ -173,16 +169,16 @@
     },
     "byReferer": {
       "www.google.com": {
-        "pageLoads": 210,
-        "visits": 210
+        "pageLoads": 230,
+        "visits": 230
       },
       "diamondgatebridge.com": {
-        "pageLoads": 1440,
+        "pageLoads": 1430,
         "visits": 0
       },
       "(none)": {
-        "pageLoads": 350,
-        "visits": 350
+        "pageLoads": 360,
+        "visits": 360
       }
     }
   }

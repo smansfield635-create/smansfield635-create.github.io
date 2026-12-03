@@ -1,20 +1,20 @@
 {
   "schema": "DGB_CLOUDFLARE_RUM_COMPOSITION_V2",
-  "generatedAt": "2026-12-03T10:31:23Z",
+  "generatedAt": "2026-12-03T11:29:55Z",
   "window": {
-    "start": "2026-11-03T10:31:23Z",
-    "end": "2026-12-03T10:31:23Z"
+    "start": "2026-11-03T11:29:55Z",
+    "end": "2026-12-03T11:29:55Z"
   },
   "dimensions": {
     "requestPath": [
       {
         "value": "/analytics/",
-        "pageLoads": 700,
-        "visits": 700
+        "pageLoads": 600,
+        "visits": 600
       },
       {
         "value": "/showroom/globe/h-earth/",
-        "pageLoads": 170,
+        "pageLoads": 180,
         "visits": 90
       },
       {
@@ -68,12 +68,12 @@
         "visits": 0
       },
       {
-        "value": "/campaigns/rob/",
+        "value": "/products/archcoin/payable/overview/",
         "pageLoads": 10,
         "visits": 10
       },
       {
-        "value": "/evidence/agentic-frontier/reproduction/same-state-different-future/",
+        "value": "/products/archcoin/allocation/",
         "pageLoads": 10,
         "visits": 10
       },
@@ -151,23 +151,18 @@
     "refererHost": [
       {
         "value": "(none)",
-        "pageLoads": 1114,
-        "visits": 1114
+        "pageLoads": 1084,
+        "visits": 1084
       },
       {
         "value": "diamondgatebridge.com",
-        "pageLoads": 105,
+        "pageLoads": 115,
         "visits": 0
       },
       {
         "value": "bing.com",
         "pageLoads": 43,
         "visits": 43
-      },
-      {
-        "value": "www.facebook.com",
-        "pageLoads": 10,
-        "visits": 10
       },
       {
         "value": "www.google.com",
@@ -178,18 +173,18 @@
     "countryName": [
       {
         "value": "US",
-        "pageLoads": 1267,
-        "visits": 1142
+        "pageLoads": 1207,
+        "visits": 1092
+      },
+      {
+        "value": "CN",
+        "pageLoads": 27,
+        "visits": 27
       },
       {
         "value": "CA",
         "pageLoads": 10,
         "visits": 10
-      },
-      {
-        "value": "CN",
-        "pageLoads": 7,
-        "visits": 7
       },
       {
         "value": "ET",
@@ -200,8 +195,8 @@
     "deviceType": [
       {
         "value": "desktop",
-        "pageLoads": 1138,
-        "visits": 1024
+        "pageLoads": 1118,
+        "visits": 1004
       },
       {
         "value": "mobile",
@@ -212,13 +207,13 @@
     "userAgentBrowser": [
       {
         "value": "ChromeHeadless",
-        "pageLoads": 664,
-        "visits": 650
+        "pageLoads": 694,
+        "visits": 680
       },
       {
         "value": "Chrome",
-        "pageLoads": 275,
-        "visits": 235
+        "pageLoads": 235,
+        "visits": 215
       },
       {
         "value": "ChromeMobile",
@@ -237,8 +232,8 @@
       },
       {
         "value": "Unknown",
-        "pageLoads": 57,
-        "visits": 57
+        "pageLoads": 47,
+        "visits": 47
       },
       {
         "value": "MobileSafari",

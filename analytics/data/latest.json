@@ -1,9 +1,9 @@
 {
   "schema": "DGB_PUBLIC_ANALYTICS_V1",
-  "generatedAt": "2026-12-03T18:35:39Z",
+  "generatedAt": "2026-12-03T19:27:33Z",
   "window30d": {
-    "start": "2026-11-03T18:35:39Z",
-    "end": "2026-12-03T18:35:39Z"
+    "start": "2026-11-03T19:27:33Z",
+    "end": "2026-12-03T19:27:33Z"
   },
   "daily": [
     {
@@ -92,7 +92,7 @@
     },
     {
       "date": "2026-11-25",
-      "pageLoads": 36
+      "pageLoads": 35
     },
     {
       "date": "2026-11-26",
@@ -124,13 +124,13 @@
     },
     {
       "date": "2026-12-03",
-      "pageLoads": 32
+      "pageLoads": 33
     }
   ],
   "summary": {
     "pageLoads": 1231,
-    "botPageLoads": 703,
-    "nonBotPageLoads": 528
+    "botPageLoads": 704,
+    "nonBotPageLoads": 527
   },
   "referrers": [
     {
@@ -157,8 +157,8 @@
   "topPages": [
     {
       "path": "/analytics/",
-      "pageLoads": 609,
-      "visits": 609
+      "pageLoads": 610,
+      "visits": 610
     },
     {
       "path": "/showroom/globe/h-earth/",

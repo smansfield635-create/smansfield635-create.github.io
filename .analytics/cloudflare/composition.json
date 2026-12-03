@@ -1,16 +1,16 @@
 {
   "schema": "DGB_CLOUDFLARE_RUM_COMPOSITION_V2",
-  "generatedAt": "2026-12-03T18:35:39Z",
+  "generatedAt": "2026-12-03T19:27:33Z",
   "window": {
-    "start": "2026-11-03T18:35:39Z",
-    "end": "2026-12-03T18:35:39Z"
+    "start": "2026-11-03T19:27:33Z",
+    "end": "2026-12-03T19:27:33Z"
   },
   "dimensions": {
     "requestPath": [
       {
         "value": "/analytics/",
-        "pageLoads": 609,
-        "visits": 609
+        "pageLoads": 610,
+        "visits": 610
       },
       {
         "value": "/showroom/globe/h-earth/",
@@ -48,17 +48,17 @@
         "visits": 21
       },
       {
-        "value": "/showroom/globe/earth/",
-        "pageLoads": 10,
-        "visits": 10
-      },
-      {
         "value": "/about/",
         "pageLoads": 10,
         "visits": 10
       },
       {
         "value": "/characters/",
+        "pageLoads": 10,
+        "visits": 10
+      },
+      {
+        "value": "/showroom/globe/earth/",
         "pageLoads": 10,
         "visits": 10
       },
@@ -108,11 +108,6 @@
         "visits": 3
       },
       {
-        "value": "/laws/scientific-law/",
-        "pageLoads": 1,
-        "visits": 1
-      },
-      {
         "value": "/campaigns/consider-the-energy/",
         "pageLoads": 1,
         "visits": 0
@@ -148,13 +143,13 @@
     "countryName": [
       {
         "value": "US",
-        "pageLoads": 1206,
-        "visits": 1091
+        "pageLoads": 1207,
+        "visits": 1092
       },
       {
         "value": "CN",
-        "pageLoads": 21,
-        "visits": 21
+        "pageLoads": 20,
+        "visits": 20
       },
       {
         "value": "CA",
@@ -170,20 +165,20 @@
     "deviceType": [
       {
         "value": "desktop",
-        "pageLoads": 1110,
-        "visits": 996
+        "pageLoads": 1111,
+        "visits": 997
       },
       {
         "value": "mobile",
-        "pageLoads": 121,
-        "visits": 120
+        "pageLoads": 120,
+        "visits": 119
       }
     ],
     "userAgentBrowser": [
       {
         "value": "ChromeHeadless",
-        "pageLoads": 703,
-        "visits": 689
+        "pageLoads": 704,
+        "visits": 690
       },
       {
         "value": "Chrome",
@@ -207,8 +202,8 @@
       },
       {
         "value": "Unknown",
-        "pageLoads": 32,
-        "visits": 32
+        "pageLoads": 31,
+        "visits": 31
       },
       {
         "value": "MobileSafari",
@@ -224,8 +219,8 @@
     "userAgentOS": [
       {
         "value": "Linux",
-        "pageLoads": 797,
-        "visits": 783
+        "pageLoads": 798,
+        "visits": 784
       },
       {
         "value": "Windows",
@@ -244,8 +239,8 @@
       },
       {
         "value": "Unknown",
-        "pageLoads": 32,
-        "visits": 32
+        "pageLoads": 31,
+        "visits": 31
       },
       {
         "value": "iOS",
@@ -256,13 +251,13 @@
     "bot": [
       {
         "value": "1",
-        "pageLoads": 703,
-        "visits": 689
+        "pageLoads": 704,
+        "visits": 690
       },
       {
         "value": "0",
-        "pageLoads": 528,
-        "visits": 427
+        "pageLoads": 527,
+        "visits": 426
       }
     ],
     "navigationType": [

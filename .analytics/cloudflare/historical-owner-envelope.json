@@ -1,9 +1,9 @@
 {
   "schema": "DGB_HISTORICAL_OWNER_ENVELOPE_V1",
-  "generatedAt": "2026-12-03T18:35:39Z",
+  "generatedAt": "2026-12-03T19:27:33Z",
   "window": {
-    "start": "2026-09-04T18:35:39Z",
-    "end": "2026-12-03T18:35:39Z"
+    "start": "2026-09-04T19:27:33Z",
+    "end": "2026-12-03T19:27:33Z"
   },
   "knownOwnerFootprint": {
     "country": "US",
@@ -17,11 +17,11 @@
   },
   "interpretation": "Upper bound only: traffic outside this intersection is definitely not from the three known owner devices; traffic inside remains owner-compatible, not owner-proven.",
   "candidate": {
-    "pageLoads": 1970,
+    "pageLoads": 1960,
     "visits": 550,
     "byDevice": {
       "tablet": {
-        "pageLoads": 1970,
+        "pageLoads": 1960,
         "visits": 550
       }
     },
@@ -30,13 +30,13 @@
         "pageLoads": 280,
         "visits": 220
       },
-      "/index.html": {
-        "pageLoads": 20,
-        "visits": 0
-      },
       "/characters/": {
         "pageLoads": 30,
         "visits": 10
+      },
+      "/index.html": {
+        "pageLoads": 10,
+        "visits": 0
       },
       "/showroom/globe/audralia/": {
         "pageLoads": 40,
@@ -102,13 +102,13 @@
         "pageLoads": 40,
         "visits": 30
       },
-      "/products/on-your-side-ai/": {
-        "pageLoads": 30,
-        "visits": 0
-      },
       "/products/": {
         "pageLoads": 30,
         "visits": 10
+      },
+      "/products/on-your-side-ai/": {
+        "pageLoads": 30,
+        "visits": 0
       },
       "/products/archcoin/receivable/": {
         "pageLoads": 50,
@@ -173,7 +173,7 @@
         "visits": 200
       },
       "diamondgatebridge.com": {
-        "pageLoads": 1420,
+        "pageLoads": 1410,
         "visits": 0
       },
       "(none)": {

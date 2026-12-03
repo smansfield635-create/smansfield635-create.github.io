@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Gen3543: fixed, read-only diagnostic of the Gen3541 publication failure.
+// Gen3545: fixed, read-only diagnostic of the Gen3541 publication failure; independent staged and analytics release identities.
 // This command neither qualifies a release nor writes to a repository.
 import fs from 'node:fs';
 import os from 'node:os';
@@ -9,9 +9,11 @@ import {spawnSync} from 'node:child_process';
 import {createRequire} from 'node:module';
 import {pathToFileURL} from 'node:url';
 
-const OP='DOOR_EXPLORE_GEN3543_EXACT_ROUTED_DIAGNOSTIC_AND_CUSTODY_20261202_001';
+const OP='DOOR_EXPLORE_GEN3544_EXACT_ANALYTICS_MARKER_RECOVERY_20261202_001';
 const RELEASE='e4f2b61e3d48d407b9c072a6071458b7ea957f68';
-const GOVERNING='86f14ef34db873160c07a79a9569cda6371960e7';
+const GOVERNING='9d1ee140777d80bd1c4f6f8db05ee6cac55bc696';
+const LIVE_RELEASE='9d1ee140777d80bd1c4f6f8db05ee6cac55bc696', LIVE_SURFACE='analytics';
+const LIVE_MANIFEST='70ba90209591bdd320e7fe524f5474dc7f1c32b5e6785f2bea1928223569852b';
 const REPOSITORY='https://github.com/smansfield635-create/smansfield635-create.github.io.git';
 const PUBLIC='http://diamondgatebridge.com';
 const SURFACE='door-explore';
@@ -113,7 +115,14 @@ async function identity(base,stage){
   }
   return out;
 }
-function markerMatches(x){return x.markerObject.schema==='DGB_PUBLIC_RELEASE_MARKER_v3'&&x.markerObject.commit===RELEASE&&x.markerObject.surface===SURFACE&&x.markerObject.verificationManifestSha256===EXPECTED_MANIFEST;}
+function markerMatches(x,commit,surface,manifest){return x.markerObject.schema==='DGB_PUBLIC_RELEASE_MARKER_v3'&&x.markerObject.commit===commit&&x.markerObject.surface===surface&&x.markerObject.verificationManifestSha256===manifest;}
+function productsMatch(x){return Object.keys(x.products).length===Object.keys(PROTECTED).length&&Object.entries(PROTECTED).every(([file,blob])=>x.products[file]?.blob===blob&&x.products[file]?.matchesExactStagedFile===true&&x.products[file]?.sha256===x.products[file]?.expectedSha256);}
+function stableIdentity(before,after){return before.marker.sha256===after.marker.sha256&&Object.keys(PROTECTED).every(file=>before.products[file]?.sha256===after.products[file]?.sha256);}
+function verifyIdentityPair(pair){
+  requireTrue(markerMatches(pair.staged,RELEASE,SURFACE,EXPECTED_MANIFEST),'STAGED_RELEASE_MARKER_MISMATCH');
+  requireTrue(markerMatches(pair.public,LIVE_RELEASE,LIVE_SURFACE,LIVE_MANIFEST),'LIVE_ANALYTICS_RELEASE_MARKER_MISMATCH');
+  requireTrue(productsMatch(pair.staged)&&productsMatch(pair.public),'PROTECTED_RESPONSE_IDENTITY_MISMATCH');
+}
 async function pageCase({label,base,variant,browserFactory,runDeclaredInteractions,interactions,manifest,stage}){
   const browser=await browserFactory(),page=await browser.newPage(),responses=[],errors=[],failedRequests=[];
   try{
@@ -211,7 +220,7 @@ async function main(){
     const host=preflight.createLocalPublicationServer({stage,port:18782,surfaceId:SURFACE});server=host.server;
     await preflight.waitForLocalHttpServer({url:host.base+'/explore/',server});
     receipt.identity={staged:await identity(host.base,stage),public:await identity(PUBLIC,stage)};
-    requireTrue(markerMatches(receipt.identity.staged)&&markerMatches(receipt.identity.public),'LIVE_OR_STAGED_RELEASE_MARKER_MISMATCH');
+    verifyIdentityPair(receipt.identity);
     const dependency=await browserDependency(tmp,receipt);
     const factory=()=>verifier.launchSurfaceBrowser({...dependency,surfaceId:SURFACE,scenePolicy:manifest.runtime.sceneQualification});
     const observe=(label,base,variant)=>pageCase({label,base,variant,browserFactory:factory,runDeclaredInteractions:verifier.runDeclaredInteractions,interactions,manifest,stage});
@@ -228,6 +237,9 @@ async function main(){
       facts.publicSettledPass=settled.result.every(x=>x.ok);facts.publicReducedPass=reduced.result.every(x=>x.ok);
       facts.publicSettledDelta=settled.result[0]?.scrollEvidence?.delta;facts.publicReducedDelta=reduced.result[0]?.scrollEvidence?.delta;
     }
+    receipt.identityAfter={staged:await identity(host.base,stage),public:await identity(PUBLIC,stage)};
+    verifyIdentityPair(receipt.identityAfter);
+    requireTrue(stableIdentity(receipt.identity.staged,receipt.identityAfter.staged)&&stableIdentity(receipt.identity.public,receipt.identityAfter.public),'RELEASE_OR_PROTECTED_RESPONSE_CHANGED_DURING_CAPTURE');
     let disposition='CAUSE_UNPROVEN',finding='Inspect captured input, geometry, network identity and timing; no correction or release authority created.';
     if(productsDiffer.length||facts.networkByteMismatches.length){disposition='RESPONSE_IDENTITY_DIVERGENCE_OBSERVED';finding='Public decoded response identity differs from staged; causation requires identifying the affected behavioral dependency.';}
     else if(stagedPass&&!livePass&&live.lateDirectionalMovement&&live.actualTrustedArrowRight){disposition='LATE_DIRECTIONAL_MOVEMENT_OBSERVED';finding='Trusted public input produces directional motion after the canonical assertion fails; compare frame timing and controlled settled/reduced observations before correction.';}

@@ -1,9 +1,9 @@
 {
   "schema": "DGB_HISTORICAL_OWNER_ENVELOPE_V1",
-  "generatedAt": "2026-12-03T07:37:14Z",
+  "generatedAt": "2026-12-03T08:37:45Z",
   "window": {
-    "start": "2026-09-04T07:37:14Z",
-    "end": "2026-12-03T07:37:14Z"
+    "start": "2026-09-04T08:37:45Z",
+    "end": "2026-12-03T08:37:45Z"
   },
   "knownOwnerFootprint": {
     "country": "US",
@@ -17,17 +17,17 @@
   },
   "interpretation": "Upper bound only: traffic outside this intersection is definitely not from the three known owner devices; traffic inside remains owner-compatible, not owner-proven.",
   "candidate": {
-    "pageLoads": 2020,
+    "pageLoads": 2170,
     "visits": 590,
     "byDevice": {
       "tablet": {
-        "pageLoads": 2020,
+        "pageLoads": 2170,
         "visits": 590
       }
     },
     "byPath": {
       "/": {
-        "pageLoads": 310,
+        "pageLoads": 320,
         "visits": 250
       },
       "/index.html": {
@@ -47,7 +47,7 @@
         "visits": 20
       },
       "/showroom/globe/audralia/": {
-        "pageLoads": 40,
+        "pageLoads": 50,
         "visits": 10
       },
       "/door/canonical-object.html": {
@@ -55,7 +55,7 @@
         "visits": 0
       },
       "/showroom/globe/h-earth/awards/": {
-        "pageLoads": 460,
+        "pageLoads": 570,
         "visits": 0
       },
       "/showroom/story/invitation/": {
@@ -83,8 +83,12 @@
         "visits": 0
       },
       "/campaigns/consider-the-energy/": {
-        "pageLoads": 200,
+        "pageLoads": 220,
         "visits": 20
+      },
+      "/showroom/globe/h-earth/": {
+        "pageLoads": 50,
+        "visits": 10
       },
       "/showroom/globe/hearth/": {
         "pageLoads": 20,
@@ -118,10 +122,6 @@
         "pageLoads": 10,
         "visits": 0
       },
-      "/showroom/globe/h-earth/": {
-        "pageLoads": 40,
-        "visits": 10
-      },
       "/products/archcoin/contract/": {
         "pageLoads": 40,
         "visits": 0
@@ -151,7 +151,7 @@
         "visits": 120
       },
       "/analytics/": {
-        "pageLoads": 50,
+        "pageLoads": 40,
         "visits": 0
       },
       "/governance-bridge/governance/": {
@@ -173,7 +173,7 @@
         "visits": 230
       },
       "diamondgatebridge.com": {
-        "pageLoads": 1430,
+        "pageLoads": 1580,
         "visits": 0
       },
       "(none)": {

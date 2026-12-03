@@ -1,21 +1,21 @@
 {
   "schema": "DGB_CLOUDFLARE_RUM_COMPOSITION_V2",
-  "generatedAt": "2026-12-03T07:37:14Z",
+  "generatedAt": "2026-12-03T08:37:45Z",
   "window": {
-    "start": "2026-11-03T07:37:14Z",
-    "end": "2026-12-03T07:37:14Z"
+    "start": "2026-11-03T08:37:45Z",
+    "end": "2026-12-03T08:37:45Z"
   },
   "dimensions": {
     "requestPath": [
       {
         "value": "/analytics/",
-        "pageLoads": 609,
-        "visits": 609
+        "pageLoads": 599,
+        "visits": 599
       },
       {
         "value": "/showroom/globe/h-earth/",
-        "pageLoads": 150,
-        "visits": 100
+        "pageLoads": 180,
+        "visits": 90
       },
       {
         "value": "/products/education/personal-training/course.html",
@@ -34,8 +34,8 @@
       },
       {
         "value": "/",
-        "pageLoads": 45,
-        "visits": 45
+        "pageLoads": 54,
+        "visits": 54
       },
       {
         "value": "/nine-summits/universe/",
@@ -44,8 +44,8 @@
       },
       {
         "value": "/explore/",
-        "pageLoads": 29,
-        "visits": 29
+        "pageLoads": 31,
+        "visits": 31
       },
       {
         "value": "/about/",
@@ -108,16 +108,6 @@
         "visits": 3
       },
       {
-        "value": "/products/five-flags/",
-        "pageLoads": 2,
-        "visits": 2
-      },
-      {
-        "value": "/prototypes/abc-roofing/",
-        "pageLoads": 2,
-        "visits": 2
-      },
-      {
         "value": "/nine-summits-of-love/",
         "pageLoads": 2,
         "visits": 2
@@ -128,17 +118,22 @@
         "visits": 2
       },
       {
-        "value": "/coherence-diagnostic/",
-        "pageLoads": 2,
-        "visits": 2
-      },
-      {
         "value": "/laws/scientific-law/",
         "pageLoads": 2,
         "visits": 2
       },
       {
-        "value": "/site-guide/",
+        "value": "/products/five-flags/",
+        "pageLoads": 1,
+        "visits": 1
+      },
+      {
+        "value": "/prototypes/abc-roofing/",
+        "pageLoads": 1,
+        "visits": 1
+      },
+      {
+        "value": "/coherence-diagnostic/",
         "pageLoads": 1,
         "visits": 1
       },
@@ -156,12 +151,12 @@
     "refererHost": [
       {
         "value": "(none)",
-        "pageLoads": 1059,
-        "visits": 1059
+        "pageLoads": 1086,
+        "visits": 1086
       },
       {
         "value": "diamondgatebridge.com",
-        "pageLoads": 125,
+        "pageLoads": 115,
         "visits": 0
       },
       {
@@ -178,13 +173,13 @@
     "countryName": [
       {
         "value": "US",
-        "pageLoads": 1254,
-        "visits": 1139
+        "pageLoads": 1206,
+        "visits": 1091
       },
       {
         "value": "CN",
-        "pageLoads": 25,
-        "visits": 25
+        "pageLoads": 30,
+        "visits": 30
       },
       {
         "value": "CA",
@@ -200,30 +195,30 @@
     "deviceType": [
       {
         "value": "desktop",
-        "pageLoads": 1135,
-        "visits": 1031
+        "pageLoads": 1117,
+        "visits": 1003
       },
       {
         "value": "mobile",
-        "pageLoads": 125,
-        "visits": 124
+        "pageLoads": 130,
+        "visits": 129
       }
     ],
     "userAgentBrowser": [
       {
         "value": "ChromeHeadless",
-        "pageLoads": 703,
-        "visits": 689
+        "pageLoads": 693,
+        "visits": 679
       },
       {
         "value": "Chrome",
         "pageLoads": 235,
-        "visits": 205
+        "visits": 215
       },
       {
         "value": "ChromeMobile",
-        "pageLoads": 115,
-        "visits": 114
+        "pageLoads": 105,
+        "visits": 104
       },
       {
         "value": "Edge",
@@ -232,13 +227,13 @@
       },
       {
         "value": "Firefox",
-        "pageLoads": 69,
-        "visits": 39
+        "pageLoads": 71,
+        "visits": 41
       },
       {
         "value": "Unknown",
-        "pageLoads": 45,
-        "visits": 45
+        "pageLoads": 50,
+        "visits": 50
       },
       {
         "value": "MobileSafari",
@@ -254,13 +249,13 @@
     "userAgentOS": [
       {
         "value": "Linux",
-        "pageLoads": 837,
-        "visits": 823
+        "pageLoads": 797,
+        "visits": 783
       },
       {
         "value": "Windows",
-        "pageLoads": 205,
-        "visits": 125
+        "pageLoads": 247,
+        "visits": 147
       },
       {
         "value": "Android",
@@ -268,14 +263,14 @@
         "visits": 92
       },
       {
-        "value": "MacOSX",
-        "pageLoads": 53,
-        "visits": 53
+        "value": "Unknown",
+        "pageLoads": 50,
+        "visits": 50
       },
       {
-        "value": "Unknown",
-        "pageLoads": 45,
-        "visits": 45
+        "value": "MacOSX",
+        "pageLoads": 43,
+        "visits": 43
       },
       {
         "value": "iOS",
@@ -286,32 +281,32 @@
     "bot": [
       {
         "value": "1",
-        "pageLoads": 693,
-        "visits": 679
+        "pageLoads": 673,
+        "visits": 659
       },
       {
         "value": "0",
-        "pageLoads": 547,
-        "visits": 446
+        "pageLoads": 564,
+        "visits": 463
       }
     ],
     "navigationType": [
       {
         "value": "navigate",
-        "pageLoads": 1150,
-        "visits": 1125
+        "pageLoads": 1137,
+        "visits": 1112
       },
       {
         "value": "routing-apis",
-        "pageLoads": 90,
+        "pageLoads": 100,
         "visits": 0
       }
     ],
     "deliveryType": [
       {
         "value": "unknown",
-        "pageLoads": 1229,
-        "visits": 1124
+        "pageLoads": 1286,
+        "visits": 1171
       },
       {
         "value": "cache",
@@ -322,15 +317,15 @@
     "requestHost": [
       {
         "value": "diamondgatebridge.com",
-        "pageLoads": 1260,
-        "visits": 1145
+        "pageLoads": 1237,
+        "visits": 1142
       }
     ],
     "siteTag": [
       {
         "value": "2599e14d0b404cc095e40d92300679b7",
-        "pageLoads": 1270,
-        "visits": 1155
+        "pageLoads": 1247,
+        "visits": 1132
       }
     ]
   }

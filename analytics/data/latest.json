@@ -1,9 +1,9 @@
 {
   "schema": "DGB_PUBLIC_ANALYTICS_V1",
-  "generatedAt": "2026-12-04T17:24:22Z",
+  "generatedAt": "2026-12-04T18:29:33Z",
   "window30d": {
-    "start": "2026-11-04T17:24:22Z",
-    "end": "2026-12-04T17:24:22Z"
+    "start": "2026-11-04T18:29:33Z",
+    "end": "2026-12-04T18:29:33Z"
   },
   "daily": [
     {
@@ -40,11 +40,11 @@
     },
     {
       "date": "2026-11-13",
-      "pageLoads": 50
+      "pageLoads": 30
     },
     {
       "date": "2026-11-14",
-      "pageLoads": 70
+      "pageLoads": 60
     },
     {
       "date": "2026-11-15",
@@ -52,19 +52,19 @@
     },
     {
       "date": "2026-11-16",
-      "pageLoads": 10
+      "pageLoads": 0
     },
     {
       "date": "2026-11-17",
-      "pageLoads": 50
+      "pageLoads": 100
     },
     {
       "date": "2026-11-18",
-      "pageLoads": 40
+      "pageLoads": 100
     },
     {
       "date": "2026-11-19",
-      "pageLoads": 30
+      "pageLoads": 10
     },
     {
       "date": "2026-11-20",
@@ -84,19 +84,19 @@
     },
     {
       "date": "2026-11-24",
-      "pageLoads": 30
+      "pageLoads": 20
     },
     {
       "date": "2026-11-25",
-      "pageLoads": 40
+      "pageLoads": 0
     },
     {
       "date": "2026-11-26",
-      "pageLoads": 48
+      "pageLoads": 0
     },
     {
       "date": "2026-11-27",
-      "pageLoads": 23
+      "pageLoads": 5
     },
     {
       "date": "2026-11-28",
@@ -116,21 +116,21 @@
     },
     {
       "date": "2026-12-02",
-      "pageLoads": 44
+      "pageLoads": 40
     },
     {
       "date": "2026-12-03",
-      "pageLoads": 39
+      "pageLoads": 47
     },
     {
       "date": "2026-12-04",
-      "pageLoads": 17
+      "pageLoads": 18
     }
   ],
   "summary": {
-    "pageLoads": 1262,
-    "botPageLoads": 724,
-    "nonBotPageLoads": 538
+    "pageLoads": 1242,
+    "botPageLoads": 714,
+    "nonBotPageLoads": 528
   },
   "referrers": [
     {
@@ -157,23 +157,13 @@
   "topPages": [
     {
       "path": "/analytics/",
-      "pageLoads": 620,
-      "visits": 620
+      "pageLoads": 590,
+      "visits": 590
     },
     {
       "path": "/showroom/globe/h-earth/",
       "pageLoads": 180,
       "visits": 90
-    },
-    {
-      "path": "/products/education/personal-training/",
-      "pageLoads": 81,
-      "visits": 81
-    },
-    {
-      "path": "/products/education/personal-training/course.html",
-      "pageLoads": 81,
-      "visits": 81
     },
     {
       "path": "/nine-summits/generosity-harvest/",
@@ -189,6 +179,16 @@
       "path": "/explore/",
       "pageLoads": 31,
       "visits": 31
+    },
+    {
+      "path": "/products/education/personal-training/course.html",
+      "pageLoads": 21,
+      "visits": 21
+    },
+    {
+      "path": "/products/education/personal-training/",
+      "pageLoads": 21,
+      "visits": 21
     },
     {
       "path": "/nine-summits/universe/",

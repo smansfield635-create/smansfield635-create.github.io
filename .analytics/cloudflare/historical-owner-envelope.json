@@ -1,9 +1,9 @@
 {
   "schema": "DGB_HISTORICAL_OWNER_ENVELOPE_V1",
-  "generatedAt": "2026-12-04T03:29:45Z",
+  "generatedAt": "2026-12-04T04:27:10Z",
   "window": {
-    "start": "2026-09-05T03:29:45Z",
-    "end": "2026-12-04T03:29:45Z"
+    "start": "2026-09-05T04:27:10Z",
+    "end": "2026-12-04T04:27:10Z"
   },
   "knownOwnerFootprint": {
     "country": "US",
@@ -34,6 +34,10 @@
         "pageLoads": 270,
         "visits": 210
       },
+      "/index.html": {
+        "pageLoads": 10,
+        "visits": 0
+      },
       "/showroom/globe/audralia/": {
         "pageLoads": 40,
         "visits": 10
@@ -46,12 +50,12 @@
         "pageLoads": 10,
         "visits": 0
       },
-      "/index.html": {
+      "/door/canonical-object.html": {
         "pageLoads": 10,
         "visits": 0
       },
-      "/door/canonical-object.html": {
-        "pageLoads": 10,
+      "/showroom/globe/h-earth/awards/": {
+        "pageLoads": 460,
         "visits": 0
       },
       "/showroom/story/invitation/": {
@@ -68,10 +72,6 @@
       },
       "/laws/categories/reality/": {
         "pageLoads": 10,
-        "visits": 0
-      },
-      "/showroom/globe/h-earth/awards/": {
-        "pageLoads": 460,
         "visits": 0
       },
       "/build/": {
@@ -114,6 +114,10 @@
         "pageLoads": 10,
         "visits": 0
       },
+      "/showroom/globe/h-earth/": {
+        "pageLoads": 40,
+        "visits": 10
+      },
       "/products/archcoin/receivable/": {
         "pageLoads": 50,
         "visits": 0
@@ -129,10 +133,6 @@
       "/products/archcoin/allocation/": {
         "pageLoads": 10,
         "visits": 0
-      },
-      "/showroom/globe/h-earth/": {
-        "pageLoads": 40,
-        "visits": 10
       },
       "/analytics-owner-device/": {
         "pageLoads": 30,

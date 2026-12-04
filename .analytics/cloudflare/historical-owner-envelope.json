@@ -1,9 +1,9 @@
 {
   "schema": "DGB_HISTORICAL_OWNER_ENVELOPE_V1",
-  "generatedAt": "2026-12-04T06:35:24Z",
+  "generatedAt": "2026-12-04T07:27:33Z",
   "window": {
-    "start": "2026-09-05T06:35:24Z",
-    "end": "2026-12-04T06:35:24Z"
+    "start": "2026-09-05T07:27:33Z",
+    "end": "2026-12-04T07:27:33Z"
   },
   "knownOwnerFootprint": {
     "country": "US",
@@ -17,12 +17,12 @@
   },
   "interpretation": "Upper bound only: traffic outside this intersection is definitely not from the three known owner devices; traffic inside remains owner-compatible, not owner-proven.",
   "candidate": {
-    "pageLoads": 1950,
-    "visits": 540,
+    "pageLoads": 2100,
+    "visits": 530,
     "byDevice": {
       "tablet": {
-        "pageLoads": 1950,
-        "visits": 540
+        "pageLoads": 2100,
+        "visits": 530
       }
     },
     "byPath": {
@@ -79,28 +79,24 @@
         "visits": 0
       },
       "/campaigns/consider-the-energy/": {
-        "pageLoads": 200,
-        "visits": 20
-      },
-      "/showroom/globe/hearth/": {
-        "pageLoads": 20,
-        "visits": 0
+        "pageLoads": 280,
+        "visits": 10
       },
       "/showroom/globe/h-earth/diagnostic/": {
-        "pageLoads": 10,
+        "pageLoads": 100,
         "visits": 0
       },
       "/about/": {
         "pageLoads": 10,
         "visits": 0
       },
-      "/campaigns/rob/": {
-        "pageLoads": 10,
-        "visits": 0
-      },
       "/products/on-your-side-ai/native-chat/": {
         "pageLoads": 40,
         "visits": 30
+      },
+      "/campaigns/rob/": {
+        "pageLoads": 10,
+        "visits": 0
       },
       "/products/on-your-side-ai/": {
         "pageLoads": 30,
@@ -169,7 +165,7 @@
     },
     "byReferer": {
       "diamondgatebridge.com": {
-        "pageLoads": 1410,
+        "pageLoads": 1570,
         "visits": 0
       },
       "www.google.com": {
@@ -177,8 +173,8 @@
         "visits": 190
       },
       "(none)": {
-        "pageLoads": 350,
-        "visits": 350
+        "pageLoads": 340,
+        "visits": 340
       }
     }
   }

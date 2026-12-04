@@ -21048,50 +21048,6 @@
       "scopeHash": "83d806e4985e80837ebb9aa0ee2146f1afcfa10fd8a31cc8d3cb00b5c932757f",
       "state": "ADMITTED_LOCKED"
     },
-    "8416bb78c4834a30e95a061560d396381535d7400e2be96245c4fe883076e00b": {
-      "authorityProvenance": {
-        "authorityIdentity": {
-          "governingHead": "588095f192efe6876b40d0a70df6f4ab370058de",
-          "lockGeneration": 3557,
-          "lockScope": "NINE_SUMMITS:GENEROSITY_HARVEST:ENVIRONMENTAL_VITALITY:RABBIT_REORIENTATION_CLOUD_DRIFT",
-          "operationId": "DGB_HARVEST_GROUNDED_STEERING_FULL_PATCH_20261203_001",
-          "procedureLocatorDigest": "daf52edfbc6e090dfc62f38b7e207557891720d3960144ca685f3f5f17c06cc7",
-          "requestDigest": "9328eff09392790fe4911a52379bd6a3025c1173558ac699ed9c033b411fe0c2",
-          "scopeHash": "8416bb78c4834a30e95a061560d396381535d7400e2be96245c4fe883076e00b"
-        },
-        "bindingDigest": "5c9d87fcdaec4d54d8680bc102fee6f4d7a9047d5c170b4cb372c5211bb40956",
-        "invocation": {
-          "commentAuthorAssociation": "OWNER",
-          "commentAuthorLogin": "smansfield635-create",
-          "commentBodySha256": "b36a762bddcf037b29032088d89ad607b0623d20ef84d002b62be204ed432221",
-          "commentId": 7395316512,
-          "dispatchActorLogin": "github-actions[bot]",
-          "eventAction": "dispatched",
-          "eventName": "workflow_dispatch",
-          "issueNumber": 7163,
-          "marker": "CANONICAL_OPERATION_INTAKE_REQUEST_V1",
-          "repository": "smansfield635-create/smansfield635-create.github.io",
-          "schema": "REPOSITORY_OPERATION_AUTHORITY_INVOCATION_v1",
-          "workflowRef": "smansfield635-create/smansfield635-create.github.io/.github/workflows/canonical-operation-intake-transport-v1.yml@refs/heads/main",
-          "workflowRunAttempt": 1,
-          "workflowRunId": 47225648260,
-          "workflowSha": "43ff08c4126b00bfcb069501b959eec19eb54239"
-        },
-        "lineageAnchorCommitSha": "358ddae055a3ff2dbddcaf859e88a4117974ba49",
-        "origin": "CANONICAL_INTAKE",
-        "schema": "REPOSITORY_OPERATION_AUTHORITY_PROVENANCE_v1"
-      },
-      "governingHead": "588095f192efe6876b40d0a70df6f4ab370058de",
-      "lockGeneration": 3557,
-      "lockScope": "NINE_SUMMITS:GENEROSITY_HARVEST:ENVIRONMENTAL_VITALITY:RABBIT_REORIENTATION_CLOUD_DRIFT",
-      "operationId": "DGB_HARVEST_GROUNDED_STEERING_FULL_PATCH_20261203_001",
-      "procedureLocatorDigest": "daf52edfbc6e090dfc62f38b7e207557891720d3960144ca685f3f5f17c06cc7",
-      "released": false,
-      "requestDigest": "9328eff09392790fe4911a52379bd6a3025c1173558ac699ed9c033b411fe0c2",
-      "schema": "REPOSITORY_OPERATION_LOCK_v1",
-      "scopeHash": "8416bb78c4834a30e95a061560d396381535d7400e2be96245c4fe883076e00b",
-      "state": "ADMITTED_LOCKED"
-    },
     "8451b2b7d1af1f48c4ebc4821c5dcaf321af073260b2667573241950e520fad5": {
       "governingHead": "aa4b79c78fc259a5ac2eac32e7e9e040444d6da5",
       "lockGeneration": 934,
@@ -118755,6 +118711,51 @@
       "procedureLocatorDigest": "02e7e3dfedd74ff4c17d5aacd90e2bdbda8557c9be4ffc7466c0c76a220d4740",
       "released": true,
       "requestDigest": "ea520d1c330d40e4af4f06245a9273a51ab296e92ad5a8f502add32d02d3e006",
+      "schema": "REPOSITORY_OPERATION_LOCK_v1",
+      "scopeHash": "8416bb78c4834a30e95a061560d396381535d7400e2be96245c4fe883076e00b",
+      "state": "TERMINAL",
+      "terminalDisposition": "WITHDRAWN"
+    },
+    {
+      "authorityProvenance": {
+        "authorityIdentity": {
+          "governingHead": "588095f192efe6876b40d0a70df6f4ab370058de",
+          "lockGeneration": 3557,
+          "lockScope": "NINE_SUMMITS:GENEROSITY_HARVEST:ENVIRONMENTAL_VITALITY:RABBIT_REORIENTATION_CLOUD_DRIFT",
+          "operationId": "DGB_HARVEST_GROUNDED_STEERING_FULL_PATCH_20261203_001",
+          "procedureLocatorDigest": "daf52edfbc6e090dfc62f38b7e207557891720d3960144ca685f3f5f17c06cc7",
+          "requestDigest": "9328eff09392790fe4911a52379bd6a3025c1173558ac699ed9c033b411fe0c2",
+          "scopeHash": "8416bb78c4834a30e95a061560d396381535d7400e2be96245c4fe883076e00b"
+        },
+        "bindingDigest": "5c9d87fcdaec4d54d8680bc102fee6f4d7a9047d5c170b4cb372c5211bb40956",
+        "invocation": {
+          "commentAuthorAssociation": "OWNER",
+          "commentAuthorLogin": "smansfield635-create",
+          "commentBodySha256": "b36a762bddcf037b29032088d89ad607b0623d20ef84d002b62be204ed432221",
+          "commentId": 7395316512,
+          "dispatchActorLogin": "github-actions[bot]",
+          "eventAction": "dispatched",
+          "eventName": "workflow_dispatch",
+          "issueNumber": 7163,
+          "marker": "CANONICAL_OPERATION_INTAKE_REQUEST_V1",
+          "repository": "smansfield635-create/smansfield635-create.github.io",
+          "schema": "REPOSITORY_OPERATION_AUTHORITY_INVOCATION_v1",
+          "workflowRef": "smansfield635-create/smansfield635-create.github.io/.github/workflows/canonical-operation-intake-transport-v1.yml@refs/heads/main",
+          "workflowRunAttempt": 1,
+          "workflowRunId": 47225648260,
+          "workflowSha": "43ff08c4126b00bfcb069501b959eec19eb54239"
+        },
+        "lineageAnchorCommitSha": "358ddae055a3ff2dbddcaf859e88a4117974ba49",
+        "origin": "CANONICAL_INTAKE",
+        "schema": "REPOSITORY_OPERATION_AUTHORITY_PROVENANCE_v1"
+      },
+      "governingHead": "588095f192efe6876b40d0a70df6f4ab370058de",
+      "lockGeneration": 3557,
+      "lockScope": "NINE_SUMMITS:GENEROSITY_HARVEST:ENVIRONMENTAL_VITALITY:RABBIT_REORIENTATION_CLOUD_DRIFT",
+      "operationId": "DGB_HARVEST_GROUNDED_STEERING_FULL_PATCH_20261203_001",
+      "procedureLocatorDigest": "daf52edfbc6e090dfc62f38b7e207557891720d3960144ca685f3f5f17c06cc7",
+      "released": true,
+      "requestDigest": "9328eff09392790fe4911a52379bd6a3025c1173558ac699ed9c033b411fe0c2",
       "schema": "REPOSITORY_OPERATION_LOCK_v1",
       "scopeHash": "8416bb78c4834a30e95a061560d396381535d7400e2be96245c4fe883076e00b",
       "state": "TERMINAL",

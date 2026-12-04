@@ -1,9 +1,9 @@
 {
   "schema": "DGB_HISTORICAL_OWNER_ENVELOPE_V1",
-  "generatedAt": "2026-12-04T01:13:42Z",
+  "generatedAt": "2026-12-04T01:41:55Z",
   "window": {
-    "start": "2026-09-05T01:13:42Z",
-    "end": "2026-12-04T01:13:42Z"
+    "start": "2026-09-05T01:41:55Z",
+    "end": "2026-12-04T01:41:55Z"
   },
   "knownOwnerFootprint": {
     "country": "US",
@@ -17,17 +17,17 @@
   },
   "interpretation": "Upper bound only: traffic outside this intersection is definitely not from the three known owner devices; traffic inside remains owner-compatible, not owner-proven.",
   "candidate": {
-    "pageLoads": 1960,
-    "visits": 540,
+    "pageLoads": 1950,
+    "visits": 530,
     "byDevice": {
       "tablet": {
-        "pageLoads": 1960,
-        "visits": 540
+        "pageLoads": 1950,
+        "visits": 530
       }
     },
     "byPath": {
       "/": {
-        "pageLoads": 280,
+        "pageLoads": 270,
         "visits": 210
       },
       "/characters/": {
@@ -35,7 +35,7 @@
         "visits": 10
       },
       "/showroom/globe/audralia/": {
-        "pageLoads": 20,
+        "pageLoads": 40,
         "visits": 10
       },
       "/prelude/": {
@@ -128,18 +128,18 @@
       },
       "/showroom/globe/h-earth/": {
         "pageLoads": 40,
-        "visits": 10
+        "visits": 0
       },
       "/products/education/": {
-        "pageLoads": 250,
+        "pageLoads": 260,
         "visits": 70
       },
       "/analytics-owner-device/": {
         "pageLoads": 30,
         "visits": 30
       },
-      "/analytics/": {
-        "pageLoads": 80,
+      "/meet-sean-mansfield/": {
+        "pageLoads": 10,
         "visits": 0
       },
       "/home/": {
@@ -152,6 +152,10 @@
       },
       "/governance-bridge/governance/": {
         "pageLoads": 20,
+        "visits": 0
+      },
+      "/analytics/": {
+        "pageLoads": 40,
         "visits": 0
       },
       "/prototypes/abc-roofing/": {
@@ -173,8 +177,8 @@
         "visits": 0
       },
       "(none)": {
-        "pageLoads": 350,
-        "visits": 350
+        "pageLoads": 340,
+        "visits": 340
       }
     }
   }

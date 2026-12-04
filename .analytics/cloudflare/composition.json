@@ -1,21 +1,31 @@
 {
   "schema": "DGB_CLOUDFLARE_RUM_COMPOSITION_V2",
-  "generatedAt": "2026-12-04T18:29:33Z",
+  "generatedAt": "2026-12-04T19:24:33Z",
   "window": {
-    "start": "2026-11-04T18:29:33Z",
-    "end": "2026-12-04T18:29:33Z"
+    "start": "2026-11-04T19:24:33Z",
+    "end": "2026-12-04T19:24:33Z"
   },
   "dimensions": {
     "requestPath": [
       {
         "value": "/analytics/",
-        "pageLoads": 590,
-        "visits": 590
+        "pageLoads": 620,
+        "visits": 620
       },
       {
         "value": "/showroom/globe/h-earth/",
         "pageLoads": 180,
         "visits": 90
+      },
+      {
+        "value": "/products/education/personal-training/",
+        "pageLoads": 81,
+        "visits": 81
+      },
+      {
+        "value": "/products/education/personal-training/course.html",
+        "pageLoads": 81,
+        "visits": 81
       },
       {
         "value": "/nine-summits/generosity-harvest/",
@@ -33,24 +43,9 @@
         "visits": 31
       },
       {
-        "value": "/products/education/personal-training/course.html",
-        "pageLoads": 21,
-        "visits": 21
-      },
-      {
-        "value": "/products/education/personal-training/",
-        "pageLoads": 21,
-        "visits": 21
-      },
-      {
         "value": "/nine-summits/universe/",
         "pageLoads": 21,
         "visits": 21
-      },
-      {
-        "value": "/showroom/globe/earth/",
-        "pageLoads": 10,
-        "visits": 10
       },
       {
         "value": "/about/",
@@ -59,6 +54,11 @@
       },
       {
         "value": "/characters/",
+        "pageLoads": 10,
+        "visits": 10
+      },
+      {
+        "value": "/showroom/globe/earth/",
         "pageLoads": 10,
         "visits": 10
       },
@@ -177,8 +177,8 @@
     "userAgentBrowser": [
       {
         "value": "ChromeHeadless",
-        "pageLoads": 674,
-        "visits": 660
+        "pageLoads": 714,
+        "visits": 700
       },
       {
         "value": "Chrome",
@@ -197,8 +197,8 @@
       },
       {
         "value": "Firefox",
-        "pageLoads": 51,
-        "visits": 21
+        "pageLoads": 61,
+        "visits": 31
       },
       {
         "value": "Unknown",
@@ -268,7 +268,7 @@
       },
       {
         "value": "routing-apis",
-        "pageLoads": 80,
+        "pageLoads": 90,
         "visits": 0
       }
     ],

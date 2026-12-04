@@ -1,9 +1,9 @@
 {
   "schema": "DGB_PUBLIC_ANALYTICS_V1",
-  "generatedAt": "2026-12-04T18:29:33Z",
+  "generatedAt": "2026-12-04T19:24:33Z",
   "window30d": {
-    "start": "2026-11-04T18:29:33Z",
-    "end": "2026-12-04T18:29:33Z"
+    "start": "2026-11-04T19:24:33Z",
+    "end": "2026-12-04T19:24:33Z"
   },
   "daily": [
     {
@@ -44,7 +44,7 @@
     },
     {
       "date": "2026-11-14",
-      "pageLoads": 60
+      "pageLoads": 70
     },
     {
       "date": "2026-11-15",
@@ -52,19 +52,19 @@
     },
     {
       "date": "2026-11-16",
-      "pageLoads": 0
+      "pageLoads": 10
     },
     {
       "date": "2026-11-17",
-      "pageLoads": 100
+      "pageLoads": 50
     },
     {
       "date": "2026-11-18",
-      "pageLoads": 100
+      "pageLoads": 40
     },
     {
       "date": "2026-11-19",
-      "pageLoads": 10
+      "pageLoads": 30
     },
     {
       "date": "2026-11-20",
@@ -84,19 +84,19 @@
     },
     {
       "date": "2026-11-24",
-      "pageLoads": 20
+      "pageLoads": 30
     },
     {
       "date": "2026-11-25",
-      "pageLoads": 0
+      "pageLoads": 40
     },
     {
       "date": "2026-11-26",
-      "pageLoads": 0
+      "pageLoads": 46
     },
     {
       "date": "2026-11-27",
-      "pageLoads": 5
+      "pageLoads": 23
     },
     {
       "date": "2026-11-28",
@@ -116,15 +116,15 @@
     },
     {
       "date": "2026-12-02",
-      "pageLoads": 40
+      "pageLoads": 44
     },
     {
       "date": "2026-12-03",
-      "pageLoads": 47
+      "pageLoads": 39
     },
     {
       "date": "2026-12-04",
-      "pageLoads": 18
+      "pageLoads": 19
     }
   ],
   "summary": {
@@ -157,13 +157,23 @@
   "topPages": [
     {
       "path": "/analytics/",
-      "pageLoads": 590,
-      "visits": 590
+      "pageLoads": 620,
+      "visits": 620
     },
     {
       "path": "/showroom/globe/h-earth/",
       "pageLoads": 180,
       "visits": 90
+    },
+    {
+      "path": "/products/education/personal-training/",
+      "pageLoads": 81,
+      "visits": 81
+    },
+    {
+      "path": "/products/education/personal-training/course.html",
+      "pageLoads": 81,
+      "visits": 81
     },
     {
       "path": "/nine-summits/generosity-harvest/",
@@ -179,16 +189,6 @@
       "path": "/explore/",
       "pageLoads": 31,
       "visits": 31
-    },
-    {
-      "path": "/products/education/personal-training/course.html",
-      "pageLoads": 21,
-      "visits": 21
-    },
-    {
-      "path": "/products/education/personal-training/",
-      "pageLoads": 21,
-      "visits": 21
     },
     {
       "path": "/nine-summits/universe/",

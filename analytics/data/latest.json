@@ -1,9 +1,9 @@
 {
   "schema": "DGB_PUBLIC_ANALYTICS_V1",
-  "generatedAt": "2026-12-04T14:26:49Z",
+  "generatedAt": "2026-12-04T15:26:07Z",
   "window30d": {
-    "start": "2026-11-04T14:26:49Z",
-    "end": "2026-12-04T14:26:49Z"
+    "start": "2026-11-04T15:26:07Z",
+    "end": "2026-12-04T15:26:07Z"
   },
   "daily": [
     {
@@ -40,7 +40,7 @@
     },
     {
       "date": "2026-11-13",
-      "pageLoads": 30
+      "pageLoads": 60
     },
     {
       "date": "2026-11-14",
@@ -76,11 +76,11 @@
     },
     {
       "date": "2026-11-22",
-      "pageLoads": 40
+      "pageLoads": 50
     },
     {
       "date": "2026-11-23",
-      "pageLoads": 30
+      "pageLoads": 40
     },
     {
       "date": "2026-11-24",
@@ -92,7 +92,7 @@
     },
     {
       "date": "2026-11-26",
-      "pageLoads": 31
+      "pageLoads": 30
     },
     {
       "date": "2026-11-27",
@@ -124,29 +124,29 @@
     },
     {
       "date": "2026-12-04",
-      "pageLoads": 14
+      "pageLoads": 15
     }
   ],
   "summary": {
-    "pageLoads": 1242,
-    "botPageLoads": 714,
+    "pageLoads": 1232,
+    "botPageLoads": 704,
     "nonBotPageLoads": 528
   },
   "referrers": [
     {
       "host": "(none)",
-      "pageLoads": 1081,
-      "visits": 1081
+      "pageLoads": 1071,
+      "visits": 1071
     },
     {
       "host": "diamondgatebridge.com",
-      "pageLoads": 115,
+      "pageLoads": 125,
       "visits": 0
     },
     {
       "host": "bing.com",
-      "pageLoads": 43,
-      "visits": 43
+      "pageLoads": 53,
+      "visits": 53
     },
     {
       "host": "www.google.com",
@@ -157,28 +157,28 @@
   "topPages": [
     {
       "path": "/analytics/",
-      "pageLoads": 620,
-      "visits": 620
+      "pageLoads": 590,
+      "visits": 590
     },
     {
       "path": "/showroom/globe/h-earth/",
-      "pageLoads": 180,
-      "visits": 90
+      "pageLoads": 200,
+      "visits": 100
     },
     {
       "path": "/products/education/personal-training/course.html",
-      "pageLoads": 81,
-      "visits": 81
-    },
-    {
-      "path": "/products/education/personal-training/",
-      "pageLoads": 81,
-      "visits": 81
+      "pageLoads": 101,
+      "visits": 101
     },
     {
       "path": "/nine-summits/generosity-harvest/",
       "pageLoads": 68,
       "visits": 54
+    },
+    {
+      "path": "/products/education/personal-training/",
+      "pageLoads": 51,
+      "visits": 51
     },
     {
       "path": "/",

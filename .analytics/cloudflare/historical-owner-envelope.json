@@ -1,9 +1,9 @@
 {
   "schema": "DGB_HISTORICAL_OWNER_ENVELOPE_V1",
-  "generatedAt": "2026-12-04T22:25:32Z",
+  "generatedAt": "2026-12-04T23:24:40Z",
   "window": {
-    "start": "2026-09-05T22:25:32Z",
-    "end": "2026-12-04T22:25:32Z"
+    "start": "2026-09-05T23:24:40Z",
+    "end": "2026-12-04T23:24:40Z"
   },
   "knownOwnerFootprint": {
     "country": "US",
@@ -172,13 +172,13 @@
         "pageLoads": 190,
         "visits": 190
       },
-      "(none)": {
-        "pageLoads": 350,
-        "visits": 350
-      },
       "diamondgatebridge.com": {
         "pageLoads": 1400,
         "visits": 0
+      },
+      "(none)": {
+        "pageLoads": 350,
+        "visits": 350
       }
     }
   }

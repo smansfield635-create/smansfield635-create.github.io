@@ -1,9 +1,9 @@
 {
   "schema": "DGB_HISTORICAL_OWNER_ENVELOPE_V1",
-  "generatedAt": "2026-12-04T15:26:07Z",
+  "generatedAt": "2026-12-04T16:26:10Z",
   "window": {
-    "start": "2026-09-05T15:26:07Z",
-    "end": "2026-12-04T15:26:07Z"
+    "start": "2026-09-05T16:26:10Z",
+    "end": "2026-12-04T16:26:10Z"
   },
   "knownOwnerFootprint": {
     "country": "US",
@@ -17,12 +17,12 @@
   },
   "interpretation": "Upper bound only: traffic outside this intersection is definitely not from the three known owner devices; traffic inside remains owner-compatible, not owner-proven.",
   "candidate": {
-    "pageLoads": 1950,
-    "visits": 540,
+    "pageLoads": 1870,
+    "visits": 470,
     "byDevice": {
       "tablet": {
-        "pageLoads": 1950,
-        "visits": 540
+        "pageLoads": 1870,
+        "visits": 470
       }
     },
     "byPath": {
@@ -31,8 +31,8 @@
         "visits": 10
       },
       "/": {
-        "pageLoads": 270,
-        "visits": 210
+        "pageLoads": 240,
+        "visits": 180
       },
       "/index.html": {
         "pageLoads": 10,
@@ -94,13 +94,13 @@
         "pageLoads": 10,
         "visits": 0
       },
-      "/products/on-your-side-ai/native-chat/": {
-        "pageLoads": 40,
-        "visits": 30
-      },
       "/campaigns/rob/": {
         "pageLoads": 10,
         "visits": 0
+      },
+      "/products/on-your-side-ai/native-chat/": {
+        "pageLoads": 40,
+        "visits": 30
       },
       "/products/on-your-side-ai/": {
         "pageLoads": 30,
@@ -123,8 +123,8 @@
         "visits": 10
       },
       "/products/education/": {
-        "pageLoads": 260,
-        "visits": 70
+        "pageLoads": 250,
+        "visits": 60
       },
       "/products/archcoin/contract/": {
         "pageLoads": 40,
@@ -142,13 +142,9 @@
         "pageLoads": 10,
         "visits": 0
       },
-      "/home/": {
-        "pageLoads": 10,
-        "visits": 10
-      },
       "/governance-bridge/": {
-        "pageLoads": 150,
-        "visits": 120
+        "pageLoads": 130,
+        "visits": 100
       },
       "/analytics/": {
         "pageLoads": 40,
@@ -161,24 +157,20 @@
       "/prototypes/abc-roofing/": {
         "pageLoads": 10,
         "visits": 10
-      },
-      "/about-this-underdog/": {
-        "pageLoads": 10,
-        "visits": 0
       }
     },
     "byReferer": {
       "diamondgatebridge.com": {
-        "pageLoads": 1410,
+        "pageLoads": 1400,
         "visits": 0
       },
       "www.google.com": {
-        "pageLoads": 190,
-        "visits": 190
+        "pageLoads": 160,
+        "visits": 160
       },
       "(none)": {
-        "pageLoads": 350,
-        "visits": 350
+        "pageLoads": 310,
+        "visits": 310
       }
     }
   }

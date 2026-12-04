@@ -1,9 +1,9 @@
 {
   "schema": "DGB_CLOUDFLARE_RUM_COMPOSITION_V2",
-  "generatedAt": "2026-12-04T11:24:39Z",
+  "generatedAt": "2026-12-04T12:32:28Z",
   "window": {
-    "start": "2026-11-04T11:24:39Z",
-    "end": "2026-12-04T11:24:39Z"
+    "start": "2026-11-04T12:32:28Z",
+    "end": "2026-12-04T12:32:28Z"
   },
   "dimensions": {
     "requestPath": [
@@ -219,8 +219,8 @@
     "userAgentOS": [
       {
         "value": "Linux",
-        "pageLoads": 768,
-        "visits": 754
+        "pageLoads": 808,
+        "visits": 794
       },
       {
         "value": "Windows",
@@ -263,12 +263,12 @@
     "navigationType": [
       {
         "value": "navigate",
-        "pageLoads": 1162,
-        "visits": 1137
+        "pageLoads": 1152,
+        "visits": 1127
       },
       {
         "value": "routing-apis",
-        "pageLoads": 80,
+        "pageLoads": 90,
         "visits": 0
       }
     ],
@@ -288,7 +288,7 @@
       {
         "value": "diamondgatebridge.com",
         "pageLoads": 1242,
-        "visits": 1137
+        "visits": 1127
       }
     ],
     "siteTag": [

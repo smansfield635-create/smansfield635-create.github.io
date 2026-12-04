@@ -1,9 +1,9 @@
 {
   "schema": "DGB_PUBLIC_ANALYTICS_V1",
-  "generatedAt": "2026-12-04T16:26:10Z",
+  "generatedAt": "2026-12-04T17:24:22Z",
   "window30d": {
-    "start": "2026-11-04T16:26:10Z",
-    "end": "2026-12-04T16:26:10Z"
+    "start": "2026-11-04T17:24:22Z",
+    "end": "2026-12-04T17:24:22Z"
   },
   "daily": [
     {
@@ -40,7 +40,7 @@
     },
     {
       "date": "2026-11-13",
-      "pageLoads": 20
+      "pageLoads": 50
     },
     {
       "date": "2026-11-14",
@@ -48,11 +48,11 @@
     },
     {
       "date": "2026-11-15",
-      "pageLoads": 20
+      "pageLoads": 30
     },
     {
       "date": "2026-11-16",
-      "pageLoads": 30
+      "pageLoads": 10
     },
     {
       "date": "2026-11-17",
@@ -80,11 +80,11 @@
     },
     {
       "date": "2026-11-23",
-      "pageLoads": 40
+      "pageLoads": 30
     },
     {
       "date": "2026-11-24",
-      "pageLoads": 10
+      "pageLoads": 30
     },
     {
       "date": "2026-11-25",
@@ -92,7 +92,7 @@
     },
     {
       "date": "2026-11-26",
-      "pageLoads": 39
+      "pageLoads": 48
     },
     {
       "date": "2026-11-27",
@@ -124,19 +124,19 @@
     },
     {
       "date": "2026-12-04",
-      "pageLoads": 16
+      "pageLoads": 17
     }
   ],
   "summary": {
-    "pageLoads": 1252,
-    "botPageLoads": 694,
-    "nonBotPageLoads": 558
+    "pageLoads": 1262,
+    "botPageLoads": 724,
+    "nonBotPageLoads": 538
   },
   "referrers": [
     {
       "host": "(none)",
-      "pageLoads": 1071,
-      "visits": 1071
+      "pageLoads": 1081,
+      "visits": 1081
     },
     {
       "host": "diamondgatebridge.com",
@@ -157,21 +157,21 @@
   "topPages": [
     {
       "path": "/analytics/",
-      "pageLoads": 610,
-      "visits": 610
+      "pageLoads": 620,
+      "visits": 620
     },
     {
       "path": "/showroom/globe/h-earth/",
-      "pageLoads": 190,
+      "pageLoads": 180,
       "visits": 90
     },
     {
-      "path": "/products/education/personal-training/course.html",
+      "path": "/products/education/personal-training/",
       "pageLoads": 81,
       "visits": 81
     },
     {
-      "path": "/products/education/personal-training/",
+      "path": "/products/education/personal-training/course.html",
       "pageLoads": 81,
       "visits": 81
     },

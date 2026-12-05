@@ -1,20 +1,20 @@
 {
   "schema": "DGB_CLOUDFLARE_RUM_COMPOSITION_V2",
-  "generatedAt": "2026-12-05T04:26:46Z",
+  "generatedAt": "2026-12-05T05:25:16Z",
   "window": {
-    "start": "2026-11-05T04:26:46Z",
-    "end": "2026-12-05T04:26:46Z"
+    "start": "2026-11-05T05:25:16Z",
+    "end": "2026-12-05T05:25:16Z"
   },
   "dimensions": {
     "requestPath": [
       {
         "value": "/analytics/",
-        "pageLoads": 600,
-        "visits": 600
+        "pageLoads": 630,
+        "visits": 630
       },
       {
         "value": "/showroom/globe/h-earth/",
-        "pageLoads": 180,
+        "pageLoads": 170,
         "visits": 90
       },
       {

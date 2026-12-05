@@ -1,9 +1,9 @@
 {
   "schema": "DGB_PUBLIC_ANALYTICS_V1",
-  "generatedAt": "2026-12-05T16:25:05Z",
+  "generatedAt": "2026-12-05T17:24:27Z",
   "window30d": {
-    "start": "2026-11-05T16:25:05Z",
-    "end": "2026-12-05T16:25:05Z"
+    "start": "2026-11-05T17:24:27Z",
+    "end": "2026-12-05T17:24:27Z"
   },
   "daily": [
     {
@@ -92,7 +92,7 @@
     },
     {
       "date": "2026-11-27",
-      "pageLoads": 17
+      "pageLoads": 16
     },
     {
       "date": "2026-11-28",
@@ -124,29 +124,29 @@
     },
     {
       "date": "2026-12-05",
-      "pageLoads": 16
+      "pageLoads": 18
     }
   ],
   "summary": {
-    "pageLoads": 1121,
+    "pageLoads": 1112,
     "botPageLoads": 694,
-    "nonBotPageLoads": 427
+    "nonBotPageLoads": 418
   },
   "referrers": [
     {
       "host": "(none)",
-      "pageLoads": 960,
-      "visits": 960
+      "pageLoads": 951,
+      "visits": 951
     },
     {
       "host": "diamondgatebridge.com",
-      "pageLoads": 115,
+      "pageLoads": 125,
       "visits": 0
     },
     {
       "host": "bing.com",
-      "pageLoads": 43,
-      "visits": 43
+      "pageLoads": 53,
+      "visits": 53
     },
     {
       "host": "www.google.com",
@@ -162,8 +162,8 @@
     },
     {
       "path": "/showroom/globe/h-earth/",
-      "pageLoads": 180,
-      "visits": 90
+      "pageLoads": 181,
+      "visits": 91
     },
     {
       "path": "/nine-summits/generosity-harvest/",
@@ -181,14 +181,14 @@
       "visits": 31
     },
     {
-      "path": "/products/education/personal-training/",
-      "pageLoads": 31,
-      "visits": 31
-    },
-    {
       "path": "/explore/",
       "pageLoads": 30,
       "visits": 30
+    },
+    {
+      "path": "/products/education/personal-training/",
+      "pageLoads": 21,
+      "visits": 21
     },
     {
       "path": "/nine-summits/universe/",

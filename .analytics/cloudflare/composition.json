@@ -1,31 +1,31 @@
 {
   "schema": "DGB_CLOUDFLARE_RUM_COMPOSITION_V2",
-  "generatedAt": "2026-12-05T11:24:51Z",
+  "generatedAt": "2026-12-05T12:29:48Z",
   "window": {
-    "start": "2026-11-05T11:24:51Z",
-    "end": "2026-12-05T11:24:51Z"
+    "start": "2026-11-05T12:29:48Z",
+    "end": "2026-12-05T12:29:48Z"
   },
   "dimensions": {
     "requestPath": [
       {
         "value": "/analytics/",
-        "pageLoads": 570,
-        "visits": 570
+        "pageLoads": 600,
+        "visits": 600
       },
       {
         "value": "/showroom/globe/h-earth/",
-        "pageLoads": 160,
-        "visits": 80
-      },
-      {
-        "value": "/",
-        "pageLoads": 75,
-        "visits": 65
+        "pageLoads": 180,
+        "visits": 90
       },
       {
         "value": "/nine-summits/generosity-harvest/",
         "pageLoads": 68,
         "visits": 54
+      },
+      {
+        "value": "/",
+        "pageLoads": 45,
+        "visits": 45
       },
       {
         "value": "/products/education/personal-training/course.html",
@@ -48,17 +48,17 @@
         "visits": 21
       },
       {
-        "value": "/door/",
-        "pageLoads": 20,
-        "visits": 0
-      },
-      {
         "value": "/showroom/globe/earth/",
         "pageLoads": 10,
         "visits": 10
       },
       {
-        "value": "/laws/test/",
+        "value": "/about/",
+        "pageLoads": 10,
+        "visits": 10
+      },
+      {
+        "value": "/characters/",
         "pageLoads": 10,
         "visits": 10
       },
@@ -121,18 +121,18 @@
     "refererHost": [
       {
         "value": "(none)",
-        "pageLoads": 920,
-        "visits": 920
+        "pageLoads": 960,
+        "visits": 960
       },
       {
         "value": "diamondgatebridge.com",
-        "pageLoads": 105,
+        "pageLoads": 115,
         "visits": 0
       },
       {
         "value": "bing.com",
-        "pageLoads": 53,
-        "visits": 53
+        "pageLoads": 43,
+        "visits": 43
       },
       {
         "value": "www.google.com",
@@ -144,7 +144,7 @@
       {
         "value": "US",
         "pageLoads": 1097,
-        "visits": 952
+        "visits": 982
       },
       {
         "value": "CN",
@@ -165,13 +165,13 @@
     "deviceType": [
       {
         "value": "desktop",
-        "pageLoads": 1111,
-        "visits": 997
+        "pageLoads": 1061,
+        "visits": 947
       },
       {
         "value": "mobile",
-        "pageLoads": 70,
-        "visits": 69
+        "pageLoads": 60,
+        "visits": 59
       }
     ],
     "userAgentBrowser": [
@@ -263,8 +263,8 @@
     "navigationType": [
       {
         "value": "navigate",
-        "pageLoads": 1061,
-        "visits": 1026
+        "pageLoads": 1031,
+        "visits": 1006
       },
       {
         "value": "routing-apis",

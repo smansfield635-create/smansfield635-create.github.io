@@ -1,9 +1,9 @@
 {
   "schema": "DGB_PUBLIC_ANALYTICS_V1",
-  "generatedAt": "2026-12-05T17:24:27Z",
+  "generatedAt": "2026-12-05T18:25:56Z",
   "window30d": {
-    "start": "2026-11-05T17:24:27Z",
-    "end": "2026-12-05T17:24:27Z"
+    "start": "2026-11-05T18:25:56Z",
+    "end": "2026-12-05T18:25:56Z"
   },
   "daily": [
     {
@@ -92,7 +92,7 @@
     },
     {
       "date": "2026-11-27",
-      "pageLoads": 16
+      "pageLoads": 15
     },
     {
       "date": "2026-11-28",
@@ -124,29 +124,29 @@
     },
     {
       "date": "2026-12-05",
-      "pageLoads": 18
+      "pageLoads": 19
     }
   ],
   "summary": {
-    "pageLoads": 1112,
+    "pageLoads": 1102,
     "botPageLoads": 694,
-    "nonBotPageLoads": 418
+    "nonBotPageLoads": 408
   },
   "referrers": [
     {
       "host": "(none)",
-      "pageLoads": 951,
-      "visits": 951
+      "pageLoads": 941,
+      "visits": 941
     },
     {
       "host": "diamondgatebridge.com",
-      "pageLoads": 125,
+      "pageLoads": 115,
       "visits": 0
     },
     {
       "host": "bing.com",
-      "pageLoads": 53,
-      "visits": 53
+      "pageLoads": 43,
+      "visits": 43
     },
     {
       "host": "www.google.com",
@@ -176,14 +176,14 @@
       "visits": 45
     },
     {
-      "path": "/products/education/personal-training/course.html",
-      "pageLoads": 31,
-      "visits": 31
-    },
-    {
       "path": "/explore/",
       "pageLoads": 30,
       "visits": 30
+    },
+    {
+      "path": "/products/education/personal-training/course.html",
+      "pageLoads": 21,
+      "visits": 21
     },
     {
       "path": "/products/education/personal-training/",

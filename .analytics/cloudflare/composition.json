@@ -1,9 +1,9 @@
 {
   "schema": "DGB_CLOUDFLARE_RUM_COMPOSITION_V2",
-  "generatedAt": "2026-12-05T17:24:27Z",
+  "generatedAt": "2026-12-05T18:25:56Z",
   "window": {
-    "start": "2026-11-05T17:24:27Z",
-    "end": "2026-12-05T17:24:27Z"
+    "start": "2026-11-05T18:25:56Z",
+    "end": "2026-12-05T18:25:56Z"
   },
   "dimensions": {
     "requestPath": [
@@ -28,14 +28,14 @@
         "visits": 45
       },
       {
-        "value": "/products/education/personal-training/course.html",
-        "pageLoads": 31,
-        "visits": 31
-      },
-      {
         "value": "/explore/",
         "pageLoads": 30,
         "visits": 30
+      },
+      {
+        "value": "/products/education/personal-training/course.html",
+        "pageLoads": 21,
+        "visits": 21
       },
       {
         "value": "/products/education/personal-training/",
@@ -78,12 +78,12 @@
         "visits": 10
       },
       {
-        "value": "/research/industry-context/",
+        "value": "/governance-bridge/governance/",
         "pageLoads": 10,
         "visits": 10
       },
       {
-        "value": "/governance-bridge/governance/",
+        "value": "/research/industry-context/",
         "pageLoads": 10,
         "visits": 10
       },
@@ -121,18 +121,18 @@
     "refererHost": [
       {
         "value": "(none)",
-        "pageLoads": 951,
-        "visits": 951
+        "pageLoads": 941,
+        "visits": 941
       },
       {
         "value": "diamondgatebridge.com",
-        "pageLoads": 125,
+        "pageLoads": 115,
         "visits": 0
       },
       {
         "value": "bing.com",
-        "pageLoads": 53,
-        "visits": 53
+        "pageLoads": 43,
+        "visits": 43
       },
       {
         "value": "www.google.com",
@@ -143,8 +143,8 @@
     "countryName": [
       {
         "value": "US",
-        "pageLoads": 1087,
-        "visits": 972
+        "pageLoads": 1077,
+        "visits": 962
       },
       {
         "value": "CN",
@@ -165,18 +165,13 @@
     "deviceType": [
       {
         "value": "desktop",
-        "pageLoads": 1052,
-        "visits": 938
+        "pageLoads": 1042,
+        "visits": 928
       },
       {
         "value": "mobile",
-        "pageLoads": 70,
-        "visits": 69
-      },
-      {
-        "value": "tablet",
-        "pageLoads": 10,
-        "visits": 0
+        "pageLoads": 60,
+        "visits": 59
       }
     ],
     "userAgentBrowser": [
@@ -197,8 +192,8 @@
       },
       {
         "value": "Firefox",
-        "pageLoads": 61,
-        "visits": 31
+        "pageLoads": 51,
+        "visits": 21
       },
       {
         "value": "ChromeMobile",
@@ -224,23 +219,23 @@
     "userAgentOS": [
       {
         "value": "Linux",
-        "pageLoads": 708,
-        "visits": 694
+        "pageLoads": 758,
+        "visits": 744
       },
       {
         "value": "Windows",
-        "pageLoads": 300,
-        "visits": 170
+        "pageLoads": 240,
+        "visits": 140
       },
       {
         "value": "Android",
-        "pageLoads": 42,
-        "visits": 42
+        "pageLoads": 32,
+        "visits": 32
       },
       {
         "value": "Unknown",
-        "pageLoads": 41,
-        "visits": 41
+        "pageLoads": 31,
+        "visits": 31
       },
       {
         "value": "MacOSX",
@@ -261,19 +256,19 @@
       },
       {
         "value": "0",
-        "pageLoads": 418,
-        "visits": 317
+        "pageLoads": 408,
+        "visits": 307
       }
     ],
     "navigationType": [
       {
         "value": "navigate",
-        "pageLoads": 1032,
-        "visits": 1007
+        "pageLoads": 1012,
+        "visits": 987
       },
       {
         "value": "routing-apis",
-        "pageLoads": 80,
+        "pageLoads": 90,
         "visits": 0
       }
     ],
@@ -292,15 +287,15 @@
     "requestHost": [
       {
         "value": "diamondgatebridge.com",
-        "pageLoads": 1112,
-        "visits": 997
+        "pageLoads": 1102,
+        "visits": 987
       }
     ],
     "siteTag": [
       {
         "value": "2599e14d0b404cc095e40d92300679b7",
-        "pageLoads": 1142,
-        "visits": 1037
+        "pageLoads": 1102,
+        "visits": 987
       }
     ]
   }

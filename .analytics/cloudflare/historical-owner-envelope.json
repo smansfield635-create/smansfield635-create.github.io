@@ -1,9 +1,9 @@
 {
   "schema": "DGB_HISTORICAL_OWNER_ENVELOPE_V1",
-  "generatedAt": "2026-12-05T09:25:29Z",
+  "generatedAt": "2026-12-05T10:24:27Z",
   "window": {
-    "start": "2026-09-06T09:25:29Z",
-    "end": "2026-12-05T09:25:29Z"
+    "start": "2026-09-06T10:24:27Z",
+    "end": "2026-12-05T10:24:27Z"
   },
   "knownOwnerFootprint": {
     "country": "US",
@@ -17,18 +17,18 @@
   },
   "interpretation": "Upper bound only: traffic outside this intersection is definitely not from the three known owner devices; traffic inside remains owner-compatible, not owner-proven.",
   "candidate": {
-    "pageLoads": 1940,
-    "visits": 540,
+    "pageLoads": 1980,
+    "visits": 520,
     "byDevice": {
       "tablet": {
-        "pageLoads": 1940,
-        "visits": 540
+        "pageLoads": 1980,
+        "visits": 520
       }
     },
     "byPath": {
       "/": {
-        "pageLoads": 270,
-        "visits": 210
+        "pageLoads": 250,
+        "visits": 200
       },
       "/index.html": {
         "pageLoads": 10,
@@ -55,23 +55,7 @@
         "visits": 0
       },
       "/showroom/globe/h-earth/awards/": {
-        "pageLoads": 460,
-        "visits": 0
-      },
-      "/showroom/story/invitation/": {
-        "pageLoads": 20,
-        "visits": 0
-      },
-      "/door/": {
-        "pageLoads": 10,
-        "visits": 0
-      },
-      "/showroom/story/timeline/": {
-        "pageLoads": 10,
-        "visits": 0
-      },
-      "/laws/categories/reality/": {
-        "pageLoads": 10,
+        "pageLoads": 430,
         "visits": 0
       },
       "/build/": {
@@ -79,15 +63,11 @@
         "visits": 0
       },
       "/campaigns/consider-the-energy/": {
-        "pageLoads": 200,
-        "visits": 20
-      },
-      "/showroom/globe/hearth/": {
-        "pageLoads": 20,
-        "visits": 0
+        "pageLoads": 280,
+        "visits": 10
       },
       "/showroom/globe/h-earth/diagnostic/": {
-        "pageLoads": 10,
+        "pageLoads": 100,
         "visits": 0
       },
       "/about/": {
@@ -161,10 +141,6 @@
       "/prototypes/abc-roofing/": {
         "pageLoads": 10,
         "visits": 10
-      },
-      "/about-this-underdog/": {
-        "pageLoads": 10,
-        "visits": 0
       }
     },
     "byReferer": {
@@ -173,12 +149,12 @@
         "visits": 190
       },
       "diamondgatebridge.com": {
-        "pageLoads": 1400,
+        "pageLoads": 1460,
         "visits": 0
       },
       "(none)": {
-        "pageLoads": 350,
-        "visits": 350
+        "pageLoads": 330,
+        "visits": 330
       }
     }
   }

@@ -1,9 +1,9 @@
 {
   "schema": "DGB_CLOUDFLARE_RUM_COMPOSITION_V2",
-  "generatedAt": "2026-12-05T22:24:36Z",
+  "generatedAt": "2026-12-05T23:24:09Z",
   "window": {
-    "start": "2026-11-05T22:24:36Z",
-    "end": "2026-12-05T22:24:36Z"
+    "start": "2026-11-05T23:24:09Z",
+    "end": "2026-12-05T23:24:09Z"
   },
   "dimensions": {
     "requestPath": [
@@ -68,12 +68,12 @@
         "visits": 10
       },
       {
-        "value": "/governance-bridge/governance/",
+        "value": "/research/industry-context/",
         "pageLoads": 10,
         "visits": 10
       },
       {
-        "value": "/research/industry-context/",
+        "value": "/governance-bridge/governance/",
         "pageLoads": 10,
         "visits": 10
       },
@@ -219,13 +219,13 @@
     "userAgentOS": [
       {
         "value": "Linux",
-        "pageLoads": 739,
-        "visits": 725
+        "pageLoads": 669,
+        "visits": 655
       },
       {
         "value": "Windows",
-        "pageLoads": 240,
-        "visits": 140
+        "pageLoads": 230,
+        "visits": 130
       },
       {
         "value": "Unknown",
@@ -294,8 +294,8 @@
     "siteTag": [
       {
         "value": "2599e14d0b404cc095e40d92300679b7",
-        "pageLoads": 1063,
-        "visits": 948
+        "pageLoads": 1073,
+        "visits": 968
       }
     ]
   }

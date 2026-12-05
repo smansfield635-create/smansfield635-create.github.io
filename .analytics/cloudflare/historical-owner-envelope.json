@@ -1,9 +1,9 @@
 {
   "schema": "DGB_HISTORICAL_OWNER_ENVELOPE_V1",
-  "generatedAt": "2026-12-05T22:24:36Z",
+  "generatedAt": "2026-12-05T23:24:09Z",
   "window": {
-    "start": "2026-09-06T22:24:36Z",
-    "end": "2026-12-05T22:24:36Z"
+    "start": "2026-09-06T23:24:09Z",
+    "end": "2026-12-05T23:24:09Z"
   },
   "knownOwnerFootprint": {
     "country": "US",
@@ -17,22 +17,26 @@
   },
   "interpretation": "Upper bound only: traffic outside this intersection is definitely not from the three known owner devices; traffic inside remains owner-compatible, not owner-proven.",
   "candidate": {
-    "pageLoads": 1910,
-    "visits": 510,
+    "pageLoads": 1930,
+    "visits": 500,
     "byDevice": {
       "tablet": {
-        "pageLoads": 1910,
-        "visits": 510
+        "pageLoads": 1930,
+        "visits": 500
       }
     },
     "byPath": {
       "/": {
         "pageLoads": 240,
-        "visits": 180
+        "visits": 170
       },
       "/characters/": {
         "pageLoads": 20,
         "visits": 10
+      },
+      "/evidence/agentic-frontier/": {
+        "pageLoads": 10,
+        "visits": 0
       },
       "/index.html": {
         "pageLoads": 10,
@@ -127,7 +131,7 @@
         "visits": 0
       },
       "/showroom/globe/h-earth/": {
-        "pageLoads": 40,
+        "pageLoads": 50,
         "visits": 10
       },
       "/products/education/": {
@@ -168,17 +172,17 @@
       }
     },
     "byReferer": {
+      "diamondgatebridge.com": {
+        "pageLoads": 1430,
+        "visits": 0
+      },
       "www.google.com": {
-        "pageLoads": 160,
-        "visits": 160
+        "pageLoads": 150,
+        "visits": 150
       },
       "(none)": {
         "pageLoads": 350,
         "visits": 350
-      },
-      "diamondgatebridge.com": {
-        "pageLoads": 1400,
-        "visits": 0
       }
     }
   }

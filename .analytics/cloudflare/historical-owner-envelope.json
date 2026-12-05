@@ -1,9 +1,9 @@
 {
   "schema": "DGB_HISTORICAL_OWNER_ENVELOPE_V1",
-  "generatedAt": "2026-12-05T15:25:29Z",
+  "generatedAt": "2026-12-05T16:25:05Z",
   "window": {
-    "start": "2026-09-06T15:25:29Z",
-    "end": "2026-12-05T15:25:29Z"
+    "start": "2026-09-06T16:25:05Z",
+    "end": "2026-12-05T16:25:05Z"
   },
   "knownOwnerFootprint": {
     "country": "US",
@@ -94,13 +94,13 @@
         "pageLoads": 10,
         "visits": 0
       },
-      "/products/on-your-side-ai/native-chat/": {
-        "pageLoads": 40,
-        "visits": 30
-      },
       "/campaigns/rob/": {
         "pageLoads": 10,
         "visits": 0
+      },
+      "/products/on-your-side-ai/native-chat/": {
+        "pageLoads": 40,
+        "visits": 30
       },
       "/products/on-your-side-ai/": {
         "pageLoads": 30,

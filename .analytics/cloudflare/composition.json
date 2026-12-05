@@ -1,21 +1,21 @@
 {
   "schema": "DGB_CLOUDFLARE_RUM_COMPOSITION_V2",
-  "generatedAt": "2026-12-05T13:25:10Z",
+  "generatedAt": "2026-12-05T14:24:56Z",
   "window": {
-    "start": "2026-11-05T13:25:10Z",
-    "end": "2026-12-05T13:25:10Z"
+    "start": "2026-11-05T14:24:56Z",
+    "end": "2026-12-05T14:24:56Z"
   },
   "dimensions": {
     "requestPath": [
       {
         "value": "/analytics/",
-        "pageLoads": 610,
-        "visits": 610
+        "pageLoads": 590,
+        "visits": 590
       },
       {
         "value": "/showroom/globe/h-earth/",
         "pageLoads": 180,
-        "visits": 80
+        "visits": 90
       },
       {
         "value": "/nine-summits/generosity-harvest/",
@@ -24,8 +24,18 @@
       },
       {
         "value": "/",
-        "pageLoads": 35,
-        "visits": 35
+        "pageLoads": 45,
+        "visits": 45
+      },
+      {
+        "value": "/products/education/personal-training/course.html",
+        "pageLoads": 31,
+        "visits": 31
+      },
+      {
+        "value": "/products/education/personal-training/",
+        "pageLoads": 31,
+        "visits": 31
       },
       {
         "value": "/explore/",
@@ -33,19 +43,9 @@
         "visits": 30
       },
       {
-        "value": "/products/education/personal-training/",
-        "pageLoads": 21,
-        "visits": 21
-      },
-      {
         "value": "/nine-summits/universe/",
         "pageLoads": 21,
         "visits": 21
-      },
-      {
-        "value": "/products/education/personal-training/course.html",
-        "pageLoads": 11,
-        "visits": 11
       },
       {
         "value": "/showroom/globe/earth/",
@@ -94,6 +94,11 @@
       },
       {
         "value": "/graphics-engine/sculpt-lab/",
+        "pageLoads": 10,
+        "visits": 10
+      },
+      {
+        "value": "/laws/",
         "pageLoads": 10,
         "visits": 10
       },

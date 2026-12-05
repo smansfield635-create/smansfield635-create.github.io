@@ -1,9 +1,9 @@
 {
   "schema": "DGB_HISTORICAL_OWNER_ENVELOPE_V1",
-  "generatedAt": "2026-12-05T18:25:56Z",
+  "generatedAt": "2026-12-05T19:24:31Z",
   "window": {
-    "start": "2026-09-06T18:25:56Z",
-    "end": "2026-12-05T18:25:56Z"
+    "start": "2026-09-06T19:24:31Z",
+    "end": "2026-12-05T19:24:31Z"
   },
   "knownOwnerFootprint": {
     "country": "US",
@@ -17,29 +17,29 @@
   },
   "interpretation": "Upper bound only: traffic outside this intersection is definitely not from the three known owner devices; traffic inside remains owner-compatible, not owner-proven.",
   "candidate": {
-    "pageLoads": 1940,
+    "pageLoads": 1840,
     "visits": 540,
     "byDevice": {
       "tablet": {
-        "pageLoads": 1940,
+        "pageLoads": 1840,
         "visits": 540
       }
     },
     "byPath": {
       "/": {
-        "pageLoads": 270,
-        "visits": 210
+        "pageLoads": 260,
+        "visits": 220
       },
       "/index.html": {
-        "pageLoads": 10,
+        "pageLoads": 20,
         "visits": 0
       },
       "/showroom/globe/audralia/": {
-        "pageLoads": 40,
+        "pageLoads": 50,
         "visits": 10
       },
       "/characters/": {
-        "pageLoads": 20,
+        "pageLoads": 30,
         "visits": 10
       },
       "/prelude/": {
@@ -55,7 +55,7 @@
         "visits": 0
       },
       "/showroom/globe/h-earth/awards/": {
-        "pageLoads": 460,
+        "pageLoads": 340,
         "visits": 0
       },
       "/showroom/story/invitation/": {
@@ -94,7 +94,11 @@
         "pageLoads": 10,
         "visits": 0
       },
-      "/campaigns/rob/": {
+      "/campaigns/wave/mr-lee/": {
+        "pageLoads": 10,
+        "visits": 0
+      },
+      "/campaigns/consider-the-energy/jen-leney/": {
         "pageLoads": 10,
         "visits": 0
       },
@@ -102,13 +106,13 @@
         "pageLoads": 40,
         "visits": 30
       },
-      "/products/on-your-side-ai/": {
-        "pageLoads": 30,
-        "visits": 0
-      },
       "/products/": {
         "pageLoads": 30,
         "visits": 10
+      },
+      "/products/on-your-side-ai/": {
+        "pageLoads": 30,
+        "visits": 0
       },
       "/products/archcoin/receivable/": {
         "pageLoads": 50,
@@ -158,10 +162,6 @@
         "pageLoads": 40,
         "visits": 0
       },
-      "/prototypes/abc-roofing/": {
-        "pageLoads": 10,
-        "visits": 10
-      },
       "/about-this-underdog/": {
         "pageLoads": 10,
         "visits": 0
@@ -169,16 +169,16 @@
     },
     "byReferer": {
       "www.google.com": {
-        "pageLoads": 190,
-        "visits": 190
+        "pageLoads": 200,
+        "visits": 200
       },
       "diamondgatebridge.com": {
-        "pageLoads": 1400,
+        "pageLoads": 1300,
         "visits": 0
       },
       "(none)": {
-        "pageLoads": 350,
-        "visits": 350
+        "pageLoads": 340,
+        "visits": 340
       }
     }
   }

@@ -1,9 +1,9 @@
 {
   "schema": "DGB_CLOUDFLARE_RUM_COMPOSITION_V2",
-  "generatedAt": "2026-12-04T23:24:40Z",
+  "generatedAt": "2026-12-05T00:43:22Z",
   "window": {
-    "start": "2026-11-04T23:24:40Z",
-    "end": "2026-12-04T23:24:40Z"
+    "start": "2026-11-05T00:43:22Z",
+    "end": "2026-12-05T00:43:22Z"
   },
   "dimensions": {
     "requestPath": [
@@ -68,12 +68,12 @@
         "visits": 0
       },
       {
-        "value": "/products/archcoin/allocation/",
+        "value": "/products/archcoin/payable/overview/",
         "pageLoads": 10,
         "visits": 10
       },
       {
-        "value": "/products/archcoin/payable/overview/",
+        "value": "/products/archcoin/allocation/",
         "pageLoads": 10,
         "visits": 10
       },
@@ -165,8 +165,8 @@
     "deviceType": [
       {
         "value": "desktop",
-        "pageLoads": 1041,
-        "visits": 937
+        "pageLoads": 1091,
+        "visits": 977
       },
       {
         "value": "mobile",

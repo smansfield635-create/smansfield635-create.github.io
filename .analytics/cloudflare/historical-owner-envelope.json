@@ -1,9 +1,9 @@
 {
   "schema": "DGB_HISTORICAL_OWNER_ENVELOPE_V1",
-  "generatedAt": "2026-12-04T23:24:40Z",
+  "generatedAt": "2026-12-05T00:43:22Z",
   "window": {
-    "start": "2026-09-05T23:24:40Z",
-    "end": "2026-12-04T23:24:40Z"
+    "start": "2026-09-06T00:43:22Z",
+    "end": "2026-12-05T00:43:22Z"
   },
   "knownOwnerFootprint": {
     "country": "US",
@@ -30,25 +30,13 @@
         "pageLoads": 270,
         "visits": 210
       },
-      "/characters/": {
-        "pageLoads": 20,
-        "visits": 10
-      },
-      "/index.html": {
-        "pageLoads": 10,
-        "visits": 0
-      },
       "/showroom/globe/audralia/": {
         "pageLoads": 40,
         "visits": 10
       },
-      "/showroom/story/invitation/": {
+      "/characters/": {
         "pageLoads": 20,
-        "visits": 0
-      },
-      "/door/": {
-        "pageLoads": 10,
-        "visits": 0
+        "visits": 10
       },
       "/prelude/": {
         "pageLoads": 20,
@@ -58,11 +46,23 @@
         "pageLoads": 10,
         "visits": 0
       },
-      "/showroom/story/timeline/": {
+      "/index.html": {
         "pageLoads": 10,
         "visits": 0
       },
       "/door/canonical-object.html": {
+        "pageLoads": 10,
+        "visits": 0
+      },
+      "/showroom/story/invitation/": {
+        "pageLoads": 20,
+        "visits": 0
+      },
+      "/door/": {
+        "pageLoads": 10,
+        "visits": 0
+      },
+      "/showroom/story/timeline/": {
         "pageLoads": 10,
         "visits": 0
       },

@@ -1,34 +1,34 @@
 {
   "schema": "DGB_PUBLIC_ANALYTICS_V1",
-  "generatedAt": "2026-12-05T12:29:48Z",
+  "generatedAt": "2026-12-05T13:25:10Z",
   "window30d": {
-    "start": "2026-11-05T12:29:48Z",
-    "end": "2026-12-05T12:29:48Z"
+    "start": "2026-11-05T13:25:10Z",
+    "end": "2026-12-05T13:25:10Z"
   },
   "daily": [
     {
       "date": "2026-11-06",
-      "pageLoads": 10
-    },
-    {
-      "date": "2026-11-07",
-      "pageLoads": 60
-    },
-    {
-      "date": "2026-11-08",
-      "pageLoads": 50
-    },
-    {
-      "date": "2026-11-09",
-      "pageLoads": 10
-    },
-    {
-      "date": "2026-11-10",
       "pageLoads": 30
     },
     {
-      "date": "2026-11-11",
+      "date": "2026-11-07",
       "pageLoads": 50
+    },
+    {
+      "date": "2026-11-08",
+      "pageLoads": 60
+    },
+    {
+      "date": "2026-11-09",
+      "pageLoads": 40
+    },
+    {
+      "date": "2026-11-10",
+      "pageLoads": 40
+    },
+    {
+      "date": "2026-11-11",
+      "pageLoads": 60
     },
     {
       "date": "2026-11-12",
@@ -36,7 +36,7 @@
     },
     {
       "date": "2026-11-13",
-      "pageLoads": 30
+      "pageLoads": 10
     },
     {
       "date": "2026-11-14",
@@ -44,11 +44,11 @@
     },
     {
       "date": "2026-11-15",
-      "pageLoads": 30
+      "pageLoads": 10
     },
     {
       "date": "2026-11-16",
-      "pageLoads": 10
+      "pageLoads": 20
     },
     {
       "date": "2026-11-17",
@@ -72,11 +72,11 @@
     },
     {
       "date": "2026-11-22",
-      "pageLoads": 40
+      "pageLoads": 50
     },
     {
       "date": "2026-11-23",
-      "pageLoads": 30
+      "pageLoads": 40
     },
     {
       "date": "2026-11-24",
@@ -92,7 +92,7 @@
     },
     {
       "date": "2026-11-27",
-      "pageLoads": 11
+      "pageLoads": 10
     },
     {
       "date": "2026-11-28",
@@ -124,19 +124,19 @@
     },
     {
       "date": "2026-12-05",
-      "pageLoads": 12
+      "pageLoads": 13
     }
   ],
   "summary": {
-    "pageLoads": 1121,
-    "botPageLoads": 694,
+    "pageLoads": 1111,
+    "botPageLoads": 684,
     "nonBotPageLoads": 427
   },
   "referrers": [
     {
       "host": "(none)",
-      "pageLoads": 960,
-      "visits": 960
+      "pageLoads": 950,
+      "visits": 950
     },
     {
       "host": "diamondgatebridge.com",
@@ -157,13 +157,13 @@
   "topPages": [
     {
       "path": "/analytics/",
-      "pageLoads": 600,
-      "visits": 600
+      "pageLoads": 610,
+      "visits": 610
     },
     {
       "path": "/showroom/globe/h-earth/",
       "pageLoads": 180,
-      "visits": 90
+      "visits": 80
     },
     {
       "path": "/nine-summits/generosity-harvest/",
@@ -172,18 +172,8 @@
     },
     {
       "path": "/",
-      "pageLoads": 45,
-      "visits": 45
-    },
-    {
-      "path": "/products/education/personal-training/course.html",
-      "pageLoads": 31,
-      "visits": 31
-    },
-    {
-      "path": "/products/education/personal-training/",
-      "pageLoads": 31,
-      "visits": 31
+      "pageLoads": 35,
+      "visits": 35
     },
     {
       "path": "/explore/",
@@ -191,9 +181,19 @@
       "visits": 30
     },
     {
+      "path": "/products/education/personal-training/",
+      "pageLoads": 21,
+      "visits": 21
+    },
+    {
       "path": "/nine-summits/universe/",
       "pageLoads": 21,
       "visits": 21
+    },
+    {
+      "path": "/products/education/personal-training/course.html",
+      "pageLoads": 11,
+      "visits": 11
     }
   ],
   "ownerMeasurement": {

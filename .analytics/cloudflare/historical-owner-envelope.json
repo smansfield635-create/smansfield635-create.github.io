@@ -1,9 +1,9 @@
 {
   "schema": "DGB_HISTORICAL_OWNER_ENVELOPE_V1",
-  "generatedAt": "2026-12-05T23:24:09Z",
+  "generatedAt": "2026-12-06T00:46:48Z",
   "window": {
-    "start": "2026-09-06T23:24:09Z",
-    "end": "2026-12-05T23:24:09Z"
+    "start": "2026-09-07T00:46:48Z",
+    "end": "2026-12-06T00:46:48Z"
   },
   "knownOwnerFootprint": {
     "country": "US",
@@ -17,42 +17,26 @@
   },
   "interpretation": "Upper bound only: traffic outside this intersection is definitely not from the three known owner devices; traffic inside remains owner-compatible, not owner-proven.",
   "candidate": {
-    "pageLoads": 1930,
-    "visits": 500,
+    "pageLoads": 1910,
+    "visits": 510,
     "byDevice": {
       "tablet": {
-        "pageLoads": 1930,
-        "visits": 500
+        "pageLoads": 1910,
+        "visits": 510
       }
     },
     "byPath": {
       "/": {
         "pageLoads": 240,
-        "visits": 170
-      },
-      "/characters/": {
-        "pageLoads": 20,
-        "visits": 10
-      },
-      "/evidence/agentic-frontier/": {
-        "pageLoads": 10,
-        "visits": 0
-      },
-      "/index.html": {
-        "pageLoads": 10,
-        "visits": 0
+        "visits": 180
       },
       "/showroom/globe/audralia/": {
         "pageLoads": 40,
         "visits": 10
       },
-      "/showroom/story/invitation/": {
+      "/characters/": {
         "pageLoads": 20,
-        "visits": 0
-      },
-      "/door/": {
-        "pageLoads": 10,
-        "visits": 0
+        "visits": 10
       },
       "/prelude/": {
         "pageLoads": 20,
@@ -62,11 +46,23 @@
         "pageLoads": 10,
         "visits": 0
       },
-      "/showroom/story/timeline/": {
+      "/index.html": {
         "pageLoads": 10,
         "visits": 0
       },
       "/door/canonical-object.html": {
+        "pageLoads": 10,
+        "visits": 0
+      },
+      "/showroom/story/invitation/": {
+        "pageLoads": 20,
+        "visits": 0
+      },
+      "/door/": {
+        "pageLoads": 10,
+        "visits": 0
+      },
+      "/showroom/story/timeline/": {
         "pageLoads": 10,
         "visits": 0
       },
@@ -131,7 +127,7 @@
         "visits": 0
       },
       "/showroom/globe/h-earth/": {
-        "pageLoads": 50,
+        "pageLoads": 40,
         "visits": 10
       },
       "/products/education/": {
@@ -173,12 +169,12 @@
     },
     "byReferer": {
       "diamondgatebridge.com": {
-        "pageLoads": 1430,
+        "pageLoads": 1400,
         "visits": 0
       },
       "www.google.com": {
-        "pageLoads": 150,
-        "visits": 150
+        "pageLoads": 160,
+        "visits": 160
       },
       "(none)": {
         "pageLoads": 350,

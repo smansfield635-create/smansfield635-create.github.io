@@ -88,7 +88,7 @@
       "path": "/nine-summits/generosity-harvest/asset-manifest.json",
       "includes": [
         "A7/R8b/C13m2-GH1-RS1-LR1/M8-L5S1-P4c-C1",
-        "e6268466d484b860c2dde24c1e4d951b6931cea5166cc9d72e3572f5fedaca0a",
+        "1191bbdf8d240d322d01430488162a47a4872b0941d4190d8d41e6e27cc53938",
         "6fa518fe24543eb3da9e17abd45f8adacb28e9f1c4ff065451ce92377a9b9bd8",
         "HARVEST_GEN3506_ENCOUNTER_v1",
         "P4_AUTONOMY",
@@ -102,7 +102,7 @@
       "path": "/nine-summits/generosity-harvest/integrity.mjs",
       "includes": [
         "authenticateFirstPartyAssets",
-        "c78e3daacc33a709b4261ebf90a506f9394bdf97926f2583aa1e6cd1b4a7e6ca",
+        "c050f9f6a3d4e5b176b2397b15f4475b7e0172dfdf4a2514a6db19a26e5908bc",
         "DEPENDENCY_HASH_"
       ],
       "excludes": []

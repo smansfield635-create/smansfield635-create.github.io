@@ -1,9 +1,9 @@
 {
   "schema": "DGB_HISTORICAL_OWNER_ENVELOPE_V1",
-  "generatedAt": "2026-12-06T22:25:01Z",
+  "generatedAt": "2026-12-06T23:23:59Z",
   "window": {
-    "start": "2026-09-07T22:25:01Z",
-    "end": "2026-12-06T22:25:01Z"
+    "start": "2026-09-07T23:23:59Z",
+    "end": "2026-12-06T23:23:59Z"
   },
   "knownOwnerFootprint": {
     "country": "US",
@@ -17,17 +17,17 @@
   },
   "interpretation": "Upper bound only: traffic outside this intersection is definitely not from the three known owner devices; traffic inside remains owner-compatible, not owner-proven.",
   "candidate": {
-    "pageLoads": 1910,
+    "pageLoads": 1900,
     "visits": 510,
     "byDevice": {
       "tablet": {
-        "pageLoads": 1910,
+        "pageLoads": 1900,
         "visits": 510
       }
     },
     "byPath": {
       "/": {
-        "pageLoads": 240,
+        "pageLoads": 230,
         "visits": 180
       },
       "/characters/": {
@@ -177,7 +177,7 @@
         "visits": 350
       },
       "diamondgatebridge.com": {
-        "pageLoads": 1400,
+        "pageLoads": 1390,
         "visits": 0
       }
     }

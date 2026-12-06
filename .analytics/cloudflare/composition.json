@@ -1,21 +1,21 @@
 {
   "schema": "DGB_CLOUDFLARE_RUM_COMPOSITION_V2",
-  "generatedAt": "2026-12-06T06:32:48Z",
+  "generatedAt": "2026-12-06T07:25:41Z",
   "window": {
-    "start": "2026-11-06T06:32:48Z",
-    "end": "2026-12-06T06:32:48Z"
+    "start": "2026-11-06T07:25:41Z",
+    "end": "2026-12-06T07:25:41Z"
   },
   "dimensions": {
     "requestPath": [
       {
         "value": "/analytics/",
-        "pageLoads": 611,
-        "visits": 611
+        "pageLoads": 601,
+        "visits": 601
       },
       {
         "value": "/showroom/globe/h-earth/",
-        "pageLoads": 161,
-        "visits": 81
+        "pageLoads": 181,
+        "visits": 91
       },
       {
         "value": "/nine-summits/generosity-harvest/",
@@ -116,18 +116,18 @@
     "refererHost": [
       {
         "value": "(none)",
-        "pageLoads": 891,
-        "visits": 891
+        "pageLoads": 901,
+        "visits": 901
       },
       {
         "value": "diamondgatebridge.com",
-        "pageLoads": 104,
+        "pageLoads": 114,
         "visits": 0
       },
       {
         "value": "bing.com",
-        "pageLoads": 53,
-        "visits": 53
+        "pageLoads": 43,
+        "visits": 43
       },
       {
         "value": "www.google.com",
@@ -263,7 +263,7 @@
       },
       {
         "value": "routing-apis",
-        "pageLoads": 80,
+        "pageLoads": 90,
         "visits": 0
       }
     ],

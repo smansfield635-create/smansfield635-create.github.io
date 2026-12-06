@@ -1,9 +1,9 @@
 {
   "schema": "DGB_PUBLIC_ANALYTICS_V1",
-  "generatedAt": "2026-12-06T04:26:03Z",
+  "generatedAt": "2026-12-06T05:24:42Z",
   "window30d": {
-    "start": "2026-11-06T04:26:03Z",
-    "end": "2026-12-06T04:26:03Z"
+    "start": "2026-11-06T05:24:42Z",
+    "end": "2026-12-06T05:24:42Z"
   },
   "daily": [
     {
@@ -16,7 +16,7 @@
     },
     {
       "date": "2026-11-09",
-      "pageLoads": 40
+      "pageLoads": 10
     },
     {
       "date": "2026-11-10",
@@ -92,7 +92,7 @@
     },
     {
       "date": "2026-11-28",
-      "pageLoads": 54
+      "pageLoads": 53
     },
     {
       "date": "2026-11-29",
@@ -124,7 +124,7 @@
     },
     {
       "date": "2026-12-06",
-      "pageLoads": 4
+      "pageLoads": 5
     }
   ],
   "summary": {
@@ -135,8 +135,8 @@
   "referrers": [
     {
       "host": "(none)",
-      "pageLoads": 922,
-      "visits": 922
+      "pageLoads": 902,
+      "visits": 902
     },
     {
       "host": "diamondgatebridge.com",
@@ -157,8 +157,8 @@
   "topPages": [
     {
       "path": "/analytics/",
-      "pageLoads": 611,
-      "visits": 611
+      "pageLoads": 601,
+      "visits": 601
     },
     {
       "path": "/showroom/globe/h-earth/",
@@ -172,8 +172,8 @@
     },
     {
       "path": "/",
-      "pageLoads": 35,
-      "visits": 35
+      "pageLoads": 45,
+      "visits": 45
     },
     {
       "path": "/explore/",

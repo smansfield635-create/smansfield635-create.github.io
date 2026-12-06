@@ -1,9 +1,9 @@
 {
   "schema": "DGB_CLOUDFLARE_RUM_COMPOSITION_V2",
-  "generatedAt": "2026-12-06T19:24:54Z",
+  "generatedAt": "2026-12-06T20:24:32Z",
   "window": {
-    "start": "2026-11-06T19:24:54Z",
-    "end": "2026-12-06T19:24:54Z"
+    "start": "2026-11-06T20:24:32Z",
+    "end": "2026-12-06T20:24:32Z"
   },
   "dimensions": {
     "requestPath": [
@@ -160,8 +160,8 @@
     "deviceType": [
       {
         "value": "desktop",
-        "pageLoads": 1004,
-        "visits": 885
+        "pageLoads": 1064,
+        "visits": 955
       },
       {
         "value": "mobile",
@@ -172,17 +172,17 @@
     "userAgentBrowser": [
       {
         "value": "ChromeHeadless",
-        "pageLoads": 683,
-        "visits": 664
+        "pageLoads": 663,
+        "visits": 644
       },
       {
         "value": "Chrome",
-        "pageLoads": 160,
-        "visits": 140
+        "pageLoads": 190,
+        "visits": 170
       },
       {
         "value": "Edge",
-        "pageLoads": 89,
+        "pageLoads": 79,
         "visits": 39
       },
       {
@@ -214,28 +214,28 @@
     "userAgentOS": [
       {
         "value": "Linux",
-        "pageLoads": 733,
-        "visits": 714
+        "pageLoads": 773,
+        "visits": 754
       },
       {
         "value": "Windows",
-        "pageLoads": 237,
+        "pageLoads": 217,
         "visits": 137
       },
       {
         "value": "Unknown",
-        "pageLoads": 31,
-        "visits": 31
+        "pageLoads": 41,
+        "visits": 41
+      },
+      {
+        "value": "Android",
+        "pageLoads": 29,
+        "visits": 29
       },
       {
         "value": "iOS",
         "pageLoads": 23,
         "visits": 23
-      },
-      {
-        "value": "Android",
-        "pageLoads": 19,
-        "visits": 19
       },
       {
         "value": "MacOSX",
@@ -246,13 +246,13 @@
     "bot": [
       {
         "value": "1",
-        "pageLoads": 683,
-        "visits": 664
+        "pageLoads": 693,
+        "visits": 674
       },
       {
         "value": "0",
-        "pageLoads": 373,
-        "visits": 273
+        "pageLoads": 383,
+        "visits": 283
       }
     ],
     "navigationType": [

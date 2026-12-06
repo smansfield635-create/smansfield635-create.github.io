@@ -1,9 +1,9 @@
 {
   "schema": "DGB_HISTORICAL_OWNER_ENVELOPE_V1",
-  "generatedAt": "2026-12-06T19:24:54Z",
+  "generatedAt": "2026-12-06T20:24:32Z",
   "window": {
-    "start": "2026-09-07T19:24:54Z",
-    "end": "2026-12-06T19:24:54Z"
+    "start": "2026-09-07T20:24:32Z",
+    "end": "2026-12-06T20:24:32Z"
   },
   "knownOwnerFootprint": {
     "country": "US",
@@ -26,6 +26,10 @@
       }
     },
     "byPath": {
+      "/characters/": {
+        "pageLoads": 20,
+        "visits": 10
+      },
       "/": {
         "pageLoads": 240,
         "visits": 180
@@ -36,10 +40,6 @@
       },
       "/showroom/globe/audralia/": {
         "pageLoads": 40,
-        "visits": 10
-      },
-      "/characters/": {
-        "pageLoads": 20,
         "visits": 10
       },
       "/prelude/": {
@@ -106,6 +106,10 @@
         "pageLoads": 30,
         "visits": 10
       },
+      "/evidence/": {
+        "pageLoads": 10,
+        "visits": 0
+      },
       "/products/on-your-side-ai/": {
         "pageLoads": 30,
         "visits": 0
@@ -116,10 +120,6 @@
       },
       "/products/archcoin/contract/": {
         "pageLoads": 40,
-        "visits": 0
-      },
-      "/evidence/": {
-        "pageLoads": 10,
         "visits": 0
       },
       "/products/archcoin/allocation/": {
@@ -168,6 +168,10 @@
       }
     },
     "byReferer": {
+      "(none)": {
+        "pageLoads": 350,
+        "visits": 350
+      },
       "diamondgatebridge.com": {
         "pageLoads": 1400,
         "visits": 0
@@ -175,10 +179,6 @@
       "www.google.com": {
         "pageLoads": 160,
         "visits": 160
-      },
-      "(none)": {
-        "pageLoads": 350,
-        "visits": 350
       }
     }
   }

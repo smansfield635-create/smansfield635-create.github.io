@@ -1,9 +1,9 @@
 {
   "schema": "DGB_PUBLIC_ANALYTICS_V1",
-  "generatedAt": "2026-12-06T19:24:54Z",
+  "generatedAt": "2026-12-06T20:24:32Z",
   "window30d": {
-    "start": "2026-11-06T19:24:54Z",
-    "end": "2026-12-06T19:24:54Z"
+    "start": "2026-11-06T20:24:32Z",
+    "end": "2026-12-06T20:24:32Z"
   },
   "daily": [
     {
@@ -92,7 +92,7 @@
     },
     {
       "date": "2026-11-28",
-      "pageLoads": 45
+      "pageLoads": 44
     },
     {
       "date": "2026-11-29",
@@ -124,13 +124,13 @@
     },
     {
       "date": "2026-12-06",
-      "pageLoads": 19
+      "pageLoads": 20
     }
   ],
   "summary": {
-    "pageLoads": 1056,
-    "botPageLoads": 683,
-    "nonBotPageLoads": 373
+    "pageLoads": 1076,
+    "botPageLoads": 693,
+    "nonBotPageLoads": 383
   },
   "referrers": [
     {

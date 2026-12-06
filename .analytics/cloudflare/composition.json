@@ -1,9 +1,9 @@
 {
   "schema": "DGB_CLOUDFLARE_RUM_COMPOSITION_V2",
-  "generatedAt": "2026-12-06T17:24:36Z",
+  "generatedAt": "2026-12-06T18:26:12Z",
   "window": {
-    "start": "2026-11-06T17:24:36Z",
-    "end": "2026-12-06T17:24:36Z"
+    "start": "2026-11-06T18:26:12Z",
+    "end": "2026-12-06T18:26:12Z"
   },
   "dimensions": {
     "requestPath": [
@@ -68,12 +68,12 @@
         "visits": 10
       },
       {
-        "value": "/research/industry-context/",
+        "value": "/governance-bridge/governance/",
         "pageLoads": 10,
         "visits": 10
       },
       {
-        "value": "/governance-bridge/governance/",
+        "value": "/research/industry-context/",
         "pageLoads": 10,
         "visits": 10
       },
@@ -160,8 +160,8 @@
     "deviceType": [
       {
         "value": "desktop",
-        "pageLoads": 1024,
-        "visits": 915
+        "pageLoads": 1004,
+        "visits": 885
       },
       {
         "value": "mobile",
@@ -219,8 +219,8 @@
       },
       {
         "value": "Windows",
-        "pageLoads": 247,
-        "visits": 157
+        "pageLoads": 237,
+        "visits": 137
       },
       {
         "value": "Unknown",
@@ -246,12 +246,12 @@
     "bot": [
       {
         "value": "1",
-        "pageLoads": 693,
-        "visits": 674
+        "pageLoads": 683,
+        "visits": 664
       },
       {
         "value": "0",
-        "pageLoads": 383,
+        "pageLoads": 373,
         "visits": 273
       }
     ],
@@ -270,8 +270,8 @@
     "deliveryType": [
       {
         "value": "unknown",
-        "pageLoads": 1056,
-        "visits": 947
+        "pageLoads": 1046,
+        "visits": 937
       },
       {
         "value": "cache",
@@ -282,15 +282,15 @@
     "requestHost": [
       {
         "value": "diamondgatebridge.com",
-        "pageLoads": 1066,
-        "visits": 957
+        "pageLoads": 1056,
+        "visits": 937
       }
     ],
     "siteTag": [
       {
         "value": "2599e14d0b404cc095e40d92300679b7",
-        "pageLoads": 1046,
-        "visits": 897
+        "pageLoads": 1056,
+        "visits": 937
       }
     ]
   }

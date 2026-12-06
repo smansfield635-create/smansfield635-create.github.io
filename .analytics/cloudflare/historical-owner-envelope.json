@@ -1,9 +1,9 @@
 {
   "schema": "DGB_HISTORICAL_OWNER_ENVELOPE_V1",
-  "generatedAt": "2026-12-06T21:24:25Z",
+  "generatedAt": "2026-12-06T22:25:01Z",
   "window": {
-    "start": "2026-09-07T21:24:25Z",
-    "end": "2026-12-06T21:24:25Z"
+    "start": "2026-09-07T22:25:01Z",
+    "end": "2026-12-06T22:25:01Z"
   },
   "knownOwnerFootprint": {
     "country": "US",
@@ -26,13 +26,13 @@
       }
     },
     "byPath": {
-      "/characters/": {
-        "pageLoads": 20,
-        "visits": 10
-      },
       "/": {
         "pageLoads": 240,
         "visits": 180
+      },
+      "/characters/": {
+        "pageLoads": 20,
+        "visits": 10
       },
       "/index.html": {
         "pageLoads": 10,
@@ -102,16 +102,16 @@
         "pageLoads": 40,
         "visits": 30
       },
+      "/products/on-your-side-ai/": {
+        "pageLoads": 30,
+        "visits": 0
+      },
       "/products/": {
         "pageLoads": 30,
         "visits": 10
       },
       "/evidence/": {
         "pageLoads": 10,
-        "visits": 0
-      },
-      "/products/on-your-side-ai/": {
-        "pageLoads": 30,
         "visits": 0
       },
       "/products/archcoin/receivable/": {
@@ -168,6 +168,10 @@
       }
     },
     "byReferer": {
+      "www.google.com": {
+        "pageLoads": 160,
+        "visits": 160
+      },
       "(none)": {
         "pageLoads": 350,
         "visits": 350
@@ -175,10 +179,6 @@
       "diamondgatebridge.com": {
         "pageLoads": 1400,
         "visits": 0
-      },
-      "www.google.com": {
-        "pageLoads": 160,
-        "visits": 160
       }
     }
   }

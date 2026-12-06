@@ -1,9 +1,9 @@
 {
   "schema": "DGB_HISTORICAL_OWNER_ENVELOPE_V1",
-  "generatedAt": "2026-12-06T01:23:52Z",
+  "generatedAt": "2026-12-06T02:29:44Z",
   "window": {
-    "start": "2026-09-07T01:23:52Z",
-    "end": "2026-12-06T01:23:52Z"
+    "start": "2026-09-07T02:29:44Z",
+    "end": "2026-12-06T02:29:44Z"
   },
   "knownOwnerFootprint": {
     "country": "US",
@@ -122,6 +122,10 @@
         "pageLoads": 40,
         "visits": 0
       },
+      "/products/education/": {
+        "pageLoads": 260,
+        "visits": 70
+      },
       "/products/archcoin/allocation/": {
         "pageLoads": 10,
         "visits": 0
@@ -129,10 +133,6 @@
       "/showroom/globe/h-earth/": {
         "pageLoads": 40,
         "visits": 10
-      },
-      "/products/education/": {
-        "pageLoads": 260,
-        "visits": 70
       },
       "/analytics-owner-device/": {
         "pageLoads": 30,

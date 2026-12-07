@@ -1,9 +1,9 @@
 {
   "schema": "DGB_CLOUDFLARE_RUM_COMPOSITION_V2",
-  "generatedAt": "2026-12-07T14:27:01Z",
+  "generatedAt": "2026-12-07T15:25:51Z",
   "window": {
-    "start": "2026-11-07T14:27:01Z",
-    "end": "2026-12-07T14:27:01Z"
+    "start": "2026-11-07T15:25:51Z",
+    "end": "2026-12-07T15:25:51Z"
   },
   "dimensions": {
     "requestPath": [
@@ -93,12 +93,12 @@
         "visits": 1
       },
       {
-        "value": "/campaigns/wave/",
+        "value": "/products/education/personal-training/course.html",
         "pageLoads": 1,
         "visits": 1
       },
       {
-        "value": "/products/education/personal-training/course.html",
+        "value": "/campaigns/wave/",
         "pageLoads": 1,
         "visits": 1
       },
@@ -155,8 +155,8 @@
     "deviceType": [
       {
         "value": "desktop",
-        "pageLoads": 989,
-        "visits": 871
+        "pageLoads": 1014,
+        "visits": 896
       },
       {
         "value": "mobile",
@@ -241,13 +241,13 @@
     "bot": [
       {
         "value": "1",
-        "pageLoads": 699,
-        "visits": 681
+        "pageLoads": 679,
+        "visits": 661
       },
       {
         "value": "0",
-        "pageLoads": 370,
-        "visits": 270
+        "pageLoads": 460,
+        "visits": 360
       }
     ],
     "navigationType": [

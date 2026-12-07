@@ -1,9 +1,9 @@
 {
   "schema": "DGB_HISTORICAL_OWNER_ENVELOPE_V1",
-  "generatedAt": "2026-12-07T14:27:01Z",
+  "generatedAt": "2026-12-07T15:25:51Z",
   "window": {
-    "start": "2026-09-08T14:27:01Z",
-    "end": "2026-12-07T14:27:01Z"
+    "start": "2026-09-08T15:25:51Z",
+    "end": "2026-12-07T15:25:51Z"
   },
   "knownOwnerFootprint": {
     "country": "US",
@@ -17,26 +17,26 @@
   },
   "interpretation": "Upper bound only: traffic outside this intersection is definitely not from the three known owner devices; traffic inside remains owner-compatible, not owner-proven.",
   "candidate": {
-    "pageLoads": 1900,
-    "visits": 510,
+    "pageLoads": 2100,
+    "visits": 820,
     "byDevice": {
       "tablet": {
-        "pageLoads": 1900,
-        "visits": 510
+        "pageLoads": 2100,
+        "visits": 820
       }
     },
     "byPath": {
       "/": {
-        "pageLoads": 230,
-        "visits": 180
+        "pageLoads": 390,
+        "visits": 340
       },
       "/index.html": {
         "pageLoads": 10,
         "visits": 0
       },
       "/showroom/globe/audralia/": {
-        "pageLoads": 40,
-        "visits": 10
+        "pageLoads": 30,
+        "visits": 0
       },
       "/characters/": {
         "pageLoads": 20,
@@ -55,7 +55,7 @@
         "visits": 0
       },
       "/showroom/globe/h-earth/awards/": {
-        "pageLoads": 460,
+        "pageLoads": 450,
         "visits": 0
       },
       "/showroom/story/invitation/": {
@@ -79,7 +79,7 @@
         "visits": 0
       },
       "/campaigns/consider-the-energy/": {
-        "pageLoads": 200,
+        "pageLoads": 270,
         "visits": 20
       },
       "/showroom/globe/hearth/": {
@@ -91,64 +91,40 @@
         "visits": 0
       },
       "/about/": {
+        "pageLoads": 30,
+        "visits": 0
+      },
+      "/campaigns/consider-the-energy/jen-leney/": {
         "pageLoads": 10,
+        "visits": 0
+      },
+      "/campaigns/rob/": {
+        "pageLoads": 100,
         "visits": 0
       },
       "/products/on-your-side-ai/native-chat/": {
-        "pageLoads": 40,
-        "visits": 30
+        "pageLoads": 100,
+        "visits": 100
       },
-      "/campaigns/rob/": {
-        "pageLoads": 10,
-        "visits": 0
-      },
-      "/products/on-your-side-ai/": {
-        "pageLoads": 30,
-        "visits": 0
-      },
-      "/products/": {
-        "pageLoads": 30,
-        "visits": 10
-      },
-      "/products/archcoin/receivable/": {
-        "pageLoads": 50,
-        "visits": 0
-      },
-      "/evidence/": {
-        "pageLoads": 10,
-        "visits": 0
-      },
-      "/showroom/globe/h-earth/": {
-        "pageLoads": 40,
-        "visits": 10
-      },
-      "/products/archcoin/contract/": {
-        "pageLoads": 40,
-        "visits": 0
-      },
-      "/products/education/": {
-        "pageLoads": 260,
-        "visits": 70
-      },
-      "/products/archcoin/allocation/": {
-        "pageLoads": 10,
+      "/meet-sean-mansfield/": {
+        "pageLoads": 100,
         "visits": 0
       },
       "/analytics-owner-device/": {
-        "pageLoads": 30,
-        "visits": 30
+        "pageLoads": 100,
+        "visits": 100
       },
-      "/meet-sean-mansfield/": {
-        "pageLoads": 10,
-        "visits": 0
+      "/products/education/": {
+        "pageLoads": 130,
+        "visits": 120
       },
       "/home/": {
         "pageLoads": 10,
         "visits": 10
       },
       "/governance-bridge/": {
-        "pageLoads": 150,
-        "visits": 120
+        "pageLoads": 140,
+        "visits": 110
       },
       "/analytics/": {
         "pageLoads": 40,
@@ -158,27 +134,23 @@
         "pageLoads": 20,
         "visits": 0
       },
-      "/prototypes/abc-roofing/": {
-        "pageLoads": 10,
+      "/showroom/globe/h-earth/": {
+        "pageLoads": 20,
         "visits": 10
-      },
-      "/about-this-underdog/": {
-        "pageLoads": 10,
-        "visits": 0
       }
     },
     "byReferer": {
       "www.google.com": {
-        "pageLoads": 160,
-        "visits": 160
+        "pageLoads": 240,
+        "visits": 240
       },
       "diamondgatebridge.com": {
-        "pageLoads": 1390,
+        "pageLoads": 1280,
         "visits": 0
       },
       "(none)": {
-        "pageLoads": 350,
-        "visits": 350
+        "pageLoads": 580,
+        "visits": 580
       }
     }
   }

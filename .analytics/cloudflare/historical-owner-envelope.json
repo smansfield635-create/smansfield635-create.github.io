@@ -1,9 +1,9 @@
 {
   "schema": "DGB_HISTORICAL_OWNER_ENVELOPE_V1",
-  "generatedAt": "2026-12-06T23:23:59Z",
+  "generatedAt": "2026-12-07T00:47:54Z",
   "window": {
-    "start": "2026-09-07T23:23:59Z",
-    "end": "2026-12-06T23:23:59Z"
+    "start": "2026-09-08T00:47:54Z",
+    "end": "2026-12-07T00:47:54Z"
   },
   "knownOwnerFootprint": {
     "country": "US",
@@ -30,25 +30,13 @@
         "pageLoads": 230,
         "visits": 180
       },
-      "/characters/": {
-        "pageLoads": 20,
-        "visits": 10
-      },
-      "/index.html": {
-        "pageLoads": 10,
-        "visits": 0
-      },
       "/showroom/globe/audralia/": {
         "pageLoads": 40,
         "visits": 10
       },
-      "/showroom/story/invitation/": {
+      "/characters/": {
         "pageLoads": 20,
-        "visits": 0
-      },
-      "/door/": {
-        "pageLoads": 10,
-        "visits": 0
+        "visits": 10
       },
       "/prelude/": {
         "pageLoads": 20,
@@ -58,11 +46,23 @@
         "pageLoads": 10,
         "visits": 0
       },
-      "/showroom/story/timeline/": {
+      "/index.html": {
         "pageLoads": 10,
         "visits": 0
       },
       "/door/canonical-object.html": {
+        "pageLoads": 10,
+        "visits": 0
+      },
+      "/showroom/story/invitation/": {
+        "pageLoads": 20,
+        "visits": 0
+      },
+      "/door/": {
+        "pageLoads": 10,
+        "visits": 0
+      },
+      "/showroom/story/timeline/": {
         "pageLoads": 10,
         "visits": 0
       },
@@ -172,13 +172,13 @@
         "pageLoads": 160,
         "visits": 160
       },
-      "(none)": {
-        "pageLoads": 350,
-        "visits": 350
-      },
       "diamondgatebridge.com": {
         "pageLoads": 1390,
         "visits": 0
+      },
+      "(none)": {
+        "pageLoads": 350,
+        "visits": 350
       }
     }
   }

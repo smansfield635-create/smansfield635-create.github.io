@@ -1,9 +1,9 @@
 {
   "schema": "DGB_HISTORICAL_OWNER_ENVELOPE_V1",
-  "generatedAt": "2026-12-07T11:25:19Z",
+  "generatedAt": "2026-12-07T12:32:03Z",
   "window": {
-    "start": "2026-09-08T11:25:19Z",
-    "end": "2026-12-07T11:25:19Z"
+    "start": "2026-09-08T12:32:03Z",
+    "end": "2026-12-07T12:32:03Z"
   },
   "knownOwnerFootprint": {
     "country": "US",
@@ -17,21 +17,21 @@
   },
   "interpretation": "Upper bound only: traffic outside this intersection is definitely not from the three known owner devices; traffic inside remains owner-compatible, not owner-proven.",
   "candidate": {
-    "pageLoads": 1970,
-    "visits": 550,
+    "pageLoads": 1900,
+    "visits": 510,
     "byDevice": {
       "tablet": {
-        "pageLoads": 1970,
-        "visits": 550
+        "pageLoads": 1900,
+        "visits": 510
       }
     },
     "byPath": {
       "/": {
-        "pageLoads": 280,
-        "visits": 220
+        "pageLoads": 230,
+        "visits": 180
       },
       "/index.html": {
-        "pageLoads": 20,
+        "pageLoads": 10,
         "visits": 0
       },
       "/showroom/globe/audralia/": {
@@ -47,7 +47,7 @@
         "visits": 0
       },
       "/governance/": {
-        "pageLoads": 30,
+        "pageLoads": 10,
         "visits": 0
       },
       "/door/canonical-object.html": {
@@ -55,14 +55,26 @@
         "visits": 0
       },
       "/showroom/globe/h-earth/awards/": {
-        "pageLoads": 470,
+        "pageLoads": 460,
+        "visits": 0
+      },
+      "/showroom/story/invitation/": {
+        "pageLoads": 20,
+        "visits": 0
+      },
+      "/door/": {
+        "pageLoads": 10,
+        "visits": 0
+      },
+      "/showroom/story/timeline/": {
+        "pageLoads": 10,
+        "visits": 0
+      },
+      "/laws/categories/reality/": {
+        "pageLoads": 10,
         "visits": 0
       },
       "/build/": {
-        "pageLoads": 30,
-        "visits": 0
-      },
-      "/explore/frontier/": {
         "pageLoads": 10,
         "visits": 0
       },
@@ -107,7 +119,7 @@
         "visits": 0
       },
       "/showroom/globe/h-earth/": {
-        "pageLoads": 50,
+        "pageLoads": 40,
         "visits": 10
       },
       "/products/archcoin/contract/": {
@@ -149,20 +161,24 @@
       "/prototypes/abc-roofing/": {
         "pageLoads": 10,
         "visits": 10
+      },
+      "/about-this-underdog/": {
+        "pageLoads": 10,
+        "visits": 0
       }
     },
     "byReferer": {
       "www.google.com": {
-        "pageLoads": 190,
-        "visits": 190
+        "pageLoads": 160,
+        "visits": 160
       },
       "diamondgatebridge.com": {
-        "pageLoads": 1420,
+        "pageLoads": 1390,
         "visits": 0
       },
       "(none)": {
-        "pageLoads": 360,
-        "visits": 360
+        "pageLoads": 350,
+        "visits": 350
       }
     }
   }

@@ -1,9 +1,9 @@
 {
   "schema": "DGB_HISTORICAL_OWNER_ENVELOPE_V1",
-  "generatedAt": "2026-12-07T04:30:43Z",
+  "generatedAt": "2026-12-07T05:28:09Z",
   "window": {
-    "start": "2026-09-08T04:30:43Z",
-    "end": "2026-12-07T04:30:43Z"
+    "start": "2026-09-08T05:28:09Z",
+    "end": "2026-12-07T05:28:09Z"
   },
   "knownOwnerFootprint": {
     "country": "US",
@@ -110,6 +110,10 @@
         "pageLoads": 30,
         "visits": 10
       },
+      "/products/archcoin/receivable/": {
+        "pageLoads": 50,
+        "visits": 0
+      },
       "/evidence/": {
         "pageLoads": 10,
         "visits": 0
@@ -117,10 +121,6 @@
       "/showroom/globe/h-earth/": {
         "pageLoads": 40,
         "visits": 10
-      },
-      "/products/archcoin/receivable/": {
-        "pageLoads": 50,
-        "visits": 0
       },
       "/products/archcoin/contract/": {
         "pageLoads": 40,

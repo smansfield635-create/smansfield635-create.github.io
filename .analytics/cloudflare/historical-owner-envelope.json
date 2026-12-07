@@ -1,9 +1,9 @@
 {
   "schema": "DGB_HISTORICAL_OWNER_ENVELOPE_V1",
-  "generatedAt": "2026-12-07T17:25:28Z",
+  "generatedAt": "2026-12-07T18:29:37Z",
   "window": {
-    "start": "2026-09-08T17:25:28Z",
-    "end": "2026-12-07T17:25:28Z"
+    "start": "2026-09-08T18:29:37Z",
+    "end": "2026-12-07T18:29:37Z"
   },
   "knownOwnerFootprint": {
     "country": "US",
@@ -17,26 +17,26 @@
   },
   "interpretation": "Upper bound only: traffic outside this intersection is definitely not from the three known owner devices; traffic inside remains owner-compatible, not owner-proven.",
   "candidate": {
-    "pageLoads": 1530,
-    "visits": 300,
+    "pageLoads": 1900,
+    "visits": 510,
     "byDevice": {
       "tablet": {
-        "pageLoads": 1530,
-        "visits": 300
+        "pageLoads": 1900,
+        "visits": 510
       }
     },
     "byPath": {
       "/": {
-        "pageLoads": 170,
-        "visits": 130
+        "pageLoads": 230,
+        "visits": 180
       },
       "/index.html": {
         "pageLoads": 10,
         "visits": 0
       },
       "/showroom/globe/audralia/": {
-        "pageLoads": 10,
-        "visits": 0
+        "pageLoads": 40,
+        "visits": 10
       },
       "/characters/": {
         "pageLoads": 20,
@@ -99,28 +99,44 @@
         "visits": 0
       },
       "/products/on-your-side-ai/native-chat/": {
-        "pageLoads": 20,
-        "visits": 20
+        "pageLoads": 40,
+        "visits": 30
       },
       "/products/on-your-side-ai/": {
+        "pageLoads": 30,
+        "visits": 0
+      },
+      "/products/": {
+        "pageLoads": 30,
+        "visits": 10
+      },
+      "/products/archcoin/receivable/": {
+        "pageLoads": 50,
+        "visits": 0
+      },
+      "/products/archcoin/contract/": {
+        "pageLoads": 40,
+        "visits": 0
+      },
+      "/evidence/": {
         "pageLoads": 10,
         "visits": 0
       },
+      "/products/archcoin/allocation/": {
+        "pageLoads": 10,
+        "visits": 0
+      },
+      "/showroom/globe/h-earth/": {
+        "pageLoads": 40,
+        "visits": 10
+      },
       "/products/education/": {
-        "pageLoads": 250,
-        "visits": 60
+        "pageLoads": 260,
+        "visits": 70
       },
       "/analytics-owner-device/": {
         "pageLoads": 30,
         "visits": 30
-      },
-      "/products/archcoin/contract/": {
-        "pageLoads": 30,
-        "visits": 0
-      },
-      "/products/archcoin/receivable/": {
-        "pageLoads": 30,
-        "visits": 0
       },
       "/meet-sean-mansfield/": {
         "pageLoads": 10,
@@ -131,26 +147,38 @@
         "visits": 10
       },
       "/governance-bridge/": {
-        "pageLoads": 20,
-        "visits": 20
+        "pageLoads": 150,
+        "visits": 120
       },
-      "/showroom/globe/h-earth/": {
-        "pageLoads": 100,
+      "/governance-bridge/governance/": {
+        "pageLoads": 20,
+        "visits": 0
+      },
+      "/analytics/": {
+        "pageLoads": 40,
+        "visits": 0
+      },
+      "/prototypes/abc-roofing/": {
+        "pageLoads": 10,
+        "visits": 10
+      },
+      "/about-this-underdog/": {
+        "pageLoads": 10,
         "visits": 0
       }
     },
     "byReferer": {
       "www.google.com": {
-        "pageLoads": 130,
-        "visits": 130
+        "pageLoads": 160,
+        "visits": 160
       },
       "diamondgatebridge.com": {
-        "pageLoads": 1230,
+        "pageLoads": 1390,
         "visits": 0
       },
       "(none)": {
-        "pageLoads": 170,
-        "visits": 170
+        "pageLoads": 350,
+        "visits": 350
       }
     }
   }

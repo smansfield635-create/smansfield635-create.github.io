@@ -1,9 +1,9 @@
 {
   "schema": "DGB_HISTORICAL_OWNER_ENVELOPE_V1",
-  "generatedAt": "2026-12-07T20:24:37Z",
+  "generatedAt": "2026-12-07T21:25:40Z",
   "window": {
-    "start": "2026-09-08T20:24:37Z",
-    "end": "2026-12-07T20:24:37Z"
+    "start": "2026-09-08T21:25:40Z",
+    "end": "2026-12-07T21:25:40Z"
   },
   "knownOwnerFootprint": {
     "country": "US",
@@ -38,11 +38,23 @@
         "pageLoads": 40,
         "visits": 10
       },
+      "/showroom/story/invitation/": {
+        "pageLoads": 20,
+        "visits": 0
+      },
+      "/door/": {
+        "pageLoads": 10,
+        "visits": 0
+      },
       "/prelude/": {
         "pageLoads": 20,
         "visits": 0
       },
       "/governance/": {
+        "pageLoads": 10,
+        "visits": 0
+      },
+      "/showroom/story/timeline/": {
         "pageLoads": 10,
         "visits": 0
       },
@@ -54,24 +66,12 @@
         "pageLoads": 10,
         "visits": 0
       },
-      "/showroom/globe/h-earth/awards/": {
-        "pageLoads": 460,
-        "visits": 0
-      },
-      "/showroom/story/invitation/": {
-        "pageLoads": 20,
-        "visits": 0
-      },
-      "/door/": {
-        "pageLoads": 10,
-        "visits": 0
-      },
-      "/showroom/story/timeline/": {
-        "pageLoads": 10,
-        "visits": 0
-      },
       "/laws/categories/reality/": {
         "pageLoads": 10,
+        "visits": 0
+      },
+      "/showroom/globe/h-earth/awards/": {
+        "pageLoads": 460,
         "visits": 0
       },
       "/build/": {

@@ -1,9 +1,9 @@
 {
   "schema": "DGB_CLOUDFLARE_RUM_BRIDGE_V3",
-  "generatedAt": "2026-12-07T20:24:37Z",
+  "generatedAt": "2026-12-07T21:25:40Z",
   "window": {
-    "start": "2026-09-08T20:24:37Z",
-    "end": "2026-12-07T20:24:37Z"
+    "start": "2026-09-08T21:25:40Z",
+    "end": "2026-12-07T21:25:40Z"
   },
   "chunkDays": 1,
   "accounts": [
@@ -11,12 +11,6 @@
       "accountTag": "832a0c759fbdc46553494f572a0e534b",
       "chunks": 90,
       "pages": [
-        {
-          "count": 10,
-          "dimensions": {
-            "datetimeHour": "2026-09-08T20:00:00Z"
-          }
-        },
         {
           "count": 30,
           "dimensions": {
@@ -2604,13 +2598,7 @@
           }
         },
         {
-          "count": 1,
-          "dimensions": {
-            "datetimeHour": "2026-11-29T20:00:00Z"
-          }
-        },
-        {
-          "count": 4,
+          "count": 3,
           "dimensions": {
             "datetimeHour": "2026-11-29T21:00:00Z"
           }
@@ -3735,6 +3723,12 @@
           "count": 1,
           "dimensions": {
             "datetimeHour": "2026-12-07T19:00:00Z"
+          }
+        },
+        {
+          "count": 1,
+          "dimensions": {
+            "datetimeHour": "2026-12-07T20:00:00Z"
           }
         }
       ]

@@ -1,9 +1,9 @@
 {
   "schema": "DGB_HISTORICAL_OWNER_ENVELOPE_V1",
-  "generatedAt": "2026-12-07T12:32:03Z",
+  "generatedAt": "2026-12-07T13:27:31Z",
   "window": {
-    "start": "2026-09-08T12:32:03Z",
-    "end": "2026-12-07T12:32:03Z"
+    "start": "2026-09-08T13:27:31Z",
+    "end": "2026-12-07T13:27:31Z"
   },
   "knownOwnerFootprint": {
     "country": "US",
@@ -17,31 +17,15 @@
   },
   "interpretation": "Upper bound only: traffic outside this intersection is definitely not from the three known owner devices; traffic inside remains owner-compatible, not owner-proven.",
   "candidate": {
-    "pageLoads": 1900,
-    "visits": 510,
+    "pageLoads": 1890,
+    "visits": 490,
     "byDevice": {
       "tablet": {
-        "pageLoads": 1900,
-        "visits": 510
+        "pageLoads": 1890,
+        "visits": 490
       }
     },
     "byPath": {
-      "/": {
-        "pageLoads": 230,
-        "visits": 180
-      },
-      "/index.html": {
-        "pageLoads": 10,
-        "visits": 0
-      },
-      "/showroom/globe/audralia/": {
-        "pageLoads": 40,
-        "visits": 10
-      },
-      "/characters/": {
-        "pageLoads": 20,
-        "visits": 10
-      },
       "/prelude/": {
         "pageLoads": 20,
         "visits": 0
@@ -50,9 +34,17 @@
         "pageLoads": 10,
         "visits": 0
       },
+      "/characters/": {
+        "pageLoads": 10,
+        "visits": 0
+      },
       "/door/canonical-object.html": {
         "pageLoads": 10,
         "visits": 0
+      },
+      "/": {
+        "pageLoads": 240,
+        "visits": 190
       },
       "/showroom/globe/h-earth/awards/": {
         "pageLoads": 460,
@@ -79,7 +71,7 @@
         "visits": 0
       },
       "/campaigns/consider-the-energy/": {
-        "pageLoads": 200,
+        "pageLoads": 230,
         "visits": 20
       },
       "/showroom/globe/hearth/": {
@@ -122,13 +114,17 @@
         "pageLoads": 40,
         "visits": 10
       },
+      "/showroom/globe/audralia/": {
+        "pageLoads": 30,
+        "visits": 10
+      },
       "/products/archcoin/contract/": {
         "pageLoads": 40,
         "visits": 0
       },
       "/products/education/": {
-        "pageLoads": 260,
-        "visits": 70
+        "pageLoads": 250,
+        "visits": 60
       },
       "/products/archcoin/allocation/": {
         "pageLoads": 10,
@@ -141,10 +137,6 @@
       "/meet-sean-mansfield/": {
         "pageLoads": 10,
         "visits": 0
-      },
-      "/home/": {
-        "pageLoads": 10,
-        "visits": 10
       },
       "/governance-bridge/": {
         "pageLoads": 150,
@@ -168,17 +160,17 @@
       }
     },
     "byReferer": {
-      "www.google.com": {
-        "pageLoads": 160,
-        "visits": 160
-      },
       "diamondgatebridge.com": {
-        "pageLoads": 1390,
+        "pageLoads": 1400,
         "visits": 0
       },
+      "www.google.com": {
+        "pageLoads": 70,
+        "visits": 70
+      },
       "(none)": {
-        "pageLoads": 350,
-        "visits": 350
+        "pageLoads": 420,
+        "visits": 420
       }
     }
   }

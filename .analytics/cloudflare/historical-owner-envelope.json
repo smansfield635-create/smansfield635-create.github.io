@@ -1,9 +1,9 @@
 {
   "schema": "DGB_HISTORICAL_OWNER_ENVELOPE_V1",
-  "generatedAt": "2026-12-07T21:25:40Z",
+  "generatedAt": "2026-12-07T22:25:30Z",
   "window": {
-    "start": "2026-09-08T21:25:40Z",
-    "end": "2026-12-07T21:25:40Z"
+    "start": "2026-09-08T22:25:30Z",
+    "end": "2026-12-07T22:25:30Z"
   },
   "knownOwnerFootprint": {
     "country": "US",
@@ -17,18 +17,18 @@
   },
   "interpretation": "Upper bound only: traffic outside this intersection is definitely not from the three known owner devices; traffic inside remains owner-compatible, not owner-proven.",
   "candidate": {
-    "pageLoads": 1890,
-    "visits": 500,
+    "pageLoads": 1880,
+    "visits": 490,
     "byDevice": {
       "tablet": {
-        "pageLoads": 1890,
-        "visits": 500
+        "pageLoads": 1880,
+        "visits": 490
       }
     },
     "byPath": {
       "/": {
-        "pageLoads": 230,
-        "visits": 180
+        "pageLoads": 220,
+        "visits": 170
       },
       "/index.html": {
         "pageLoads": 10,
@@ -37,6 +37,10 @@
       "/showroom/globe/audralia/": {
         "pageLoads": 40,
         "visits": 10
+      },
+      "/characters/": {
+        "pageLoads": 10,
+        "visits": 0
       },
       "/showroom/story/invitation/": {
         "pageLoads": 20,
@@ -55,10 +59,6 @@
         "visits": 0
       },
       "/showroom/story/timeline/": {
-        "pageLoads": 10,
-        "visits": 0
-      },
-      "/characters/": {
         "pageLoads": 10,
         "visits": 0
       },
@@ -102,16 +102,16 @@
         "pageLoads": 40,
         "visits": 30
       },
+      "/products/on-your-side-ai/": {
+        "pageLoads": 30,
+        "visits": 0
+      },
       "/products/": {
         "pageLoads": 30,
         "visits": 10
       },
       "/evidence/": {
         "pageLoads": 10,
-        "visits": 0
-      },
-      "/products/on-your-side-ai/": {
-        "pageLoads": 30,
         "visits": 0
       },
       "/products/archcoin/receivable/": {
@@ -169,8 +169,8 @@
     },
     "byReferer": {
       "www.google.com": {
-        "pageLoads": 160,
-        "visits": 160
+        "pageLoads": 150,
+        "visits": 150
       },
       "diamondgatebridge.com": {
         "pageLoads": 1390,

@@ -1,26 +1,26 @@
 {
   "schema": "DGB_CLOUDFLARE_RUM_COMPOSITION_V2",
-  "generatedAt": "2026-12-08T22:24:28Z",
+  "generatedAt": "2026-12-08T23:24:18Z",
   "window": {
-    "start": "2026-11-08T22:24:28Z",
-    "end": "2026-12-08T22:24:28Z"
+    "start": "2026-11-08T23:24:18Z",
+    "end": "2026-12-08T23:24:18Z"
   },
   "dimensions": {
     "requestPath": [
       {
         "value": "/analytics/",
-        "pageLoads": 571,
-        "visits": 571
+        "pageLoads": 591,
+        "visits": 591
       },
       {
         "value": "/showroom/globe/h-earth/",
-        "pageLoads": 172,
-        "visits": 82
+        "pageLoads": 182,
+        "visits": 92
       },
       {
         "value": "/nine-summits/generosity-harvest/",
-        "pageLoads": 94,
-        "visits": 72
+        "pageLoads": 93,
+        "visits": 71
       },
       {
         "value": "/",
@@ -38,7 +38,7 @@
         "visits": 19
       },
       {
-        "value": "/evidence/agentic-frontier/reproduction/same-state-different-future/",
+        "value": "/products/archcoin/allocation/",
         "pageLoads": 10,
         "visits": 10
       },
@@ -48,12 +48,12 @@
         "visits": 10
       },
       {
-        "value": "/governance-bridge/governance/",
+        "value": "/research/industry-context/",
         "pageLoads": 10,
         "visits": 10
       },
       {
-        "value": "/research/industry-context/",
+        "value": "/governance-bridge/governance/",
         "pageLoads": 10,
         "visits": 10
       },
@@ -78,6 +78,11 @@
         "visits": 2
       },
       {
+        "value": "/products/education/leaf-home-bath/",
+        "pageLoads": 2,
+        "visits": 2
+      },
+      {
         "value": "/explore/frontier/",
         "pageLoads": 1,
         "visits": 1
@@ -91,18 +96,13 @@
         "value": "/products/education/personal-training/",
         "pageLoads": 1,
         "visits": 1
-      },
-      {
-        "value": "/products/education/leaf-home-bath/",
-        "pageLoads": 1,
-        "visits": 1
       }
     ],
     "refererHost": [
       {
         "value": "(none)",
-        "pageLoads": 870,
-        "visits": 870
+        "pageLoads": 890,
+        "visits": 890
       },
       {
         "value": "diamondgatebridge.com",
@@ -123,8 +123,13 @@
     "countryName": [
       {
         "value": "US",
-        "pageLoads": 1079,
-        "visits": 877
+        "pageLoads": 1019,
+        "visits": 907
+      },
+      {
+        "value": "CN",
+        "pageLoads": 20,
+        "visits": 20
       },
       {
         "value": "CA",
@@ -140,30 +145,30 @@
     "deviceType": [
       {
         "value": "desktop",
-        "pageLoads": 1005,
-        "visits": 893
+        "pageLoads": 994,
+        "visits": 882
       },
       {
         "value": "mobile",
-        "pageLoads": 31,
-        "visits": 31
+        "pageLoads": 52,
+        "visits": 52
       }
     ],
     "userAgentBrowser": [
       {
         "value": "ChromeHeadless",
-        "pageLoads": 710,
-        "visits": 688
+        "pageLoads": 670,
+        "visits": 648
       },
       {
         "value": "Chrome",
-        "pageLoads": 163,
+        "pageLoads": 153,
         "visits": 143
       },
       {
         "value": "Edge",
-        "pageLoads": 98,
-        "visits": 48
+        "pageLoads": 97,
+        "visits": 47
       },
       {
         "value": "Firefox",
@@ -177,8 +182,8 @@
       },
       {
         "value": "ChromeMobile",
-        "pageLoads": 30,
-        "visits": 30
+        "pageLoads": 21,
+        "visits": 21
       },
       {
         "value": "MobileSafari",
@@ -199,8 +204,8 @@
       },
       {
         "value": "Windows",
-        "pageLoads": 199,
-        "visits": 119
+        "pageLoads": 218,
+        "visits": 128
       },
       {
         "value": "Unknown",
@@ -214,13 +219,13 @@
       },
       {
         "value": "MacOSX",
-        "pageLoads": 23,
-        "visits": 23
+        "pageLoads": 13,
+        "visits": 13
       },
       {
         "value": "Android",
-        "pageLoads": 10,
-        "visits": 10
+        "pageLoads": 11,
+        "visits": 11
       }
     ],
     "bot": [

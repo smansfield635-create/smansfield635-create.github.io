@@ -1,7 +1,7 @@
 {
   "schema": "PUBLICATION_SURFACE_VERIFICATION_v1",
   "surfaceId": "leaf-home-bath",
-  "description": "Leaf Home Bath independent training studio V4 guided browser edition",
+  "description": "Leaf Home Bath V5 synchronized installation walkthrough",
   "checks": [
     {
       "path": "/products/education/leaf-home-bath/index.html",
@@ -26,44 +26,75 @@
     "failOnPageErrors": true,
     "interactions": [
       {
-        "name": "Resume guided training",
-        "action": {
-          "type": "click",
-          "selector": "button[data-a=\"resume\"]"
-        },
-        "assertions": [
-          {
-            "type": "textContains",
-            "selector": "#app h1",
-            "value": "Arrival"
-          }
-        ],
-        "timeoutMs": 10000
-      },
-      {
-        "name": "Open bathroom laboratory",
+        "name": "Open guided bathroom",
         "action": {
           "type": "click",
           "selector": "#nav button[data-i=\"spatial\"]"
         },
         "assertions": [
           {
+            "type": "textContains",
+            "selector": "#lab-step-title",
+            "value": "Expose the structure"
+          },
+          {
             "type": "exists",
             "selector": "#lab-canvas"
           },
           {
             "type": "exists",
-            "selector": "#lab-component"
-          },
-          {
-            "type": "exists",
-            "selector": "#lab-stage"
+            "selector": "#lab-script"
           }
         ],
         "timeoutMs": 10000
       },
       {
-        "name": "Return to guided home",
+        "name": "Advance to plumbing",
+        "action": {
+          "type": "click",
+          "selector": ".lab-step-actions button[data-i=\"1\"]"
+        },
+        "assertions": [
+          {
+            "type": "textContains",
+            "selector": "#lab-step-title",
+            "value": "Replace the concealed plumbing"
+          },
+          {
+            "type": "textContains",
+            "selector": "#lab-why",
+            "value": "concealed plumbing"
+          },
+          {
+            "type": "textContains",
+            "selector": "#lab-script",
+            "value": "P-trap"
+          }
+        ],
+        "timeoutMs": 10000
+      },
+      {
+        "name": "Jump to triple seal",
+        "action": {
+          "type": "click",
+          "selector": ".lab-steps button[data-i=\"4\"]"
+        },
+        "assertions": [
+          {
+            "type": "textContains",
+            "selector": "#lab-step-title",
+            "value": "Build the triple seal system"
+          },
+          {
+            "type": "textContains",
+            "selector": "#lab-script",
+            "value": "corner piece of acrylic"
+          }
+        ],
+        "timeoutMs": 10000
+      },
+      {
+        "name": "Return home",
         "action": {
           "type": "click",
           "selector": "#nav button[data-i=\"home\"]"

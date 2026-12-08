@@ -1,7 +1,7 @@
 {
   "schema": "PUBLICATION_SURFACE_VERIFICATION_v1",
   "surfaceId": "leaf-home-bath",
-  "description": "Leaf Home Bath independent training studio V3 compact browser edition",
+  "description": "Leaf Home Bath independent training studio V4 guided browser edition",
   "checks": [
     {
       "path": "/products/education/leaf-home-bath/index.html",
@@ -26,10 +26,25 @@
     "failOnPageErrors": true,
     "interactions": [
       {
+        "name": "Resume guided training",
+        "action": {
+          "type": "click",
+          "selector": "button[data-a=\"resume\"]"
+        },
+        "assertions": [
+          {
+            "type": "textContains",
+            "selector": "#app h1",
+            "value": "Arrival"
+          }
+        ],
+        "timeoutMs": 10000
+      },
+      {
         "name": "Open bathroom laboratory",
         "action": {
           "type": "click",
-          "selector": "button[data-a=\"nav\"][data-i=\"spatial\"]"
+          "selector": "#nav button[data-i=\"spatial\"]"
         },
         "assertions": [
           {
@@ -38,7 +53,26 @@
           },
           {
             "type": "exists",
+            "selector": "#lab-component"
+          },
+          {
+            "type": "exists",
             "selector": "#lab-stage"
+          }
+        ],
+        "timeoutMs": 10000
+      },
+      {
+        "name": "Return to guided home",
+        "action": {
+          "type": "click",
+          "selector": "#nav button[data-i=\"home\"]"
+        },
+        "assertions": [
+          {
+            "type": "textContains",
+            "selector": "#app h1",
+            "value": "Master the appointment"
           }
         ],
         "timeoutMs": 10000

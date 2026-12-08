@@ -1,9 +1,9 @@
 {
   "schema": "DGB_PUBLIC_ANALYTICS_V1",
-  "generatedAt": "2026-12-08T19:24:53Z",
+  "generatedAt": "2026-12-08T20:25:11Z",
   "window30d": {
-    "start": "2026-11-08T19:24:53Z",
-    "end": "2026-12-08T19:24:53Z"
+    "start": "2026-11-08T20:25:11Z",
+    "end": "2026-12-08T20:25:11Z"
   },
   "daily": [
     {
@@ -92,7 +92,7 @@
     },
     {
       "date": "2026-11-30",
-      "pageLoads": 49
+      "pageLoads": 46
     },
     {
       "date": "2026-12-01",
@@ -124,19 +124,19 @@
     },
     {
       "date": "2026-12-08",
-      "pageLoads": 19
+      "pageLoads": 20
     }
   ],
   "summary": {
-    "pageLoads": 1044,
-    "botPageLoads": 671,
-    "nonBotPageLoads": 373
+    "pageLoads": 1072,
+    "botPageLoads": 710,
+    "nonBotPageLoads": 362
   },
   "referrers": [
     {
       "host": "(none)",
-      "pageLoads": 878,
-      "visits": 878
+      "pageLoads": 946,
+      "visits": 946
     },
     {
       "host": "diamondgatebridge.com",
@@ -167,8 +167,8 @@
     },
     {
       "path": "/nine-summits/generosity-harvest/",
-      "pageLoads": 83,
-      "visits": 61
+      "pageLoads": 81,
+      "visits": 59
     },
     {
       "path": "/",
@@ -186,12 +186,12 @@
       "visits": 19
     },
     {
-      "path": "/meet-sean-mansfield/",
+      "path": "/products/archcoin/payable/overview/",
       "pageLoads": 10,
-      "visits": 0
+      "visits": 10
     },
     {
-      "path": "/products/archcoin/payable/overview/",
+      "path": "/products/archcoin/allocation/",
       "pageLoads": 10,
       "visits": 10
     }

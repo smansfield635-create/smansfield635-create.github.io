@@ -1,7 +1,7 @@
 {
   "schema": "PUBLICATION_SURFACE_VERIFICATION_v1",
   "surfaceId": "leaf-home-bath",
-  "description": "Leaf Home Bath V5 synchronized installation walkthrough",
+  "description": "Leaf Home Bath V6 spatial assembly and seven-stage concept mastery",
   "checks": [
     {
       "path": "/products/education/leaf-home-bath/index.html",
@@ -40,10 +40,6 @@
           {
             "type": "exists",
             "selector": "#lab-canvas"
-          },
-          {
-            "type": "exists",
-            "selector": "#lab-script"
           }
         ],
         "timeoutMs": 10000
@@ -62,13 +58,8 @@
           },
           {
             "type": "textContains",
-            "selector": "#lab-why",
-            "value": "concealed plumbing"
-          },
-          {
-            "type": "textContains",
-            "selector": "#lab-script",
-            "value": "P-trap"
+            "selector": "#lab-look",
+            "value": "curved drain trap"
           }
         ],
         "timeoutMs": 10000
@@ -89,6 +80,21 @@
             "type": "textContains",
             "selector": "#lab-script",
             "value": "corner piece of acrylic"
+          }
+        ],
+        "timeoutMs": 10000
+      },
+      {
+        "name": "Open concept question",
+        "action": {
+          "type": "click",
+          "selector": "button[data-a=\"lab-quiz\"]"
+        },
+        "assertions": [
+          {
+            "type": "textContains",
+            "selector": ".lab-question",
+            "value": "What is the order"
           }
         ],
         "timeoutMs": 10000

@@ -1,9 +1,9 @@
 {
   "schema": "DGB_CLOUDFLARE_RUM_BRIDGE_V3",
-  "generatedAt": "2026-12-08T20:25:11Z",
+  "generatedAt": "2026-12-08T21:25:29Z",
   "window": {
-    "start": "2026-09-09T20:25:11Z",
-    "end": "2026-12-08T20:25:11Z"
+    "start": "2026-09-09T21:25:29Z",
+    "end": "2026-12-08T21:25:29Z"
   },
   "chunkDays": 1,
   "accounts": [
@@ -12,13 +12,7 @@
       "chunks": 90,
       "pages": [
         {
-          "count": 30,
-          "dimensions": {
-            "datetimeHour": "2026-09-09T20:00:00Z"
-          }
-        },
-        {
-          "count": 30,
+          "count": 20,
           "dimensions": {
             "datetimeHour": "2026-09-09T21:00:00Z"
           }
@@ -1802,6 +1796,30 @@
         {
           "count": 10,
           "dimensions": {
+            "datetimeHour": "2026-10-25T20:00:00Z"
+          }
+        },
+        {
+          "count": 10,
+          "dimensions": {
+            "datetimeHour": "2026-10-26T07:00:00Z"
+          }
+        },
+        {
+          "count": 20,
+          "dimensions": {
+            "datetimeHour": "2026-10-26T17:00:00Z"
+          }
+        },
+        {
+          "count": 10,
+          "dimensions": {
+            "datetimeHour": "2026-10-26T19:00:00Z"
+          }
+        },
+        {
+          "count": 10,
+          "dimensions": {
             "datetimeHour": "2026-10-26T20:00:00Z"
           }
         },
@@ -2532,13 +2550,7 @@
           }
         },
         {
-          "count": 1,
-          "dimensions": {
-            "datetimeHour": "2026-11-30T20:00:00Z"
-          }
-        },
-        {
-          "count": 8,
+          "count": 21,
           "dimensions": {
             "datetimeHour": "2026-11-30T21:00:00Z"
           }
@@ -3663,6 +3675,12 @@
           "count": 1,
           "dimensions": {
             "datetimeHour": "2026-12-08T19:00:00Z"
+          }
+        },
+        {
+          "count": 2,
+          "dimensions": {
+            "datetimeHour": "2026-12-08T20:00:00Z"
           }
         }
       ]

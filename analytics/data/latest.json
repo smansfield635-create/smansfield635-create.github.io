@@ -1,9 +1,9 @@
 {
   "schema": "DGB_PUBLIC_ANALYTICS_V1",
-  "generatedAt": "2026-12-08T20:25:11Z",
+  "generatedAt": "2026-12-08T21:25:29Z",
   "window30d": {
-    "start": "2026-11-08T20:25:11Z",
-    "end": "2026-12-08T20:25:11Z"
+    "start": "2026-11-08T21:25:29Z",
+    "end": "2026-12-08T21:25:29Z"
   },
   "daily": [
     {
@@ -92,7 +92,7 @@
     },
     {
       "date": "2026-11-30",
-      "pageLoads": 46
+      "pageLoads": 58
     },
     {
       "date": "2026-12-01",
@@ -124,23 +124,23 @@
     },
     {
       "date": "2026-12-08",
-      "pageLoads": 20
+      "pageLoads": 22
     }
   ],
   "summary": {
-    "pageLoads": 1072,
-    "botPageLoads": 710,
-    "nonBotPageLoads": 362
+    "pageLoads": 1046,
+    "botPageLoads": 670,
+    "nonBotPageLoads": 376
   },
   "referrers": [
     {
       "host": "(none)",
-      "pageLoads": 946,
-      "visits": 946
+      "pageLoads": 890,
+      "visits": 890
     },
     {
       "host": "diamondgatebridge.com",
-      "pageLoads": 122,
+      "pageLoads": 112,
       "visits": 0
     },
     {
@@ -167,8 +167,8 @@
     },
     {
       "path": "/nine-summits/generosity-harvest/",
-      "pageLoads": 81,
-      "visits": 59
+      "pageLoads": 94,
+      "visits": 72
     },
     {
       "path": "/",
@@ -186,12 +186,12 @@
       "visits": 19
     },
     {
-      "path": "/products/archcoin/payable/overview/",
+      "path": "/products/archcoin/allocation/",
       "pageLoads": 10,
       "visits": 10
     },
     {
-      "path": "/products/archcoin/allocation/",
+      "path": "/products/archcoin/payable/overview/",
       "pageLoads": 10,
       "visits": 10
     }

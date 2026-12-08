@@ -1,9 +1,9 @@
 {
   "schema": "DGB_HISTORICAL_OWNER_ENVELOPE_V1",
-  "generatedAt": "2026-12-08T12:31:22Z",
+  "generatedAt": "2026-12-08T13:27:09Z",
   "window": {
-    "start": "2026-09-09T12:31:22Z",
-    "end": "2026-12-08T12:31:22Z"
+    "start": "2026-09-09T13:27:09Z",
+    "end": "2026-12-08T13:27:09Z"
   },
   "knownOwnerFootprint": {
     "country": "US",
@@ -17,12 +17,12 @@
   },
   "interpretation": "Upper bound only: traffic outside this intersection is definitely not from the three known owner devices; traffic inside remains owner-compatible, not owner-proven.",
   "candidate": {
-    "pageLoads": 1850,
-    "visits": 480,
+    "pageLoads": 1820,
+    "visits": 470,
     "byDevice": {
       "tablet": {
-        "pageLoads": 1850,
-        "visits": 480
+        "pageLoads": 1820,
+        "visits": 470
       }
     },
     "byPath": {
@@ -42,6 +42,10 @@
         "pageLoads": 10,
         "visits": 0
       },
+      "/": {
+        "pageLoads": 210,
+        "visits": 160
+      },
       "/showroom/globe/h-earth/awards/": {
         "pageLoads": 460,
         "visits": 0
@@ -58,10 +62,6 @@
         "pageLoads": 10,
         "visits": 0
       },
-      "/": {
-        "pageLoads": 210,
-        "visits": 160
-      },
       "/laws/categories/reality/": {
         "pageLoads": 10,
         "visits": 0
@@ -72,15 +72,7 @@
       },
       "/campaigns/consider-the-energy/": {
         "pageLoads": 200,
-        "visits": 20
-      },
-      "/showroom/globe/hearth/": {
-        "pageLoads": 20,
-        "visits": 0
-      },
-      "/showroom/globe/h-earth/diagnostic/": {
-        "pageLoads": 10,
-        "visits": 0
+        "visits": 10
       },
       "/about/": {
         "pageLoads": 10,
@@ -165,7 +157,7 @@
     },
     "byReferer": {
       "diamondgatebridge.com": {
-        "pageLoads": 1370,
+        "pageLoads": 1350,
         "visits": 0
       },
       "www.google.com": {
@@ -173,8 +165,8 @@
         "visits": 140
       },
       "(none)": {
-        "pageLoads": 340,
-        "visits": 340
+        "pageLoads": 330,
+        "visits": 330
       }
     }
   }

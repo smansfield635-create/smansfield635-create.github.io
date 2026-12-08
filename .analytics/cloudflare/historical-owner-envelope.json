@@ -1,9 +1,9 @@
 {
   "schema": "DGB_HISTORICAL_OWNER_ENVELOPE_V1",
-  "generatedAt": "2026-12-08T16:27:23Z",
+  "generatedAt": "2026-12-08T17:25:51Z",
   "window": {
-    "start": "2026-09-09T16:27:23Z",
-    "end": "2026-12-08T16:27:23Z"
+    "start": "2026-09-09T17:25:51Z",
+    "end": "2026-12-08T17:25:51Z"
   },
   "knownOwnerFootprint": {
     "country": "US",
@@ -17,17 +17,17 @@
   },
   "interpretation": "Upper bound only: traffic outside this intersection is definitely not from the three known owner devices; traffic inside remains owner-compatible, not owner-proven.",
   "candidate": {
-    "pageLoads": 1850,
-    "visits": 480,
+    "pageLoads": 1330,
+    "visits": 370,
     "byDevice": {
       "tablet": {
-        "pageLoads": 1850,
-        "visits": 480
+        "pageLoads": 1330,
+        "visits": 370
       }
     },
     "byPath": {
       "/prelude/": {
-        "pageLoads": 20,
+        "pageLoads": 10,
         "visits": 0
       },
       "/governance/": {
@@ -43,27 +43,11 @@
         "visits": 0
       },
       "/": {
-        "pageLoads": 210,
-        "visits": 160
+        "pageLoads": 170,
+        "visits": 140
       },
       "/showroom/globe/h-earth/awards/": {
-        "pageLoads": 460,
-        "visits": 0
-      },
-      "/showroom/story/invitation/": {
-        "pageLoads": 20,
-        "visits": 0
-      },
-      "/door/": {
-        "pageLoads": 10,
-        "visits": 0
-      },
-      "/showroom/story/timeline/": {
-        "pageLoads": 10,
-        "visits": 0
-      },
-      "/laws/categories/reality/": {
-        "pageLoads": 10,
+        "pageLoads": 360,
         "visits": 0
       },
       "/build/": {
@@ -72,67 +56,47 @@
       },
       "/campaigns/consider-the-energy/": {
         "pageLoads": 200,
-        "visits": 20
-      },
-      "/showroom/globe/hearth/": {
-        "pageLoads": 20,
-        "visits": 0
-      },
-      "/showroom/globe/h-earth/diagnostic/": {
-        "pageLoads": 10,
-        "visits": 0
+        "visits": 10
       },
       "/about/": {
         "pageLoads": 10,
         "visits": 0
       },
       "/campaigns/rob/": {
+        "pageLoads": 30,
+        "visits": 0
+      },
+      "/door/": {
+        "pageLoads": 10,
+        "visits": 0
+      },
+      "/showroom/globe/audralia/": {
+        "pageLoads": 30,
+        "visits": 0
+      },
+      "/campaigns/consider-the-energy/secret-of-life-edition/": {
         "pageLoads": 10,
         "visits": 0
       },
       "/products/on-your-side-ai/native-chat/": {
-        "pageLoads": 40,
-        "visits": 30
-      },
-      "/products/on-your-side-ai/": {
-        "pageLoads": 30,
-        "visits": 0
-      },
-      "/products/": {
-        "pageLoads": 30,
-        "visits": 10
-      },
-      "/products/archcoin/receivable/": {
-        "pageLoads": 50,
-        "visits": 0
-      },
-      "/evidence/": {
         "pageLoads": 10,
-        "visits": 0
-      },
-      "/showroom/globe/h-earth/": {
-        "pageLoads": 40,
-        "visits": 10
-      },
-      "/showroom/globe/audralia/": {
-        "pageLoads": 30,
         "visits": 10
       },
       "/products/education/": {
-        "pageLoads": 260,
+        "pageLoads": 170,
         "visits": 70
       },
-      "/products/archcoin/contract/": {
-        "pageLoads": 40,
-        "visits": 0
-      },
-      "/products/archcoin/allocation/": {
-        "pageLoads": 10,
+      "/products/archcoin/payable/": {
+        "pageLoads": 20,
         "visits": 0
       },
       "/analytics-owner-device/": {
-        "pageLoads": 30,
-        "visits": 30
+        "pageLoads": 10,
+        "visits": 10
+      },
+      "/products/archcoin/receivable/": {
+        "pageLoads": 10,
+        "visits": 0
       },
       "/meet-sean-mansfield/": {
         "pageLoads": 10,
@@ -143,19 +107,23 @@
         "visits": 10
       },
       "/governance-bridge/": {
-        "pageLoads": 150,
-        "visits": 120
+        "pageLoads": 110,
+        "visits": 100
       },
       "/analytics/": {
-        "pageLoads": 40,
+        "pageLoads": 60,
         "visits": 0
       },
       "/governance-bridge/governance/": {
-        "pageLoads": 20,
+        "pageLoads": 10,
         "visits": 0
       },
       "/prototypes/abc-roofing/": {
         "pageLoads": 10,
+        "visits": 10
+      },
+      "/showroom/globe/h-earth/": {
+        "pageLoads": 20,
         "visits": 10
       },
       "/about-this-underdog/": {
@@ -165,16 +133,16 @@
     },
     "byReferer": {
       "diamondgatebridge.com": {
-        "pageLoads": 1370,
+        "pageLoads": 960,
         "visits": 0
       },
       "www.google.com": {
-        "pageLoads": 140,
-        "visits": 140
+        "pageLoads": 120,
+        "visits": 120
       },
       "(none)": {
-        "pageLoads": 340,
-        "visits": 340
+        "pageLoads": 250,
+        "visits": 250
       }
     }
   }

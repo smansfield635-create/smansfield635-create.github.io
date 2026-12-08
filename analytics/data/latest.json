@@ -1,14 +1,14 @@
 {
   "schema": "DGB_PUBLIC_ANALYTICS_V1",
-  "generatedAt": "2026-12-08T16:27:23Z",
+  "generatedAt": "2026-12-08T17:25:51Z",
   "window30d": {
-    "start": "2026-11-08T16:27:23Z",
-    "end": "2026-12-08T16:27:23Z"
+    "start": "2026-11-08T17:25:51Z",
+    "end": "2026-12-08T17:25:51Z"
   },
   "daily": [
     {
       "date": "2026-11-09",
-      "pageLoads": 10
+      "pageLoads": 40
     },
     {
       "date": "2026-11-10",
@@ -28,11 +28,11 @@
     },
     {
       "date": "2026-11-14",
-      "pageLoads": 70
+      "pageLoads": 60
     },
     {
       "date": "2026-11-15",
-      "pageLoads": 30
+      "pageLoads": 50
     },
     {
       "date": "2026-11-16",
@@ -48,7 +48,7 @@
     },
     {
       "date": "2026-11-19",
-      "pageLoads": 30
+      "pageLoads": 20
     },
     {
       "date": "2026-11-20",
@@ -80,11 +80,11 @@
     },
     {
       "date": "2026-11-27",
-      "pageLoads": 10
+      "pageLoads": 20
     },
     {
       "date": "2026-11-28",
-      "pageLoads": 40
+      "pageLoads": 60
     },
     {
       "date": "2026-11-29",
@@ -92,7 +92,7 @@
     },
     {
       "date": "2026-11-30",
-      "pageLoads": 52
+      "pageLoads": 51
     },
     {
       "date": "2026-12-01",
@@ -124,19 +124,19 @@
     },
     {
       "date": "2026-12-08",
-      "pageLoads": 16
+      "pageLoads": 17
     }
   ],
   "summary": {
-    "pageLoads": 1044,
-    "botPageLoads": 671,
-    "nonBotPageLoads": 373
+    "pageLoads": 1074,
+    "botPageLoads": 711,
+    "nonBotPageLoads": 363
   },
   "referrers": [
     {
       "host": "(none)",
-      "pageLoads": 878,
-      "visits": 878
+      "pageLoads": 788,
+      "visits": 788
     },
     {
       "host": "diamondgatebridge.com",
@@ -157,13 +157,13 @@
   "topPages": [
     {
       "path": "/analytics/",
-      "pageLoads": 591,
-      "visits": 591
+      "pageLoads": 631,
+      "visits": 631
     },
     {
       "path": "/showroom/globe/h-earth/",
-      "pageLoads": 182,
-      "visits": 92
+      "pageLoads": 172,
+      "visits": 82
     },
     {
       "path": "/nine-summits/generosity-harvest/",
@@ -172,8 +172,8 @@
     },
     {
       "path": "/",
-      "pageLoads": 53,
-      "visits": 53
+      "pageLoads": 43,
+      "visits": 43
     },
     {
       "path": "/explore/",
@@ -191,7 +191,7 @@
       "visits": 0
     },
     {
-      "path": "/products/archcoin/payable/overview/",
+      "path": "/campaigns/rob/",
       "pageLoads": 10,
       "visits": 10
     }

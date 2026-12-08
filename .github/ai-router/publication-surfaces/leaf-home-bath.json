@@ -1,0 +1,48 @@
+{
+  "schema": "PUBLICATION_SURFACE_VERIFICATION_v1",
+  "surfaceId": "leaf-home-bath",
+  "description": "Leaf Home Bath independent training studio V3 compact browser edition",
+  "checks": [
+    {
+      "path": "/products/education/leaf-home-bath/index.html",
+      "includes": [
+        "Leaf Home Bath | Personal Training Studio",
+        "DecompressionStream",
+        "const payload="
+      ],
+      "excludes": []
+    }
+  ],
+  "runtime": {
+    "enabled": true,
+    "path": "/products/education/leaf-home-bath/",
+    "timeoutMs": 30000,
+    "readySelector": "#app h1",
+    "binding": {
+      "mode": "direct-document",
+      "path": "/products/education/leaf-home-bath/"
+    },
+    "failOnConsoleErrors": true,
+    "failOnPageErrors": true,
+    "interactions": [
+      {
+        "name": "Open bathroom laboratory",
+        "action": {
+          "type": "click",
+          "selector": "button[data-a=\"nav\"][data-i=\"spatial\"]"
+        },
+        "assertions": [
+          {
+            "type": "exists",
+            "selector": "#lab-canvas"
+          },
+          {
+            "type": "exists",
+            "selector": "#lab-stage"
+          }
+        ],
+        "timeoutMs": 10000
+      }
+    ]
+  }
+}

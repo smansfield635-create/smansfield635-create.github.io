@@ -6906,6 +6906,50 @@
       "scopeHash": "2ff422eaf9a84bef38dc0e634c1037ff1e8c6fe508046e3191d01f77054c5791",
       "state": "ADMITTED_LOCKED"
     },
+    "300a1ceb461b1ca4273134551df285d52e4f0cac9a9e073ce0fb3c98696ec3ef": {
+      "authorityProvenance": {
+        "authorityIdentity": {
+          "governingHead": "2ef448afc18092c0bbd1f5b8d3658e8da73d08f6",
+          "lockGeneration": 3563,
+          "lockScope": "EDUCATION:LEAF_HOME_BATH:V6_GEOMETRY_AND_CONCEPT_MASTERY",
+          "operationId": "EDUCATION_LEAF_HOME_BATH_V6_GEOMETRY_AND_CONCEPT_MASTERY_20261208_001",
+          "procedureLocatorDigest": "3f9f541caf5a12561ba756ab77b0d3219778bf4ee0a057c8f8cb8c9cbe5e00ea",
+          "requestDigest": "685d6951e826a9aa81958f085caf8e063576af783ce8d9c9a006c3dac1e0317f",
+          "scopeHash": "300a1ceb461b1ca4273134551df285d52e4f0cac9a9e073ce0fb3c98696ec3ef"
+        },
+        "bindingDigest": "25718d8e6100c8f1d275983e8533c79d29ba0d671449f7da74dd0c3bda71f51d",
+        "invocation": {
+          "commentAuthorAssociation": "OWNER",
+          "commentAuthorLogin": "smansfield635-create",
+          "commentBodySha256": "0dd87a250093d5301d4184db278dad629ff07a83d5ffe3281bf3acf4ea7e2f54",
+          "commentId": 7532131905,
+          "dispatchActorLogin": "github-actions[bot]",
+          "eventAction": "dispatched",
+          "eventName": "workflow_dispatch",
+          "issueNumber": 7780,
+          "marker": "CANONICAL_OPERATION_INTAKE_REQUEST_V1",
+          "repository": "smansfield635-create/smansfield635-create.github.io",
+          "schema": "REPOSITORY_OPERATION_AUTHORITY_INVOCATION_v1",
+          "workflowRef": "smansfield635-create/smansfield635-create.github.io/.github/workflows/canonical-operation-intake-transport-v1.yml@refs/heads/main",
+          "workflowRunAttempt": 1,
+          "workflowRunId": 48168058565,
+          "workflowSha": "2ef448afc18092c0bbd1f5b8d3658e8da73d08f6"
+        },
+        "lineageAnchorCommitSha": "d0d70ed2ea5153d2d460e91762bd4b84bf921d9f",
+        "origin": "CANONICAL_INTAKE",
+        "schema": "REPOSITORY_OPERATION_AUTHORITY_PROVENANCE_v1"
+      },
+      "governingHead": "2ef448afc18092c0bbd1f5b8d3658e8da73d08f6",
+      "lockGeneration": 3563,
+      "lockScope": "EDUCATION:LEAF_HOME_BATH:V6_GEOMETRY_AND_CONCEPT_MASTERY",
+      "operationId": "EDUCATION_LEAF_HOME_BATH_V6_GEOMETRY_AND_CONCEPT_MASTERY_20261208_001",
+      "procedureLocatorDigest": "3f9f541caf5a12561ba756ab77b0d3219778bf4ee0a057c8f8cb8c9cbe5e00ea",
+      "released": false,
+      "requestDigest": "685d6951e826a9aa81958f085caf8e063576af783ce8d9c9a006c3dac1e0317f",
+      "schema": "REPOSITORY_OPERATION_LOCK_v1",
+      "scopeHash": "300a1ceb461b1ca4273134551df285d52e4f0cac9a9e073ce0fb3c98696ec3ef",
+      "state": "ADMITTED_LOCKED"
+    },
     "30aafa8cd70c2229714d2737d9e771d42657aa675aaf3505acceaf10d6c71bc1": {
       "governingHead": "9662c03b106387ff8046e191867214dd1f947a91",
       "lockGeneration": 1588,
@@ -41900,7 +41944,7 @@
   "allowedChangedPaths": [
     ".github/operation-intake/active-operation-ledger.v1.json"
   ],
-  "lockGeneration": 3562,
+  "lockGeneration": 3563,
   "lockRef": "refs/heads/operation-locks/repository-operation-intake-v1",
   "schema": "REPOSITORY_ACTIVE_OPERATION_LEDGER_v1",
   "terminalHistory": [

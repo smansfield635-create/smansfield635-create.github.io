@@ -1,9 +1,9 @@
 {
   "schema": "DGB_HISTORICAL_OWNER_ENVELOPE_V1",
-  "generatedAt": "2026-12-08T21:25:29Z",
+  "generatedAt": "2026-12-08T22:24:28Z",
   "window": {
-    "start": "2026-09-09T21:25:29Z",
-    "end": "2026-12-08T21:25:29Z"
+    "start": "2026-09-09T22:24:28Z",
+    "end": "2026-12-08T22:24:28Z"
   },
   "knownOwnerFootprint": {
     "country": "US",
@@ -17,11 +17,11 @@
   },
   "interpretation": "Upper bound only: traffic outside this intersection is definitely not from the three known owner devices; traffic inside remains owner-compatible, not owner-proven.",
   "candidate": {
-    "pageLoads": 1850,
+    "pageLoads": 1840,
     "visits": 480,
     "byDevice": {
       "tablet": {
-        "pageLoads": 1850,
+        "pageLoads": 1840,
         "visits": 480
       }
     },
@@ -43,10 +43,6 @@
         "visits": 0
       },
       "/showroom/story/timeline/": {
-        "pageLoads": 10,
-        "visits": 0
-      },
-      "/characters/": {
         "pageLoads": 10,
         "visits": 0
       },
@@ -94,16 +90,16 @@
         "pageLoads": 40,
         "visits": 30
       },
+      "/products/on-your-side-ai/": {
+        "pageLoads": 30,
+        "visits": 0
+      },
       "/products/": {
         "pageLoads": 30,
         "visits": 10
       },
       "/evidence/": {
         "pageLoads": 10,
-        "visits": 0
-      },
-      "/products/on-your-side-ai/": {
-        "pageLoads": 30,
         "visits": 0
       },
       "/products/archcoin/receivable/": {
@@ -165,7 +161,7 @@
     },
     "byReferer": {
       "diamondgatebridge.com": {
-        "pageLoads": 1370,
+        "pageLoads": 1360,
         "visits": 0
       },
       "www.google.com": {

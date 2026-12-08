@@ -1,7 +1,7 @@
 {
   "schema": "PUBLICATION_SURFACE_VERIFICATION_v1",
   "surfaceId": "leaf-home-bath",
-  "description": "Leaf Home Bath V6 spatial assembly and seven-stage concept mastery",
+  "description": "Leaf Home Bath V7 realistic appointment decisions and mixed assessment",
   "checks": [
     {
       "path": "/products/education/leaf-home-bath/index.html",
@@ -26,90 +26,102 @@
     "failOnPageErrors": true,
     "interactions": [
       {
-        "name": "Open guided bathroom",
+        "name": "Open Practice",
+        "action": {
+          "type": "click",
+          "selector": "#nav button[data-i=\"branches\"]"
+        },
+        "assertions": [
+          {
+            "type": "textContains",
+            "selector": "#app h1",
+            "value": "Appointment laboratory"
+          }
+        ],
+        "timeoutMs": 10000
+      },
+      {
+        "name": "Begin materials appointment",
+        "action": {
+          "type": "click",
+          "selector": "[data-a=\"v7-branch-start\"][data-i=\"1\"]"
+        },
+        "assertions": [
+          {
+            "type": "exists",
+            "selector": "#practice-draft"
+          }
+        ],
+        "timeoutMs": 10000
+      },
+      {
+        "name": "Reveal four approaches",
+        "action": {
+          "type": "click",
+          "selector": "[data-a=\"v7-branch-show\"]"
+        },
+        "assertions": [
+          {
+            "type": "exists",
+            "selector": "[data-a=\"v7-branch-choice\"][data-i=\"3\"]"
+          }
+        ],
+        "timeoutMs": 10000
+      },
+      {
+        "name": "Evaluate answer",
+        "action": {
+          "type": "click",
+          "selector": "[data-a=\"v7-branch-choice\"][data-i=\"0\"]"
+        },
+        "assertions": [
+          {
+            "type": "textContains",
+            "selector": "[role=\"status\"]",
+            "value": "Best next step"
+          }
+        ],
+        "timeoutMs": 10000
+      },
+      {
+        "name": "Open mixed assessment",
+        "action": {
+          "type": "click",
+          "selector": ".subnav [data-i=\"challenge\"]"
+        },
+        "assertions": [
+          {
+            "type": "textContains",
+            "selector": "#app h1",
+            "value": "Mixed assessment"
+          }
+        ],
+        "timeoutMs": 10000
+      },
+      {
+        "name": "Start assessment",
+        "action": {
+          "type": "click",
+          "selector": "[data-a=\"v7-test-start\"][data-i=\"24\"]"
+        },
+        "assertions": [
+          {
+            "type": "exists",
+            "selector": "[data-a=\"v7-test-check\"]"
+          }
+        ],
+        "timeoutMs": 10000
+      },
+      {
+        "name": "Retain bathroom laboratory",
         "action": {
           "type": "click",
           "selector": "#nav button[data-i=\"spatial\"]"
         },
         "assertions": [
           {
-            "type": "textContains",
-            "selector": "#lab-step-title",
-            "value": "Expose the structure"
-          },
-          {
             "type": "exists",
             "selector": "#lab-canvas"
-          }
-        ],
-        "timeoutMs": 10000
-      },
-      {
-        "name": "Advance to plumbing",
-        "action": {
-          "type": "click",
-          "selector": ".lab-step-actions button[data-i=\"1\"]"
-        },
-        "assertions": [
-          {
-            "type": "textContains",
-            "selector": "#lab-step-title",
-            "value": "Replace the concealed plumbing"
-          },
-          {
-            "type": "textContains",
-            "selector": "#lab-look",
-            "value": "curved drain trap"
-          }
-        ],
-        "timeoutMs": 10000
-      },
-      {
-        "name": "Jump to triple seal",
-        "action": {
-          "type": "click",
-          "selector": ".lab-steps button[data-i=\"4\"]"
-        },
-        "assertions": [
-          {
-            "type": "textContains",
-            "selector": "#lab-step-title",
-            "value": "Build the triple seal system"
-          },
-          {
-            "type": "textContains",
-            "selector": "#lab-script",
-            "value": "corner piece of acrylic"
-          }
-        ],
-        "timeoutMs": 10000
-      },
-      {
-        "name": "Open concept question",
-        "action": {
-          "type": "click",
-          "selector": "button[data-a=\"lab-quiz\"]"
-        },
-        "assertions": [
-          {
-            "type": "textContains",
-            "selector": ".lab-question",
-            "value": "What is the order"
-          }
-        ],
-        "timeoutMs": 10000
-      },
-      {
-        "name": "Return home",
-        "action": {
-          "type": "click",
-          "selector": "#nav button[data-i=\"home\"]"
-        },
-        "assertions": [
-          {
-            "type": "textContains",
-            "selector": "#app h1",
-            "value": "Master the appointment"
           }
         ],
         "timeoutMs": 10000

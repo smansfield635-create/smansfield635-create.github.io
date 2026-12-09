@@ -1,9 +1,9 @@
 {
   "schema": "DGB_PUBLIC_ANALYTICS_V1",
-  "generatedAt": "2026-12-09T02:30:04Z",
+  "generatedAt": "2026-12-09T03:33:10Z",
   "window30d": {
-    "start": "2026-11-09T02:30:04Z",
-    "end": "2026-12-09T02:30:04Z"
+    "start": "2026-11-09T03:33:10Z",
+    "end": "2026-12-09T03:33:10Z"
   },
   "daily": [
     {
@@ -92,7 +92,7 @@
     },
     {
       "date": "2026-12-01",
-      "pageLoads": 26
+      "pageLoads": 25
     },
     {
       "date": "2026-12-02",
@@ -124,7 +124,7 @@
     },
     {
       "date": "2026-12-09",
-      "pageLoads": 2
+      "pageLoads": 3
     }
   ],
   "summary": {
@@ -162,8 +162,8 @@
     },
     {
       "path": "/showroom/globe/h-earth/",
-      "pageLoads": 182,
-      "visits": 92
+      "pageLoads": 252,
+      "visits": 82
     },
     {
       "path": "/nine-summits/generosity-harvest/",

@@ -1,9 +1,9 @@
 {
   "schema": "DGB_CLOUDFLARE_RUM_COMPOSITION_V2",
-  "generatedAt": "2026-12-09T02:30:04Z",
+  "generatedAt": "2026-12-09T03:33:10Z",
   "window": {
-    "start": "2026-11-09T02:30:04Z",
-    "end": "2026-12-09T02:30:04Z"
+    "start": "2026-11-09T03:33:10Z",
+    "end": "2026-12-09T03:33:10Z"
   },
   "dimensions": {
     "requestPath": [
@@ -14,8 +14,8 @@
       },
       {
         "value": "/showroom/globe/h-earth/",
-        "pageLoads": 182,
-        "visits": 92
+        "pageLoads": 252,
+        "visits": 82
       },
       {
         "value": "/nine-summits/generosity-harvest/",

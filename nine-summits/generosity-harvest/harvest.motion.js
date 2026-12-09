@@ -961,7 +961,7 @@ function createHarvestCloudPass(device, art) {
         ${color}=vec4(clamp(original+delta,0.,1.),1.);return;}
       // Slow upper cloud bank and faster mountain-hugging mist: independent directional advection,
       // soft formation transitions and retained stationary scenery underneath.
-      vec3 cloudDelta=cloudStratum(p,0.,70.,vec2(64.,-5.),.84)+cloudStratum(p,1.,43.,vec2(76.,-2.),1.);
+      vec3 cloudDelta=cloudStratum(p,0.,70.,vec2(100.,-6.),.84)+cloudStratum(p,1.,43.,vec2(112.,-3.),1.);
       vec3 flockDelta=vec3(0.);
       vec2 flockP=p-uFlockShift;
        if((p.x>495.&&p.x<790.&&p.y>95.&&p.y<242.)||(flockP.x>495.&&flockP.x<790.&&flockP.y>95.&&flockP.y<242.)){

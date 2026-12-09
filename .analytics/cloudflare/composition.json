@@ -1,26 +1,26 @@
 {
   "schema": "DGB_CLOUDFLARE_RUM_COMPOSITION_V2",
-  "generatedAt": "2026-12-09T21:26:07Z",
+  "generatedAt": "2026-12-09T22:25:44Z",
   "window": {
-    "start": "2026-11-09T21:26:07Z",
-    "end": "2026-12-09T21:26:07Z"
+    "start": "2026-11-09T22:25:44Z",
+    "end": "2026-12-09T22:25:44Z"
   },
   "dimensions": {
     "requestPath": [
       {
         "value": "/analytics/",
-        "pageLoads": 601,
-        "visits": 601
+        "pageLoads": 571,
+        "visits": 571
       },
       {
         "value": "/showroom/globe/h-earth/",
-        "pageLoads": 172,
-        "visits": 82
+        "pageLoads": 162,
+        "visits": 72
       },
       {
         "value": "/nine-summits/generosity-harvest/",
-        "pageLoads": 92,
-        "visits": 72
+        "pageLoads": 102,
+        "visits": 92
       },
       {
         "value": "/",
@@ -68,11 +68,6 @@
         "visits": 10
       },
       {
-        "value": "/nine-summits/universe/",
-        "pageLoads": 10,
-        "visits": 10
-      },
-      {
         "value": "/campaigns/wave/",
         "pageLoads": 2,
         "visits": 2
@@ -106,13 +101,13 @@
       },
       {
         "value": "diamondgatebridge.com",
-        "pageLoads": 110,
+        "pageLoads": 90,
         "visits": 0
       },
       {
         "value": "bing.com",
-        "pageLoads": 41,
-        "visits": 41
+        "pageLoads": 51,
+        "visits": 51
       },
       {
         "value": "www.google.com",
@@ -123,8 +118,8 @@
     "countryName": [
       {
         "value": "US",
-        "pageLoads": 1009,
-        "visits": 899
+        "pageLoads": 989,
+        "visits": 909
       },
       {
         "value": "CN",
@@ -146,7 +141,7 @@
       {
         "value": "desktop",
         "pageLoads": 988,
-        "visits": 878
+        "visits": 898
       },
       {
         "value": "mobile",
@@ -157,22 +152,22 @@
     "userAgentBrowser": [
       {
         "value": "ChromeHeadless",
-        "pageLoads": 676,
-        "visits": 656
+        "pageLoads": 656,
+        "visits": 636
       },
       {
         "value": "Chrome",
-        "pageLoads": 147,
-        "visits": 137
+        "pageLoads": 117,
+        "visits": 107
       },
       {
         "value": "Edge",
-        "pageLoads": 96,
+        "pageLoads": 76,
         "visits": 46
       },
       {
         "value": "Firefox",
-        "pageLoads": 47,
+        "pageLoads": 57,
         "visits": 17
       },
       {
@@ -192,8 +187,8 @@
       },
       {
         "value": "Safari",
-        "pageLoads": 1,
-        "visits": 1
+        "pageLoads": 11,
+        "visits": 11
       }
     ],
     "userAgentOS": [
@@ -204,8 +199,8 @@
       },
       {
         "value": "Windows",
-        "pageLoads": 209,
-        "visits": 119
+        "pageLoads": 219,
+        "visits": 129
       },
       {
         "value": "Unknown",
@@ -231,20 +226,20 @@
     "bot": [
       {
         "value": "1",
-        "pageLoads": 676,
-        "visits": 656
+        "pageLoads": 686,
+        "visits": 666
       },
       {
         "value": "0",
-        "pageLoads": 360,
-        "visits": 270
+        "pageLoads": 370,
+        "visits": 290
       }
     ],
     "navigationType": [
       {
         "value": "navigate",
-        "pageLoads": 956,
-        "visits": 936
+        "pageLoads": 996,
+        "visits": 966
       },
       {
         "value": "routing-apis",
@@ -255,8 +250,8 @@
     "deliveryType": [
       {
         "value": "unknown",
-        "pageLoads": 1035,
-        "visits": 925
+        "pageLoads": 1045,
+        "visits": 935
       },
       {
         "value": "navigational-prefetch",
@@ -267,15 +262,15 @@
     "requestHost": [
       {
         "value": "diamondgatebridge.com",
-        "pageLoads": 1036,
-        "visits": 926
+        "pageLoads": 1046,
+        "visits": 936
       }
     ],
     "siteTag": [
       {
         "value": "2599e14d0b404cc095e40d92300679b7",
-        "pageLoads": 1036,
-        "visits": 926
+        "pageLoads": 1046,
+        "visits": 936
       }
     ]
   }

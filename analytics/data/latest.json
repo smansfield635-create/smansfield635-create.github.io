@@ -1,9 +1,9 @@
 {
   "schema": "DGB_PUBLIC_ANALYTICS_V1",
-  "generatedAt": "2026-12-09T21:26:07Z",
+  "generatedAt": "2026-12-09T22:25:44Z",
   "window30d": {
-    "start": "2026-11-09T21:26:07Z",
-    "end": "2026-12-09T21:26:07Z"
+    "start": "2026-11-09T22:25:44Z",
+    "end": "2026-12-09T22:25:44Z"
   },
   "daily": [
     {
@@ -12,7 +12,7 @@
     },
     {
       "date": "2026-11-11",
-      "pageLoads": 50
+      "pageLoads": 40
     },
     {
       "date": "2026-11-12",
@@ -40,7 +40,7 @@
     },
     {
       "date": "2026-11-18",
-      "pageLoads": 40
+      "pageLoads": 30
     },
     {
       "date": "2026-11-19",
@@ -76,7 +76,7 @@
     },
     {
       "date": "2026-11-27",
-      "pageLoads": 10
+      "pageLoads": 20
     },
     {
       "date": "2026-11-28",
@@ -92,7 +92,7 @@
     },
     {
       "date": "2026-12-01",
-      "pageLoads": 3
+      "pageLoads": 12
     },
     {
       "date": "2026-12-02",
@@ -124,13 +124,13 @@
     },
     {
       "date": "2026-12-09",
-      "pageLoads": 21
+      "pageLoads": 22
     }
   ],
   "summary": {
-    "pageLoads": 1036,
-    "botPageLoads": 676,
-    "nonBotPageLoads": 360
+    "pageLoads": 1056,
+    "botPageLoads": 686,
+    "nonBotPageLoads": 370
   },
   "referrers": [
     {
@@ -140,13 +140,13 @@
     },
     {
       "host": "diamondgatebridge.com",
-      "pageLoads": 110,
+      "pageLoads": 90,
       "visits": 0
     },
     {
       "host": "bing.com",
-      "pageLoads": 41,
-      "visits": 41
+      "pageLoads": 51,
+      "visits": 51
     },
     {
       "host": "www.google.com",
@@ -157,18 +157,18 @@
   "topPages": [
     {
       "path": "/analytics/",
-      "pageLoads": 601,
-      "visits": 601
+      "pageLoads": 571,
+      "visits": 571
     },
     {
       "path": "/showroom/globe/h-earth/",
-      "pageLoads": 172,
-      "visits": 82
+      "pageLoads": 162,
+      "visits": 72
     },
     {
       "path": "/nine-summits/generosity-harvest/",
-      "pageLoads": 92,
-      "visits": 72
+      "pageLoads": 102,
+      "visits": 92
     },
     {
       "path": "/",

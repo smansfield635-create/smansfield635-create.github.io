@@ -1,9 +1,9 @@
 {
   "schema": "DGB_HISTORICAL_OWNER_ENVELOPE_V1",
-  "generatedAt": "2026-12-08T23:24:18Z",
+  "generatedAt": "2026-12-09T00:43:54Z",
   "window": {
-    "start": "2026-09-09T23:24:18Z",
-    "end": "2026-12-08T23:24:18Z"
+    "start": "2026-09-10T00:43:54Z",
+    "end": "2026-12-09T00:43:54Z"
   },
   "knownOwnerFootprint": {
     "country": "US",
@@ -17,12 +17,12 @@
   },
   "interpretation": "Upper bound only: traffic outside this intersection is definitely not from the three known owner devices; traffic inside remains owner-compatible, not owner-proven.",
   "candidate": {
-    "pageLoads": 1840,
-    "visits": 480,
+    "pageLoads": 1850,
+    "visits": 460,
     "byDevice": {
       "tablet": {
-        "pageLoads": 1840,
-        "visits": 480
+        "pageLoads": 1850,
+        "visits": 460
       }
     },
     "byPath": {
@@ -34,25 +34,13 @@
         "pageLoads": 10,
         "visits": 0
       },
-      "/prelude/": {
-        "pageLoads": 20,
-        "visits": 0
-      },
-      "/governance/": {
-        "pageLoads": 10,
-        "visits": 0
-      },
       "/showroom/story/timeline/": {
-        "pageLoads": 10,
-        "visits": 0
-      },
-      "/door/canonical-object.html": {
         "pageLoads": 10,
         "visits": 0
       },
       "/": {
         "pageLoads": 210,
-        "visits": 160
+        "visits": 140
       },
       "/laws/categories/reality/": {
         "pageLoads": 10,
@@ -62,12 +50,16 @@
         "pageLoads": 460,
         "visits": 0
       },
+      "/prelude/": {
+        "pageLoads": 10,
+        "visits": 0
+      },
       "/build/": {
         "pageLoads": 10,
         "visits": 0
       },
       "/campaigns/consider-the-energy/": {
-        "pageLoads": 200,
+        "pageLoads": 250,
         "visits": 20
       },
       "/showroom/globe/hearth/": {
@@ -153,20 +145,16 @@
       "/prototypes/abc-roofing/": {
         "pageLoads": 10,
         "visits": 10
-      },
-      "/about-this-underdog/": {
-        "pageLoads": 10,
-        "visits": 0
       }
     },
     "byReferer": {
       "diamondgatebridge.com": {
-        "pageLoads": 1360,
+        "pageLoads": 1390,
         "visits": 0
       },
       "www.google.com": {
-        "pageLoads": 140,
-        "visits": 140
+        "pageLoads": 120,
+        "visits": 120
       },
       "(none)": {
         "pageLoads": 340,

@@ -1,15 +1,11 @@
 {
   "schema": "DGB_PUBLIC_ANALYTICS_V1",
-  "generatedAt": "2026-12-08T23:24:18Z",
+  "generatedAt": "2026-12-09T00:43:54Z",
   "window30d": {
-    "start": "2026-11-08T23:24:18Z",
-    "end": "2026-12-08T23:24:18Z"
+    "start": "2026-11-09T00:43:54Z",
+    "end": "2026-12-09T00:43:54Z"
   },
   "daily": [
-    {
-      "date": "2026-11-09",
-      "pageLoads": 10
-    },
     {
       "date": "2026-11-10",
       "pageLoads": 30
@@ -36,7 +32,7 @@
     },
     {
       "date": "2026-11-16",
-      "pageLoads": 10
+      "pageLoads": 40
     },
     {
       "date": "2026-11-17",
@@ -92,11 +88,11 @@
     },
     {
       "date": "2026-11-30",
-      "pageLoads": 55
+      "pageLoads": 70
     },
     {
       "date": "2026-12-01",
-      "pageLoads": 40
+      "pageLoads": 35
     },
     {
       "date": "2026-12-02",
@@ -124,23 +120,27 @@
     },
     {
       "date": "2026-12-08",
-      "pageLoads": 25
+      "pageLoads": 26
+    },
+    {
+      "date": "2026-12-09",
+      "pageLoads": 0
     }
   ],
   "summary": {
-    "pageLoads": 1046,
-    "botPageLoads": 670,
-    "nonBotPageLoads": 376
+    "pageLoads": 1017,
+    "botPageLoads": 656,
+    "nonBotPageLoads": 361
   },
   "referrers": [
     {
       "host": "(none)",
-      "pageLoads": 890,
-      "visits": 890
+      "pageLoads": 923,
+      "visits": 923
     },
     {
       "host": "diamondgatebridge.com",
-      "pageLoads": 112,
+      "pageLoads": 110,
       "visits": 0
     },
     {
@@ -157,8 +157,8 @@
   "topPages": [
     {
       "path": "/analytics/",
-      "pageLoads": 591,
-      "visits": 591
+      "pageLoads": 561,
+      "visits": 561
     },
     {
       "path": "/showroom/globe/h-earth/",
@@ -167,8 +167,8 @@
     },
     {
       "path": "/nine-summits/generosity-harvest/",
-      "pageLoads": 93,
-      "visits": 71
+      "pageLoads": 108,
+      "visits": 88
     },
     {
       "path": "/",
@@ -181,9 +181,9 @@
       "visits": 31
     },
     {
-      "path": "/nine-summits/universe/",
-      "pageLoads": 19,
-      "visits": 19
+      "path": "/products/archcoin/payable/overview/",
+      "pageLoads": 10,
+      "visits": 10
     },
     {
       "path": "/products/archcoin/allocation/",
@@ -191,7 +191,7 @@
       "visits": 10
     },
     {
-      "path": "/products/archcoin/payable/overview/",
+      "path": "/research/industry-context/",
       "pageLoads": 10,
       "visits": 10
     }

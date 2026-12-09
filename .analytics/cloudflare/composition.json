@@ -1,9 +1,9 @@
 {
   "schema": "DGB_CLOUDFLARE_RUM_COMPOSITION_V2",
-  "generatedAt": "2026-12-09T20:28:17Z",
+  "generatedAt": "2026-12-09T21:26:07Z",
   "window": {
-    "start": "2026-11-09T20:28:17Z",
-    "end": "2026-12-09T20:28:17Z"
+    "start": "2026-11-09T21:26:07Z",
+    "end": "2026-12-09T21:26:07Z"
   },
   "dimensions": {
     "requestPath": [
@@ -33,12 +33,12 @@
         "visits": 31
       },
       {
-        "value": "/products/archcoin/payable/overview/",
+        "value": "/products/archcoin/allocation/",
         "pageLoads": 10,
         "visits": 10
       },
       {
-        "value": "/products/archcoin/allocation/",
+        "value": "/products/archcoin/payable/overview/",
         "pageLoads": 10,
         "visits": 10
       },
@@ -199,13 +199,13 @@
     "userAgentOS": [
       {
         "value": "Linux",
-        "pageLoads": 697,
-        "visits": 677
+        "pageLoads": 765,
+        "visits": 745
       },
       {
         "value": "Windows",
-        "pageLoads": 218,
-        "visits": 128
+        "pageLoads": 209,
+        "visits": 119
       },
       {
         "value": "Unknown",
@@ -219,8 +219,8 @@
       },
       {
         "value": "Android",
-        "pageLoads": 6,
-        "visits": 6
+        "pageLoads": 7,
+        "visits": 7
       },
       {
         "value": "MacOSX",
@@ -231,20 +231,20 @@
     "bot": [
       {
         "value": "1",
-        "pageLoads": 616,
-        "visits": 596
+        "pageLoads": 676,
+        "visits": 656
       },
       {
         "value": "0",
-        "pageLoads": 350,
-        "visits": 260
+        "pageLoads": 360,
+        "visits": 270
       }
     ],
     "navigationType": [
       {
         "value": "navigate",
-        "pageLoads": 946,
-        "visits": 926
+        "pageLoads": 956,
+        "visits": 936
       },
       {
         "value": "routing-apis",

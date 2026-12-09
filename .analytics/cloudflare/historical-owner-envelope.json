@@ -1,9 +1,9 @@
 {
   "schema": "DGB_HISTORICAL_OWNER_ENVELOPE_V1",
-  "generatedAt": "2026-12-09T20:28:17Z",
+  "generatedAt": "2026-12-09T21:26:07Z",
   "window": {
-    "start": "2026-09-10T20:28:17Z",
-    "end": "2026-12-09T20:28:17Z"
+    "start": "2026-09-10T21:26:07Z",
+    "end": "2026-12-09T21:26:07Z"
   },
   "knownOwnerFootprint": {
     "country": "US",
@@ -17,11 +17,11 @@
   },
   "interpretation": "Upper bound only: traffic outside this intersection is definitely not from the three known owner devices; traffic inside remains owner-compatible, not owner-proven.",
   "candidate": {
-    "pageLoads": 1800,
+    "pageLoads": 1750,
     "visits": 480,
     "byDevice": {
       "tablet": {
-        "pageLoads": 1800,
+        "pageLoads": 1750,
         "visits": 480
       }
     },
@@ -30,27 +30,11 @@
         "pageLoads": 460,
         "visits": 0
       },
-      "/showroom/story/invitation/": {
-        "pageLoads": 20,
-        "visits": 0
-      },
-      "/door/": {
-        "pageLoads": 10,
-        "visits": 0
-      },
-      "/prelude/": {
-        "pageLoads": 10,
-        "visits": 0
-      },
-      "/showroom/story/timeline/": {
-        "pageLoads": 10,
-        "visits": 0
-      },
       "/": {
         "pageLoads": 200,
         "visits": 160
       },
-      "/laws/categories/reality/": {
+      "/prelude/": {
         "pageLoads": 10,
         "visits": 0
       },
@@ -153,7 +137,7 @@
     },
     "byReferer": {
       "diamondgatebridge.com": {
-        "pageLoads": 1320,
+        "pageLoads": 1270,
         "visits": 0
       },
       "www.google.com": {

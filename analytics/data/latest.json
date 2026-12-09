@@ -1,9 +1,9 @@
 {
   "schema": "DGB_PUBLIC_ANALYTICS_V1",
-  "generatedAt": "2026-12-09T20:28:17Z",
+  "generatedAt": "2026-12-09T21:26:07Z",
   "window30d": {
-    "start": "2026-11-09T20:28:17Z",
-    "end": "2026-12-09T20:28:17Z"
+    "start": "2026-11-09T21:26:07Z",
+    "end": "2026-12-09T21:26:07Z"
   },
   "daily": [
     {
@@ -92,7 +92,7 @@
     },
     {
       "date": "2026-12-01",
-      "pageLoads": 4
+      "pageLoads": 3
     },
     {
       "date": "2026-12-02",
@@ -124,13 +124,13 @@
     },
     {
       "date": "2026-12-09",
-      "pageLoads": 20
+      "pageLoads": 21
     }
   ],
   "summary": {
-    "pageLoads": 966,
-    "botPageLoads": 616,
-    "nonBotPageLoads": 350
+    "pageLoads": 1036,
+    "botPageLoads": 676,
+    "nonBotPageLoads": 360
   },
   "referrers": [
     {
@@ -181,12 +181,12 @@
       "visits": 31
     },
     {
-      "path": "/products/archcoin/payable/overview/",
+      "path": "/products/archcoin/allocation/",
       "pageLoads": 10,
       "visits": 10
     },
     {
-      "path": "/products/archcoin/allocation/",
+      "path": "/products/archcoin/payable/overview/",
       "pageLoads": 10,
       "visits": 10
     },

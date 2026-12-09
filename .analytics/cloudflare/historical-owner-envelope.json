@@ -1,9 +1,9 @@
 {
   "schema": "DGB_HISTORICAL_OWNER_ENVELOPE_V1",
-  "generatedAt": "2026-12-09T22:25:44Z",
+  "generatedAt": "2026-12-09T23:25:31Z",
   "window": {
-    "start": "2026-09-10T22:25:44Z",
-    "end": "2026-12-09T22:25:44Z"
+    "start": "2026-09-10T23:25:31Z",
+    "end": "2026-12-09T23:25:31Z"
   },
   "knownOwnerFootprint": {
     "country": "US",
@@ -17,17 +17,17 @@
   },
   "interpretation": "Upper bound only: traffic outside this intersection is definitely not from the three known owner devices; traffic inside remains owner-compatible, not owner-proven.",
   "candidate": {
-    "pageLoads": 1750,
+    "pageLoads": 1740,
     "visits": 480,
     "byDevice": {
       "tablet": {
-        "pageLoads": 1750,
+        "pageLoads": 1740,
         "visits": 480
       }
     },
     "byPath": {
       "/showroom/globe/h-earth/awards/": {
-        "pageLoads": 460,
+        "pageLoads": 450,
         "visits": 0
       },
       "/": {
@@ -137,7 +137,7 @@
     },
     "byReferer": {
       "diamondgatebridge.com": {
-        "pageLoads": 1270,
+        "pageLoads": 1260,
         "visits": 0
       },
       "www.google.com": {

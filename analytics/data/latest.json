@@ -1,9 +1,9 @@
 {
   "schema": "DGB_PUBLIC_ANALYTICS_V1",
-  "generatedAt": "2026-12-09T22:25:44Z",
+  "generatedAt": "2026-12-09T23:25:31Z",
   "window30d": {
-    "start": "2026-11-09T22:25:44Z",
-    "end": "2026-12-09T22:25:44Z"
+    "start": "2026-11-09T23:25:31Z",
+    "end": "2026-12-09T23:25:31Z"
   },
   "daily": [
     {
@@ -12,7 +12,7 @@
     },
     {
       "date": "2026-11-11",
-      "pageLoads": 40
+      "pageLoads": 50
     },
     {
       "date": "2026-11-12",
@@ -40,7 +40,7 @@
     },
     {
       "date": "2026-11-18",
-      "pageLoads": 30
+      "pageLoads": 40
     },
     {
       "date": "2026-11-19",
@@ -76,7 +76,7 @@
     },
     {
       "date": "2026-11-27",
-      "pageLoads": 20
+      "pageLoads": 10
     },
     {
       "date": "2026-11-28",
@@ -88,11 +88,11 @@
     },
     {
       "date": "2026-11-30",
-      "pageLoads": 70
+      "pageLoads": 50
     },
     {
       "date": "2026-12-01",
-      "pageLoads": 12
+      "pageLoads": 71
     },
     {
       "date": "2026-12-02",
@@ -124,29 +124,29 @@
     },
     {
       "date": "2026-12-09",
-      "pageLoads": 22
+      "pageLoads": 24
     }
   ],
   "summary": {
-    "pageLoads": 1056,
-    "botPageLoads": 686,
-    "nonBotPageLoads": 370
+    "pageLoads": 1057,
+    "botPageLoads": 696,
+    "nonBotPageLoads": 361
   },
   "referrers": [
     {
       "host": "(none)",
-      "pageLoads": 883,
-      "visits": 883
+      "pageLoads": 904,
+      "visits": 904
     },
     {
       "host": "diamondgatebridge.com",
-      "pageLoads": 90,
+      "pageLoads": 110,
       "visits": 0
     },
     {
       "host": "bing.com",
-      "pageLoads": 51,
-      "visits": 51
+      "pageLoads": 41,
+      "visits": 41
     },
     {
       "host": "www.google.com",
@@ -157,18 +157,18 @@
   "topPages": [
     {
       "path": "/analytics/",
-      "pageLoads": 571,
-      "visits": 571
+      "pageLoads": 621,
+      "visits": 621
     },
     {
       "path": "/showroom/globe/h-earth/",
-      "pageLoads": 162,
-      "visits": 72
+      "pageLoads": 172,
+      "visits": 82
     },
     {
       "path": "/nine-summits/generosity-harvest/",
-      "pageLoads": 102,
-      "visits": 92
+      "pageLoads": 92,
+      "visits": 72
     },
     {
       "path": "/",
@@ -191,7 +191,7 @@
       "visits": 10
     },
     {
-      "path": "/governance-bridge/governance/",
+      "path": "/research/industry-context/",
       "pageLoads": 10,
       "visits": 10
     }

@@ -1,9 +1,9 @@
 {
   "schema": "DGB_PUBLIC_ANALYTICS_V1",
-  "generatedAt": "2026-12-09T06:41:59Z",
+  "generatedAt": "2026-12-09T07:30:13Z",
   "window30d": {
-    "start": "2026-11-09T06:41:59Z",
-    "end": "2026-12-09T06:41:59Z"
+    "start": "2026-11-09T07:30:13Z",
+    "end": "2026-12-09T07:30:13Z"
   },
   "daily": [
     {
@@ -60,11 +60,11 @@
     },
     {
       "date": "2026-11-23",
-      "pageLoads": 30
+      "pageLoads": 40
     },
     {
       "date": "2026-11-24",
-      "pageLoads": 30
+      "pageLoads": 20
     },
     {
       "date": "2026-11-25",
@@ -92,7 +92,7 @@
     },
     {
       "date": "2026-12-01",
-      "pageLoads": 18
+      "pageLoads": 17
     },
     {
       "date": "2026-12-02",
@@ -124,7 +124,7 @@
     },
     {
       "date": "2026-12-09",
-      "pageLoads": 6
+      "pageLoads": 7
     }
   ],
   "summary": {
@@ -135,18 +135,18 @@
   "referrers": [
     {
       "host": "(none)",
-      "pageLoads": 893,
-      "visits": 893
+      "pageLoads": 913,
+      "visits": 913
     },
     {
       "host": "diamondgatebridge.com",
-      "pageLoads": 110,
+      "pageLoads": 90,
       "visits": 0
     },
     {
       "host": "bing.com",
-      "pageLoads": 41,
-      "visits": 41
+      "pageLoads": 31,
+      "visits": 31
     },
     {
       "host": "www.google.com",
@@ -157,13 +157,13 @@
   "topPages": [
     {
       "path": "/analytics/",
-      "pageLoads": 601,
-      "visits": 601
+      "pageLoads": 611,
+      "visits": 611
     },
     {
       "path": "/showroom/globe/h-earth/",
-      "pageLoads": 182,
-      "visits": 92
+      "pageLoads": 162,
+      "visits": 82
     },
     {
       "path": "/nine-summits/generosity-harvest/",
@@ -181,17 +181,17 @@
       "visits": 31
     },
     {
+      "path": "/graphics-engine/sculpt-lab/**",
+      "pageLoads": 20,
+      "visits": 20
+    },
+    {
       "path": "/products/archcoin/payable/overview/",
       "pageLoads": 10,
       "visits": 10
     },
     {
       "path": "/products/archcoin/allocation/",
-      "pageLoads": 10,
-      "visits": 10
-    },
-    {
-      "path": "/research/industry-context/",
       "pageLoads": 10,
       "visits": 10
     }

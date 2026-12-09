@@ -1,9 +1,9 @@
 {
   "schema": "DGB_HISTORICAL_OWNER_ENVELOPE_V1",
-  "generatedAt": "2026-12-09T15:29:06Z",
+  "generatedAt": "2026-12-09T16:30:34Z",
   "window": {
-    "start": "2026-09-10T15:29:06Z",
-    "end": "2026-12-09T15:29:06Z"
+    "start": "2026-09-10T16:30:34Z",
+    "end": "2026-12-09T16:30:34Z"
   },
   "knownOwnerFootprint": {
     "country": "US",
@@ -17,11 +17,11 @@
   },
   "interpretation": "Upper bound only: traffic outside this intersection is definitely not from the three known owner devices; traffic inside remains owner-compatible, not owner-proven.",
   "candidate": {
-    "pageLoads": 1800,
+    "pageLoads": 1790,
     "visits": 480,
     "byDevice": {
       "tablet": {
-        "pageLoads": 1800,
+        "pageLoads": 1790,
         "visits": 480
       }
     },
@@ -59,7 +59,7 @@
         "visits": 0
       },
       "/campaigns/consider-the-energy/": {
-        "pageLoads": 200,
+        "pageLoads": 190,
         "visits": 20
       },
       "/showroom/globe/hearth/": {
@@ -74,13 +74,13 @@
         "pageLoads": 10,
         "visits": 0
       },
-      "/products/on-your-side-ai/native-chat/": {
-        "pageLoads": 40,
-        "visits": 30
-      },
       "/campaigns/rob/": {
         "pageLoads": 10,
         "visits": 0
+      },
+      "/products/on-your-side-ai/native-chat/": {
+        "pageLoads": 40,
+        "visits": 30
       },
       "/products/on-your-side-ai/": {
         "pageLoads": 30,
@@ -153,7 +153,7 @@
     },
     "byReferer": {
       "diamondgatebridge.com": {
-        "pageLoads": 1320,
+        "pageLoads": 1310,
         "visits": 0
       },
       "www.google.com": {

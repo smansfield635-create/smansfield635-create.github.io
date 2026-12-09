@@ -1,9 +1,9 @@
 {
   "schema": "DGB_HISTORICAL_OWNER_ENVELOPE_V1",
-  "generatedAt": "2026-12-09T01:24:16Z",
+  "generatedAt": "2026-12-09T02:30:04Z",
   "window": {
-    "start": "2026-09-10T01:24:16Z",
-    "end": "2026-12-09T01:24:16Z"
+    "start": "2026-09-10T02:30:04Z",
+    "end": "2026-12-09T02:30:04Z"
   },
   "knownOwnerFootprint": {
     "country": "US",
@@ -94,6 +94,10 @@
         "pageLoads": 10,
         "visits": 0
       },
+      "/showroom/globe/audralia/": {
+        "pageLoads": 30,
+        "visits": 10
+      },
       "/products/archcoin/receivable/": {
         "pageLoads": 50,
         "visits": 0
@@ -102,6 +106,10 @@
         "pageLoads": 40,
         "visits": 0
       },
+      "/products/education/": {
+        "pageLoads": 260,
+        "visits": 70
+      },
       "/products/archcoin/allocation/": {
         "pageLoads": 10,
         "visits": 0
@@ -109,14 +117,6 @@
       "/showroom/globe/h-earth/": {
         "pageLoads": 40,
         "visits": 10
-      },
-      "/showroom/globe/audralia/": {
-        "pageLoads": 30,
-        "visits": 10
-      },
-      "/products/education/": {
-        "pageLoads": 260,
-        "visits": 70
       },
       "/analytics-owner-device/": {
         "pageLoads": 30,

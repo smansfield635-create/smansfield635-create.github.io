@@ -1,9 +1,9 @@
 {
   "schema": "DGB_HISTORICAL_OWNER_ENVELOPE_V1",
-  "generatedAt": "2026-12-09T00:43:54Z",
+  "generatedAt": "2026-12-09T01:24:16Z",
   "window": {
-    "start": "2026-09-10T00:43:54Z",
-    "end": "2026-12-09T00:43:54Z"
+    "start": "2026-09-10T01:24:16Z",
+    "end": "2026-12-09T01:24:16Z"
   },
   "knownOwnerFootprint": {
     "country": "US",
@@ -17,12 +17,12 @@
   },
   "interpretation": "Upper bound only: traffic outside this intersection is definitely not from the three known owner devices; traffic inside remains owner-compatible, not owner-proven.",
   "candidate": {
-    "pageLoads": 1850,
-    "visits": 460,
+    "pageLoads": 1810,
+    "visits": 480,
     "byDevice": {
       "tablet": {
-        "pageLoads": 1850,
-        "visits": 460
+        "pageLoads": 1810,
+        "visits": 480
       }
     },
     "byPath": {
@@ -40,7 +40,7 @@
       },
       "/": {
         "pageLoads": 210,
-        "visits": 140
+        "visits": 160
       },
       "/laws/categories/reality/": {
         "pageLoads": 10,
@@ -59,7 +59,7 @@
         "visits": 0
       },
       "/campaigns/consider-the-energy/": {
-        "pageLoads": 250,
+        "pageLoads": 200,
         "visits": 20
       },
       "/showroom/globe/hearth/": {
@@ -145,16 +145,20 @@
       "/prototypes/abc-roofing/": {
         "pageLoads": 10,
         "visits": 10
+      },
+      "/about-this-underdog/": {
+        "pageLoads": 10,
+        "visits": 0
       }
     },
     "byReferer": {
       "diamondgatebridge.com": {
-        "pageLoads": 1390,
+        "pageLoads": 1330,
         "visits": 0
       },
       "www.google.com": {
-        "pageLoads": 120,
-        "visits": 120
+        "pageLoads": 140,
+        "visits": 140
       },
       "(none)": {
         "pageLoads": 340,

@@ -1,16 +1,16 @@
 {
   "schema": "DGB_CLOUDFLARE_RUM_COMPOSITION_V2",
-  "generatedAt": "2026-12-09T13:29:09Z",
+  "generatedAt": "2026-12-09T14:31:01Z",
   "window": {
-    "start": "2026-11-09T13:29:09Z",
-    "end": "2026-12-09T13:29:09Z"
+    "start": "2026-11-09T14:31:01Z",
+    "end": "2026-12-09T14:31:01Z"
   },
   "dimensions": {
     "requestPath": [
       {
         "value": "/analytics/",
-        "pageLoads": 494,
-        "visits": 494
+        "pageLoads": 601,
+        "visits": 601
       },
       {
         "value": "/showroom/globe/h-earth/",
@@ -19,13 +19,18 @@
       },
       {
         "value": "/nine-summits/generosity-harvest/",
-        "pageLoads": 62,
-        "visits": 52
+        "pageLoads": 92,
+        "visits": 72
       },
       {
         "value": "/",
-        "pageLoads": 43,
-        "visits": 43
+        "pageLoads": 53,
+        "visits": 53
+      },
+      {
+        "value": "/explore/",
+        "pageLoads": 31,
+        "visits": 31
       },
       {
         "value": "/products/archcoin/payable/overview/",
@@ -68,6 +73,16 @@
         "visits": 10
       },
       {
+        "value": "/campaigns/wave/",
+        "pageLoads": 2,
+        "visits": 2
+      },
+      {
+        "value": "/products/education/leaf-home-bath/",
+        "pageLoads": 2,
+        "visits": 2
+      },
+      {
         "value": "/explore/frontier/",
         "pageLoads": 1,
         "visits": 1
@@ -81,33 +96,23 @@
         "value": "/products/education/personal-training/",
         "pageLoads": 1,
         "visits": 1
-      },
-      {
-        "value": "/explore/",
-        "pageLoads": 1,
-        "visits": 1
-      },
-      {
-        "value": "/campaigns/wave/",
-        "pageLoads": 1,
-        "visits": 1
       }
     ],
     "refererHost": [
       {
         "value": "(none)",
-        "pageLoads": 770,
-        "visits": 770
+        "pageLoads": 893,
+        "visits": 893
       },
       {
         "value": "diamondgatebridge.com",
-        "pageLoads": 80,
+        "pageLoads": 110,
         "visits": 0
       },
       {
         "value": "bing.com",
-        "pageLoads": 31,
-        "visits": 31
+        "pageLoads": 41,
+        "visits": 41
       },
       {
         "value": "www.google.com",
@@ -145,8 +150,8 @@
       },
       {
         "value": "mobile",
-        "pageLoads": 48,
-        "visits": 48
+        "pageLoads": 78,
+        "visits": 78
       }
     ],
     "userAgentBrowser": [
@@ -157,13 +162,13 @@
       },
       {
         "value": "Chrome",
-        "pageLoads": 157,
-        "visits": 147
+        "pageLoads": 167,
+        "visits": 157
       },
       {
         "value": "Edge",
-        "pageLoads": 96,
-        "visits": 46
+        "pageLoads": 76,
+        "visits": 36
       },
       {
         "value": "Firefox",

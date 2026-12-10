@@ -12,7 +12,7 @@
       ],
       "excludes": [
         "drive.google.com",
-        "Personal training studio \u00b7 v8 \u2014 Integrated edition"
+        "Personal training studio · v8 — Integrated edition"
       ]
     }
   ],
@@ -38,7 +38,7 @@
           {
             "type": "textContains",
             "selector": "header .brand .eyebrow",
-            "value": "V9 \u2014 independent public edition"
+            "value": "V9 — independent public edition"
           },
           {
             "type": "exists",
@@ -154,6 +154,51 @@
         "timeoutMs": 10000
       },
       {
+        "name": "Open listening controls by pointer before comparison",
+        "action": {
+          "type": "click",
+          "selector": "[data-a=\"v9-mode\"][data-i=\"listen\"]"
+        },
+        "assertions": [
+          {
+            "type": "exists",
+            "selector": "[data-a=\"v9-listen-auto\"]"
+          },
+          {
+            "type": "exists",
+            "selector": "[data-a=\"v9-stop\"]"
+          },
+          {
+            "type": "exists",
+            "selector": "[data-a=\"v9-listen\"]"
+          },
+          {
+            "type": "exists",
+            "selector": "[data-a=\"v9-pause\"]"
+          }
+        ],
+        "timeoutMs": 10000
+      },
+      {
+        "name": "Return to roleplay reading",
+        "action": {
+          "type": "key",
+          "selector": "[data-a=\"v9-mode\"][data-i=\"script\"]",
+          "key": "Enter"
+        },
+        "assertions": [
+          {
+            "type": "exists",
+            "selector": ".v9-block"
+          },
+          {
+            "type": "exists",
+            "selector": "[data-a=\"v9-compare\"]"
+          }
+        ],
+        "timeoutMs": 10000
+      },
+      {
         "name": "Review related concepts",
         "action": {
           "type": "click",
@@ -168,10 +213,11 @@
         "timeoutMs": 10000
       },
       {
-        "name": "Open listening controls",
+        "name": "Open listening controls from related concepts by keyboard",
         "action": {
-          "type": "click",
-          "selector": "[data-a=\"v9-mode\"][data-i=\"listen\"]"
+          "type": "key",
+          "selector": "[data-a=\"v9-mode\"][data-i=\"listen\"]",
+          "key": "Enter"
         },
         "assertions": [
           {
@@ -181,6 +227,14 @@
           {
             "type": "exists",
             "selector": "[data-a=\"v9-stop\"]"
+          },
+          {
+            "type": "exists",
+            "selector": "[data-a=\"v9-listen\"]"
+          },
+          {
+            "type": "exists",
+            "selector": "[data-a=\"v9-pause\"]"
           }
         ],
         "timeoutMs": 10000
@@ -335,7 +389,7 @@
           {
             "type": "textContains",
             "selector": "header .brand .eyebrow",
-            "value": "V9 \u2014 independent public edition"
+            "value": "V9 — independent public edition"
           }
         ],
         "timeoutMs": 10000
@@ -422,7 +476,7 @@
           {
             "type": "textContains",
             "selector": "header .brand .eyebrow",
-            "value": "V9 \u2014 independent public edition"
+            "value": "V9 — independent public edition"
           }
         ],
         "timeoutMs": 10000

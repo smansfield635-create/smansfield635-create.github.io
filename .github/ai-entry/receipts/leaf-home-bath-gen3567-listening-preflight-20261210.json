@@ -1,0 +1,25 @@
+{
+  "schema": "AI_ENTRY_WORKFLOW_DISPATCH_RECEIPT_v1",
+  "result": "NATIVE_WORKFLOW_DISPATCH_ACCEPTED_AND_RUN_RESOLVED",
+  "requestId": "leaf-home-bath-gen3567-listening-preflight-20261210",
+  "capabilityId": "PUBLICATION_FAST_PREFLIGHT",
+  "repository": "smansfield635-create/smansfield635-create.github.io",
+  "transportPullRequest": 7800,
+  "requestBranch": "ai-dispatch-request-leaf-home-bath-gen3567-listening-preflight-20261210",
+  "requestCommit": "29c496b1c7e07df223d6624dbee936359958ebee",
+  "requestCommitParent": "995af75f545a7d65909482cb8f1ad78781d46100",
+  "requestParentWasCurrent": true,
+  "currentMainSha": "995af75f545a7d65909482cb8f1ad78781d46100",
+  "workflow": "publication-preflight-v1.yml",
+  "ref": "main",
+  "inputs": {
+    "target_sha": "9fde1ff9937be59114ad456bd393ba039dc150c6",
+    "surface_id": "leaf-home-bath"
+  },
+  "bridgeRunId": "48645536967",
+  "dispatchedRunId": 48645583438,
+  "dispatchedRunUrl": "https://github.com/smansfield635-create/smansfield635-create.github.io/actions/runs/48645583438",
+  "dispatchedRunHeadSha": "995af75f545a7d65909482cb8f1ad78781d46100",
+  "dispatchedAt": "2026-12-10T20:56:02.609Z",
+  "resolvedAt": "2026-12-10T20:56:12.217Z"
+}

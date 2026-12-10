@@ -1,9 +1,9 @@
 {
   "schema": "DGB_PUBLIC_ANALYTICS_V1",
-  "generatedAt": "2026-12-10T21:27:57Z",
+  "generatedAt": "2026-12-10T22:27:42Z",
   "window30d": {
-    "start": "2026-11-10T21:27:57Z",
-    "end": "2026-12-10T21:27:57Z"
+    "start": "2026-11-10T22:27:42Z",
+    "end": "2026-12-10T22:27:42Z"
   },
   "daily": [
     {
@@ -84,15 +84,15 @@
     },
     {
       "date": "2026-11-30",
-      "pageLoads": 70
+      "pageLoads": 60
     },
     {
       "date": "2026-12-01",
-      "pageLoads": 20
+      "pageLoads": 80
     },
     {
       "date": "2026-12-02",
-      "pageLoads": 62
+      "pageLoads": 56
     },
     {
       "date": "2026-12-03",
@@ -124,29 +124,29 @@
     },
     {
       "date": "2026-12-10",
-      "pageLoads": 31
+      "pageLoads": 32
     }
   ],
   "summary": {
-    "pageLoads": 1086,
-    "botPageLoads": 737,
-    "nonBotPageLoads": 349
+    "pageLoads": 1081,
+    "botPageLoads": 736,
+    "nonBotPageLoads": 345
   },
   "referrers": [
     {
       "host": "(none)",
-      "pageLoads": 933,
-      "visits": 933
+      "pageLoads": 968,
+      "visits": 968
     },
     {
       "host": "diamondgatebridge.com",
-      "pageLoads": 110,
+      "pageLoads": 90,
       "visits": 0
     },
     {
       "host": "bing.com",
-      "pageLoads": 41,
-      "visits": 41
+      "pageLoads": 31,
+      "visits": 31
     },
     {
       "host": "www.google.com",
@@ -177,8 +177,8 @@
     },
     {
       "path": "/explore/",
-      "pageLoads": 31,
-      "visits": 31
+      "pageLoads": 26,
+      "visits": 26
     },
     {
       "path": "/products/archcoin/payable/overview/",

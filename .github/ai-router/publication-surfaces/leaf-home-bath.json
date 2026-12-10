@@ -8,7 +8,8 @@
       "includes": [
         "Leaf Home Bath | Personal Training Studio",
         "DecompressionStream",
-        "const payload="
+        "const payload=",
+        "Personal training studio · v8 — Integrated edition"
       ],
       "excludes": []
     }
@@ -36,6 +37,11 @@
             "type": "textContains",
             "selector": "#app h1",
             "value": "Appointment laboratory"
+          },
+          {
+            "type": "textContains",
+            "selector": "header .brand .eyebrow",
+            "value": "Personal training studio · v8 — Integrated edition"
           }
         ],
         "timeoutMs": 10000

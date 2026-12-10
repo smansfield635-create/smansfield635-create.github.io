@@ -1,9 +1,9 @@
 {
   "schema": "DGB_PUBLIC_ANALYTICS_V1",
-  "generatedAt": "2026-12-10T20:27:18Z",
+  "generatedAt": "2026-12-10T21:27:57Z",
   "window30d": {
-    "start": "2026-11-10T20:27:18Z",
-    "end": "2026-12-10T20:27:18Z"
+    "start": "2026-11-10T21:27:57Z",
+    "end": "2026-12-10T21:27:57Z"
   },
   "daily": [
     {
@@ -92,7 +92,7 @@
     },
     {
       "date": "2026-12-02",
-      "pageLoads": 63
+      "pageLoads": 62
     },
     {
       "date": "2026-12-03",
@@ -124,19 +124,19 @@
     },
     {
       "date": "2026-12-10",
-      "pageLoads": 30
+      "pageLoads": 31
     }
   ],
   "summary": {
-    "pageLoads": 1096,
+    "pageLoads": 1086,
     "botPageLoads": 737,
-    "nonBotPageLoads": 359
+    "nonBotPageLoads": 349
   },
   "referrers": [
     {
       "host": "(none)",
-      "pageLoads": 943,
-      "visits": 943
+      "pageLoads": 933,
+      "visits": 933
     },
     {
       "host": "diamondgatebridge.com",
@@ -186,12 +186,12 @@
       "visits": 10
     },
     {
-      "path": "/products/archcoin/allocation/",
+      "path": "/governance-bridge/governance/",
       "pageLoads": 10,
       "visits": 10
     },
     {
-      "path": "/governance-bridge/governance/",
+      "path": "/research/industry-context/",
       "pageLoads": 10,
       "visits": 10
     }

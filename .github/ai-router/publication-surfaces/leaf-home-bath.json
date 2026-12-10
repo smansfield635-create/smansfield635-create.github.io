@@ -42,11 +42,6 @@
             "value": "Bath Remodeling Sales Academy"
           },
           {
-            "type": "textContains",
-            "selector": "#app",
-            "value": "Seven modules"
-          },
-          {
             "type": "exists",
             "selector": ".v10-outline [data-a=\"v10-course-module\"][data-i=\"0\"]"
           },

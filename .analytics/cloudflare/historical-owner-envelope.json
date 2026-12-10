@@ -1,9 +1,9 @@
 {
   "schema": "DGB_HISTORICAL_OWNER_ENVELOPE_V1",
-  "generatedAt": "2026-12-10T15:26:59Z",
+  "generatedAt": "2026-12-10T16:29:08Z",
   "window": {
-    "start": "2026-09-11T15:26:59Z",
-    "end": "2026-12-10T15:26:59Z"
+    "start": "2026-09-11T16:29:08Z",
+    "end": "2026-12-10T16:29:08Z"
   },
   "knownOwnerFootprint": {
     "country": "US",
@@ -17,22 +17,22 @@
   },
   "interpretation": "Upper bound only: traffic outside this intersection is definitely not from the three known owner devices; traffic inside remains owner-compatible, not owner-proven.",
   "candidate": {
-    "pageLoads": 1720,
-    "visits": 490,
+    "pageLoads": 1710,
+    "visits": 470,
     "byDevice": {
       "tablet": {
-        "pageLoads": 1720,
-        "visits": 490
+        "pageLoads": 1710,
+        "visits": 470
       }
     },
     "byPath": {
       "/showroom/globe/h-earth/awards/": {
-        "pageLoads": 420,
+        "pageLoads": 430,
         "visits": 0
       },
       "/": {
-        "pageLoads": 220,
-        "visits": 170
+        "pageLoads": 200,
+        "visits": 160
       },
       "/prelude/": {
         "pageLoads": 10,
@@ -58,13 +58,13 @@
         "pageLoads": 10,
         "visits": 0
       },
-      "/products/on-your-side-ai/native-chat/": {
-        "pageLoads": 40,
-        "visits": 30
-      },
       "/campaigns/rob/": {
         "pageLoads": 10,
         "visits": 0
+      },
+      "/products/on-your-side-ai/native-chat/": {
+        "pageLoads": 40,
+        "visits": 30
       },
       "/products/on-your-side-ai/": {
         "pageLoads": 30,
@@ -83,8 +83,8 @@
         "visits": 0
       },
       "/showroom/globe/h-earth/": {
-        "pageLoads": 40,
-        "visits": 10
+        "pageLoads": 30,
+        "visits": 0
       },
       "/showroom/globe/audralia/": {
         "pageLoads": 30,
@@ -129,11 +129,15 @@
       "/prototypes/abc-roofing/": {
         "pageLoads": 10,
         "visits": 10
+      },
+      "/about-this-underdog/": {
+        "pageLoads": 10,
+        "visits": 0
       }
     },
     "byReferer": {
       "diamondgatebridge.com": {
-        "pageLoads": 1230,
+        "pageLoads": 1240,
         "visits": 0
       },
       "www.google.com": {
@@ -141,8 +145,8 @@
         "visits": 140
       },
       "(none)": {
-        "pageLoads": 350,
-        "visits": 350
+        "pageLoads": 330,
+        "visits": 330
       }
     }
   }

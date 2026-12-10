@@ -1,9 +1,9 @@
 {
   "schema": "DGB_HISTORICAL_OWNER_ENVELOPE_V1",
-  "generatedAt": "2026-12-10T18:32:33Z",
+  "generatedAt": "2026-12-10T19:26:24Z",
   "window": {
-    "start": "2026-09-11T18:32:33Z",
-    "end": "2026-12-10T18:32:33Z"
+    "start": "2026-09-11T19:26:24Z",
+    "end": "2026-12-10T19:26:24Z"
   },
   "knownOwnerFootprint": {
     "country": "US",
@@ -17,12 +17,12 @@
   },
   "interpretation": "Upper bound only: traffic outside this intersection is definitely not from the three known owner devices; traffic inside remains owner-compatible, not owner-proven.",
   "candidate": {
-    "pageLoads": 1650,
-    "visits": 480,
+    "pageLoads": 1640,
+    "visits": 460,
     "byDevice": {
       "tablet": {
-        "pageLoads": 1650,
-        "visits": 480
+        "pageLoads": 1640,
+        "visits": 460
       }
     },
     "byPath": {
@@ -31,8 +31,8 @@
         "visits": 0
       },
       "/": {
-        "pageLoads": 190,
-        "visits": 160
+        "pageLoads": 180,
+        "visits": 150
       },
       "/build/": {
         "pageLoads": 10,
@@ -62,13 +62,13 @@
         "pageLoads": 40,
         "visits": 30
       },
-      "/products/on-your-side-ai/": {
-        "pageLoads": 30,
-        "visits": 0
-      },
       "/products/": {
         "pageLoads": 30,
         "visits": 10
+      },
+      "/products/on-your-side-ai/": {
+        "pageLoads": 30,
+        "visits": 0
       },
       "/products/archcoin/receivable/": {
         "pageLoads": 50,
@@ -88,7 +88,7 @@
       },
       "/showroom/globe/h-earth/": {
         "pageLoads": 40,
-        "visits": 10
+        "visits": 0
       },
       "/showroom/globe/audralia/": {
         "pageLoads": 30,
@@ -133,16 +133,16 @@
     },
     "byReferer": {
       "diamondgatebridge.com": {
-        "pageLoads": 1170,
+        "pageLoads": 1180,
         "visits": 0
       },
       "www.google.com": {
-        "pageLoads": 140,
-        "visits": 140
+        "pageLoads": 130,
+        "visits": 130
       },
       "(none)": {
-        "pageLoads": 340,
-        "visits": 340
+        "pageLoads": 330,
+        "visits": 330
       }
     }
   }

@@ -6862,6 +6862,50 @@
       "scopeHash": "2f57f00dba365e9c4ef50550fa3d839adcbfb1e8f8b7e55bbfe3550a36c4dc38",
       "state": "ADMITTED_LOCKED"
     },
+    "2feb6d3aa69bc4611d97ea11760b18cae7a169f0635f3b147fdc8662b663e47e": {
+      "authorityProvenance": {
+        "authorityIdentity": {
+          "governingHead": "995af75f545a7d65909482cb8f1ad78781d46100",
+          "lockGeneration": 3569,
+          "lockScope": "EDUCATION:LEAF_HOME_BATH:GEN3567_POLICY_EXCEPTION_EXACT_ADOPTION",
+          "operationId": "EDUCATION_LEAF_HOME_BATH_GEN3567_EXACT_POLICY_EXCEPTION_ADOPTION_20261210_001",
+          "procedureLocatorDigest": "7199501bb211eb36e1b5ed7736d060713114fd04db9351e84cd6b98d3e89670f",
+          "requestDigest": "93ce249349362a8293ae8365ea71008d633046499668a2eb9c49c5f7a63c5a6c",
+          "scopeHash": "2feb6d3aa69bc4611d97ea11760b18cae7a169f0635f3b147fdc8662b663e47e"
+        },
+        "bindingDigest": "e898ce06753a3de520a59600716c277599dce777836386c29c48c8e38ccfdcec",
+        "invocation": {
+          "commentAuthorAssociation": "OWNER",
+          "commentAuthorLogin": "smansfield635-create",
+          "commentBodySha256": "8623e7f26e566257c4dbf07fe7b5b887ba1e8b74b988c6a5b887cd61c16aae07",
+          "commentId": 7601017516,
+          "dispatchActorLogin": "github-actions[bot]",
+          "eventAction": "dispatched",
+          "eventName": "workflow_dispatch",
+          "issueNumber": 7791,
+          "marker": "CANONICAL_OPERATION_INTAKE_REQUEST_V1",
+          "repository": "smansfield635-create/smansfield635-create.github.io",
+          "schema": "REPOSITORY_OPERATION_AUTHORITY_INVOCATION_v1",
+          "workflowRef": "smansfield635-create/smansfield635-create.github.io/.github/workflows/canonical-operation-intake-transport-v1.yml@refs/heads/main",
+          "workflowRunAttempt": 1,
+          "workflowRunId": 48651579523,
+          "workflowSha": "995af75f545a7d65909482cb8f1ad78781d46100"
+        },
+        "lineageAnchorCommitSha": "0ab6098587a14bf9d8f9b9a7ae45613449fd7544",
+        "origin": "CANONICAL_INTAKE",
+        "schema": "REPOSITORY_OPERATION_AUTHORITY_PROVENANCE_v1"
+      },
+      "governingHead": "995af75f545a7d65909482cb8f1ad78781d46100",
+      "lockGeneration": 3569,
+      "lockScope": "EDUCATION:LEAF_HOME_BATH:GEN3567_POLICY_EXCEPTION_EXACT_ADOPTION",
+      "operationId": "EDUCATION_LEAF_HOME_BATH_GEN3567_EXACT_POLICY_EXCEPTION_ADOPTION_20261210_001",
+      "procedureLocatorDigest": "7199501bb211eb36e1b5ed7736d060713114fd04db9351e84cd6b98d3e89670f",
+      "released": false,
+      "requestDigest": "93ce249349362a8293ae8365ea71008d633046499668a2eb9c49c5f7a63c5a6c",
+      "schema": "REPOSITORY_OPERATION_LOCK_v1",
+      "scopeHash": "2feb6d3aa69bc4611d97ea11760b18cae7a169f0635f3b147fdc8662b663e47e",
+      "state": "ADMITTED_LOCKED"
+    },
     "2ff422eaf9a84bef38dc0e634c1037ff1e8c6fe508046e3191d01f77054c5791": {
       "authorityProvenance": {
         "authorityIdentity": {
@@ -41988,7 +42032,7 @@
   "allowedChangedPaths": [
     ".github/operation-intake/active-operation-ledger.v1.json"
   ],
-  "lockGeneration": 3568,
+  "lockGeneration": 3569,
   "lockRef": "refs/heads/operation-locks/repository-operation-intake-v1",
   "schema": "REPOSITORY_ACTIVE_OPERATION_LEDGER_v1",
   "terminalHistory": [

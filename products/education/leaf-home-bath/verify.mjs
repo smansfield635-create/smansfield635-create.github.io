@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import {gunzipSync} from 'node:zlib';
 import {createHash} from 'node:crypto';
 const raw=fs.readFileSync(new URL('./index.html',import.meta.url),'utf8');
-assert.equal(createHash('sha256').update(raw).digest('hex'),'76a5103b78417a8e19d32d176a26c569d3709d439ae0e0c843f543c2a9723f34');
+assert.equal(createHash('sha256').update(raw).digest('hex'),'ef3ff6344cea154aefeab673985748d97398482e98f8a345fd3f37560d7db9d4');
 const html=gunzipSync(Buffer.from(raw.match(/const payload="([^"]+)"/)[1],'base64')).toString();
 const d=JSON.parse(html.match(/<script type="application\/json" id="data">([\s\S]*?)<\/script>/)[1]);
 assert.equal(d.schema,'LHB_STUDIO_PUBLIC_V9');assert.equal(d.sourceUrl,'');
@@ -17,7 +17,12 @@ assert.equal(study.length,54);assert.equal(roleplay.length,52);assert.equal(new 
 const ids=new Set(source.segments.map(x=>x.id));for(const seq of [study,roleplay]){assert.equal(new Set(seq.map(x=>x.stage)).size,10);assert.ok(seq.every(x=>x.refs.every(k=>ids.has(k))));}
 const questions=[...source.questions,...more];assert.equal(questions.length,71);assert.ok(questions.every(q=>Number.isInteger(q[3])&&q[3]>=0&&q[3]<q[2].length&&q[4]));
 assert.ok(!/drive\.google\.com|data:image\/(?:png|jpeg|webp);base64|[A-Za-z0-9+/]{200,}={0,2}/i.test(html));
-assert.ok(html.includes("const P1_KEY='leaf-bath-training-progress-v9-public'"));
-for(const token of ['Personal training studio · V9 — independent public edition','v9-assess-all','v9-flow-next','p2x-build','p5-demo-list','v9-assist','r24-zoom','r23-track'])assert.ok(html.includes(token),token);
+assert.ok(html.includes('const V10_PRIVATE=false'));assert.ok(!html.includes('const V10_SOURCE_DIALOGUE='));
+const transfer=JSON.parse(html.match(/const V10_TRANSFER=([\s\S]*?);\nconst v10Prompt=/)[1]);
+const sim=JSON.parse(html.match(/const V10_SIM=([\s\S]*?);const v10RawBank=/)[1]);
+assert.equal(transfer.length,23);assert.equal(sim.length,11);
+const norm=q=>q[1].normalize('NFKC').toLowerCase().replace(/[^\p{L}\p{N}]+/gu,' ').trim();
+assert.equal(new Set([...transfer,...sim].map(norm)).size,34);
+for(const token of ['Bath Remodeling Sales Academy','v10:course:','6-transfer-v1','v10-course-next','v10-product-next','v10-script-select','v10-dialogue','v10-op-next','course-module','v10:route:'])assert.ok(html.includes(token),token);
 for(const m of html.matchAll(/<script\b([^>]*)>([\s\S]*?)<\/script>/gi))if(!m[1].includes('application/json'))new Function(m[2]);
-console.log('PASS exact public-safe V9 digest, decoded independent corpus, 70 topics, 106 unique passages, 71 questions, 7 diagrams, progress isolation markers and script syntax. No native-runtime claim.');
+console.log('PASS exact public-safe V10 SHA-256, retained V9 corpus and source separation checks, 23 transfer questions, 11 appointment decisions, progressive course markers and script syntax. No native-runtime claim.');

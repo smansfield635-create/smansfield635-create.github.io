@@ -1,7 +1,7 @@
 {
   "schema": "PUBLICATION_SURFACE_VERIFICATION_v1",
   "surfaceId": "leaf-home-bath",
-  "description": "Leaf Home Bath V7 realistic appointment decisions and mixed assessment",
+  "description": "Leaf Home Bath integrated P1-P5 personal training and fictional leadership demonstration",
   "checks": [
     {
       "path": "/products/education/leaf-home-bath/index.html",

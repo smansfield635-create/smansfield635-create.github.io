@@ -1,5 +1,23 @@
-import fs from 'node:fs';import assert from 'node:assert/strict';import {gunzipSync} from 'node:zlib';import {createHash} from 'node:crypto';const hash=x=>createHash('sha256').update(x).digest('hex');const raw=fs.readFileSync(new URL('./index.html',import.meta.url),'utf8');assert.equal(hash(raw),'dc2f482f844ba9dd8227c22e1db2f3ff77e7627e8f758981ce8fd2ad672a97d9');const html=gunzipSync(Buffer.from(raw.match(/const payload="([^"]+)"/)[1],'base64')).toString();const corpus=html.match(/<script type="application\/json" id="data">([\s\S]*?)<\/script>/)[1];assert.equal(hash(corpus),'faf9975de4439e55ecaaa11e8139b1254929b49306f7ff1ca11a87def8798f27');const d=JSON.parse(corpus);assert.equal(d.pages.length,73);assert.equal(d.stages.flatMap(s=>s.items).length,77);assert.equal(d.knowledge.length,48);const rows=JSON.parse(html.match(/const PRACTICE_ROWS=(\[.*?\]), PRACTICE_BANK=/s)[1]);const bank=JSON.parse(html.match(/PRACTICE_BANK=(\[.*?\]);/s)[1]);assert.equal(rows.length,17);assert.ok(rows.every(r=>r.length===4&&new Set(r).size===4));assert.equal(bank.length,24);assert.deepEqual([...new Set(bank.map(q=>q.kind))].sort(),['multiple','single','tf']);assert.ok(bank.every(q=>q.answer.length&&q.answer.every(i=>Number.isInteger(i)&&i>=0&&i<q.options.length)));console.log('PASS: exact integrated candidate, immutable original curriculum, retained 17 decisions and 24 mixed questions');
-
-const revised=JSON.parse(html.match(/const P3_BANK=(\[[\s\S]*?\]);/)[1]);assert.equal(revised.length,48);assert.equal(new Set(revised.map(q=>q.id)).size,48);const operations=html.slice(html.indexOf('const P4_TASKS='),html.indexOf('const P5_DOMAINS='));assert.deepEqual([...operations.matchAll(/\{id:'([^']+)',title:/g)].map(x=>x[1]),['package','estimate','contract','finance','payment','workbook','result','guide']);for(const token of ['p5Fiction','p5-demo-list','p5-personal','p1-status','p3-answer','p4-submit'])assert.ok(html.includes(token));console.log('PASS: integrated revision markers and 48 distinct knowledge questions');
-
-assert.ok(raw.includes("document.write(html.replace(\"Personal training studio · v7\",\"Personal training studio · v8 — Integrated edition\"));"));assert.equal(html.split('Personal training studio · v7').length,2);console.log('PASS: visible v8 integrated release label; embedded curriculum and persistence keys retained');
+import fs from 'node:fs';
+import assert from 'node:assert/strict';
+import {gunzipSync} from 'node:zlib';
+import {createHash} from 'node:crypto';
+const raw=fs.readFileSync(new URL('./index.html',import.meta.url),'utf8');
+assert.equal(createHash('sha256').update(raw).digest('hex'),'76a5103b78417a8e19d32d176a26c569d3709d439ae0e0c843f543c2a9723f34');
+const html=gunzipSync(Buffer.from(raw.match(/const payload="([^"]+)"/)[1],'base64')).toString();
+const d=JSON.parse(html.match(/<script type="application\/json" id="data">([\s\S]*?)<\/script>/)[1]);
+assert.equal(d.schema,'LHB_STUDIO_PUBLIC_V9');assert.equal(d.sourceUrl,'');
+const source=JSON.parse(html.match(/const V9_SOURCE=([\s\S]*?),V9_PICTURES=/)[1]);
+const pictures=JSON.parse(html.match(/,V9_PICTURES=([\s\S]*?);\nconst V9_LABEL=/)[1]);
+const roleplay=JSON.parse(html.match(/const V9_SPINE=([\s\S]*?);\nconst V9_MANUAL_SPINE=/)[1]);
+const study=JSON.parse(html.match(/const V9_MANUAL_SPINE=([\s\S]*?);\nlet r23Track=/)[1]);
+const more=JSON.parse(html.match(/const V9_MORE_QUESTIONS=([\s\S]*?);\nconst V9_MANUAL_SEQUENCE=/)[1]);
+assert.equal(source.pages.length,70);assert.equal(source.segments.length,116);assert.equal(Object.keys(pictures).length,7);
+assert.equal(study.length,54);assert.equal(roleplay.length,52);assert.equal(new Set([...study,...roleplay].map(x=>x.id)).size,106);
+const ids=new Set(source.segments.map(x=>x.id));for(const seq of [study,roleplay]){assert.equal(new Set(seq.map(x=>x.stage)).size,10);assert.ok(seq.every(x=>x.refs.every(k=>ids.has(k))));}
+const questions=[...source.questions,...more];assert.equal(questions.length,71);assert.ok(questions.every(q=>Number.isInteger(q[3])&&q[3]>=0&&q[3]<q[2].length&&q[4]));
+assert.ok(!/drive\.google\.com|data:image\/(?:png|jpeg|webp);base64|[A-Za-z0-9+/]{200,}={0,2}/i.test(html));
+assert.ok(html.includes("const P1_KEY='leaf-bath-training-progress-v9-public'"));
+for(const token of ['Personal training studio · V9 — independent public edition','v9-assess-all','v9-flow-next','p2x-build','p5-demo-list','v9-assist','r24-zoom','r23-track'])assert.ok(html.includes(token),token);
+for(const m of html.matchAll(/<script\b([^>]*)>([\s\S]*?)<\/script>/gi))if(!m[1].includes('application/json'))new Function(m[2]);
+console.log('PASS exact public-safe V9 digest, decoded independent corpus, 70 topics, 106 unique passages, 71 questions, 7 diagrams, progress isolation markers and script syntax. No native-runtime claim.');

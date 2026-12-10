@@ -1,9 +1,9 @@
 {
   "schema": "DGB_PUBLIC_ANALYTICS_V1",
-  "generatedAt": "2026-12-10T04:31:57Z",
+  "generatedAt": "2026-12-10T05:31:16Z",
   "window30d": {
-    "start": "2026-11-10T04:31:57Z",
-    "end": "2026-12-10T04:31:57Z"
+    "start": "2026-11-10T05:31:16Z",
+    "end": "2026-12-10T05:31:16Z"
   },
   "daily": [
     {
@@ -32,11 +32,11 @@
     },
     {
       "date": "2026-11-17",
-      "pageLoads": 60
+      "pageLoads": 50
     },
     {
       "date": "2026-11-18",
-      "pageLoads": 50
+      "pageLoads": 40
     },
     {
       "date": "2026-11-19",
@@ -92,7 +92,7 @@
     },
     {
       "date": "2026-12-02",
-      "pageLoads": 40
+      "pageLoads": 39
     },
     {
       "date": "2026-12-03",
@@ -124,7 +124,7 @@
     },
     {
       "date": "2026-12-10",
-      "pageLoads": 7
+      "pageLoads": 8
     }
   ],
   "summary": {
@@ -181,17 +181,17 @@
       "visits": 31
     },
     {
-      "path": "/graphics-engine/sculpt-lab/**",
-      "pageLoads": 20,
-      "visits": 20
-    },
-    {
       "path": "/products/archcoin/payable/overview/",
       "pageLoads": 10,
       "visits": 10
     },
     {
       "path": "/products/archcoin/allocation/",
+      "pageLoads": 10,
+      "visits": 10
+    },
+    {
+      "path": "/research/industry-context/",
       "pageLoads": 10,
       "visits": 10
     }

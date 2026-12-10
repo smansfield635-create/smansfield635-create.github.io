@@ -1,9 +1,9 @@
 {
   "schema": "DGB_CLOUDFLARE_RUM_COMPOSITION_V2",
-  "generatedAt": "2026-12-10T04:31:57Z",
+  "generatedAt": "2026-12-10T05:31:16Z",
   "window": {
-    "start": "2026-11-10T04:31:57Z",
-    "end": "2026-12-10T04:31:57Z"
+    "start": "2026-11-10T05:31:16Z",
+    "end": "2026-12-10T05:31:16Z"
   },
   "dimensions": {
     "requestPath": [
@@ -33,11 +33,6 @@
         "visits": 31
       },
       {
-        "value": "/graphics-engine/sculpt-lab/**",
-        "pageLoads": 20,
-        "visits": 20
-      },
-      {
         "value": "/products/archcoin/payable/overview/",
         "pageLoads": 10,
         "visits": 10
@@ -54,6 +49,11 @@
       },
       {
         "value": "/governance-bridge/governance/",
+        "pageLoads": 10,
+        "visits": 10
+      },
+      {
+        "value": "/graphics-engine/sculpt-lab/**",
         "pageLoads": 10,
         "visits": 10
       },
@@ -255,8 +255,8 @@
     "deliveryType": [
       {
         "value": "unknown",
-        "pageLoads": 1089,
-        "visits": 989
+        "pageLoads": 1059,
+        "visits": 949
       },
       {
         "value": "navigational-prefetch",
@@ -267,15 +267,15 @@
     "requestHost": [
       {
         "value": "diamondgatebridge.com",
-        "pageLoads": 1070,
-        "visits": 980
+        "pageLoads": 1060,
+        "visits": 950
       }
     ],
     "siteTag": [
       {
         "value": "2599e14d0b404cc095e40d92300679b7",
         "pageLoads": 1060,
-        "visits": 960
+        "visits": 950
       }
     ]
   }

@@ -1,9 +1,9 @@
 {
   "schema": "DGB_HISTORICAL_OWNER_ENVELOPE_V1",
-  "generatedAt": "2026-12-10T04:31:57Z",
+  "generatedAt": "2026-12-10T05:31:16Z",
   "window": {
-    "start": "2026-09-11T04:31:57Z",
-    "end": "2026-12-10T04:31:57Z"
+    "start": "2026-09-11T05:31:16Z",
+    "end": "2026-12-10T05:31:16Z"
   },
   "knownOwnerFootprint": {
     "country": "US",
@@ -74,6 +74,10 @@
         "pageLoads": 30,
         "visits": 10
       },
+      "/products/archcoin/receivable/": {
+        "pageLoads": 50,
+        "visits": 0
+      },
       "/evidence/": {
         "pageLoads": 10,
         "visits": 0
@@ -85,10 +89,6 @@
       "/showroom/globe/audralia/": {
         "pageLoads": 30,
         "visits": 10
-      },
-      "/products/archcoin/receivable/": {
-        "pageLoads": 50,
-        "visits": 0
       },
       "/products/archcoin/contract/": {
         "pageLoads": 40,

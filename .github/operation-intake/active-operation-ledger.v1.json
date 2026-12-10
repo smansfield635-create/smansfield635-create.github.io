@@ -30519,50 +30519,6 @@
       "scopeHash": "b70faebf86ff9d1f04e2bf0d2249f3b0f3834d6e25427cbe32910d0fce0e6eb3",
       "state": "ADMITTED_LOCKED"
     },
-    "b7427c82c67e6df85a593219a004813f86011aac5acf7a163a1023f9ae8d4b94": {
-      "authorityProvenance": {
-        "authorityIdentity": {
-          "governingHead": "435bf1e52871acec8dc6a011abaf9a61fd41fc9f",
-          "lockGeneration": 3565,
-          "lockScope": "EDUCATION:LEAF_HOME_BATH:LIVE_TRAINING_STUDIO",
-          "operationId": "EDUCATION_LEAF_HOME_BATH_P1_PERSONAL_TRIAL_20261210_001",
-          "procedureLocatorDigest": "7082750258f1c41f69173b37c28f5ee292cf3e4aece2e1c97cdac2ea8e03ba0e",
-          "requestDigest": "1563e58959f0a302d905117c148b1331de4bb04cb6ffb38f24e44c36ae960bd2",
-          "scopeHash": "b7427c82c67e6df85a593219a004813f86011aac5acf7a163a1023f9ae8d4b94"
-        },
-        "bindingDigest": "b0563c53c182ea3a6b7b69997ce99caa869eaeb94ed8de354afc2e10c284dddc",
-        "invocation": {
-          "commentAuthorAssociation": "OWNER",
-          "commentAuthorLogin": "smansfield635-create",
-          "commentBodySha256": "177e93bf62f349945966ae6029f88ff142af6f8ee63a66421f45e436175a3ece",
-          "commentId": 7593437506,
-          "dispatchActorLogin": "github-actions[bot]",
-          "eventAction": "dispatched",
-          "eventName": "workflow_dispatch",
-          "issueNumber": 7791,
-          "marker": "CANONICAL_OPERATION_INTAKE_REQUEST_V1",
-          "repository": "smansfield635-create/smansfield635-create.github.io",
-          "schema": "REPOSITORY_OPERATION_AUTHORITY_INVOCATION_v1",
-          "workflowRef": "smansfield635-create/smansfield635-create.github.io/.github/workflows/canonical-operation-intake-transport-v1.yml@refs/heads/main",
-          "workflowRunAttempt": 1,
-          "workflowRunId": 48597297175,
-          "workflowSha": "435bf1e52871acec8dc6a011abaf9a61fd41fc9f"
-        },
-        "lineageAnchorCommitSha": "684c235c0d53fb2e2e11f3907dd981dbf69d3bf0",
-        "origin": "CANONICAL_INTAKE",
-        "schema": "REPOSITORY_OPERATION_AUTHORITY_PROVENANCE_v1"
-      },
-      "governingHead": "435bf1e52871acec8dc6a011abaf9a61fd41fc9f",
-      "lockGeneration": 3565,
-      "lockScope": "EDUCATION:LEAF_HOME_BATH:LIVE_TRAINING_STUDIO",
-      "operationId": "EDUCATION_LEAF_HOME_BATH_P1_PERSONAL_TRIAL_20261210_001",
-      "procedureLocatorDigest": "7082750258f1c41f69173b37c28f5ee292cf3e4aece2e1c97cdac2ea8e03ba0e",
-      "released": false,
-      "requestDigest": "1563e58959f0a302d905117c148b1331de4bb04cb6ffb38f24e44c36ae960bd2",
-      "schema": "REPOSITORY_OPERATION_LOCK_v1",
-      "scopeHash": "b7427c82c67e6df85a593219a004813f86011aac5acf7a163a1023f9ae8d4b94",
-      "state": "ADMITTED_LOCKED"
-    },
     "b77682773d95064a0602bb97e897c5fbf1e63b3c44dfc24d27a95112fbcaf8e8": {
       "authorityProvenance": {
         "authorityIdentity": {
@@ -119113,6 +119069,51 @@
       "scopeHash": "b7427c82c67e6df85a593219a004813f86011aac5acf7a163a1023f9ae8d4b94",
       "state": "TERMINAL",
       "terminalDisposition": "MUTATION_CLOSED_EVIDENCE_CONTINUES"
+    },
+    {
+      "authorityProvenance": {
+        "authorityIdentity": {
+          "governingHead": "435bf1e52871acec8dc6a011abaf9a61fd41fc9f",
+          "lockGeneration": 3565,
+          "lockScope": "EDUCATION:LEAF_HOME_BATH:LIVE_TRAINING_STUDIO",
+          "operationId": "EDUCATION_LEAF_HOME_BATH_P1_PERSONAL_TRIAL_20261210_001",
+          "procedureLocatorDigest": "7082750258f1c41f69173b37c28f5ee292cf3e4aece2e1c97cdac2ea8e03ba0e",
+          "requestDigest": "1563e58959f0a302d905117c148b1331de4bb04cb6ffb38f24e44c36ae960bd2",
+          "scopeHash": "b7427c82c67e6df85a593219a004813f86011aac5acf7a163a1023f9ae8d4b94"
+        },
+        "bindingDigest": "b0563c53c182ea3a6b7b69997ce99caa869eaeb94ed8de354afc2e10c284dddc",
+        "invocation": {
+          "commentAuthorAssociation": "OWNER",
+          "commentAuthorLogin": "smansfield635-create",
+          "commentBodySha256": "177e93bf62f349945966ae6029f88ff142af6f8ee63a66421f45e436175a3ece",
+          "commentId": 7593437506,
+          "dispatchActorLogin": "github-actions[bot]",
+          "eventAction": "dispatched",
+          "eventName": "workflow_dispatch",
+          "issueNumber": 7791,
+          "marker": "CANONICAL_OPERATION_INTAKE_REQUEST_V1",
+          "repository": "smansfield635-create/smansfield635-create.github.io",
+          "schema": "REPOSITORY_OPERATION_AUTHORITY_INVOCATION_v1",
+          "workflowRef": "smansfield635-create/smansfield635-create.github.io/.github/workflows/canonical-operation-intake-transport-v1.yml@refs/heads/main",
+          "workflowRunAttempt": 1,
+          "workflowRunId": 48597297175,
+          "workflowSha": "435bf1e52871acec8dc6a011abaf9a61fd41fc9f"
+        },
+        "lineageAnchorCommitSha": "684c235c0d53fb2e2e11f3907dd981dbf69d3bf0",
+        "origin": "CANONICAL_INTAKE",
+        "schema": "REPOSITORY_OPERATION_AUTHORITY_PROVENANCE_v1"
+      },
+      "governingHead": "435bf1e52871acec8dc6a011abaf9a61fd41fc9f",
+      "lockGeneration": 3565,
+      "lockScope": "EDUCATION:LEAF_HOME_BATH:LIVE_TRAINING_STUDIO",
+      "operationId": "EDUCATION_LEAF_HOME_BATH_P1_PERSONAL_TRIAL_20261210_001",
+      "procedureLocatorDigest": "7082750258f1c41f69173b37c28f5ee292cf3e4aece2e1c97cdac2ea8e03ba0e",
+      "released": true,
+      "requestDigest": "1563e58959f0a302d905117c148b1331de4bb04cb6ffb38f24e44c36ae960bd2",
+      "schema": "REPOSITORY_OPERATION_LOCK_v1",
+      "scopeHash": "b7427c82c67e6df85a593219a004813f86011aac5acf7a163a1023f9ae8d4b94",
+      "state": "TERMINAL",
+      "terminalDisposition": "SUPERSEDED"
     }
   ]
 }

@@ -77,7 +77,7 @@
         "assertions": [
           {
             "type": "textContains",
-            "selector": "[role=\"status\"]",
+            "selector": ".branchfeedback[role=\"status\"]",
             "value": "Best next step"
           }
         ],

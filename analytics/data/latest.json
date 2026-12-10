@@ -1,9 +1,9 @@
 {
   "schema": "DGB_PUBLIC_ANALYTICS_V1",
-  "generatedAt": "2026-12-10T17:29:29Z",
+  "generatedAt": "2026-12-10T18:32:33Z",
   "window30d": {
-    "start": "2026-11-10T17:29:29Z",
-    "end": "2026-12-10T17:29:29Z"
+    "start": "2026-11-10T18:32:33Z",
+    "end": "2026-12-10T18:32:33Z"
   },
   "daily": [
     {
@@ -92,7 +92,7 @@
     },
     {
       "date": "2026-12-02",
-      "pageLoads": 65
+      "pageLoads": 64
     },
     {
       "date": "2026-12-03",
@@ -108,23 +108,23 @@
     },
     {
       "date": "2026-12-06",
-      "pageLoads": 17
+      "pageLoads": 25
     },
     {
       "date": "2026-12-07",
-      "pageLoads": 21
+      "pageLoads": 29
     },
     {
       "date": "2026-12-08",
-      "pageLoads": 17
+      "pageLoads": 26
     },
     {
       "date": "2026-12-09",
-      "pageLoads": 8
+      "pageLoads": 25
     },
     {
       "date": "2026-12-10",
-      "pageLoads": 23
+      "pageLoads": 24
     }
   ],
   "summary": {
@@ -157,28 +157,28 @@
   "topPages": [
     {
       "path": "/analytics/",
-      "pageLoads": 626,
-      "visits": 626
+      "pageLoads": 661,
+      "visits": 661
     },
     {
       "path": "/showroom/globe/h-earth/",
-      "pageLoads": 150,
-      "visits": 70
+      "pageLoads": 162,
+      "visits": 72
     },
     {
       "path": "/nine-summits/generosity-harvest/",
-      "pageLoads": 82,
+      "pageLoads": 92,
       "visits": 72
     },
     {
       "path": "/",
-      "pageLoads": 50,
-      "visits": 50
+      "pageLoads": 53,
+      "visits": 53
     },
     {
-      "path": "/nine-summits/universe/",
-      "pageLoads": 20,
-      "visits": 20
+      "path": "/explore/",
+      "pageLoads": 31,
+      "visits": 31
     },
     {
       "path": "/products/archcoin/payable/overview/",
@@ -191,7 +191,7 @@
       "visits": 10
     },
     {
-      "path": "/research/industry-context/",
+      "path": "/governance-bridge/governance/",
       "pageLoads": 10,
       "visits": 10
     }

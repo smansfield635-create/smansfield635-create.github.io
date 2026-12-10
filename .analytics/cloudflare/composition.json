@@ -1,36 +1,36 @@
 {
   "schema": "DGB_CLOUDFLARE_RUM_COMPOSITION_V2",
-  "generatedAt": "2026-12-10T17:29:29Z",
+  "generatedAt": "2026-12-10T18:32:33Z",
   "window": {
-    "start": "2026-11-10T17:29:29Z",
-    "end": "2026-12-10T17:29:29Z"
+    "start": "2026-11-10T18:32:33Z",
+    "end": "2026-12-10T18:32:33Z"
   },
   "dimensions": {
     "requestPath": [
       {
         "value": "/analytics/",
-        "pageLoads": 626,
-        "visits": 626
+        "pageLoads": 661,
+        "visits": 661
       },
       {
         "value": "/showroom/globe/h-earth/",
-        "pageLoads": 150,
-        "visits": 70
+        "pageLoads": 162,
+        "visits": 72
       },
       {
         "value": "/nine-summits/generosity-harvest/",
-        "pageLoads": 82,
+        "pageLoads": 92,
         "visits": 72
       },
       {
         "value": "/",
-        "pageLoads": 50,
-        "visits": 50
+        "pageLoads": 53,
+        "visits": 53
       },
       {
-        "value": "/nine-summits/universe/",
-        "pageLoads": 20,
-        "visits": 20
+        "value": "/explore/",
+        "pageLoads": 31,
+        "visits": 31
       },
       {
         "value": "/products/archcoin/payable/overview/",
@@ -43,12 +43,12 @@
         "visits": 10
       },
       {
-        "value": "/research/industry-context/",
+        "value": "/governance-bridge/governance/",
         "pageLoads": 10,
         "visits": 10
       },
       {
-        "value": "/governance-bridge/governance/",
+        "value": "/research/industry-context/",
         "pageLoads": 10,
         "visits": 10
       },
@@ -68,12 +68,22 @@
         "visits": 10
       },
       {
+        "value": "/nine-summits/universe/",
+        "pageLoads": 10,
+        "visits": 10
+      },
+      {
         "value": "/products/education/leaf-home-bath/",
         "pageLoads": 8,
         "visits": 8
       },
       {
-        "value": "/explore/",
+        "value": "/products/education/personal-training/course.html",
+        "pageLoads": 1,
+        "visits": 1
+      },
+      {
+        "value": "/products/education/personal-training/",
         "pageLoads": 1,
         "visits": 1
       },
@@ -147,8 +157,8 @@
     "userAgentBrowser": [
       {
         "value": "ChromeHeadless",
-        "pageLoads": 706,
-        "visits": 686
+        "pageLoads": 736,
+        "visits": 716
       },
       {
         "value": "Chrome",
@@ -157,8 +167,8 @@
       },
       {
         "value": "Edge",
-        "pageLoads": 86,
-        "visits": 36
+        "pageLoads": 96,
+        "visits": 46
       },
       {
         "value": "Firefox",
@@ -259,8 +269,8 @@
     "siteTag": [
       {
         "value": "2599e14d0b404cc095e40d92300679b7",
-        "pageLoads": 1091,
-        "visits": 981
+        "pageLoads": 1090,
+        "visits": 980
       }
     ]
   }

@@ -1,16 +1,16 @@
 {
   "schema": "DGB_CLOUDFLARE_RUM_COMPOSITION_V2",
-  "generatedAt": "2026-12-10T12:38:51Z",
+  "generatedAt": "2026-12-10T13:30:10Z",
   "window": {
-    "start": "2026-11-10T12:38:51Z",
-    "end": "2026-12-10T12:38:51Z"
+    "start": "2026-11-10T13:30:10Z",
+    "end": "2026-12-10T13:30:10Z"
   },
   "dimensions": {
     "requestPath": [
       {
         "value": "/analytics/",
-        "pageLoads": 721,
-        "visits": 721
+        "pageLoads": 651,
+        "visits": 651
       },
       {
         "value": "/showroom/globe/h-earth/",
@@ -18,14 +18,14 @@
         "visits": 72
       },
       {
+        "value": "/nine-summits/generosity-harvest/",
+        "pageLoads": 92,
+        "visits": 72
+      },
+      {
         "value": "/",
         "pageLoads": 53,
         "visits": 53
-      },
-      {
-        "value": "/nine-summits/generosity-harvest/",
-        "pageLoads": 52,
-        "visits": 42
       },
       {
         "value": "/explore/",

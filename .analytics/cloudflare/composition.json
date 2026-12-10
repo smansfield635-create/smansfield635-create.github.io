@@ -1,16 +1,16 @@
 {
   "schema": "DGB_CLOUDFLARE_RUM_COMPOSITION_V2",
-  "generatedAt": "2026-12-10T13:30:10Z",
+  "generatedAt": "2026-12-10T14:29:19Z",
   "window": {
-    "start": "2026-11-10T13:30:10Z",
-    "end": "2026-12-10T13:30:10Z"
+    "start": "2026-11-10T14:29:19Z",
+    "end": "2026-12-10T14:29:19Z"
   },
   "dimensions": {
     "requestPath": [
       {
         "value": "/analytics/",
-        "pageLoads": 651,
-        "visits": 651
+        "pageLoads": 557,
+        "visits": 557
       },
       {
         "value": "/showroom/globe/h-earth/",
@@ -19,13 +19,13 @@
       },
       {
         "value": "/nine-summits/generosity-harvest/",
-        "pageLoads": 92,
-        "visits": 72
+        "pageLoads": 72,
+        "visits": 62
       },
       {
         "value": "/",
-        "pageLoads": 53,
-        "visits": 53
+        "pageLoads": 41,
+        "visits": 41
       },
       {
         "value": "/explore/",
@@ -63,16 +63,6 @@
         "visits": 10
       },
       {
-        "value": "/laws/",
-        "pageLoads": 10,
-        "visits": 10
-      },
-      {
-        "value": "/nine-summits/universe/",
-        "pageLoads": 10,
-        "visits": 10
-      },
-      {
         "value": "/products/education/leaf-home-bath/",
         "pageLoads": 8,
         "visits": 8
@@ -83,16 +73,6 @@
         "visits": 2
       },
       {
-        "value": "/products/education/personal-training/course.html",
-        "pageLoads": 1,
-        "visits": 1
-      },
-      {
-        "value": "/products/education/personal-training/",
-        "pageLoads": 1,
-        "visits": 1
-      },
-      {
         "value": "/showroom/",
         "pageLoads": 1,
         "visits": 1
@@ -101,12 +81,12 @@
     "refererHost": [
       {
         "value": "(none)",
-        "pageLoads": 928,
-        "visits": 928
+        "pageLoads": 818,
+        "visits": 818
       },
       {
         "value": "diamondgatebridge.com",
-        "pageLoads": 110,
+        "pageLoads": 100,
         "visits": 0
       },
       {
@@ -123,8 +103,8 @@
     "countryName": [
       {
         "value": "US",
-        "pageLoads": 1055,
-        "visits": 945
+        "pageLoads": 1025,
+        "visits": 915
       },
       {
         "value": "CN",
@@ -231,13 +211,13 @@
     "bot": [
       {
         "value": "1",
-        "pageLoads": 726,
-        "visits": 706
+        "pageLoads": 786,
+        "visits": 776
       },
       {
         "value": "0",
-        "pageLoads": 356,
-        "visits": 266
+        "pageLoads": 326,
+        "visits": 236
       }
     ],
     "navigationType": [
@@ -267,8 +247,8 @@
     "requestHost": [
       {
         "value": "diamondgatebridge.com",
-        "pageLoads": 1082,
-        "visits": 972
+        "pageLoads": 1066,
+        "visits": 956
       }
     ],
     "siteTag": [

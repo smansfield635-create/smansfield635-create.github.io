@@ -1,12 +1,13 @@
 {
   "schema": "PUBLICATION_SURFACE_VERIFICATION_v1",
   "surfaceId": "leaf-home-bath",
-  "description": "Independent public-safe V9 bath consultation training, separate private source custody",
+  "description": "Independent public-safe V10 Bath Remodeling Sales Academy, exact refinement 04",
   "checks": [
     {
       "path": "/products/education/leaf-home-bath/index.html",
       "includes": [
         "Bath Consultation | Personal Training Studio",
+        "Opening V10 academy prototype",
         "DecompressionStream",
         "const payload="
       ],
@@ -29,454 +30,535 @@
     "failOnPageErrors": true,
     "interactions": [
       {
-        "name": "Open V9 learning",
+        "name": "Open seven-module course",
         "action": {
           "type": "click",
-          "selector": "#nav button[data-i=\"stages\"]"
-        },
-        "assertions": [
-          {
-            "type": "textContains",
-            "selector": "header .brand .eyebrow",
-            "value": "V9 — independent public edition"
-          },
-          {
-            "type": "exists",
-            "selector": "[data-a=\"v9-all\"]"
-          },
-          {
-            "type": "exists",
-            "selector": "[data-a=\"r23-start-audio\"]"
-          }
-        ],
-        "timeoutMs": 10000
-      },
-      {
-        "name": "Open full appointment",
-        "action": {
-          "type": "click",
-          "selector": "[data-a=\"v9-all\"]"
+          "selector": "#nav [data-a=\"v10-home\"]"
         },
         "assertions": [
           {
             "type": "textContains",
             "selector": "#app h1",
-            "value": "Continuous appointment study"
+            "value": "Bath Remodeling Sales Academy"
           },
-          {
-            "type": "exists",
-            "selector": "[data-a=\"r23-track\"][data-i=\"manual\"]"
-          },
-          {
-            "type": "exists",
-            "selector": "[data-a=\"r23-track\"][data-i=\"adapted\"]"
-          }
-        ],
-        "timeoutMs": 10000
-      },
-      {
-        "name": "Open memorization",
-        "action": {
-          "type": "click",
-          "selector": "[data-a=\"v9-mode\"][data-i=\"recall\"]"
-        },
-        "assertions": [
-          {
-            "type": "exists",
-            "selector": "#v9-draft"
-          },
-          {
-            "type": "exists",
-            "selector": "[data-a=\"v9-reveal\"]"
-          }
-        ],
-        "timeoutMs": 10000
-      },
-      {
-        "name": "Reveal passage for self-check",
-        "action": {
-          "type": "click",
-          "selector": "[data-a=\"v9-reveal\"]"
-        },
-        "assertions": [
-          {
-            "type": "exists",
-            "selector": ".v9-block"
-          },
-          {
-            "type": "exists",
-            "selector": "[data-a=\"v9-complete\"]"
-          }
-        ],
-        "timeoutMs": 10000
-      },
-      {
-        "name": "Record self-check",
-        "action": {
-          "type": "click",
-          "selector": "[data-a=\"v9-complete\"]"
-        },
-        "assertions": [
           {
             "type": "textContains",
             "selector": "#app",
-            "value": "Activity recorded locally"
-          }
-        ],
-        "timeoutMs": 10000
-      },
-      {
-        "name": "Select independent roleplay",
-        "action": {
-          "type": "click",
-          "selector": "[data-a=\"r23-track\"][data-i=\"adapted\"]"
-        },
-        "assertions": [
-          {
-            "type": "exists",
-            "selector": "[data-a=\"r23-track\"][data-i=\"adapted\"]"
-          }
-        ],
-        "timeoutMs": 10000
-      },
-      {
-        "name": "Read roleplay passage",
-        "action": {
-          "type": "click",
-          "selector": "[data-a=\"v9-mode\"][data-i=\"script\"]"
-        },
-        "assertions": [
-          {
-            "type": "exists",
-            "selector": ".v9-block"
-          }
-        ],
-        "timeoutMs": 10000
-      },
-      {
-        "name": "Open listening controls by pointer before comparison",
-        "action": {
-          "type": "click",
-          "selector": "[data-a=\"v9-mode\"][data-i=\"listen\"]"
-        },
-        "assertions": [
-          {
-            "type": "exists",
-            "selector": "[data-a=\"v9-listen-auto\"]"
+            "value": "Seven modules"
           },
           {
             "type": "exists",
-            "selector": "[data-a=\"v9-stop\"]"
+            "selector": ".v10-outline [data-a=\"v10-course-module\"][data-i=\"0\"]"
           },
           {
             "type": "exists",
-            "selector": "[data-a=\"v9-listen\"]"
+            "selector": ".v10-outline [data-a=\"v10-course-module\"][data-i=\"1\"]"
           },
           {
             "type": "exists",
-            "selector": "[data-a=\"v9-pause\"]"
-          }
-        ],
-        "timeoutMs": 10000
-      },
-      {
-        "name": "Return to roleplay reading",
-        "action": {
-          "type": "key",
-          "selector": "[data-a=\"v9-mode\"][data-i=\"script\"]",
-          "key": "Enter"
-        },
-        "assertions": [
-          {
-            "type": "exists",
-            "selector": ".v9-block"
+            "selector": ".v10-outline [data-a=\"v10-course-module\"][data-i=\"2\"]"
           },
           {
             "type": "exists",
-            "selector": "[data-a=\"v9-compare\"]"
-          }
-        ],
-        "timeoutMs": 10000
-      },
-      {
-        "name": "Review related concepts",
-        "action": {
-          "type": "click",
-          "selector": "[data-a=\"v9-compare\"]"
-        },
-        "assertions": [
-          {
-            "type": "exists",
-            "selector": "#r23-original .v9-block"
-          }
-        ],
-        "timeoutMs": 10000
-      },
-      {
-        "name": "Open listening controls from related concepts by keyboard",
-        "action": {
-          "type": "key",
-          "selector": "[data-a=\"v9-mode\"][data-i=\"listen\"]",
-          "key": "Enter"
-        },
-        "assertions": [
-          {
-            "type": "exists",
-            "selector": "[data-a=\"v9-listen-auto\"]"
+            "selector": ".v10-outline [data-a=\"v10-course-module\"][data-i=\"3\"]"
           },
           {
             "type": "exists",
-            "selector": "[data-a=\"v9-stop\"]"
+            "selector": ".v10-outline [data-a=\"v10-course-module\"][data-i=\"4\"]"
           },
           {
             "type": "exists",
-            "selector": "[data-a=\"v9-listen\"]"
+            "selector": ".v10-outline [data-a=\"v10-course-module\"][data-i=\"5\"]"
           },
           {
             "type": "exists",
-            "selector": "[data-a=\"v9-pause\"]"
+            "selector": ".v10-outline [data-a=\"v10-course-module\"][data-i=\"6\"]"
           }
         ],
         "timeoutMs": 10000
       },
       {
-        "name": "Open practice and assessment index",
+        "name": "Open company fundamentals",
         "action": {
           "type": "click",
-          "selector": "#nav button[data-i=\"branches\"]"
-        },
-        "assertions": [
-          {
-            "type": "exists",
-            "selector": "[data-a=\"v9-assess-all\"]"
-          }
-        ],
-        "timeoutMs": 10000
-      },
-      {
-        "name": "Open lesson-linked assessment",
-        "action": {
-          "type": "click",
-          "selector": "[data-a=\"v9-assess-all\"]"
-        },
-        "assertions": [
-          {
-            "type": "exists",
-            "selector": "[data-a=\"v9-assist\"]"
-          },
-          {
-            "type": "exists",
-            "selector": "[data-a=\"v9-answer\"][data-i=\"0\"]"
-          }
-        ],
-        "timeoutMs": 10000
-      },
-      {
-        "name": "Reveal assisted review",
-        "action": {
-          "type": "click",
-          "selector": "[data-a=\"v9-assist\"]"
-        },
-        "assertions": [
-          {
-            "type": "textContains",
-            "selector": "#app",
-            "value": "Assisted review"
-          }
-        ],
-        "timeoutMs": 10000
-      },
-      {
-        "name": "Submit assessment",
-        "action": {
-          "type": "click",
-          "selector": "[data-a=\"v9-answer\"][data-i=\"0\"]"
-        },
-        "assertions": [
-          {
-            "type": "exists",
-            "selector": "[data-a=\"v9-assist\"]"
-          }
-        ],
-        "timeoutMs": 10000
-      },
-      {
-        "name": "Open spatial laboratory",
-        "action": {
-          "type": "click",
-          "selector": "#nav button[data-i=\"spatial\"]"
-        },
-        "assertions": [
-          {
-            "type": "exists",
-            "selector": "#lab-canvas"
-          }
-        ],
-        "timeoutMs": 10000
-      },
-      {
-        "name": "Open appointment practice",
-        "action": {
-          "type": "click",
-          "selector": "#nav button[data-i=\"branches\"]"
+          "selector": ".v10-outline [data-a=\"v10-course-module\"][data-i=\"0\"]"
         },
         "assertions": [
           {
             "type": "textContains",
             "selector": "#app h1",
-            "value": "Appointment laboratory"
-          }
-        ],
-        "timeoutMs": 10000
-      },
-      {
-        "name": "Open fictional operational rehearsal",
-        "action": {
-          "type": "click",
-          "selector": "[data-a=\"nav\"][data-i=\"operations\"]"
-        },
-        "assertions": [
-          {
-            "type": "exists",
-            "selector": "[data-a=\"v9-flow\"][data-i=\"nosale\"]"
+            "value": "Company story"
           },
           {
             "type": "exists",
-            "selector": "[data-a=\"v9-flow\"][data-i=\"sale-finance\"]"
+            "selector": "[data-a=\"v10-course-learned\"]"
           }
         ],
         "timeoutMs": 10000
       },
       {
-        "name": "Open no-sale workflow",
+        "name": "Review company lesson",
         "action": {
           "type": "click",
-          "selector": "[data-a=\"v9-flow\"][data-i=\"nosale\"]"
+          "selector": "[data-a=\"v10-course-learned\"]"
         },
         "assertions": [
           {
             "type": "exists",
-            "selector": "[data-a=\"v9-flow-next\"]"
+            "selector": "[data-a=\"v10-course-answer\"][data-i=\"0\"]"
           },
           {
             "type": "exists",
-            "selector": "[data-a=\"p4-submit\"]"
+            "selector": "[data-a=\"v10-course-next\"]"
           }
         ],
         "timeoutMs": 10000
       },
       {
-        "name": "Return from fictional workflow",
+        "name": "Submit company selection",
         "action": {
           "type": "click",
-          "selector": "[data-a=\"v9-flow-exit\"]"
+          "selector": "[data-a=\"v10-course-answer\"][data-i=\"0\"]"
         },
         "assertions": [
           {
             "type": "exists",
-            "selector": "[data-a=\"v9-flow\"][data-i=\"nosale\"]"
+            "selector": ".v10-feedback"
           }
         ],
         "timeoutMs": 10000
       },
       {
-        "name": "Return to home",
+        "name": "Return to course",
         "action": {
           "type": "click",
-          "selector": "#nav button[data-i=\"home\"]"
+          "selector": "#nav [data-a=\"v10-home\"]"
+        },
+        "assertions": [
+          {
+            "type": "exists",
+            "selector": ".v10-outline [data-a=\"v10-course-module\"][data-i=\"1\"]"
+          }
+        ],
+        "timeoutMs": 10000
+      },
+      {
+        "name": "Open product lesson",
+        "action": {
+          "type": "click",
+          "selector": ".v10-outline [data-a=\"v10-course-module\"][data-i=\"1\"]"
         },
         "assertions": [
           {
             "type": "textContains",
-            "selector": "header .brand .eyebrow",
-            "value": "V9 — independent public edition"
+            "selector": "#app h1",
+            "value": "Wall systems"
+          },
+          {
+            "type": "textContains",
+            "selector": "#app",
+            "value": "What you need to know"
           }
         ],
         "timeoutMs": 10000
       },
       {
-        "name": "Open personal progress",
+        "name": "Observe worked product example",
         "action": {
           "type": "click",
-          "selector": "[data-a=\"nav\"][data-i=\"progress\"]"
+          "selector": "[data-a=\"v10-product-next\"]"
         },
         "assertions": [
           {
             "type": "textContains",
             "selector": "#app",
-            "value": "Delivery spine progress"
+            "value": "Worked example"
           }
         ],
         "timeoutMs": 10000
       },
       {
-        "name": "Return to learning",
+        "name": "Apply product knowledge",
         "action": {
           "type": "click",
-          "selector": "#nav button[data-i=\"stages\"]"
+          "selector": "[data-a=\"v10-product-next\"]"
         },
         "assertions": [
           {
             "type": "exists",
-            "selector": "[data-a=\"v9-all\"]"
+            "selector": "[data-a=\"v10-apply\"][data-i=\"0\"]"
           }
         ],
         "timeoutMs": 10000
       },
       {
-        "name": "Reopen continuous study",
+        "name": "Submit applied product answer",
         "action": {
           "type": "click",
-          "selector": "[data-a=\"v9-all\"]"
+          "selector": "[data-a=\"v10-apply\"][data-i=\"0\"]"
         },
         "assertions": [
           {
             "type": "exists",
-            "selector": "[data-a=\"r23-track\"][data-i=\"manual\"]"
+            "selector": ".v10-feedback"
           }
         ],
         "timeoutMs": 10000
       },
       {
-        "name": "Return to study track",
+        "name": "Open product review",
         "action": {
           "type": "click",
-          "selector": "[data-a=\"r23-track\"][data-i=\"manual\"]"
+          "selector": "[data-a=\"v10-product-next\"]"
         },
         "assertions": [
           {
             "type": "exists",
-            "selector": "[data-a=\"v9-mode\"][data-i=\"recall\"]"
+            "selector": "[data-a=\"v10-quiz\"][data-i=\"0\"]"
           }
         ],
         "timeoutMs": 10000
       },
       {
-        "name": "Verify recorded self-check on revisit",
+        "name": "Submit product review",
         "action": {
           "type": "click",
-          "selector": "[data-a=\"v9-mode\"][data-i=\"recall\"]"
+          "selector": "[data-a=\"v10-quiz\"][data-i=\"0\"]"
+        },
+        "assertions": [
+          {
+            "type": "exists",
+            "selector": ".v10-feedback"
+          }
+        ],
+        "timeoutMs": 10000
+      },
+      {
+        "name": "Finish product lesson",
+        "action": {
+          "type": "click",
+          "selector": "[data-a=\"v10-product-next\"]"
         },
         "assertions": [
           {
             "type": "textContains",
-            "selector": ".v9-note",
-            "value": "activity completed"
+            "selector": "#app h1",
+            "value": "Bases and tubs"
           }
         ],
         "timeoutMs": 10000
       },
       {
-        "name": "Return to home after verification",
+        "name": "Open full script by keyboard",
         "action": {
-          "type": "click",
-          "selector": "#nav button[data-i=\"home\"]"
+          "type": "key",
+          "selector": "#nav [data-a=\"v10-script-open\"]",
+          "key": "Enter"
         },
         "assertions": [
+          {
+            "type": "exists",
+            "selector": "#v10-script-select"
+          },
+          {
+            "type": "exists",
+            "selector": "#v10-dialogue p[data-passage]"
+          },
+          {
+            "type": "exists",
+            "selector": "[data-a=\"v10-audio\"]"
+          }
+        ],
+        "timeoutMs": 10000
+      },
+      {
+        "name": "Advance spoken dialogue section",
+        "action": {
+          "type": "click",
+          "selector": "[data-a=\"v10-script-next\"]"
+        },
+        "assertions": [
+          {
+            "type": "exists",
+            "selector": "#v10-dialogue p[data-passage]"
+          },
+          {
+            "type": "exists",
+            "selector": "[data-a=\"v10-script-prev\"]"
+          }
+        ],
+        "timeoutMs": 10000
+      },
+      {
+        "name": "Return to previous dialogue section",
+        "action": {
+          "type": "click",
+          "selector": "[data-a=\"v10-script-prev\"]"
+        },
+        "assertions": [
+          {
+            "type": "exists",
+            "selector": "#v10-dialogue p[data-passage]"
+          }
+        ],
+        "timeoutMs": 10000
+      },
+      {
+        "name": "Return to course for inspection",
+        "action": {
+          "type": "click",
+          "selector": "#nav [data-a=\"v10-home\"]"
+        },
+        "assertions": [
+          {
+            "type": "exists",
+            "selector": ".v10-outline [data-a=\"v10-course-module\"][data-i=\"2\"]"
+          }
+        ],
+        "timeoutMs": 10000
+      },
+      {
+        "name": "Open inspection lesson",
+        "action": {
+          "type": "click",
+          "selector": ".v10-outline [data-a=\"v10-course-module\"][data-i=\"2\"]"
+        },
+        "assertions": [
+          {
+            "type": "textContains",
+            "selector": "#app h1",
+            "value": "Discovery and priorities"
+          },
+          {
+            "type": "exists",
+            "selector": "[data-a=\"v10-course-learned\"]"
+          }
+        ],
+        "timeoutMs": 10000
+      },
+      {
+        "name": "Return to course for operations",
+        "action": {
+          "type": "click",
+          "selector": "#nav [data-a=\"v10-home\"]"
+        },
+        "assertions": [
+          {
+            "type": "exists",
+            "selector": ".v10-outline [data-a=\"v10-course-module\"][data-i=\"4\"]"
+          }
+        ],
+        "timeoutMs": 10000
+      },
+      {
+        "name": "Open operational procedures",
+        "action": {
+          "type": "click",
+          "selector": ".v10-outline [data-a=\"v10-course-module\"][data-i=\"4\"]"
+        },
+        "assertions": [
+          {
+            "type": "textContains",
+            "selector": "#app h1",
+            "value": "Choose a fictional outcome"
+          },
+          {
+            "type": "exists",
+            "selector": "[data-a=\"v10-route\"][data-i=\"nosale\"]"
+          }
+        ],
+        "timeoutMs": 10000
+      },
+      {
+        "name": "Start fictional no-sale route",
+        "action": {
+          "type": "click",
+          "selector": "[data-a=\"v10-route\"][data-i=\"nosale\"]"
+        },
+        "assertions": [
+          {
+            "type": "exists",
+            "selector": "[data-a=\"v10-op-select\"][data-i=\"0\"]"
+          },
+          {
+            "type": "exists",
+            "selector": "[data-a=\"v10-op-next\"]"
+          }
+        ],
+        "timeoutMs": 10000
+      },
+      {
+        "name": "Return to course for simulation",
+        "action": {
+          "type": "click",
+          "selector": "#nav [data-a=\"v10-home\"]"
+        },
+        "assertions": [
+          {
+            "type": "exists",
+            "selector": ".v10-outline [data-a=\"v10-course-module\"][data-i=\"5\"]"
+          }
+        ],
+        "timeoutMs": 10000
+      },
+      {
+        "name": "Open applied appointment",
+        "action": {
+          "type": "click",
+          "selector": ".v10-outline [data-a=\"v10-course-module\"][data-i=\"5\"]"
+        },
+        "assertions": [
+          {
+            "type": "textContains",
+            "selector": "#app h1",
+            "value": "Morgan and Lee"
+          },
+          {
+            "type": "exists",
+            "selector": "[data-a=\"v10-course-learned\"]"
+          }
+        ],
+        "timeoutMs": 10000
+      },
+      {
+        "name": "Start appointment decision sequence",
+        "action": {
+          "type": "click",
+          "selector": "[data-a=\"v10-course-learned\"]"
+        },
+        "assertions": [
+          {
+            "type": "textContains",
+            "selector": "#app",
+            "value": "Arrival"
+          },
+          {
+            "type": "exists",
+            "selector": "[data-a=\"v10-course-answer\"][data-i=\"1\"]"
+          }
+        ],
+        "timeoutMs": 10000
+      },
+      {
+        "name": "Submit arrival decision",
+        "action": {
+          "type": "click",
+          "selector": "[data-a=\"v10-course-answer\"][data-i=\"1\"]"
+        },
+        "assertions": [
+          {
+            "type": "textContains",
+            "selector": ".v10-feedback",
+            "value": "Correct"
+          }
+        ],
+        "timeoutMs": 10000
+      },
+      {
+        "name": "Advance appointment decision",
+        "action": {
+          "type": "click",
+          "selector": "[data-a=\"v10-course-next\"]"
+        },
+        "assertions": [
+          {
+            "type": "textContains",
+            "selector": "#app",
+            "value": "Agenda"
+          },
+          {
+            "type": "exists",
+            "selector": "[data-a=\"v10-course-answer\"][data-i=\"0\"]"
+          }
+        ],
+        "timeoutMs": 10000
+      },
+      {
+        "name": "Open course outline",
+        "action": {
+          "type": "click",
+          "selector": "#nav [data-a=\"v10-home\"]"
+        },
+        "assertions": [
+          {
+            "type": "exists",
+            "selector": ".v10-outline [data-a=\"v10-course-module\"][data-i=\"6\"]"
+          }
+        ],
+        "timeoutMs": 10000
+      },
+      {
+        "name": "Open final assessment",
+        "action": {
+          "type": "click",
+          "selector": ".v10-outline [data-a=\"v10-course-module\"][data-i=\"6\"]"
+        },
+        "assertions": [
+          {
+            "type": "textContains",
+            "selector": "#app h1",
+            "value": "Comprehensive knowledge review"
+          },
+          {
+            "type": "exists",
+            "selector": "[data-a=\"v10-course-learned\"]"
+          }
+        ],
+        "timeoutMs": 10000
+      },
+      {
+        "name": "Begin distinct final review",
+        "action": {
+          "type": "click",
+          "selector": "[data-a=\"v10-course-learned\"]"
+        },
+        "assertions": [
+          {
+            "type": "exists",
+            "selector": "[data-a=\"v10-course-answer\"][data-i=\"0\"]"
+          }
+        ],
+        "timeoutMs": 10000
+      },
+      {
+        "name": "Open progress and restore control",
+        "action": {
+          "type": "click",
+          "selector": "#nav [data-a=\"v10-progress\"]"
+        },
+        "assertions": [
+          {
+            "type": "textContains",
+            "selector": "#app",
+            "value": "Course modules completed"
+          },
+          {
+            "type": "exists",
+            "selector": "#restore"
+          },
+          {
+            "type": "exists",
+            "selector": "[data-a=\"v10-backup\"]"
+          }
+        ],
+        "timeoutMs": 10000
+      },
+      {
+        "name": "Return to course home",
+        "action": {
+          "type": "click",
+          "selector": "#nav [data-a=\"v10-home\"]"
+        },
+        "assertions": [
+          {
+            "type": "textContains",
+            "selector": "#app h1",
+            "value": "Bath Remodeling Sales Academy"
+          },
           {
             "type": "textContains",
             "selector": "header .brand .eyebrow",
-            "value": "V9 — independent public edition"
+            "value": "V10"
           }
         ],
         "timeoutMs": 10000

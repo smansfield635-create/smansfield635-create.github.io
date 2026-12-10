@@ -1,9 +1,9 @@
 {
   "schema": "DGB_HISTORICAL_OWNER_ENVELOPE_V1",
-  "generatedAt": "2026-12-10T03:34:10Z",
+  "generatedAt": "2026-12-10T04:31:57Z",
   "window": {
-    "start": "2026-09-11T03:34:10Z",
-    "end": "2026-12-10T03:34:10Z"
+    "start": "2026-09-11T04:31:57Z",
+    "end": "2026-12-10T04:31:57Z"
   },
   "knownOwnerFootprint": {
     "country": "US",
@@ -17,17 +17,17 @@
   },
   "interpretation": "Upper bound only: traffic outside this intersection is definitely not from the three known owner devices; traffic inside remains owner-compatible, not owner-proven.",
   "candidate": {
-    "pageLoads": 1740,
+    "pageLoads": 1720,
     "visits": 480,
     "byDevice": {
       "tablet": {
-        "pageLoads": 1740,
+        "pageLoads": 1720,
         "visits": 480
       }
     },
     "byPath": {
       "/showroom/globe/h-earth/awards/": {
-        "pageLoads": 450,
+        "pageLoads": 430,
         "visits": 0
       },
       "/": {
@@ -78,6 +78,10 @@
         "pageLoads": 10,
         "visits": 0
       },
+      "/showroom/globe/h-earth/": {
+        "pageLoads": 40,
+        "visits": 10
+      },
       "/showroom/globe/audralia/": {
         "pageLoads": 30,
         "visits": 10
@@ -97,10 +101,6 @@
       "/products/archcoin/allocation/": {
         "pageLoads": 10,
         "visits": 0
-      },
-      "/showroom/globe/h-earth/": {
-        "pageLoads": 40,
-        "visits": 10
       },
       "/analytics-owner-device/": {
         "pageLoads": 30,
@@ -137,7 +137,7 @@
     },
     "byReferer": {
       "diamondgatebridge.com": {
-        "pageLoads": 1260,
+        "pageLoads": 1240,
         "visits": 0
       },
       "www.google.com": {

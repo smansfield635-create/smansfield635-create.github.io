@@ -1,17 +1,19 @@
 {
   "schema": "PUBLICATION_SURFACE_VERIFICATION_v1",
   "surfaceId": "leaf-home-bath",
-  "description": "Leaf Home Bath integrated P1-P5 personal training and fictional leadership demonstration",
+  "description": "Independent public-safe V9 bath consultation training, separate private source custody",
   "checks": [
     {
       "path": "/products/education/leaf-home-bath/index.html",
       "includes": [
-        "Leaf Home Bath | Personal Training Studio",
+        "Bath Consultation | Personal Training Studio",
         "DecompressionStream",
-        "const payload=",
-        "Personal training studio · v8 — Integrated edition"
+        "const payload="
       ],
-      "excludes": []
+      "excludes": [
+        "drive.google.com",
+        "Personal training studio · v8 — Integrated edition"
+      ]
     }
   ],
   "runtime": {
@@ -27,7 +29,293 @@
     "failOnPageErrors": true,
     "interactions": [
       {
-        "name": "Open Practice",
+        "name": "Open V9 learning",
+        "action": {
+          "type": "click",
+          "selector": "#nav button[data-i=\"stages\"]"
+        },
+        "assertions": [
+          {
+            "type": "textContains",
+            "selector": "header .brand .eyebrow",
+            "value": "V9 — independent public edition"
+          },
+          {
+            "type": "exists",
+            "selector": "[data-a=\"v9-all\"]"
+          },
+          {
+            "type": "exists",
+            "selector": "[data-a=\"r23-start-audio\"]"
+          }
+        ],
+        "timeoutMs": 10000
+      },
+      {
+        "name": "Open full appointment",
+        "action": {
+          "type": "click",
+          "selector": "[data-a=\"v9-all\"]"
+        },
+        "assertions": [
+          {
+            "type": "textContains",
+            "selector": "#app h1",
+            "value": "Continuous appointment study"
+          },
+          {
+            "type": "exists",
+            "selector": "[data-a=\"r23-track\"][data-i=\"manual\"]"
+          },
+          {
+            "type": "exists",
+            "selector": "[data-a=\"r23-track\"][data-i=\"adapted\"]"
+          }
+        ],
+        "timeoutMs": 10000
+      },
+      {
+        "name": "Open memorization",
+        "action": {
+          "type": "click",
+          "selector": "[data-a=\"v9-mode\"][data-i=\"recall\"]"
+        },
+        "assertions": [
+          {
+            "type": "exists",
+            "selector": "#v9-draft"
+          },
+          {
+            "type": "exists",
+            "selector": "[data-a=\"v9-reveal\"]"
+          }
+        ],
+        "timeoutMs": 10000
+      },
+      {
+        "name": "Reveal passage for self-check",
+        "action": {
+          "type": "click",
+          "selector": "[data-a=\"v9-reveal\"]"
+        },
+        "assertions": [
+          {
+            "type": "exists",
+            "selector": ".v9-block"
+          },
+          {
+            "type": "exists",
+            "selector": "[data-a=\"v9-complete\"]"
+          }
+        ],
+        "timeoutMs": 10000
+      },
+      {
+        "name": "Record self-check",
+        "action": {
+          "type": "click",
+          "selector": "[data-a=\"v9-complete\"]"
+        },
+        "assertions": [
+          {
+            "type": "textContains",
+            "selector": "#app",
+            "value": "Activity recorded locally"
+          }
+        ],
+        "timeoutMs": 10000
+      },
+      {
+        "name": "Select independent roleplay",
+        "action": {
+          "type": "click",
+          "selector": "[data-a=\"r23-track\"][data-i=\"adapted\"]"
+        },
+        "assertions": [
+          {
+            "type": "exists",
+            "selector": "[data-a=\"r23-track\"][data-i=\"adapted\"]"
+          }
+        ],
+        "timeoutMs": 10000
+      },
+      {
+        "name": "Read roleplay passage",
+        "action": {
+          "type": "click",
+          "selector": "[data-a=\"v9-mode\"][data-i=\"script\"]"
+        },
+        "assertions": [
+          {
+            "type": "exists",
+            "selector": ".v9-block"
+          }
+        ],
+        "timeoutMs": 10000
+      },
+      {
+        "name": "Open listening controls by pointer before comparison",
+        "action": {
+          "type": "click",
+          "selector": "[data-a=\"v9-mode\"][data-i=\"listen\"]"
+        },
+        "assertions": [
+          {
+            "type": "exists",
+            "selector": "[data-a=\"v9-listen-auto\"]"
+          },
+          {
+            "type": "exists",
+            "selector": "[data-a=\"v9-stop\"]"
+          },
+          {
+            "type": "exists",
+            "selector": "[data-a=\"v9-listen\"]"
+          },
+          {
+            "type": "exists",
+            "selector": "[data-a=\"v9-pause\"]"
+          }
+        ],
+        "timeoutMs": 10000
+      },
+      {
+        "name": "Return to roleplay reading",
+        "action": {
+          "type": "key",
+          "selector": "[data-a=\"v9-mode\"][data-i=\"script\"]",
+          "key": "Enter"
+        },
+        "assertions": [
+          {
+            "type": "exists",
+            "selector": ".v9-block"
+          },
+          {
+            "type": "exists",
+            "selector": "[data-a=\"v9-compare\"]"
+          }
+        ],
+        "timeoutMs": 10000
+      },
+      {
+        "name": "Review related concepts",
+        "action": {
+          "type": "click",
+          "selector": "[data-a=\"v9-compare\"]"
+        },
+        "assertions": [
+          {
+            "type": "exists",
+            "selector": "#r23-original .v9-block"
+          }
+        ],
+        "timeoutMs": 10000
+      },
+      {
+        "name": "Open listening controls from related concepts by keyboard",
+        "action": {
+          "type": "key",
+          "selector": "[data-a=\"v9-mode\"][data-i=\"listen\"]",
+          "key": "Enter"
+        },
+        "assertions": [
+          {
+            "type": "exists",
+            "selector": "[data-a=\"v9-listen-auto\"]"
+          },
+          {
+            "type": "exists",
+            "selector": "[data-a=\"v9-stop\"]"
+          },
+          {
+            "type": "exists",
+            "selector": "[data-a=\"v9-listen\"]"
+          },
+          {
+            "type": "exists",
+            "selector": "[data-a=\"v9-pause\"]"
+          }
+        ],
+        "timeoutMs": 10000
+      },
+      {
+        "name": "Open practice and assessment index",
+        "action": {
+          "type": "click",
+          "selector": "#nav button[data-i=\"branches\"]"
+        },
+        "assertions": [
+          {
+            "type": "exists",
+            "selector": "[data-a=\"v9-assess-all\"]"
+          }
+        ],
+        "timeoutMs": 10000
+      },
+      {
+        "name": "Open lesson-linked assessment",
+        "action": {
+          "type": "click",
+          "selector": "[data-a=\"v9-assess-all\"]"
+        },
+        "assertions": [
+          {
+            "type": "exists",
+            "selector": "[data-a=\"v9-assist\"]"
+          },
+          {
+            "type": "exists",
+            "selector": "[data-a=\"v9-answer\"][data-i=\"0\"]"
+          }
+        ],
+        "timeoutMs": 10000
+      },
+      {
+        "name": "Reveal assisted review",
+        "action": {
+          "type": "click",
+          "selector": "[data-a=\"v9-assist\"]"
+        },
+        "assertions": [
+          {
+            "type": "textContains",
+            "selector": "#app",
+            "value": "Assisted review"
+          }
+        ],
+        "timeoutMs": 10000
+      },
+      {
+        "name": "Submit assessment",
+        "action": {
+          "type": "click",
+          "selector": "[data-a=\"v9-answer\"][data-i=\"0\"]"
+        },
+        "assertions": [
+          {
+            "type": "exists",
+            "selector": "[data-a=\"v9-assist\"]"
+          }
+        ],
+        "timeoutMs": 10000
+      },
+      {
+        "name": "Open spatial laboratory",
+        "action": {
+          "type": "click",
+          "selector": "#nav button[data-i=\"spatial\"]"
+        },
+        "assertions": [
+          {
+            "type": "exists",
+            "selector": "#lab-canvas"
+          }
+        ],
+        "timeoutMs": 10000
+      },
+      {
+        "name": "Open appointment practice",
         "action": {
           "type": "click",
           "selector": "#nav button[data-i=\"branches\"]"
@@ -37,97 +325,158 @@
             "type": "textContains",
             "selector": "#app h1",
             "value": "Appointment laboratory"
+          }
+        ],
+        "timeoutMs": 10000
+      },
+      {
+        "name": "Open fictional operational rehearsal",
+        "action": {
+          "type": "click",
+          "selector": "[data-a=\"nav\"][data-i=\"operations\"]"
+        },
+        "assertions": [
+          {
+            "type": "exists",
+            "selector": "[data-a=\"v9-flow\"][data-i=\"nosale\"]"
           },
+          {
+            "type": "exists",
+            "selector": "[data-a=\"v9-flow\"][data-i=\"sale-finance\"]"
+          }
+        ],
+        "timeoutMs": 10000
+      },
+      {
+        "name": "Open no-sale workflow",
+        "action": {
+          "type": "click",
+          "selector": "[data-a=\"v9-flow\"][data-i=\"nosale\"]"
+        },
+        "assertions": [
+          {
+            "type": "exists",
+            "selector": "[data-a=\"v9-flow-next\"]"
+          },
+          {
+            "type": "exists",
+            "selector": "[data-a=\"p4-submit\"]"
+          }
+        ],
+        "timeoutMs": 10000
+      },
+      {
+        "name": "Return from fictional workflow",
+        "action": {
+          "type": "click",
+          "selector": "[data-a=\"v9-flow-exit\"]"
+        },
+        "assertions": [
+          {
+            "type": "exists",
+            "selector": "[data-a=\"v9-flow\"][data-i=\"nosale\"]"
+          }
+        ],
+        "timeoutMs": 10000
+      },
+      {
+        "name": "Return to home",
+        "action": {
+          "type": "click",
+          "selector": "#nav button[data-i=\"home\"]"
+        },
+        "assertions": [
           {
             "type": "textContains",
             "selector": "header .brand .eyebrow",
-            "value": "Personal training studio · v8 — Integrated edition"
+            "value": "V9 — independent public edition"
           }
         ],
         "timeoutMs": 10000
       },
       {
-        "name": "Begin materials appointment",
+        "name": "Open personal progress",
         "action": {
           "type": "click",
-          "selector": "[data-a=\"v7-branch-start\"][data-i=\"1\"]"
-        },
-        "assertions": [
-          {
-            "type": "exists",
-            "selector": "#practice-draft"
-          }
-        ],
-        "timeoutMs": 10000
-      },
-      {
-        "name": "Reveal four approaches",
-        "action": {
-          "type": "click",
-          "selector": "[data-a=\"v7-branch-show\"]"
-        },
-        "assertions": [
-          {
-            "type": "exists",
-            "selector": "[data-a=\"v7-branch-choice\"][data-i=\"3\"]"
-          }
-        ],
-        "timeoutMs": 10000
-      },
-      {
-        "name": "Evaluate answer",
-        "action": {
-          "type": "click",
-          "selector": "[data-a=\"v7-branch-choice\"][data-i=\"0\"]"
+          "selector": "[data-a=\"nav\"][data-i=\"progress\"]"
         },
         "assertions": [
           {
             "type": "textContains",
-            "selector": ".branchfeedback[role=\"status\"]",
-            "value": "Best next step"
+            "selector": "#app",
+            "value": "Delivery spine progress"
           }
         ],
         "timeoutMs": 10000
       },
       {
-        "name": "Open mixed assessment",
+        "name": "Return to learning",
         "action": {
           "type": "click",
-          "selector": ".subnav [data-i=\"challenge\"]"
+          "selector": "#nav button[data-i=\"stages\"]"
+        },
+        "assertions": [
+          {
+            "type": "exists",
+            "selector": "[data-a=\"v9-all\"]"
+          }
+        ],
+        "timeoutMs": 10000
+      },
+      {
+        "name": "Reopen continuous study",
+        "action": {
+          "type": "click",
+          "selector": "[data-a=\"v9-all\"]"
+        },
+        "assertions": [
+          {
+            "type": "exists",
+            "selector": "[data-a=\"r23-track\"][data-i=\"manual\"]"
+          }
+        ],
+        "timeoutMs": 10000
+      },
+      {
+        "name": "Return to study track",
+        "action": {
+          "type": "click",
+          "selector": "[data-a=\"r23-track\"][data-i=\"manual\"]"
+        },
+        "assertions": [
+          {
+            "type": "exists",
+            "selector": "[data-a=\"v9-mode\"][data-i=\"recall\"]"
+          }
+        ],
+        "timeoutMs": 10000
+      },
+      {
+        "name": "Verify recorded self-check on revisit",
+        "action": {
+          "type": "click",
+          "selector": "[data-a=\"v9-mode\"][data-i=\"recall\"]"
         },
         "assertions": [
           {
             "type": "textContains",
-            "selector": "#app h1",
-            "value": "Mixed assessment"
+            "selector": ".v9-note",
+            "value": "activity completed"
           }
         ],
         "timeoutMs": 10000
       },
       {
-        "name": "Start assessment",
+        "name": "Return to home after verification",
         "action": {
           "type": "click",
-          "selector": "[data-a=\"v7-test-start\"][data-i=\"24\"]"
+          "selector": "#nav button[data-i=\"home\"]"
         },
         "assertions": [
           {
-            "type": "exists",
-            "selector": "[data-a=\"v7-test-check\"]"
-          }
-        ],
-        "timeoutMs": 10000
-      },
-      {
-        "name": "Retain bathroom laboratory",
-        "action": {
-          "type": "click",
-          "selector": "#nav button[data-i=\"spatial\"]"
-        },
-        "assertions": [
-          {
-            "type": "exists",
-            "selector": "#lab-canvas"
+            "type": "textContains",
+            "selector": "header .brand .eyebrow",
+            "value": "V9 — independent public edition"
           }
         ],
         "timeoutMs": 10000

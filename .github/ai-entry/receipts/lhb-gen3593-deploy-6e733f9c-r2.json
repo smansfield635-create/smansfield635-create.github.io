@@ -1,0 +1,14 @@
+{
+  "schema": "AI_ENTRY_WORKFLOW_DISPATCH_RECEIPT_v1",
+  "result": "WORKFLOW_DISPATCH_FAILED",
+  "requestId": "lhb-gen3593-deploy-6e733f9c-r2",
+  "capabilityId": "PAGES_EXACT_HEAD_DEPLOY",
+  "repository": "smansfield635-create/smansfield635-create.github.io",
+  "transportPullRequest": 7859,
+  "requestBranch": "ai-dispatch-request-lhb-gen3593-deploy-6e733f9c",
+  "requestCommit": "173ef71b3aca2b42c097508e8091ab1f8227f7d2",
+  "currentMainSha": "57d0ed791d2a95910becc904fcccbbd54242efdb",
+  "bridgeRunId": "48889827340",
+  "error": "Stale dispatch request: parent 0ab4543a5794d70c003cd8efd5b1f44b17464cb0 != current main 57d0ed791d2a95910becc904fcccbbd54242efdb",
+  "failedAt": "2026-12-11T22:31:56.633Z"
+}

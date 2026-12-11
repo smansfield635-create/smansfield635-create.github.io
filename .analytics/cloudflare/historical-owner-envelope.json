@@ -1,9 +1,9 @@
 {
   "schema": "DGB_HISTORICAL_OWNER_ENVELOPE_V1",
-  "generatedAt": "2026-12-11T02:35:38Z",
+  "generatedAt": "2026-12-11T03:33:03Z",
   "window": {
-    "start": "2026-09-12T02:35:38Z",
-    "end": "2026-12-11T02:35:38Z"
+    "start": "2026-09-12T03:33:03Z",
+    "end": "2026-12-11T03:33:03Z"
   },
   "knownOwnerFootprint": {
     "country": "US",
@@ -17,12 +17,12 @@
   },
   "interpretation": "Upper bound only: traffic outside this intersection is definitely not from the three known owner devices; traffic inside remains owner-compatible, not owner-proven.",
   "candidate": {
-    "pageLoads": 1590,
-    "visits": 420,
+    "pageLoads": 1470,
+    "visits": 470,
     "byDevice": {
       "tablet": {
-        "pageLoads": 1590,
-        "visits": 420
+        "pageLoads": 1470,
+        "visits": 470
       }
     },
     "byPath": {
@@ -35,11 +35,11 @@
         "visits": 0
       },
       "/": {
-        "pageLoads": 220,
-        "visits": 190
+        "pageLoads": 190,
+        "visits": 150
       },
       "/campaigns/consider-the-energy/": {
-        "pageLoads": 220,
+        "pageLoads": 200,
         "visits": 20
       },
       "/showroom/globe/hearth/": {
@@ -47,83 +47,83 @@
         "visits": 0
       },
       "/showroom/globe/h-earth/diagnostic/": {
-        "pageLoads": 20,
+        "pageLoads": 10,
         "visits": 0
       },
       "/about/": {
-        "pageLoads": 30,
-        "visits": 0
-      },
-      "/campaigns/consider-the-energy/jen-leney/": {
         "pageLoads": 10,
         "visits": 0
       },
       "/campaigns/rob/": {
-        "pageLoads": 30,
-        "visits": 0
-      },
-      "/products/on-your-side-ai/": {
-        "pageLoads": 50,
-        "visits": 0
-      },
-      "/products/on-your-side-ai/native-chat/": {
-        "pageLoads": 50,
-        "visits": 30
-      },
-      "/showroom/globe/audralia/": {
-        "pageLoads": 40,
-        "visits": 0
-      },
-      "/products/": {
         "pageLoads": 10,
         "visits": 0
       },
-      "/products/archcoin/receivable/": {
+      "/products/on-your-side-ai/native-chat/": {
+        "pageLoads": 40,
+        "visits": 30
+      },
+      "/products/on-your-side-ai/": {
         "pageLoads": 30,
         "visits": 0
       },
-      "/products/archcoin/payable/": {
-        "pageLoads": 20,
+      "/products/": {
+        "pageLoads": 40,
+        "visits": 10
+      },
+      "/evidence/": {
+        "pageLoads": 10,
         "visits": 0
+      },
+      "/showroom/globe/audralia/": {
+        "pageLoads": 30,
+        "visits": 10
+      },
+      "/products/archcoin/receivable/": {
+        "pageLoads": 50,
+        "visits": 0
+      },
+      "/products/archcoin/contract/": {
+        "pageLoads": 40,
+        "visits": 0
+      },
+      "/products/education/": {
+        "pageLoads": 150,
+        "visits": 70
+      },
+      "/products/archcoin/allocation/": {
+        "pageLoads": 10,
+        "visits": 0
+      },
+      "/showroom/globe/h-earth/": {
+        "pageLoads": 50,
+        "visits": 10
+      },
+      "/analytics-owner-device/": {
+        "pageLoads": 10,
+        "visits": 10
       },
       "/products/archcoin/": {
         "pageLoads": 10,
         "visits": 10
       },
-      "/products/archcoin/contract/": {
+      "/campaigns/consider-the-energy/secret-of-life-edition/": {
         "pageLoads": 10,
-        "visits": 0
-      },
-      "/showroom/globe/h-earth/": {
-        "pageLoads": 60,
         "visits": 10
-      },
-      "/products/education/": {
-        "pageLoads": 240,
-        "visits": 60
-      },
-      "/analytics-owner-device/": {
-        "pageLoads": 30,
-        "visits": 30
-      },
-      "/meet-sean-mansfield/": {
-        "pageLoads": 10,
-        "visits": 0
       },
       "/home/": {
         "pageLoads": 10,
         "visits": 10
       },
       "/governance-bridge/": {
-        "pageLoads": 60,
-        "visits": 50
+        "pageLoads": 150,
+        "visits": 120
       },
       "/analytics/": {
-        "pageLoads": 70,
+        "pageLoads": 40,
         "visits": 0
       },
       "/governance-bridge/governance/": {
-        "pageLoads": 10,
+        "pageLoads": 20,
         "visits": 0
       },
       "/prototypes/abc-roofing/": {
@@ -137,16 +137,16 @@
     },
     "byReferer": {
       "diamondgatebridge.com": {
-        "pageLoads": 1170,
+        "pageLoads": 1000,
         "visits": 0
       },
       "www.google.com": {
-        "pageLoads": 180,
-        "visits": 180
+        "pageLoads": 130,
+        "visits": 130
       },
       "(none)": {
-        "pageLoads": 240,
-        "visits": 240
+        "pageLoads": 340,
+        "visits": 340
       }
     }
   }

@@ -1,9 +1,9 @@
 {
   "schema": "DGB_PUBLIC_ANALYTICS_V1",
-  "generatedAt": "2026-12-11T02:35:38Z",
+  "generatedAt": "2026-12-11T03:33:03Z",
   "window30d": {
-    "start": "2026-11-11T02:35:38Z",
-    "end": "2026-12-11T02:35:38Z"
+    "start": "2026-11-11T03:33:03Z",
+    "end": "2026-12-11T03:33:03Z"
   },
   "daily": [
     {
@@ -12,11 +12,11 @@
     },
     {
       "date": "2026-11-13",
-      "pageLoads": 30
+      "pageLoads": 50
     },
     {
       "date": "2026-11-14",
-      "pageLoads": 70
+      "pageLoads": 60
     },
     {
       "date": "2026-11-15",
@@ -92,7 +92,7 @@
     },
     {
       "date": "2026-12-03",
-      "pageLoads": 34
+      "pageLoads": 31
     },
     {
       "date": "2026-12-04",
@@ -124,19 +124,19 @@
     },
     {
       "date": "2026-12-11",
-      "pageLoads": 5
+      "pageLoads": 12
     }
   ],
   "summary": {
-    "pageLoads": 1061,
-    "botPageLoads": 713,
-    "nonBotPageLoads": 348
+    "pageLoads": 1074,
+    "botPageLoads": 754,
+    "nonBotPageLoads": 320
   },
   "referrers": [
     {
       "host": "(none)",
-      "pageLoads": 909,
-      "visits": 909
+      "pageLoads": 912,
+      "visits": 912
     },
     {
       "host": "diamondgatebridge.com",
@@ -157,33 +157,33 @@
   "topPages": [
     {
       "path": "/analytics/",
-      "pageLoads": 642,
-      "visits": 642
+      "pageLoads": 612,
+      "visits": 612
     },
     {
       "path": "/showroom/globe/h-earth/",
-      "pageLoads": 162,
+      "pageLoads": 152,
       "visits": 72
     },
     {
       "path": "/nine-summits/generosity-harvest/",
-      "pageLoads": 92,
-      "visits": 72
+      "pageLoads": 62,
+      "visits": 52
     },
     {
       "path": "/",
-      "pageLoads": 56,
-      "visits": 56
+      "pageLoads": 46,
+      "visits": 46
     },
     {
       "path": "/explore/",
-      "pageLoads": 29,
-      "visits": 29
+      "pageLoads": 27,
+      "visits": 27
     },
     {
       "path": "/products/education/leaf-home-bath/",
-      "pageLoads": 15,
-      "visits": 15
+      "pageLoads": 21,
+      "visits": 21
     },
     {
       "path": "/research/industry-context/",

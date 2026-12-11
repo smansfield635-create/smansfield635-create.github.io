@@ -1,7 +1,7 @@
 {
   "schema": "PUBLICATION_SURFACE_VERIFICATION_v1",
   "surfaceId": "leaf-home-bath",
-  "description": "V16.2 consolidated finishing candidate with implemented eleven-topic public instructional completeness crosswalk; 150 review questions, 16 new source-completeness checks; retained geometry and private boundary.",
+  "description": "V16.2 semantic correction: retained 47 lessons, 150 review questions, native geometry, historical learning identities and private source boundary; authored rehearsal and non-spoken reference semantics.",
   "checks": [
     {
       "path": "/products/education/leaf-home-bath/index.html",
@@ -20,11 +20,11 @@
         "id=\"lab-selection-recap\"",
         "V152_ADDITIONAL",
         "v152-rehearsal-example",
-        "v152-spoken",
+        "v152-authored",
         "V16_CURRICULUM",
         "Product Knowledge",
         "Complete Sales Script",
-        "V16.2 candidate · Public demonstration",
+        "V16.2 semantic correction candidate · Public demonstration",
         "V161_STATEMENTS",
         "V161_SCENARIOS",
         "V161_QUICK",
@@ -46,7 +46,11 @@
         "73.7%",
         "20-minute confirmation wait",
         "two weeks",
-        "one month"
+        "one month",
+        "v16-authored",
+        "v16-reference",
+        "V162_QUICK_REFERENCE_NOTES",
+        "Gold italic is reserved for verified verbatim company dialogue"
       ],
       "excludes": [
         "drive.google.com",
@@ -156,6 +160,10 @@
           {
             "type": "exists",
             "selector": "[data-v152-section=\"assessment\"]:not([open])"
+          },
+          {
+            "type": "exists",
+            "selector": "#lab-transition .v152-authored"
           }
         ],
         "timeoutMs": 15000
@@ -423,7 +431,7 @@
         "assertions": [
           {
             "type": "exists",
-            "selector": ".v16-spoken"
+            "selector": ".v16-teach"
           },
           {
             "type": "exists",
@@ -514,13 +522,13 @@
         "assertions": [
           {
             "type": "textContains",
-            "selector": ".v16-spoken",
+            "selector": ".v16-authored",
             "value": "30 days"
           },
           {
             "type": "textContains",
             "selector": "#app",
-            "value": "Original rehearsal example"
+            "value": "Authored homeowner rehearsal"
           }
         ],
         "timeoutMs": 10000
@@ -711,6 +719,10 @@
             "type": "textContains",
             "selector": "#app",
             "value": "Class C smoke"
+          },
+          {
+            "type": "exists",
+            "selector": ".v16-script-dialogue .v16-authored"
           }
         ],
         "timeoutMs": 10000

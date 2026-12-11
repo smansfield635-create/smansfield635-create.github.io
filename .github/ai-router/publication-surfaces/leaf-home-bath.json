@@ -1,13 +1,13 @@
 {
   "schema": "PUBLICATION_SURFACE_VERIFICATION_v1",
   "surfaceId": "leaf-home-bath",
-  "description": "V15.1 source-specific installation instruction, homeowner presentation, visual reinforcement, assessment and recap; unchanged native geometry and course data",
+  "description": "V15.2 installation lab: exact source-aligned lesson retention, disclosure presentation, component identification, assisted/independent assessment and rehearsal",
   "checks": [
     {
       "path": "/products/education/leaf-home-bath/index.html",
       "includes": [
-        "V15.1 | Bath Remodeling Sales Academy",
-        "V15.1 · Public demonstration",
+        "V15.2 | Bath Remodeling Sales Academy",
+        "V15.2 · Public demonstration",
         "Interactive Installation Laboratory",
         "V14_PUBLIC_DATA",
         "Dedicated Close study",
@@ -17,7 +17,10 @@
         "Triple Seal System",
         "Posi-Temp",
         "id=\"lab-transition\"",
-        "id=\"lab-selection-recap\""
+        "id=\"lab-selection-recap\"",
+        "V152_ADDITIONAL",
+        "v152-rehearsal-example",
+        "v152-spoken"
       ],
       "excludes": [
         "drive.google.com",
@@ -51,7 +54,7 @@
           {
             "type": "textContains",
             "selector": "header .brand .eyebrow",
-            "value": "V15.1"
+            "value": "V15.2"
           },
           {
             "type": "textContains",
@@ -120,54 +123,71 @@
           },
           {
             "type": "exists",
-            "selector": "#lab-look"
+            "selector": "[data-v152-section=\"instruction\"][open]"
           },
           {
             "type": "exists",
-            "selector": "#lab-script"
-          },
-          {
-            "type": "textContains",
-            "selector": "#lab-question",
-            "value": "After placing drop cloths, what must happen before the new base or wall system is installed?"
+            "selector": "[data-v152-section=\"assessment\"]:not([open])"
           }
         ],
         "timeoutMs": 15000
       },
       {
-        "name": "Open stage 1 comprehension",
+        "name": "Open stage 1 knowledge questions",
         "action": {
           "type": "click",
-          "selector": "[data-a=\"lab-quiz\"]"
+          "selector": "[data-v152-section=\"assessment\"] summary"
         },
         "assertions": [
           {
             "type": "exists",
-            "selector": "[data-a=\"lab-answer\"][data-i=\"0\"]"
+            "selector": "[data-v152-section=\"assessment\"][open]"
+          },
+          {
+            "type": "exists",
+            "selector": "[data-a=\"v152-answer\"][data-i=\"1:0\"]"
           }
         ],
         "timeoutMs": 10000
       },
       {
-        "name": "Incorrect answer feedback",
+        "name": "Incorrect answer with explanation",
         "action": {
           "type": "click",
-          "selector": "[data-a=\"lab-answer\"][data-i=\"1\"]"
+          "selector": "[data-a=\"v152-answer\"][data-i=\"0:1\"]"
         },
         "assertions": [
           {
             "type": "textContains",
             "selector": "#lab-feedback",
-            "value": "Not quite"
+            "value": "Not quite."
+          },
+          {
+            "type": "exists",
+            "selector": "[data-a=\"v152-retry\"][data-i=\"0\"]"
           }
         ],
         "timeoutMs": 10000
       },
       {
-        "name": "Pass stage 1 comprehension",
+        "name": "Retry first question",
         "action": {
           "type": "click",
-          "selector": "[data-a=\"lab-answer\"][data-i=\"0\"]"
+          "selector": "[data-a=\"v152-retry\"][data-i=\"0\"]"
+        },
+        "assertions": [
+          {
+            "type": "exists",
+            "selector": "[data-a=\"v152-answer\"][data-i=\"0:0\"]:not([disabled])"
+          }
+        ],
+        "timeoutMs": 10000
+      },
+      {
+        "name": "Correct stage 1 guided answer",
+        "action": {
+          "type": "click",
+          "selector": "[data-a=\"v152-answer\"][data-i=\"0:0\"]"
         },
         "assertions": [
           {
@@ -177,7 +197,60 @@
           },
           {
             "type": "exists",
-            "selector": "#lab-gpu:not([hidden])"
+            "selector": "[data-v152-section=\"assessment\"][open]"
+          }
+        ],
+        "timeoutMs": 10000
+      },
+      {
+        "name": "Independent recall conceals instruction",
+        "action": {
+          "type": "click",
+          "selector": "[data-a=\"v152-mode\"][data-i=\"independent\"]"
+        },
+        "assertions": [
+          {
+            "type": "textContains",
+            "selector": ".v152-assessment",
+            "value": "Lesson content is concealed"
+          },
+          {
+            "type": "exists",
+            "selector": "[data-a=\"v152-answer\"][data-i=\"0:0\"]:not([disabled])"
+          }
+        ],
+        "timeoutMs": 10000
+      },
+      {
+        "name": "Independent answer separately",
+        "action": {
+          "type": "click",
+          "selector": "[data-a=\"v152-answer\"][data-i=\"0:0\"]"
+        },
+        "assertions": [
+          {
+            "type": "textContains",
+            "selector": "#lab-feedback",
+            "value": "Correct."
+          }
+        ],
+        "timeoutMs": 10000
+      },
+      {
+        "name": "Return to assisted learning",
+        "action": {
+          "type": "click",
+          "selector": "[data-a=\"v152-mode\"][data-i=\"assisted\"]"
+        },
+        "assertions": [
+          {
+            "type": "exists",
+            "selector": "[data-v152-section=\"instruction\"][open]"
+          },
+          {
+            "type": "textContains",
+            "selector": "#lab-feedback",
+            "value": "Correct."
           }
         ],
         "timeoutMs": 10000
@@ -214,39 +287,38 @@
           },
           {
             "type": "exists",
-            "selector": "#lab-look"
+            "selector": "[data-v152-section=\"instruction\"][open]"
           },
           {
             "type": "exists",
-            "selector": "#lab-script"
-          },
-          {
-            "type": "textContains",
-            "selector": "#lab-question",
-            "value": "For a tub-to-shower conversion, which set of plumbing replacements matches the manual?"
+            "selector": "[data-v152-section=\"assessment\"]:not([open])"
           }
         ],
         "timeoutMs": 15000
       },
       {
-        "name": "Open stage 2 comprehension",
+        "name": "Open stage 2 knowledge questions",
         "action": {
           "type": "click",
-          "selector": "[data-a=\"lab-quiz\"]"
+          "selector": "[data-v152-section=\"assessment\"] summary"
         },
         "assertions": [
           {
             "type": "exists",
-            "selector": "[data-a=\"lab-answer\"][data-i=\"1\"]"
+            "selector": "[data-v152-section=\"assessment\"][open]"
+          },
+          {
+            "type": "exists",
+            "selector": "[data-a=\"v152-answer\"][data-i=\"1:0\"]"
           }
         ],
         "timeoutMs": 10000
       },
       {
-        "name": "Pass stage 2 comprehension",
+        "name": "Correct stage 2 guided answer",
         "action": {
           "type": "click",
-          "selector": "[data-a=\"lab-answer\"][data-i=\"1\"]"
+          "selector": "[data-a=\"v152-answer\"][data-i=\"0:1\"]"
         },
         "assertions": [
           {
@@ -256,7 +328,7 @@
           },
           {
             "type": "exists",
-            "selector": "#lab-gpu:not([hidden])"
+            "selector": "[data-v152-section=\"assessment\"][open]"
           }
         ],
         "timeoutMs": 10000
@@ -293,52 +365,14 @@
           },
           {
             "type": "exists",
-            "selector": "#lab-look"
+            "selector": "[data-v152-section=\"instruction\"][open]"
           },
           {
             "type": "exists",
-            "selector": "#lab-script"
-          },
-          {
-            "type": "textContains",
-            "selector": "#lab-question",
-            "value": "Where does the new pan or tub flange sit, and why does the representative explain it?"
+            "selector": "[data-v152-section=\"assessment\"]:not([open])"
           }
         ],
         "timeoutMs": 15000
-      },
-      {
-        "name": "Open stage 3 comprehension",
-        "action": {
-          "type": "click",
-          "selector": "[data-a=\"lab-quiz\"]"
-        },
-        "assertions": [
-          {
-            "type": "exists",
-            "selector": "[data-a=\"lab-answer\"][data-i=\"2\"]"
-          }
-        ],
-        "timeoutMs": 10000
-      },
-      {
-        "name": "Pass stage 3 comprehension",
-        "action": {
-          "type": "click",
-          "selector": "[data-a=\"lab-answer\"][data-i=\"2\"]"
-        },
-        "assertions": [
-          {
-            "type": "textContains",
-            "selector": "#lab-feedback",
-            "value": "Correct."
-          },
-          {
-            "type": "exists",
-            "selector": "#lab-gpu:not([hidden])"
-          }
-        ],
-        "timeoutMs": 10000
       },
       {
         "name": "Installation stage 4",
@@ -372,52 +406,14 @@
           },
           {
             "type": "exists",
-            "selector": "#lab-look"
+            "selector": "[data-v152-section=\"instruction\"][open]"
           },
           {
             "type": "exists",
-            "selector": "#lab-script"
-          },
-          {
-            "type": "textContains",
-            "selector": "#lab-question",
-            "value": "What is green board, and when is it installed?"
+            "selector": "[data-v152-section=\"assessment\"]:not([open])"
           }
         ],
         "timeoutMs": 15000
-      },
-      {
-        "name": "Open stage 4 comprehension",
-        "action": {
-          "type": "click",
-          "selector": "[data-a=\"lab-quiz\"]"
-        },
-        "assertions": [
-          {
-            "type": "exists",
-            "selector": "[data-a=\"lab-answer\"][data-i=\"0\"]"
-          }
-        ],
-        "timeoutMs": 10000
-      },
-      {
-        "name": "Pass stage 4 comprehension",
-        "action": {
-          "type": "click",
-          "selector": "[data-a=\"lab-answer\"][data-i=\"0\"]"
-        },
-        "assertions": [
-          {
-            "type": "textContains",
-            "selector": "#lab-feedback",
-            "value": "Correct."
-          },
-          {
-            "type": "exists",
-            "selector": "#lab-gpu:not([hidden])"
-          }
-        ],
-        "timeoutMs": 10000
       },
       {
         "name": "Installation stage 5",
@@ -451,52 +447,14 @@
           },
           {
             "type": "exists",
-            "selector": "#lab-look"
+            "selector": "[data-v152-section=\"instruction\"][open]"
           },
           {
             "type": "exists",
-            "selector": "#lab-script"
-          },
-          {
-            "type": "textContains",
-            "selector": "#lab-question",
-            "value": "What is the correct Triple Seal System sequence after green board?"
+            "selector": "[data-v152-section=\"assessment\"]:not([open])"
           }
         ],
         "timeoutMs": 15000
-      },
-      {
-        "name": "Open stage 5 comprehension",
-        "action": {
-          "type": "click",
-          "selector": "[data-a=\"lab-quiz\"]"
-        },
-        "assertions": [
-          {
-            "type": "exists",
-            "selector": "[data-a=\"lab-answer\"][data-i=\"1\"]"
-          }
-        ],
-        "timeoutMs": 10000
-      },
-      {
-        "name": "Pass stage 5 comprehension",
-        "action": {
-          "type": "click",
-          "selector": "[data-a=\"lab-answer\"][data-i=\"1\"]"
-        },
-        "assertions": [
-          {
-            "type": "textContains",
-            "selector": "#lab-feedback",
-            "value": "Correct."
-          },
-          {
-            "type": "exists",
-            "selector": "#lab-gpu:not([hidden])"
-          }
-        ],
-        "timeoutMs": 10000
       },
       {
         "name": "Installation stage 6",
@@ -530,39 +488,38 @@
           },
           {
             "type": "exists",
-            "selector": "#lab-look"
+            "selector": "[data-v152-section=\"instruction\"][open]"
           },
           {
             "type": "exists",
-            "selector": "#lab-script"
-          },
-          {
-            "type": "textContains",
-            "selector": "#lab-question",
-            "value": "What should the representative confirm when explaining accessory installation?"
+            "selector": "[data-v152-section=\"assessment\"]:not([open])"
           }
         ],
         "timeoutMs": 15000
       },
       {
-        "name": "Open stage 6 comprehension",
+        "name": "Open stage 6 knowledge questions",
         "action": {
           "type": "click",
-          "selector": "[data-a=\"lab-quiz\"]"
+          "selector": "[data-v152-section=\"assessment\"] summary"
         },
         "assertions": [
           {
             "type": "exists",
-            "selector": "[data-a=\"lab-answer\"][data-i=\"2\"]"
+            "selector": "[data-v152-section=\"assessment\"][open]"
+          },
+          {
+            "type": "exists",
+            "selector": "[data-a=\"v152-answer\"][data-i=\"1:0\"]"
           }
         ],
         "timeoutMs": 10000
       },
       {
-        "name": "Pass stage 6 comprehension",
+        "name": "Correct stage 6 guided answer",
         "action": {
           "type": "click",
-          "selector": "[data-a=\"lab-answer\"][data-i=\"2\"]"
+          "selector": "[data-a=\"v152-answer\"][data-i=\"0:2\"]"
         },
         "assertions": [
           {
@@ -572,7 +529,7 @@
           },
           {
             "type": "exists",
-            "selector": "#lab-gpu:not([hidden])"
+            "selector": "[data-v152-section=\"assessment\"][open]"
           }
         ],
         "timeoutMs": 10000
@@ -605,43 +562,38 @@
           },
           {
             "type": "exists",
-            "selector": "#lab-selection-recap"
+            "selector": "[data-v152-section=\"instruction\"][open]"
           },
           {
             "type": "exists",
-            "selector": "#lab-look"
-          },
-          {
-            "type": "exists",
-            "selector": "#lab-script"
-          },
-          {
-            "type": "textContains",
-            "selector": "#lab-question",
-            "value": "Which trim is appropriate at a flat wall termination versus an existing outside corner?"
+            "selector": "[data-v152-section=\"assessment\"]:not([open])"
           }
         ],
         "timeoutMs": 15000
       },
       {
-        "name": "Open stage 7 comprehension",
+        "name": "Open stage 7 knowledge questions",
         "action": {
           "type": "click",
-          "selector": "[data-a=\"lab-quiz\"]"
+          "selector": "[data-v152-section=\"assessment\"] summary"
         },
         "assertions": [
           {
             "type": "exists",
-            "selector": "[data-a=\"lab-answer\"][data-i=\"0\"]"
+            "selector": "[data-v152-section=\"assessment\"][open]"
+          },
+          {
+            "type": "exists",
+            "selector": "[data-a=\"v152-answer\"][data-i=\"1:0\"]"
           }
         ],
         "timeoutMs": 10000
       },
       {
-        "name": "Pass stage 7 comprehension",
+        "name": "Correct stage 7 guided answer",
         "action": {
           "type": "click",
-          "selector": "[data-a=\"lab-answer\"][data-i=\"0\"]"
+          "selector": "[data-a=\"v152-answer\"][data-i=\"0:0\"]"
         },
         "assertions": [
           {
@@ -651,7 +603,43 @@
           },
           {
             "type": "exists",
-            "selector": "#lab-gpu:not([hidden])"
+            "selector": "[data-v152-section=\"assessment\"][open]"
+          }
+        ],
+        "timeoutMs": 10000
+      },
+      {
+        "name": "Open complete rehearsal",
+        "action": {
+          "type": "click",
+          "selector": "[data-v152-section=\"recap\"] summary"
+        },
+        "assertions": [
+          {
+            "type": "exists",
+            "selector": "#v152-rehearsal-example[hidden]"
+          },
+          {
+            "type": "exists",
+            "selector": "[data-v152-check=\"0\"]"
+          }
+        ],
+        "timeoutMs": 10000
+      },
+      {
+        "name": "Reveal complete example",
+        "action": {
+          "type": "click",
+          "selector": "[data-a=\"v152-reveal\"]"
+        },
+        "assertions": [
+          {
+            "type": "exists",
+            "selector": "#v152-rehearsal-example:not([hidden])"
+          },
+          {
+            "type": "exists",
+            "selector": "#lab-selection-recap"
           }
         ],
         "timeoutMs": 10000

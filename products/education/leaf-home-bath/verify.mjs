@@ -2,7 +2,7 @@ import fs from 'node:fs';
 import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
 const raw=fs.readFileSync(new URL('./index.html',import.meta.url));
-assert.equal(createHash('sha256').update(raw).digest('hex'),'f6357c94ed3cfd7ac3512979e086464eab586303bfddfdf9a3cc782c338ab9f1');
+assert.equal(createHash('sha256').update(raw).digest('hex'),'c84fb679afbd580a24be51c43e44c634fbedaa6629f71d0820566a611fec796f');
 const html=raw.toString('utf8');
 const d=JSON.parse(html.match(/<script type="application\/json" id="data">([\s\S]*?)<\/script>/)[1]);
 assert.equal(d.schema,'LHB_STUDIO_PUBLIC_V9');assert.equal(d.sourceUrl,'');assert.equal(d.assembly.length,7);
@@ -10,13 +10,13 @@ const source=JSON.parse(html.match(/const V9_SOURCE=([\s\S]*?),V9_PICTURES=/)[1]
 assert.equal(source.pages.length,70);assert.equal(source.segments.length,116);
 assert.ok(!/drive\.google\.com|data:image\/(?:png|jpeg|webp);base64|[A-Za-z0-9+/]{200,}={0,2}/i.test(html));
 assert.ok(html.includes('const V10_PRIVATE=false'));assert.ok(!html.includes('const V10_SOURCE_DIALOGUE='));
-for(const token of ['V15.1 · Public demonstration','const v12CoreModules=[0,1,2,3,4,6]','Interactive Installation Laboratory','v12-install','v12-picker','v12FaceColor','Trim — flush-wall or wraparound corner','Completed appearance','v12InstructionalNotes','v12CourseNotesView','v11pub-product-next','v112Board','v112Hit','corner-backing-stud','p2Exam&&!p2Exam.answer?.ok','v10-dialogue','Study completion is not employer knowledge or mastery'])assert.ok(html.includes(token),token);
+for(const token of ['V15.2 · Public demonstration','const v12CoreModules=[0,1,2,3,4,6]','Interactive Installation Laboratory','v12-install','v12-picker','v12FaceColor','Trim — flush-wall or wraparound corner','Completed appearance','v12InstructionalNotes','v12CourseNotesView','v11pub-product-next','v112Board','v112Hit','corner-backing-stud','p2Exam&&!p2Exam.answer?.ok','v10-dialogue','Study completion is not employer knowledge or mastery'])assert.ok(html.includes(token),token);
 assert.ok(!html.includes("v12Finished()||location.protocol"));
 for(const token of ['kind:\'LIT_SPECULAR\'','cameraPosition:[0,0,5]','native finish lighting','v13ProductNotes','v13-product-facts','Continuous acrylic sheet','Interlocking wall panels','v10Visual=()=>\'\''])assert.ok(html.includes(token),token);
 const v14=JSON.parse(html.match(/const V14_PUBLIC_DATA=([^\n]+);/)[1]);
 assert.equal(v14.modules.reduce((a,m)=>a+m[1].length,0),33);assert.equal(v14.modules.at(-1)[1].length,7);assert.equal(v14.script.length,10);assert.ok(!html.includes('id="v14-data"'));assert.ok(!html.includes('measurement tokens'));
 for(const m of html.matchAll(/<script\b([^>]*)>([\s\S]*?)<\/script>/gi))if(!m[1].includes('application/json'))new Function(m[2]);
-console.log('PASS exact public V15.1 installation laboratory hash, public source separation, seven-stage geometry, active study scope, script selector, historical state and retry guards, script syntax. No native-runtime claim.');
+console.log('PASS exact public V15.2 installation laboratory hash, public source separation, seven-stage geometry, active study scope, script selector, historical state and retry guards, script syntax. No native-runtime claim.');
 
 const lessons=JSON.parse(html.match(/const LAB_LESSONS=([^\n]+);/)[1]), concepts=JSON.parse(html.match(/const LAB_CONCEPTS=([^\n]+);/)[1]);
 assert.equal(lessons.length,7);assert.equal(concepts.length,7);assert.equal(new Set(concepts.map(q=>q[0])).size,7);
@@ -26,7 +26,7 @@ assert.equal(createHash('sha256').update(html.match(/<script type="application\/
 assert.equal(createHash('sha256').update(html.match(/const V14_PUBLIC_DATA=([^\n]+);/)[1]).digest('hex'),'e150261768d18c8804ab332d68bd3b8945b5cb481aa5a590c11d4f32a09c4b42');
 for(const token of ['id="lab-what"','id="lab-why"','id="lab-look"','id="lab-script"','id="lab-question"','id="lab-feedback"','not verbatim company dialogue','lab-answer','lab-quiz'])assert.ok(html.includes(token),token);
 assert.ok(!html.includes('Selected private source material dialogue'));assert.ok(!/LAB_LESSONS\[\d+\]=/.test(html));
-console.log('PASS seven substantive installation lessons and checks, rehearsal provenance, exact V14 geometry/state and course data preservation. Browser execution separately verified.');
+console.log('PASS seven substantive installation lessons and checks, rehearsal provenance, exact V14 geometry/state and course data preservation. Browser execution separately required.');
 
 const sourceNotes=JSON.parse(html.match(/const V151_NOTES=([^\n]+);/)[1]), transition=JSON.parse(html.match(/const V151_TRANSITION=([^\n]+);/)[1]), recap=JSON.parse(html.match(/const V151_RECAP=([^\n]+);/)[1]);
 const required=[['drop cloths','studs','subfloor','mold'],['P-trap','larger','less than one foot','PEX','Posi-Temp','solder'],['pan or tub','flange','studs'],['green board','moisture','mold-resistant drywall'],['Triple Seal System','acrylic corner piece','inside the base flange','silicone','caulk'],['showerhead','seat','grab bars','doors or curtain rod'],['flush-wall trim','wraparound corner trim']];
@@ -35,3 +35,59 @@ for(let i=0;i<7;i++){for(const term of required[i])assert.ok(lessons[i][1].toLow
 for(const term of ['wall color/pattern','fixture finish','showerhead','seat','grab bar','doors or curtain rod','trim'])assert.ok(recap[1].includes(term),term);
 for(const t of ['id="lab-transition"','id="lab-recap"','id="lab-selection-recap"','1 · Instruction','2 · Homeowner presentation','3 · Visual exercise','4 · Knowledge assessment','Source & company verification notes'])assert.ok(html.includes(t),t);
 console.log('PASS seven source-specific installation lessons, assessment explanations, distinct first-person rehearsal and visual exercise, inspection transition, complete recap, separate source notes.');
+
+// V15.2 exact source-preservation and candidate static checks.
+assert.equal(createHash('sha256').update(html.match(/const LAB_LESSONS=([^\n]+);/)[1]).digest('hex'),'37d29618cd8dc54b30934c250c5ae99d4f982ddc7ba8e6ec7ea8409ebfda3b9d');
+assert.equal(createHash('sha256').update(html.match(/const LAB_CONCEPTS=([^\n]+);/)[1]).digest('hex'),'e0e012c9b624f6a3ae9d8a02b33a846b5c98b6e3d92ce4f7951f369d97f0d96a');
+assert.equal(createHash('sha256').update(html.match(/const V151_NOTES=([^\n]+);/)[1]).digest('hex'),'5c6f969e18b8f3006a9274b37b4486b31255b5f23af7e3459ee68022692a8c05');
+assert.equal(createHash('sha256').update(html.match(/const V151_TRANSITION=([^\n]+);/)[1]).digest('hex'),'7f82e68fb8e2c4472748e24e43e713efbf2775bdb051c954e83fe4a66ab44c9a');
+assert.equal(createHash('sha256').update(html.match(/const V151_RECAP=([^\n]+);/)[1]).digest('hex'),'e396f10631cec85579af6d3dabdc8d0381fe54caffe123b61499dabc25aa80dc');
+const additional=JSON.parse(html.match(/const V152_ADDITIONAL=([\s\S]*?);\nconst V152_QUESTIONS=/)[1]);
+assert.equal(additional.length,7);assert.equal(additional.reduce((n,q)=>n+q.length,7),18);
+for(let i=0;i<7;i++){assert.ok(additional[i].length>=1&&additional[i].length<=3);for(const q of additional[i]){assert.equal(q.length,4);assert.equal(q[1].length,3);assert.ok(q[2]>=0&&q[2]<3);assert.ok(q[3].length>40);}}
+for(const t of ['v152Open','v152-reviewed','v152-mode','v152-answer','v152-retry','v152-presentation','v152-progress','v152-rehearsal-example','v152-complete','v152-spoken','data-v152-section',"p1Add('v152-",'v152Match','P2_ITEMS.sort','v152-sticky-top'])assert.ok(html.includes(t),t);
+console.log('PASS V15.2: exact retained instructional arrays; 18 knowledge questions, 2–4 per stage; separate recall/review/rehearsal paths and unchanged geometry. Static checks only; browser qualification required.');
+// Exercise actual progress core and laboratory state transitions without a DOM.
+// This is not a substitute for the registered browser preflight.
+const region=(start,end)=>{let i=html.indexOf(start),j=html.indexOf(end,i);assert.ok(i>=0&&j>i,start);return html.slice(i,j)};
+const runLogic=new Function('assert',`
+${region('const LAB_GROUPS=','function labView()')}
+${region('function createProgressCore(','// P1 integration')}
+${region('const v11GeoBefore=','// Cutaway edge shading')}
+const P2_ITEMS=${region('const P2_ITEMS=','let p2Exam=null;').replace('const P2_ITEMS=','').trim().replace(/;$/,'')};
+let p2Exam=null,p2Extra=null;const p1Catalog={},p1Section={};
+function p1Add(k,section,coverage=true,refs=[]){p1Catalog[k]={section,coverage,refs}}
+LAB_LESSONS.forEach((_,n)=>p1Add('lab:'+n,'lab'));P2_ITEMS.forEach(q=>p1Add('identify:'+q.id,'identify'));
+let saved=null,t=1000000;const p1=createProgressCore({read:()=>saved,write:s=>saved=s,now:()=>t,wall:()=>t,catalog:p1Catalog});
+const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;');
+const btn=(t,a,i='',c='')=>'<button data-a="'+a+'" data-i="'+i+'">'+esc(t)+'</button>';
+const v11StageNames=LAB_LESSONS.map(l=>l[0]);const v11Canvas=()=>'<canvas id="lab-canvas"></canvas>',v11Selector=()=>'',v11HiddenStage=()=>'';
+let v11Install=()=>'',v11Explore=()=>'',action=()=>{},render=()=>{};const view='spatial';
+const A={querySelector:()=>null};const document={activeElement:null};const window={addEventListener:()=>{}};
+${region('// V15.2 laboratory presentation and recall','\np1Start();')}
+p1.load();p1.status(true,true);
+assert.equal(V152_QUESTIONS.reduce((n,q)=>n+q.length,0),18);
+assert.equal(new Set(P2_ITEMS.map(q=>q.id)).size,P2_ITEMS.length);
+for(const q of P2_ITEMS){assert.ok(q.match.length);assert.ok(q.match.every(id=>labMeshes.some(m=>m.id===id)),q.id)}
+for(let n=0;n<7;n++){
+ labSetStage(n);p1.visit('lab:'+n);
+ let h=v11Install();assert.ok(h.includes('data-v152-section="instruction" open'));assert.ok(h.includes('data-v152-section="assessment" '));
+ action('v152-reviewed','');assert.ok(p1.snapshot().units['v152-review:'+n].completedAt!==undefined);
+ for(const [j,q] of V152_QUESTIONS[n].entries()){
+  const wrong=(q[2]+1)%3;action('v152-answer',j+':'+wrong);assert.ok(v11Install().includes('Not quite.'));action('v152-retry',String(j));action('v152-answer',j+':'+q[2]);assert.ok(v11Install().includes('Correct.'));
+ }
+ action('v152-mode','independent');assert.ok(!v11Install().includes('id="lab-what"'));
+ for(const [j,q] of V152_QUESTIONS[n].entries())action('v152-answer',j+':'+q[2]);
+ action('v152-mode','assisted');assert.ok(v11Install().includes('id="lab-what"'));
+}
+assert.ok(v152Rehearsal().includes('<div hidden id="v152-rehearsal-example"'));
+action('v152-reveal','');assert.ok(!v152Rehearsal().includes('<div hidden id="v152-rehearsal-example"'));
+action('v152-complete','');assert.equal(p1.snapshot().units['v152-presentation'],undefined);
+V152_CHECKLIST.forEach((_,i)=>v152Checks.add(i));action('v152-complete','');assert.ok(p1.snapshot().units['v152-presentation'].completedAt!==undefined);
+const before=p1.snapshot();assert.equal(Object.keys(before.attempts).filter(k=>k.startsWith('v152-assisted:')).length,18);assert.equal(Object.keys(before.attempts).filter(k=>k.startsWith('v152-independent:')).length,18);
+assert.ok(Object.entries(before.attempts).filter(([k])=>k.startsWith('v152-assisted:')).every(([,v])=>v.count===2&&v.assisted===2&&v.first===false&&v.latest===true));
+assert.ok(Object.entries(before.attempts).filter(([k])=>k.startsWith('v152-independent:')).every(([,v])=>v.count===1&&v.independent===1&&v.first===true));
+assert.ok(p1.load());assert.deepEqual(p1.snapshot().attempts,before.attempts);
+return {questions:18,identificationItems:P2_ITEMS.length,checklistPoints:V152_CHECKLIST.length,assistedAttempts:36,independentAttempts:18};
+`);
+console.log('PASS V15.2 isolated laboratory state and persistence:',JSON.stringify(runLogic(assert)));

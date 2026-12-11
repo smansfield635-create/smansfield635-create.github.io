@@ -447,6 +447,74 @@
       },
       "privateEditionAndExistingProgressPreserved": true,
       "endCondition": "Verify controlled live V11 release separately from completion of five deferred qualification requirements; preserve outstanding status until actual evidence."
+    },
+    "EDUCATION_LEAF_HOME_BATH_GEN3579_PR7814_20261210": {
+      "schema": "EXACT_CANDIDATE_OWNER_DIRECTED_PRODUCTION_REVIEW_EXCEPTION_v1",
+      "status": "AUTHORIZED_ONE_TIME_PENDING_RELEASE_GATES",
+      "scope": "EDUCATION:LEAF_HOME_BATH:LIVE_TRAINING_STUDIO",
+      "operationId": "EDUCATION_LEAF_HOME_BATH_GEN3579_CONTROLLED_RELEASE_EXCEPTION_20261210_001",
+      "canonicalAdmission": {
+        "issue": 7791,
+        "commentId": 7607181895,
+        "lockGeneration": 3580
+      },
+      "ownerAuthorization": {
+        "issue": 7791,
+        "commentId": 7607172279
+      },
+      "originalProductAdmission": {
+        "issue": 7791,
+        "commentId": 7606963081,
+        "lockGeneration": 3579
+      },
+      "product": {
+        "pullRequest": 7814,
+        "headSha": "488bdecb06ee6c4e9aed8a6e536a6b70ecf55efb",
+        "preparedGitObjects": {
+          ".github/ai-router/publication-surfaces/leaf-home-bath.json": "6c1b7c82d2ededa534c351ab2733b1473facca1c",
+          "products/education/leaf-home-bath/index.html": "5d1242b6dee7888491fb086be13ce8c5f3d36f2d",
+          "products/education/leaf-home-bath/verify.mjs": "25d042cb41fb52743250e41e310eb2f93e4bbff5"
+        }
+      },
+      "purpose": "One owner-directed reversible controlled personal-use release of exact public-safe V12 instructional candidate 02 with five specifically deferred checks; not general permission to use production as preview workaround.",
+      "appliesToOtherProducts": false,
+      "createsPrecedent": false,
+      "ownerVisualDisposition": "PENDING_OWNER_REVIEW",
+      "artisticKeepDeclared": false,
+      "globalPreviewDefaultUnchanged": true,
+      "applicableProductGatesRequired": true,
+      "sourceIntegrityAndAssetGatesRequired": true,
+      "selectedPreflightPassBeforeDeploymentRequired": true,
+      "retainedPreflight": {
+        "runId": 48694117549,
+        "artifactId": 16477763157,
+        "targetHead": "488bdecb06ee6c4e9aed8a6e536a6b70ecf55efb",
+        "stage": "STAGED_NOT_LIVE",
+        "interactionsPassed": 30,
+        "interactionsTotal": 30,
+        "pageErrors": 0,
+        "consoleErrors": 0
+      },
+      "deferredQualification": {
+        "physicalDeviceAcceptance": "OUTSTANDING_NOT_PASS",
+        "browserCloseReopen": "OUTSTANDING_NOT_PASS",
+        "nativeBackupRestore": "OUTSTANDING_NOT_PASS",
+        "multipleTabContention": "OUTSTANDING_NOT_PASS",
+        "audiblePlayback": "OUTSTANDING_NOT_PASS"
+      },
+      "allOtherApplicableAcceptanceRetained": true,
+      "physicalDeviceAcceptanceClaimed": false,
+      "fullInstructionalAcceptanceClaimed": false,
+      "explicitExactHeadPagesDeploymentRequired": true,
+      "liveExactHeadVerificationRequired": true,
+      "releaseAuthorityCreatedByException": false,
+      "finalizationRequiresSeparateCanonicalAdmission": true,
+      "rollback": {
+        "method": "Existing governed exact-head release process; no automatic revert or replacement",
+        "originalProductParent": "475f8ac14e98d59ba6284c0eed69bdd825bbc7f7"
+      },
+      "privateEditionAndExistingProgressPreserved": true,
+      "endCondition": "Verify controlled live V12 release separately from completion of five deferred qualification requirements; preserve outstanding status until actual evidence."
     }
   },
   "standingBoundary": {

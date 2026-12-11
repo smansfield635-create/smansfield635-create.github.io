@@ -1,16 +1,16 @@
 {
   "schema": "DGB_CLOUDFLARE_RUM_COMPOSITION_V2",
-  "generatedAt": "2026-12-11T15:28:36Z",
+  "generatedAt": "2026-12-11T16:31:22Z",
   "window": {
-    "start": "2026-11-11T15:28:36Z",
-    "end": "2026-12-11T15:28:36Z"
+    "start": "2026-11-11T16:31:22Z",
+    "end": "2026-12-11T16:31:22Z"
   },
   "dimensions": {
     "requestPath": [
       {
         "value": "/analytics/",
-        "pageLoads": 672,
-        "visits": 672
+        "pageLoads": 681,
+        "visits": 681
       },
       {
         "value": "/showroom/globe/h-earth/",
@@ -29,8 +29,8 @@
       },
       {
         "value": "/products/education/leaf-home-bath/",
-        "pageLoads": 33,
-        "visits": 33
+        "pageLoads": 35,
+        "visits": 35
       },
       {
         "value": "/explore/",
@@ -81,8 +81,8 @@
     "refererHost": [
       {
         "value": "(none)",
-        "pageLoads": 946,
-        "visits": 946
+        "pageLoads": 957,
+        "visits": 957
       },
       {
         "value": "diamondgatebridge.com",
@@ -103,8 +103,8 @@
     "countryName": [
       {
         "value": "US",
-        "pageLoads": 1070,
-        "visits": 960
+        "pageLoads": 1081,
+        "visits": 971
       },
       {
         "value": "CN",
@@ -130,34 +130,34 @@
     "deviceType": [
       {
         "value": "desktop",
-        "pageLoads": 1048,
-        "visits": 948
+        "pageLoads": 1053,
+        "visits": 943
       },
       {
         "value": "mobile",
-        "pageLoads": 45,
-        "visits": 45
+        "pageLoads": 56,
+        "visits": 56
       }
     ],
     "userAgentBrowser": [
       {
         "value": "ChromeHeadless",
-        "pageLoads": 734,
-        "visits": 714
+        "pageLoads": 755,
+        "visits": 735
       },
       {
         "value": "Chrome",
-        "pageLoads": 122,
-        "visits": 112
+        "pageLoads": 152,
+        "visits": 142
       },
       {
         "value": "Edge",
-        "pageLoads": 92,
+        "pageLoads": 102,
         "visits": 52
       },
       {
         "value": "Firefox",
-        "pageLoads": 34,
+        "pageLoads": 44,
         "visits": 14
       },
       {
@@ -184,23 +184,18 @@
     "userAgentOS": [
       {
         "value": "Linux",
-        "pageLoads": 735,
-        "visits": 715
+        "pageLoads": 826,
+        "visits": 806
       },
       {
         "value": "Windows",
-        "pageLoads": 265,
-        "visits": 95
+        "pageLoads": 225,
+        "visits": 135
       },
       {
         "value": "iOS",
-        "pageLoads": 23,
-        "visits": 23
-      },
-      {
-        "value": "MacOSX",
-        "pageLoads": 12,
-        "visits": 12
+        "pageLoads": 33,
+        "visits": 33
       },
       {
         "value": "Android",
@@ -211,13 +206,18 @@
         "value": "Unknown",
         "pageLoads": 11,
         "visits": 11
+      },
+      {
+        "value": "MacOSX",
+        "pageLoads": 2,
+        "visits": 2
       }
     ],
     "bot": [
       {
         "value": "1",
-        "pageLoads": 744,
-        "visits": 724
+        "pageLoads": 755,
+        "visits": 735
       },
       {
         "value": "0",
@@ -228,8 +228,8 @@
     "navigationType": [
       {
         "value": "navigate",
-        "pageLoads": 1008,
-        "visits": 988
+        "pageLoads": 1019,
+        "visits": 999
       },
       {
         "value": "routing-apis",
@@ -240,8 +240,8 @@
     "deliveryType": [
       {
         "value": "unknown",
-        "pageLoads": 1097,
-        "visits": 987
+        "pageLoads": 1108,
+        "visits": 998
       },
       {
         "value": "navigational-prefetch",
@@ -252,15 +252,15 @@
     "requestHost": [
       {
         "value": "diamondgatebridge.com",
-        "pageLoads": 1098,
-        "visits": 988
+        "pageLoads": 1109,
+        "visits": 999
       }
     ],
     "siteTag": [
       {
         "value": "2599e14d0b404cc095e40d92300679b7",
-        "pageLoads": 1098,
-        "visits": 988
+        "pageLoads": 1109,
+        "visits": 999
       }
     ]
   }

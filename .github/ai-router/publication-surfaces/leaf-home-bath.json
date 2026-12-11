@@ -70,7 +70,17 @@
           {
             "type": "exists",
             "selector": ".v10-outline [data-a=\"v10-course-module\"][data-i=\"3\"]"
-          },
+          }
+        ],
+        "timeoutMs": 10000
+      },
+      {
+        "name": "Confirm remaining active study modules",
+        "action": {
+          "type": "click",
+          "selector": "#nav [data-a=\"v10-home\"]"
+        },
+        "assertions": [
           {
             "type": "exists",
             "selector": ".v10-outline [data-a=\"v10-course-module\"][data-i=\"4\"]"
@@ -121,10 +131,6 @@
           {
             "type": "exists",
             "selector": ".v11-stage-strip [data-a=\"lab-go\"][data-i=\"5\"]"
-          },
-          {
-            "type": "exists",
-            "selector": ".v11-stage-strip [data-a=\"lab-go\"][data-i=\"6\"]"
           }
         ],
         "timeoutMs": 10000
@@ -148,6 +154,10 @@
           {
             "type": "exists",
             "selector": "#lab-canvas"
+          },
+          {
+            "type": "exists",
+            "selector": ".v11-stage-strip [data-a=\"lab-go\"][data-i=\"6\"]"
           }
         ],
         "timeoutMs": 10000
@@ -487,18 +497,6 @@
           {
             "type": "exists",
             "selector": ".v12-picker-items [data-a=\"v12-script-select\"][data-i=\"7\"]"
-          },
-          {
-            "type": "exists",
-            "selector": ".v12-picker-items [data-a=\"v12-script-select\"][data-i=\"8\"]"
-          },
-          {
-            "type": "exists",
-            "selector": ".v12-picker-items [data-a=\"v12-script-select\"][data-i=\"9\"]"
-          },
-          {
-            "type": "exists",
-            "selector": ".v12-picker-items [data-a=\"v12-script-select\"][data-i=\"all\"]"
           }
         ],
         "timeoutMs": 10000
@@ -518,6 +516,18 @@
           {
             "type": "exists",
             "selector": "#v10-dialogue p"
+          },
+          {
+            "type": "exists",
+            "selector": ".v12-picker-items [data-a=\"v12-script-select\"][data-i=\"8\"]"
+          },
+          {
+            "type": "exists",
+            "selector": ".v12-picker-items [data-a=\"v12-script-select\"][data-i=\"9\"]"
+          },
+          {
+            "type": "exists",
+            "selector": ".v12-picker-items [data-a=\"v12-script-select\"][data-i=\"all\"]"
           }
         ],
         "timeoutMs": 10000

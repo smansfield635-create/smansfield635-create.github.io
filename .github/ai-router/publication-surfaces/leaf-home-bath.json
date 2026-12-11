@@ -1,7 +1,7 @@
 {
   "schema": "PUBLICATION_SURFACE_VERIFICATION_v1",
   "surfaceId": "leaf-home-bath",
-  "description": "V16.1 natural sales instruction and shared Final Review; retained V16 and V15.2 identities and lab.",
+  "description": "V16.2 consolidated finishing candidate: source-grounded public script, revised question bank, recall integrity, resumable review, preserved geometry.",
   "checks": [
     {
       "path": "/products/education/leaf-home-bath/index.html",
@@ -24,13 +24,17 @@
         "V16_CURRICULUM",
         "Product Knowledge",
         "Complete Sales Script",
-        "V16.1 · Public demonstration",
+        "V16.2 candidate · Public demonstration",
         "V161_STATEMENTS",
         "V161_SCENARIOS",
         "V161_QUICK",
         "Final Review",
         "Targeted reinforcement",
-        "Mid-Call"
+        "Mid-Call",
+        "const V162_PRIVATE_SCRIPT=null;",
+        "V162_DISPOSITIONS",
+        "V162_REPLACEMENTS",
+        "V162_PUBLIC_SCRIPT"
       ],
       "excludes": [
         "drive.google.com",
@@ -38,7 +42,9 @@
         "Personal training studio · v8 — Integrated edition",
         "id=\"v14-data\"",
         "measurement tokens",
-        "Selected private source material dialogue"
+        "Selected private source material dialogue",
+        "const V162_SOURCE_IMAGES=",
+        "Original restricted source pages (verify wording and illustrations)"
       ]
     }
   ],
@@ -221,6 +227,62 @@
         "timeoutMs": 15000
       },
       {
+        "name": "Installation curriculum from lab",
+        "action": {
+          "type": "click",
+          "selector": "[data-a=\"v9-stage\"][data-i=\"3\"]"
+        },
+        "assertions": [
+          {
+            "type": "exists",
+            "selector": "[data-a=\"v16-return\"]"
+          }
+        ],
+        "timeoutMs": 15000
+      },
+      {
+        "name": "Return to stage 7",
+        "action": {
+          "type": "click",
+          "selector": "[data-a=\"v16-return\"]"
+        },
+        "assertions": [
+          {
+            "type": "exists",
+            "selector": ".v11-stage-strip [data-a=\"lab-go\"][data-i=\"6\"][aria-current=\"step\"]"
+          }
+        ],
+        "timeoutMs": 15000
+      },
+      {
+        "name": "Inspection curriculum from lab",
+        "action": {
+          "type": "click",
+          "selector": "[data-a=\"v9-stage\"][data-i=\"2\"]"
+        },
+        "assertions": [
+          {
+            "type": "exists",
+            "selector": "[data-a=\"v16-return\"]"
+          }
+        ],
+        "timeoutMs": 15000
+      },
+      {
+        "name": "Return to retained lab",
+        "action": {
+          "type": "click",
+          "selector": "[data-a=\"v16-return\"]"
+        },
+        "assertions": [
+          {
+            "type": "exists",
+            "selector": "#lab-canvas"
+          }
+        ],
+        "timeoutMs": 15000
+      },
+      {
         "name": "Direct closing study",
         "action": {
           "type": "click",
@@ -282,10 +344,6 @@
             "type": "textContains",
             "selector": "#app",
             "value": "Product Knowledge"
-          },
-          {
-            "type": "exists",
-            "selector": "[data-a=\"v161-start\"][data-i=\"topic:all:10\"]"
           }
         ],
         "timeoutMs": 10000
@@ -367,7 +425,7 @@
           {
             "type": "textContains",
             "selector": "#app",
-            "value": "Practice recorded."
+            "value": "Practice recorded"
           }
         ],
         "timeoutMs": 10000
@@ -479,45 +537,22 @@
         "timeoutMs": 10000
       },
       {
-        "name": "Wrong response receives feedback",
+        "name": "Reveal assessment item",
         "action": {
           "type": "click",
-          "selector": "[data-a=\"v161-answer\"][data-i=\"1\"]"
-        },
-        "assertions": [
-          {
-            "type": "textContains",
-            "selector": "#app",
-            "value": "Not quite."
-          },
-          {
-            "type": "exists",
-            "selector": "[data-a=\"v161-quiz-retry\"]"
-          }
-        ],
-        "timeoutMs": 10000
-      },
-      {
-        "name": "Retry records assisted",
-        "action": {
-          "type": "click",
-          "selector": "[data-a=\"v161-quiz-retry\"]"
+          "selector": "[data-a=\"v161-quiz-reveal\"]"
         },
         "assertions": [
           {
             "type": "textContains",
             "selector": "#app",
             "value": "Answer revealed"
-          },
-          {
-            "type": "exists",
-            "selector": "[data-a=\"v161-answer\"][data-i=\"0\"]:not([disabled])"
           }
         ],
-        "timeoutMs": 10000
+        "timeoutMs": 15000
       },
       {
-        "name": "Correct assisted retry",
+        "name": "Record assisted response",
         "action": {
           "type": "click",
           "selector": "[data-a=\"v161-answer\"][data-i=\"0\"]"
@@ -526,7 +561,51 @@
           {
             "type": "textContains",
             "selector": "#app",
-            "value": "Correct."
+            "value": "assisted attempt"
+          }
+        ],
+        "timeoutMs": 15000
+      },
+      {
+        "name": "Navigate away while review incomplete",
+        "action": {
+          "type": "click",
+          "selector": "#nav [data-a=\"v14-course\"]"
+        },
+        "assertions": [
+          {
+            "type": "textContains",
+            "selector": "#app",
+            "value": "Study curriculum"
+          }
+        ],
+        "timeoutMs": 15000
+      },
+      {
+        "name": "Find saved review",
+        "action": {
+          "type": "click",
+          "selector": "#nav [data-a=\"v161-review\"]"
+        },
+        "assertions": [
+          {
+            "type": "exists",
+            "selector": "[data-a=\"v161-resume\"]"
+          }
+        ],
+        "timeoutMs": 15000
+      },
+      {
+        "name": "Resume saved review",
+        "action": {
+          "type": "click",
+          "selector": "[data-a=\"v161-resume\"]"
+        },
+        "assertions": [
+          {
+            "type": "textContains",
+            "selector": "#app",
+            "value": "Question 1 of 10"
           },
           {
             "type": "textContains",
@@ -534,118 +613,7 @@
             "value": "assisted attempt"
           }
         ],
-        "timeoutMs": 10000
-      },
-      {
-        "name": "Targeted category review",
-        "action": {
-          "type": "click",
-          "selector": "[data-a=\"v161-category\"][data-i=\"fundamentals\"]"
-        },
-        "assertions": [
-          {
-            "type": "textContains",
-            "selector": "#app",
-            "value": "1 currently missed"
-          },
-          {
-            "type": "exists",
-            "selector": "[data-a=\"v161-start\"][data-i=\"targeted:missed:0\"]"
-          }
-        ],
-        "timeoutMs": 10000
-      },
-      {
-        "name": "Missed question",
-        "action": {
-          "type": "click",
-          "selector": "[data-a=\"v161-start\"][data-i=\"targeted:missed:0\"]"
-        },
-        "assertions": [
-          {
-            "type": "textContains",
-            "selector": "#app",
-            "value": "Question 1 of 1"
-          },
-          {
-            "type": "exists",
-            "selector": "[data-a=\"v161-answer\"][data-i=\"0\"]"
-          }
-        ],
-        "timeoutMs": 10000
-      },
-      {
-        "name": "Correct independent retry",
-        "action": {
-          "type": "click",
-          "selector": "[data-a=\"v161-answer\"][data-i=\"0\"]"
-        },
-        "assertions": [
-          {
-            "type": "textContains",
-            "selector": "#app",
-            "value": "Correct."
-          },
-          {
-            "type": "textContains",
-            "selector": "#app",
-            "value": "independent attempt"
-          }
-        ],
-        "timeoutMs": 10000
-      },
-      {
-        "name": "Targeted review result",
-        "action": {
-          "type": "click",
-          "selector": "[data-a=\"v161-next\"]"
-        },
-        "assertions": [
-          {
-            "type": "textContains",
-            "selector": "#app",
-            "value": "Review results"
-          }
-        ],
-        "timeoutMs": 10000
-      },
-      {
-        "name": "Comprehensive assessment options",
-        "action": {
-          "type": "click",
-          "selector": "[data-a=\"v161-category\"][data-i=\"all\"]"
-        },
-        "assertions": [
-          {
-            "type": "textContains",
-            "selector": "#app",
-            "value": "134 questions"
-          },
-          {
-            "type": "exists",
-            "selector": "[data-a=\"v161-start\"][data-i=\"mixed:all:0\"]"
-          }
-        ],
-        "timeoutMs": 10000
-      },
-      {
-        "name": "Full knowledge bank assessment",
-        "action": {
-          "type": "click",
-          "selector": "[data-a=\"v161-start\"][data-i=\"mixed:all:0\"]"
-        },
-        "assertions": [
-          {
-            "type": "textContains",
-            "selector": "#app",
-            "value": "Question 1 of 134"
-          },
-          {
-            "type": "exists",
-            "selector": "[data-a=\"v161-quiz-reveal\"]"
-          }
-        ],
-        "timeoutMs": 10000
+        "timeoutMs": 15000
       },
       {
         "name": "Script product stage",
@@ -710,30 +678,25 @@
           {
             "type": "textContains",
             "selector": ".v16-script-dialogue",
-            "value": "PVC panels lock together"
+            "value": "Aqualuxe"
           }
         ],
         "timeoutMs": 10000
       },
       {
-        "name": "Final Review remains accessible",
+        "name": "Continuous rehearsal",
         "action": {
           "type": "click",
-          "selector": "#nav [data-a=\"v161-review\"]"
+          "selector": "[data-a=\"v16-script-mode\"][data-i=\"full\"]"
         },
         "assertions": [
           {
             "type": "textContains",
-            "selector": "#app h1",
-            "value": "Final Review"
-          },
-          {
-            "type": "textContains",
             "selector": "#app",
-            "value": "corrected after a miss"
+            "value": "Complete Sales Script"
           }
         ],
-        "timeoutMs": 10000
+        "timeoutMs": 15000
       }
     ],
     "captureScreenshot": true

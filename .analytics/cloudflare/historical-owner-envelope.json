@@ -1,9 +1,9 @@
 {
   "schema": "DGB_HISTORICAL_OWNER_ENVELOPE_V1",
-  "generatedAt": "2026-12-11T06:42:50Z",
+  "generatedAt": "2026-12-11T07:30:42Z",
   "window": {
-    "start": "2026-09-12T06:42:50Z",
-    "end": "2026-12-11T06:42:50Z"
+    "start": "2026-09-12T07:30:42Z",
+    "end": "2026-12-11T07:30:42Z"
   },
   "knownOwnerFootprint": {
     "country": "US",
@@ -17,26 +17,22 @@
   },
   "interpretation": "Upper bound only: traffic outside this intersection is definitely not from the three known owner devices; traffic inside remains owner-compatible, not owner-proven.",
   "candidate": {
-    "pageLoads": 1500,
+    "pageLoads": 1450,
     "visits": 480,
     "byDevice": {
       "tablet": {
-        "pageLoads": 1500,
+        "pageLoads": 1450,
         "visits": 480
       }
     },
     "byPath": {
       "/showroom/globe/h-earth/awards/": {
-        "pageLoads": 240,
+        "pageLoads": 200,
         "visits": 0
       },
       "/": {
         "pageLoads": 180,
         "visits": 160
-      },
-      "/build/": {
-        "pageLoads": 10,
-        "visits": 0
       },
       "/campaigns/consider-the-energy/": {
         "pageLoads": 200,
@@ -133,7 +129,7 @@
     },
     "byReferer": {
       "diamondgatebridge.com": {
-        "pageLoads": 1020,
+        "pageLoads": 970,
         "visits": 0
       },
       "www.google.com": {

@@ -1,9 +1,9 @@
 {
   "schema": "DGB_CLOUDFLARE_RUM_COMPOSITION_V2",
-  "generatedAt": "2026-12-11T06:42:50Z",
+  "generatedAt": "2026-12-11T07:30:42Z",
   "window": {
-    "start": "2026-11-11T06:42:50Z",
-    "end": "2026-12-11T06:42:50Z"
+    "start": "2026-11-11T07:30:42Z",
+    "end": "2026-12-11T07:30:42Z"
   },
   "dimensions": {
     "requestPath": [
@@ -91,8 +91,8 @@
     "refererHost": [
       {
         "value": "(none)",
-        "pageLoads": 870,
-        "visits": 870
+        "pageLoads": 920,
+        "visits": 920
       },
       {
         "value": "diamondgatebridge.com",
@@ -113,8 +113,8 @@
     "countryName": [
       {
         "value": "US",
-        "pageLoads": 1022,
-        "visits": 912
+        "pageLoads": 1042,
+        "visits": 932
       },
       {
         "value": "CN",
@@ -157,13 +157,13 @@
       },
       {
         "value": "Chrome",
-        "pageLoads": 161,
-        "visits": 151
+        "pageLoads": 151,
+        "visits": 141
       },
       {
         "value": "Edge",
-        "pageLoads": 84,
-        "visits": 44
+        "pageLoads": 104,
+        "visits": 54
       },
       {
         "value": "Firefox",
@@ -194,8 +194,8 @@
     "userAgentOS": [
       {
         "value": "Linux",
-        "pageLoads": 805,
-        "visits": 785
+        "pageLoads": 785,
+        "visits": 765
       },
       {
         "value": "Windows",
@@ -238,8 +238,8 @@
     "navigationType": [
       {
         "value": "navigate",
-        "pageLoads": 962,
-        "visits": 942
+        "pageLoads": 982,
+        "visits": 962
       },
       {
         "value": "routing-apis",
@@ -250,8 +250,8 @@
     "deliveryType": [
       {
         "value": "unknown",
-        "pageLoads": 1021,
-        "visits": 911
+        "pageLoads": 1071,
+        "visits": 961
       },
       {
         "value": "navigational-prefetch",
@@ -262,8 +262,8 @@
     "requestHost": [
       {
         "value": "diamondgatebridge.com",
-        "pageLoads": 1092,
-        "visits": 992
+        "pageLoads": 1072,
+        "visits": 962
       }
     ],
     "siteTag": [

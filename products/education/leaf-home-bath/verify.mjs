@@ -2,7 +2,7 @@ import fs from 'node:fs';
 import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
 const raw=fs.readFileSync(new URL('./index.html',import.meta.url));
-assert.equal(createHash('sha256').update(raw).digest('hex'),'e8fd70f33b2e1ef8d5300f0570be9bc8b8c6e80f2ffc73ec5f079372d5af6e60');
+assert.equal(createHash('sha256').update(raw).digest('hex'),'80c6fe4834695d77f4aecbdacd1bd320a04b7aa89b21bef747087cd447b4fc1b');
 const html=raw.toString('utf8');
 const d=JSON.parse(html.match(/<script type="application\/json" id="data">([\s\S]*?)<\/script>/)[1]);
 assert.equal(d.schema,'LHB_STUDIO_PUBLIC_V9');assert.equal(d.sourceUrl,'');assert.equal(d.assembly.length,7);
@@ -190,3 +190,7 @@ assert.ok(html.includes('V162_QUICK_REFERENCE_NOTES[l.id]'));
 console.log('PASS public semantic class separation, 70 authored spoken rows, all 47 lessons, 12 product presentations and 47 quick references; private exact-source qualification is separate.');
 
 assert.ok(lessons.every(l=>!internalSpeech.test(l[1])&&!internalSpeech.test(l[2])&&!internalSpeech.test(l[4])),'direct lab instruction and authored speech');
+
+assert.ok(html.includes(".v16-authored,.v152-authored{font-style:normal;color:#ffeb72;line-height:1.65;background:#292519;border-left:3px solid #e3c64c;padding:12px 14px;margin:10px 0;border-radius:5px;font-weight:500;overflow-wrap:anywhere}.v16-authored strong,.v152-authored strong{color:inherit;font-weight:750}.v16-reference{color:var(--muted);font-style:normal;font-size:.9rem}.v152-transition summary,.v152-recap summary,.v152-dialogue summary{color:#ffeb72}"),'high-contrast authored speech visual hierarchy');
+const lum3593=hex=>{const rgb=hex.match(/../g).map(x=>parseInt(x,16)/255).map(x=>x<=0.04045?x/12.92:((x+0.055)/1.055)**2.4);return 0.2126*rgb[0]+0.7152*rgb[1]+0.0722*rgb[2]};
+assert.ok((lum3593('ffeb72')+0.05)/(lum3593('292519')+0.05)>=10,'authored rehearsal contrast at least 10:1');

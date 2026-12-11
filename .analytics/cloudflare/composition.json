@@ -1,16 +1,16 @@
 {
   "schema": "DGB_CLOUDFLARE_RUM_COMPOSITION_V2",
-  "generatedAt": "2026-12-11T10:29:55Z",
+  "generatedAt": "2026-12-11T11:27:41Z",
   "window": {
-    "start": "2026-11-11T10:29:55Z",
-    "end": "2026-12-11T10:29:55Z"
+    "start": "2026-11-11T11:27:41Z",
+    "end": "2026-12-11T11:27:41Z"
   },
   "dimensions": {
     "requestPath": [
       {
         "value": "/analytics/",
-        "pageLoads": 642,
-        "visits": 642
+        "pageLoads": 622,
+        "visits": 622
       },
       {
         "value": "/showroom/globe/h-earth/",
@@ -24,8 +24,8 @@
       },
       {
         "value": "/",
-        "pageLoads": 56,
-        "visits": 56
+        "pageLoads": 46,
+        "visits": 46
       },
       {
         "value": "/products/education/leaf-home-bath/",
@@ -58,11 +58,6 @@
         "visits": 10
       },
       {
-        "value": "/laws/",
-        "pageLoads": 10,
-        "visits": 10
-      },
-      {
         "value": "/nine-summits/universe/",
         "pageLoads": 10,
         "visits": 10
@@ -91,18 +86,18 @@
     "refererHost": [
       {
         "value": "(none)",
-        "pageLoads": 919,
-        "visits": 919
+        "pageLoads": 899,
+        "visits": 899
       },
       {
         "value": "diamondgatebridge.com",
-        "pageLoads": 190,
+        "pageLoads": 110,
         "visits": 0
       },
       {
         "value": "bing.com",
-        "pageLoads": 30,
-        "visits": 30
+        "pageLoads": 40,
+        "visits": 40
       },
       {
         "value": "www.google.com",
@@ -113,8 +108,8 @@
     "countryName": [
       {
         "value": "US",
-        "pageLoads": 1040,
-        "visits": 930
+        "pageLoads": 1020,
+        "visits": 910
       },
       {
         "value": "CN",
@@ -152,8 +147,8 @@
     "userAgentBrowser": [
       {
         "value": "ChromeHeadless",
-        "pageLoads": 714,
-        "visits": 694
+        "pageLoads": 674,
+        "visits": 654
       },
       {
         "value": "Chrome",
@@ -269,8 +264,8 @@
     "siteTag": [
       {
         "value": "2599e14d0b404cc095e40d92300679b7",
-        "pageLoads": 1071,
-        "visits": 961
+        "pageLoads": 1046,
+        "visits": 936
       }
     ]
   }

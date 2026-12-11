@@ -12,7 +12,7 @@
       ],
       "excludes": [
         "drive.google.com",
-        "Personal training studio \u00b7 v8 \u2014 Integrated edition"
+        "Personal training studio · v8 — Integrated edition"
       ]
     }
   ],
@@ -68,7 +68,17 @@
           {
             "type": "exists",
             "selector": ".v10-outline [data-a=\"v10-course-module\"][data-i=\"5\"]"
-          },
+          }
+        ],
+        "timeoutMs": 10000
+      },
+      {
+        "name": "Confirm remaining course module on independent course",
+        "action": {
+          "type": "click",
+          "selector": "#nav [data-a=\"v10-home\"]"
+        },
+        "assertions": [
           {
             "type": "exists",
             "selector": ".v10-outline [data-a=\"v10-course-module\"][data-i=\"6\"]"

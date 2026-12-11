@@ -1,9 +1,9 @@
 {
   "schema": "DGB_HISTORICAL_OWNER_ENVELOPE_V1",
-  "generatedAt": "2026-12-11T21:25:30Z",
+  "generatedAt": "2026-12-11T22:27:18Z",
   "window": {
-    "start": "2026-09-12T21:25:30Z",
-    "end": "2026-12-11T21:25:30Z"
+    "start": "2026-09-12T22:27:18Z",
+    "end": "2026-12-11T22:27:18Z"
   },
   "knownOwnerFootprint": {
     "country": "US",
@@ -58,16 +58,16 @@
         "pageLoads": 40,
         "visits": 30
       },
+      "/products/on-your-side-ai/": {
+        "pageLoads": 30,
+        "visits": 0
+      },
       "/products/": {
         "pageLoads": 30,
         "visits": 10
       },
       "/evidence/": {
         "pageLoads": 10,
-        "visits": 0
-      },
-      "/products/on-your-side-ai/": {
-        "pageLoads": 30,
         "visits": 0
       },
       "/products/archcoin/receivable/": {

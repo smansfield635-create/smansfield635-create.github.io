@@ -1,9 +1,9 @@
 {
   "schema": "DGB_PUBLIC_ANALYTICS_V1",
-  "generatedAt": "2026-12-11T21:25:30Z",
+  "generatedAt": "2026-12-11T22:27:18Z",
   "window30d": {
-    "start": "2026-11-11T21:25:30Z",
-    "end": "2026-12-11T21:25:30Z"
+    "start": "2026-11-11T22:27:18Z",
+    "end": "2026-12-11T22:27:18Z"
   },
   "daily": [
     {
@@ -60,7 +60,7 @@
     },
     {
       "date": "2026-11-25",
-      "pageLoads": 10
+      "pageLoads": 40
     },
     {
       "date": "2026-11-26",
@@ -80,7 +80,7 @@
     },
     {
       "date": "2026-11-30",
-      "pageLoads": 70
+      "pageLoads": 60
     },
     {
       "date": "2026-12-01",
@@ -92,7 +92,7 @@
     },
     {
       "date": "2026-12-03",
-      "pageLoads": 53
+      "pageLoads": 52
     },
     {
       "date": "2026-12-04",
@@ -124,19 +124,19 @@
     },
     {
       "date": "2026-12-11",
-      "pageLoads": 89
+      "pageLoads": 92
     }
   ],
   "summary": {
-    "pageLoads": 1123,
-    "botPageLoads": 780,
-    "nonBotPageLoads": 343
+    "pageLoads": 1105,
+    "botPageLoads": 771,
+    "nonBotPageLoads": 334
   },
   "referrers": [
     {
       "host": "(none)",
-      "pageLoads": 1039,
-      "visits": 1039
+      "pageLoads": 981,
+      "visits": 981
     },
     {
       "host": "diamondgatebridge.com",
@@ -162,13 +162,13 @@
   "topPages": [
     {
       "path": "/analytics/",
-      "pageLoads": 651,
-      "visits": 651
+      "pageLoads": 641,
+      "visits": 641
     },
     {
       "path": "/showroom/globe/h-earth/",
-      "pageLoads": 122,
-      "visits": 52
+      "pageLoads": 132,
+      "visits": 62
     },
     {
       "path": "/nine-summits/generosity-harvest/",
@@ -177,13 +177,13 @@
     },
     {
       "path": "/products/education/leaf-home-bath/",
-      "pageLoads": 71,
-      "visits": 71
+      "pageLoads": 73,
+      "visits": 73
     },
     {
       "path": "/",
-      "pageLoads": 66,
-      "visits": 66
+      "pageLoads": 56,
+      "visits": 56
     },
     {
       "path": "/explore/",
@@ -191,14 +191,14 @@
       "visits": 21
     },
     {
-      "path": "/governance-bridge/governance/",
-      "pageLoads": 10,
-      "visits": 10
+      "path": "/graphics-engine/sculpt-lab/**",
+      "pageLoads": 20,
+      "visits": 20
     },
     {
-      "path": "/research/industry-context/",
-      "pageLoads": 10,
-      "visits": 10
+      "path": "/graphics-engine/sculpt-lab/",
+      "pageLoads": 20,
+      "visits": 20
     }
   ],
   "ownerMeasurement": {

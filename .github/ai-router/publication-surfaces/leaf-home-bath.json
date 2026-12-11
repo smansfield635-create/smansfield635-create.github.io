@@ -504,7 +504,7 @@
         "timeoutMs": 10000
       },
       {
-        "name": "Fundamentals topic assessment",
+        "name": "Fundamentals complete ten-question topic assessment",
         "action": {
           "type": "click",
           "selector": "[data-a=\"v161-category\"][data-i=\"fundamentals\"]"
@@ -512,7 +512,7 @@
         "assertions": [
           {
             "type": "exists",
-            "selector": "[data-a=\"v161-start\"][data-i=\"topic:all:10\"]"
+            "selector": "[data-a=\"v161-start\"][data-i=\"topic:all:0\"]"
           }
         ],
         "timeoutMs": 10000
@@ -521,7 +521,7 @@
         "name": "Start manageable assessment",
         "action": {
           "type": "click",
-          "selector": "[data-a=\"v161-start\"][data-i=\"topic:all:10\"]"
+          "selector": "[data-a=\"v161-start\"][data-i=\"topic:all:0\"]"
         },
         "assertions": [
           {

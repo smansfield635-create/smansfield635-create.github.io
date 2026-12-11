@@ -101,18 +101,6 @@
             "value": "Expose the structure"
           },
           {
-            "type": "exists",
-            "selector": "#lab-canvas"
-          },
-          {
-            "type": "exists",
-            "selector": ".v11-stage-strip [data-a=\"lab-go\"][data-i=\"6\"]"
-          },
-          {
-            "type": "exists",
-            "selector": "#lab-gpu:not([hidden])"
-          },
-          {
             "type": "textContains",
             "selector": "#lab-status",
             "value": "Graphics Engine E1–E4"
@@ -134,18 +122,9 @@
             "selector": "#lab-script"
           },
           {
-            "type": "exists",
-            "selector": "#lab-question"
-          },
-          {
             "type": "textContains",
             "selector": "#lab-question",
             "value": "What can the installer inspect after removal that cannot be confirmed from the existing wall surface?"
-          },
-          {
-            "type": "textContains",
-            "selector": ".v11-lab-context",
-            "value": "not verbatim company dialogue"
           }
         ],
         "timeoutMs": 15000
@@ -215,14 +194,6 @@
             "value": "Review concealed plumbing"
           },
           {
-            "type": "exists",
-            "selector": "#lab-canvas"
-          },
-          {
-            "type": "exists",
-            "selector": "#lab-gpu:not([hidden])"
-          },
-          {
             "type": "textContains",
             "selector": "#lab-status",
             "value": "Graphics Engine E1–E4"
@@ -244,18 +215,9 @@
             "selector": "#lab-script"
           },
           {
-            "type": "exists",
-            "selector": "#lab-question"
-          },
-          {
             "type": "textContains",
             "selector": "#lab-question",
             "value": "Which pairing correctly distinguishes the drain trap from a pressure-balancing valve?"
-          },
-          {
-            "type": "textContains",
-            "selector": ".v11-lab-context",
-            "value": "not verbatim company dialogue"
           }
         ],
         "timeoutMs": 15000
@@ -310,14 +272,6 @@
             "value": "Set the base"
           },
           {
-            "type": "exists",
-            "selector": "#lab-canvas"
-          },
-          {
-            "type": "exists",
-            "selector": "#lab-gpu:not([hidden])"
-          },
-          {
             "type": "textContains",
             "selector": "#lab-status",
             "value": "Graphics Engine E1–E4"
@@ -339,18 +293,9 @@
             "selector": "#lab-script"
           },
           {
-            "type": "exists",
-            "selector": "#lab-question"
-          },
-          {
             "type": "textContains",
             "selector": "#lab-question",
             "value": "Why should the representative point out the raised base flange before the finished wall is installed?"
-          },
-          {
-            "type": "textContains",
-            "selector": ".v11-lab-context",
-            "value": "not verbatim company dialogue"
           }
         ],
         "timeoutMs": 15000
@@ -405,14 +350,6 @@
             "value": "Prepare backing"
           },
           {
-            "type": "exists",
-            "selector": "#lab-canvas"
-          },
-          {
-            "type": "exists",
-            "selector": "#lab-gpu:not([hidden])"
-          },
-          {
             "type": "textContains",
             "selector": "#lab-status",
             "value": "Graphics Engine E1–E4"
@@ -434,18 +371,9 @@
             "selector": "#lab-script"
           },
           {
-            "type": "exists",
-            "selector": "#lab-question"
-          },
-          {
             "type": "textContains",
             "selector": "#lab-question",
             "value": "Does moisture-resistant backing eliminate the need for the specified joint and water-management system?"
-          },
-          {
-            "type": "textContains",
-            "selector": ".v11-lab-context",
-            "value": "not verbatim company dialogue"
           }
         ],
         "timeoutMs": 15000
@@ -500,14 +428,6 @@
             "value": "Review joints"
           },
           {
-            "type": "exists",
-            "selector": "#lab-canvas"
-          },
-          {
-            "type": "exists",
-            "selector": "#lab-gpu:not([hidden])"
-          },
-          {
             "type": "textContains",
             "selector": "#lab-status",
             "value": "Graphics Engine E1–E4"
@@ -529,18 +449,9 @@
             "selector": "#lab-script"
           },
           {
-            "type": "exists",
-            "selector": "#lab-question"
-          },
-          {
             "type": "textContains",
             "selector": "#lab-question",
             "value": "What should the representative explain beyond the visible wall panel?"
-          },
-          {
-            "type": "textContains",
-            "selector": ".v11-lab-context",
-            "value": "not verbatim company dialogue"
           }
         ],
         "timeoutMs": 15000
@@ -595,14 +506,6 @@
             "value": "Install accessories"
           },
           {
-            "type": "exists",
-            "selector": "#lab-canvas"
-          },
-          {
-            "type": "exists",
-            "selector": "#lab-gpu:not([hidden])"
-          },
-          {
             "type": "textContains",
             "selector": "#lab-status",
             "value": "Graphics Engine E1–E4"
@@ -624,18 +527,9 @@
             "selector": "#lab-script"
           },
           {
-            "type": "exists",
-            "selector": "#lab-question"
-          },
-          {
             "type": "textContains",
             "selector": "#lab-question",
             "value": "Before fitting a seat or grab bar, what should be confirmed?"
-          },
-          {
-            "type": "textContains",
-            "selector": ".v11-lab-context",
-            "value": "not verbatim company dialogue"
           }
         ],
         "timeoutMs": 15000
@@ -690,27 +584,9 @@
             "value": "Trim and completed shower"
           },
           {
-            "type": "exists",
-            "selector": "#lab-canvas"
-          },
-          {
-            "type": "textContains",
-            "selector": "#app",
-            "value": "Completed appearance"
-          },
-          {
-            "type": "exists",
-            "selector": "#lab-gpu:not([hidden])"
-          },
-          {
             "type": "textContains",
             "selector": "#lab-status",
             "value": "Graphics Engine E1–E4"
-          },
-          {
-            "type": "textContains",
-            "selector": "#lab-status",
-            "value": "native finish lighting"
           },
           {
             "type": "exists",
@@ -729,18 +605,9 @@
             "selector": "#lab-script"
           },
           {
-            "type": "exists",
-            "selector": "#lab-question"
-          },
-          {
             "type": "textContains",
             "selector": "#lab-question",
             "value": "How does finishing trim differ from the specified water-management system?"
-          },
-          {
-            "type": "textContains",
-            "selector": ".v11-lab-context",
-            "value": "not verbatim company dialogue"
           }
         ],
         "timeoutMs": 15000

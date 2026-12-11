@@ -1,9 +1,9 @@
 {
   "schema": "DGB_CLOUDFLARE_RUM_COMPOSITION_V2",
-  "generatedAt": "2026-12-11T07:30:42Z",
+  "generatedAt": "2026-12-11T08:32:57Z",
   "window": {
-    "start": "2026-11-11T07:30:42Z",
-    "end": "2026-12-11T07:30:42Z"
+    "start": "2026-11-11T08:32:57Z",
+    "end": "2026-12-11T08:32:57Z"
   },
   "dimensions": {
     "requestPath": [
@@ -34,8 +34,8 @@
       },
       {
         "value": "/explore/",
-        "pageLoads": 23,
-        "visits": 23
+        "pageLoads": 21,
+        "visits": 21
       },
       {
         "value": "/research/industry-context/",
@@ -91,8 +91,8 @@
     "refererHost": [
       {
         "value": "(none)",
-        "pageLoads": 920,
-        "visits": 920
+        "pageLoads": 918,
+        "visits": 918
       },
       {
         "value": "diamondgatebridge.com",
@@ -113,8 +113,8 @@
     "countryName": [
       {
         "value": "US",
-        "pageLoads": 1042,
-        "visits": 932
+        "pageLoads": 1040,
+        "visits": 930
       },
       {
         "value": "CN",
@@ -140,8 +140,8 @@
     "deviceType": [
       {
         "value": "desktop",
-        "pageLoads": 1016,
-        "visits": 906
+        "pageLoads": 1014,
+        "visits": 904
       },
       {
         "value": "mobile",
@@ -167,8 +167,8 @@
       },
       {
         "value": "Firefox",
-        "pageLoads": 46,
-        "visits": 16
+        "pageLoads": 44,
+        "visits": 14
       },
       {
         "value": "MobileSafari",
@@ -199,8 +199,8 @@
       },
       {
         "value": "Windows",
-        "pageLoads": 228,
-        "visits": 138
+        "pageLoads": 226,
+        "visits": 136
       },
       {
         "value": "iOS",
@@ -231,15 +231,15 @@
       },
       {
         "value": "0",
-        "pageLoads": 358,
-        "visits": 268
+        "pageLoads": 356,
+        "visits": 266
       }
     ],
     "navigationType": [
       {
         "value": "navigate",
-        "pageLoads": 982,
-        "visits": 962
+        "pageLoads": 980,
+        "visits": 960
       },
       {
         "value": "routing-apis",
@@ -250,8 +250,8 @@
     "deliveryType": [
       {
         "value": "unknown",
-        "pageLoads": 1071,
-        "visits": 961
+        "pageLoads": 1069,
+        "visits": 959
       },
       {
         "value": "navigational-prefetch",
@@ -262,15 +262,15 @@
     "requestHost": [
       {
         "value": "diamondgatebridge.com",
-        "pageLoads": 1072,
-        "visits": 962
+        "pageLoads": 1070,
+        "visits": 960
       }
     ],
     "siteTag": [
       {
         "value": "2599e14d0b404cc095e40d92300679b7",
-        "pageLoads": 1072,
-        "visits": 962
+        "pageLoads": 1070,
+        "visits": 960
       }
     ]
   }

@@ -1,9 +1,9 @@
 {
   "schema": "DGB_PUBLIC_ANALYTICS_V1",
-  "generatedAt": "2026-12-11T07:30:42Z",
+  "generatedAt": "2026-12-11T08:32:57Z",
   "window30d": {
-    "start": "2026-11-11T07:30:42Z",
-    "end": "2026-12-11T07:30:42Z"
+    "start": "2026-11-11T08:32:57Z",
+    "end": "2026-12-11T08:32:57Z"
   },
   "daily": [
     {
@@ -92,7 +92,7 @@
     },
     {
       "date": "2026-12-03",
-      "pageLoads": 23
+      "pageLoads": 20
     },
     {
       "date": "2026-12-04",
@@ -124,19 +124,19 @@
     },
     {
       "date": "2026-12-11",
-      "pageLoads": 28
+      "pageLoads": 29
     }
   ],
   "summary": {
-    "pageLoads": 1072,
+    "pageLoads": 1070,
     "botPageLoads": 714,
-    "nonBotPageLoads": 358
+    "nonBotPageLoads": 356
   },
   "referrers": [
     {
       "host": "(none)",
-      "pageLoads": 920,
-      "visits": 920
+      "pageLoads": 918,
+      "visits": 918
     },
     {
       "host": "diamondgatebridge.com",
@@ -182,8 +182,8 @@
     },
     {
       "path": "/explore/",
-      "pageLoads": 23,
-      "visits": 23
+      "pageLoads": 21,
+      "visits": 21
     },
     {
       "path": "/research/industry-context/",

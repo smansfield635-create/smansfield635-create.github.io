@@ -1,16 +1,16 @@
 {
   "schema": "DGB_CLOUDFLARE_RUM_COMPOSITION_V2",
-  "generatedAt": "2026-12-11T04:31:52Z",
+  "generatedAt": "2026-12-11T05:30:08Z",
   "window": {
-    "start": "2026-11-11T04:31:52Z",
-    "end": "2026-12-11T04:31:52Z"
+    "start": "2026-11-11T05:30:08Z",
+    "end": "2026-12-11T05:30:08Z"
   },
   "dimensions": {
     "requestPath": [
       {
         "value": "/analytics/",
-        "pageLoads": 642,
-        "visits": 642
+        "pageLoads": 662,
+        "visits": 662
       },
       {
         "value": "/showroom/globe/h-earth/",
@@ -91,8 +91,8 @@
     "refererHost": [
       {
         "value": "(none)",
-        "pageLoads": 920,
-        "visits": 920
+        "pageLoads": 910,
+        "visits": 910
       },
       {
         "value": "diamondgatebridge.com",
@@ -113,8 +113,8 @@
     "countryName": [
       {
         "value": "US",
-        "pageLoads": 1042,
-        "visits": 932
+        "pageLoads": 1052,
+        "visits": 942
       },
       {
         "value": "CN",
@@ -226,24 +226,24 @@
     "bot": [
       {
         "value": "1",
-        "pageLoads": 714,
-        "visits": 694
+        "pageLoads": 724,
+        "visits": 704
       },
       {
         "value": "0",
-        "pageLoads": 358,
-        "visits": 268
+        "pageLoads": 348,
+        "visits": 258
       }
     ],
     "navigationType": [
       {
         "value": "navigate",
-        "pageLoads": 982,
-        "visits": 962
+        "pageLoads": 1012,
+        "visits": 992
       },
       {
         "value": "routing-apis",
-        "pageLoads": 90,
+        "pageLoads": 80,
         "visits": 0
       }
     ],

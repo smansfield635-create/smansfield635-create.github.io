@@ -1,19 +1,23 @@
 {
   "schema": "PUBLICATION_SURFACE_VERIFICATION_v1",
   "surfaceId": "leaf-home-bath",
-  "description": "V15 seven-stage installation teaching and comprehension; unchanged V14 course and native geometry",
+  "description": "V15.1 source-specific installation instruction, homeowner presentation, visual reinforcement, assessment and recap; unchanged native geometry and course data",
   "checks": [
     {
       "path": "/products/education/leaf-home-bath/index.html",
       "includes": [
-        "V15 | Bath Remodeling Sales Academy",
-        "V15 · Public demonstration",
+        "V15.1 | Bath Remodeling Sales Academy",
+        "V15.1 · Public demonstration",
         "Interactive Installation Laboratory",
         "V14_PUBLIC_DATA",
         "Dedicated Close study",
         "native finish lighting",
         "not verbatim company dialogue",
-        "Comprehension check"
+        "Comprehension check",
+        "Triple Seal System",
+        "Posi-Temp",
+        "id=\"lab-transition\"",
+        "id=\"lab-selection-recap\""
       ],
       "excludes": [
         "drive.google.com",
@@ -47,7 +51,7 @@
           {
             "type": "textContains",
             "selector": "header .brand .eyebrow",
-            "value": "V15"
+            "value": "V15.1"
           },
           {
             "type": "textContains",
@@ -98,7 +102,7 @@
           {
             "type": "textContains",
             "selector": ".v11-lab-context h2",
-            "value": "Expose the structure"
+            "value": "Demolition — down to the studs"
           },
           {
             "type": "textContains",
@@ -106,12 +110,13 @@
             "value": "Graphics Engine E1–E4"
           },
           {
-            "type": "exists",
-            "selector": "#lab-what"
+            "type": "textContains",
+            "selector": "#lab-what",
+            "value": "drop cloths"
           },
           {
             "type": "exists",
-            "selector": "#lab-why"
+            "selector": "#lab-transition"
           },
           {
             "type": "exists",
@@ -124,7 +129,7 @@
           {
             "type": "textContains",
             "selector": "#lab-question",
-            "value": "What can the installer inspect after removal that cannot be confirmed from the existing wall surface?"
+            "value": "After placing drop cloths, what must happen before the new base or wall system is installed?"
           }
         ],
         "timeoutMs": 15000
@@ -191,7 +196,7 @@
           {
             "type": "textContains",
             "selector": ".v11-lab-context h2",
-            "value": "Review concealed plumbing"
+            "value": "Plumbing — P-trap, PEX and Posi-Temp"
           },
           {
             "type": "textContains",
@@ -199,8 +204,9 @@
             "value": "Graphics Engine E1–E4"
           },
           {
-            "type": "exists",
-            "selector": "#lab-what"
+            "type": "textContains",
+            "selector": "#lab-what",
+            "value": "Posi-Temp"
           },
           {
             "type": "exists",
@@ -217,7 +223,7 @@
           {
             "type": "textContains",
             "selector": "#lab-question",
-            "value": "Which pairing correctly distinguishes the drain trap from a pressure-balancing valve?"
+            "value": "For a tub-to-shower conversion, which set of plumbing replacements matches the manual?"
           }
         ],
         "timeoutMs": 15000
@@ -269,7 +275,7 @@
           {
             "type": "textContains",
             "selector": ".v11-lab-context h2",
-            "value": "Set the base"
+            "value": "Base — pan or tub and flange"
           },
           {
             "type": "textContains",
@@ -277,8 +283,9 @@
             "value": "Graphics Engine E1–E4"
           },
           {
-            "type": "exists",
-            "selector": "#lab-what"
+            "type": "textContains",
+            "selector": "#lab-what",
+            "value": "flange"
           },
           {
             "type": "exists",
@@ -295,7 +302,7 @@
           {
             "type": "textContains",
             "selector": "#lab-question",
-            "value": "Why should the representative point out the raised base flange before the finished wall is installed?"
+            "value": "Where does the new pan or tub flange sit, and why does the representative explain it?"
           }
         ],
         "timeoutMs": 15000
@@ -347,7 +354,7 @@
           {
             "type": "textContains",
             "selector": ".v11-lab-context h2",
-            "value": "Prepare backing"
+            "value": "Green board — bathroom drywall"
           },
           {
             "type": "textContains",
@@ -355,8 +362,9 @@
             "value": "Graphics Engine E1–E4"
           },
           {
-            "type": "exists",
-            "selector": "#lab-what"
+            "type": "textContains",
+            "selector": "#lab-what",
+            "value": "green board"
           },
           {
             "type": "exists",
@@ -373,7 +381,7 @@
           {
             "type": "textContains",
             "selector": "#lab-question",
-            "value": "Does moisture-resistant backing eliminate the need for the specified joint and water-management system?"
+            "value": "What is green board, and when is it installed?"
           }
         ],
         "timeoutMs": 15000
@@ -425,7 +433,7 @@
           {
             "type": "textContains",
             "selector": ".v11-lab-context h2",
-            "value": "Review joints"
+            "value": "Triple Seal System — acrylic corner protection"
           },
           {
             "type": "textContains",
@@ -433,8 +441,9 @@
             "value": "Graphics Engine E1–E4"
           },
           {
-            "type": "exists",
-            "selector": "#lab-what"
+            "type": "textContains",
+            "selector": "#lab-what",
+            "value": "acrylic corner piece"
           },
           {
             "type": "exists",
@@ -451,7 +460,7 @@
           {
             "type": "textContains",
             "selector": "#lab-question",
-            "value": "What should the representative explain beyond the visible wall panel?"
+            "value": "What is the correct Triple Seal System sequence after green board?"
           }
         ],
         "timeoutMs": 15000
@@ -503,7 +512,7 @@
           {
             "type": "textContains",
             "selector": ".v11-lab-context h2",
-            "value": "Install accessories"
+            "value": "Accessories — confirm the customer's choices"
           },
           {
             "type": "textContains",
@@ -511,8 +520,9 @@
             "value": "Graphics Engine E1–E4"
           },
           {
-            "type": "exists",
-            "selector": "#lab-what"
+            "type": "textContains",
+            "selector": "#lab-what",
+            "value": "doors or curtain rod"
           },
           {
             "type": "exists",
@@ -529,7 +539,7 @@
           {
             "type": "textContains",
             "selector": "#lab-question",
-            "value": "Before fitting a seat or grab bar, what should be confirmed?"
+            "value": "What should the representative confirm when explaining accessory installation?"
           }
         ],
         "timeoutMs": 15000
@@ -581,7 +591,7 @@
           {
             "type": "textContains",
             "selector": ".v11-lab-context h2",
-            "value": "Trim and completed shower"
+            "value": "Trim — flush-wall or wraparound corner"
           },
           {
             "type": "textContains",
@@ -589,12 +599,13 @@
             "value": "Graphics Engine E1–E4"
           },
           {
-            "type": "exists",
-            "selector": "#lab-what"
+            "type": "textContains",
+            "selector": "#lab-what",
+            "value": "wraparound corner trim"
           },
           {
             "type": "exists",
-            "selector": "#lab-why"
+            "selector": "#lab-selection-recap"
           },
           {
             "type": "exists",
@@ -607,7 +618,7 @@
           {
             "type": "textContains",
             "selector": "#lab-question",
-            "value": "How does finishing trim differ from the specified water-management system?"
+            "value": "Which trim is appropriate at a flat wall termination versus an existing outside corner?"
           }
         ],
         "timeoutMs": 15000

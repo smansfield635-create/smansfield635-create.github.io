@@ -1,0 +1,14 @@
+{
+  "schema": "AI_ENTRY_WORKFLOW_DISPATCH_RECEIPT_v1",
+  "result": "WORKFLOW_DISPATCH_FAILED",
+  "requestId": "leaf-home-bath-v15-gen3586-deploy",
+  "capabilityId": "PAGES_EXACT_HEAD_DEPLOY",
+  "repository": "smansfield635-create/smansfield635-create.github.io",
+  "transportPullRequest": 7829,
+  "requestBranch": "ai-dispatch-request-leaf-home-bath-v15-gen3586-deploy",
+  "requestCommit": "36829a420a3737443e0b4b356127d1a3bfb8e4cb",
+  "currentMainSha": "4775f8116eea896bb3f1f92f17a1580c13b3e6b2",
+  "bridgeRunId": "48823276001",
+  "error": "Input may not be user supplied: target_sha",
+  "failedAt": "2026-12-11T16:17:53.304Z"
+}

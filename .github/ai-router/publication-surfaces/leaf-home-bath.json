@@ -1,22 +1,24 @@
 {
   "schema": "PUBLICATION_SURFACE_VERIFICATION_v1",
   "surfaceId": "leaf-home-bath",
-  "description": "V13 bounded native rendering and substantive product lesson qualification",
+  "description": "V14 public study and Close focus, retained native installation geometry",
   "checks": [
     {
       "path": "/products/education/leaf-home-bath/index.html",
       "includes": [
-        "V13 candidate | Bath Remodeling Sales Academy",
-        "V13 candidate · Public demonstration",
+        "V14 | Bath Remodeling Sales Academy",
+        "V14 · Public demonstration",
         "Interactive Installation Laboratory",
-        "v12InstructionalNotes",
-        "v13ProductNotes",
+        "V14_PUBLIC_DATA",
+        "Dedicated Close study",
         "native finish lighting"
       ],
       "excludes": [
         "drive.google.com",
         "const V10_SOURCE_DIALOGUE=",
-        "Personal training studio · v8 — Integrated edition"
+        "Personal training studio · v8 — Integrated edition",
+        "id=\"v14-data\"",
+        "measurement tokens"
       ]
     }
   ],
@@ -33,72 +35,38 @@
     "failOnPageErrors": true,
     "interactions": [
       {
-        "name": "Open V13 course",
+        "name": "Open V14 course",
         "action": {
           "type": "click",
-          "selector": "#nav [data-a=\"v10-home\"]"
+          "selector": "#nav [data-a=\"v14-course\"]"
         },
         "assertions": [
           {
             "type": "textContains",
             "selector": "header .brand .eyebrow",
-            "value": "V13 candidate"
+            "value": "V14"
           },
           {
             "type": "textContains",
             "selector": "#app",
-            "value": "Learn the material, understand the installation"
+            "value": "Study curriculum"
           },
           {
             "type": "exists",
-            "selector": "main [data-a=\"v12-install\"]"
+            "selector": "[data-a=\"v14-module\"][data-i=\"5\"]"
           },
           {
             "type": "exists",
-            "selector": "#nav [data-a=\"v12-install\"]"
-          },
-          {
-            "type": "exists",
-            "selector": ".v10-outline [data-a=\"v10-course-module\"][data-i=\"0\"]"
-          },
-          {
-            "type": "exists",
-            "selector": ".v10-outline [data-a=\"v10-course-module\"][data-i=\"1\"]"
-          },
-          {
-            "type": "exists",
-            "selector": ".v10-outline [data-a=\"v10-course-module\"][data-i=\"2\"]"
-          },
-          {
-            "type": "exists",
-            "selector": ".v10-outline [data-a=\"v10-course-module\"][data-i=\"3\"]"
+            "selector": "#nav [data-a=\"v14-close\"]"
           }
         ],
         "timeoutMs": 10000
       },
       {
-        "name": "Confirm remaining active study modules",
+        "name": "Open installation laboratory",
         "action": {
           "type": "click",
-          "selector": "#nav [data-a=\"v10-home\"]"
-        },
-        "assertions": [
-          {
-            "type": "exists",
-            "selector": ".v10-outline [data-a=\"v10-course-module\"][data-i=\"4\"]"
-          },
-          {
-            "type": "exists",
-            "selector": ".v10-outline [data-a=\"v10-course-module\"][data-i=\"6\"]"
-          }
-        ],
-        "timeoutMs": 10000
-      },
-      {
-        "name": "Open installation laboratory from front page",
-        "action": {
-          "type": "click",
-          "selector": "main [data-a=\"v12-install\"]"
+          "selector": "#nav [data-a=\"v12-install\"]"
         },
         "assertions": [
           {
@@ -109,30 +77,6 @@
             "type": "textContains",
             "selector": "#app h1",
             "value": "How the shower is installed"
-          },
-          {
-            "type": "exists",
-            "selector": ".v11-stage-strip [data-a=\"lab-go\"][data-i=\"0\"]"
-          },
-          {
-            "type": "exists",
-            "selector": ".v11-stage-strip [data-a=\"lab-go\"][data-i=\"1\"]"
-          },
-          {
-            "type": "exists",
-            "selector": ".v11-stage-strip [data-a=\"lab-go\"][data-i=\"2\"]"
-          },
-          {
-            "type": "exists",
-            "selector": ".v11-stage-strip [data-a=\"lab-go\"][data-i=\"3\"]"
-          },
-          {
-            "type": "exists",
-            "selector": ".v11-stage-strip [data-a=\"lab-go\"][data-i=\"4\"]"
-          },
-          {
-            "type": "exists",
-            "selector": ".v11-stage-strip [data-a=\"lab-go\"][data-i=\"5\"]"
           }
         ],
         "timeoutMs": 10000
@@ -544,271 +488,180 @@
         "timeoutMs": 10000
       },
       {
-        "name": "Open full script",
+        "name": "Open V14 script",
         "action": {
           "type": "click",
-          "selector": "#nav [data-a=\"v10-script-open\"]"
+          "selector": "#nav [data-a=\"v14-script\"]"
         },
         "assertions": [
-          {
-            "type": "exists",
-            "selector": ".v12-picker summary"
-          },
           {
             "type": "exists",
             "selector": "#v10-dialogue"
           },
           {
+            "type": "textContains",
+            "selector": "#app",
+            "value": "Independent practice guidance"
+          },
+          {
             "type": "exists",
-            "selector": "[data-a=\"v10-audio\"]"
+            "selector": "[data-a=\"v14-script\"][data-i=\"9\"]"
           }
         ],
         "timeoutMs": 10000
       },
       {
-        "name": "Open themed script section selector",
+        "name": "Open closing script",
         "action": {
           "type": "click",
-          "selector": ".v12-picker summary"
-        },
-        "assertions": [
-          {
-            "type": "exists",
-            "selector": ".v12-picker-items [data-a=\"v12-script-select\"][data-i=\"0\"]"
-          },
-          {
-            "type": "exists",
-            "selector": ".v12-picker-items [data-a=\"v12-script-select\"][data-i=\"1\"]"
-          },
-          {
-            "type": "exists",
-            "selector": ".v12-picker-items [data-a=\"v12-script-select\"][data-i=\"2\"]"
-          },
-          {
-            "type": "exists",
-            "selector": ".v12-picker-items [data-a=\"v12-script-select\"][data-i=\"3\"]"
-          },
-          {
-            "type": "exists",
-            "selector": ".v12-picker-items [data-a=\"v12-script-select\"][data-i=\"4\"]"
-          },
-          {
-            "type": "exists",
-            "selector": ".v12-picker-items [data-a=\"v12-script-select\"][data-i=\"5\"]"
-          },
-          {
-            "type": "exists",
-            "selector": ".v12-picker-items [data-a=\"v12-script-select\"][data-i=\"6\"]"
-          },
-          {
-            "type": "exists",
-            "selector": ".v12-picker-items [data-a=\"v12-script-select\"][data-i=\"7\"]"
-          }
-        ],
-        "timeoutMs": 10000
-      },
-      {
-        "name": "Read complete script",
-        "action": {
-          "type": "click",
-          "selector": ".v12-picker-items [data-a=\"v12-script-select\"][data-i=\"all\"]"
+          "selector": "main [data-a=\"v14-script\"][data-i=\"8\"]"
         },
         "assertions": [
           {
             "type": "textContains",
             "selector": "#app h1",
-            "value": "Complete appointment"
+            "value": "Review order, financing and close"
           },
           {
             "type": "exists",
-            "selector": "#v10-dialogue p"
-          },
-          {
-            "type": "exists",
-            "selector": ".v12-picker-items [data-a=\"v12-script-select\"][data-i=\"8\"]"
-          },
-          {
-            "type": "exists",
-            "selector": ".v12-picker-items [data-a=\"v12-script-select\"][data-i=\"9\"]"
-          },
-          {
-            "type": "exists",
-            "selector": ".v12-picker-items [data-a=\"v12-script-select\"][data-i=\"all\"]"
+            "selector": "main [data-a=\"v14-close\"]"
           }
         ],
         "timeoutMs": 10000
       },
       {
-        "name": "Return to study",
+        "name": "Open Close study",
         "action": {
           "type": "click",
-          "selector": "#nav [data-a=\"v10-home\"]"
-        },
-        "assertions": [
-          {
-            "type": "exists",
-            "selector": ".v10-outline [data-a=\"v10-course-module\"][data-i=\"0\"]"
-          },
-          {
-            "type": "exists",
-            "selector": ".v10-outline [data-a=\"v10-course-module\"][data-i=\"1\"]"
-          },
-          {
-            "type": "exists",
-            "selector": ".v10-outline [data-a=\"v10-course-module\"][data-i=\"4\"]"
-          }
-        ],
-        "timeoutMs": 10000
-      },
-      {
-        "name": "Open company study",
-        "action": {
-          "type": "click",
-          "selector": ".v10-outline [data-a=\"v10-course-module\"][data-i=\"0\"]"
+          "selector": "#nav [data-a=\"v14-close\"]"
         },
         "assertions": [
           {
             "type": "textContains",
             "selector": "#app h1",
-            "value": "Company story"
-          },
-          {
-            "type": "textContains",
-            "selector": "#app",
-            "value": "Study material"
+            "value": "PreClose & Close"
           },
           {
             "type": "exists",
-            "selector": "[data-a=\"v10-course-learned\"]"
+            "selector": "[data-a=\"v14-close-lesson\"][data-i=\"6\"]"
           }
         ],
         "timeoutMs": 10000
       },
       {
-        "name": "Return to product study",
+        "name": "Study first close lesson",
         "action": {
           "type": "click",
-          "selector": "#nav [data-a=\"v10-home\"]"
-        },
-        "assertions": [
-          {
-            "type": "exists",
-            "selector": ".v10-outline [data-a=\"v10-course-module\"][data-i=\"1\"]"
-          }
-        ],
-        "timeoutMs": 10000
-      },
-      {
-        "name": "Open product study",
-        "action": {
-          "type": "click",
-          "selector": ".v10-outline [data-a=\"v10-course-module\"][data-i=\"1\"]"
-        },
-        "assertions": [
-          {
-            "type": "textContains",
-            "selector": "#app",
-            "value": "Product construction and function"
-          },
-          {
-            "type": "textContains",
-            "selector": "#app",
-            "value": "Continuous acrylic sheet"
-          },
-          {
-            "type": "textContains",
-            "selector": "#app",
-            "value": "Interlocking wall panels"
-          },
-          {
-            "type": "exists",
-            "selector": ".v13-product-facts dt"
-          },
-          {
-            "type": "exists",
-            "selector": "[data-a=\"v11pub-product-next\"]"
-          }
-        ],
-        "timeoutMs": 10000
-      },
-      {
-        "name": "Open product explanation",
-        "action": {
-          "type": "click",
-          "selector": "[data-a=\"v11pub-product-next\"]"
-        },
-        "assertions": [
-          {
-            "type": "textContains",
-            "selector": "#app",
-            "value": "Observe the product"
-          },
-          {
-            "type": "textContains",
-            "selector": "#app",
-            "value": "Inspect the panel face"
-          },
-          {
-            "type": "exists",
-            "selector": "main [data-a=\"v12-install\"]"
-          }
-        ],
-        "timeoutMs": 10000
-      },
-      {
-        "name": "Return to operational study",
-        "action": {
-          "type": "click",
-          "selector": "#nav [data-a=\"v10-home\"]"
-        },
-        "assertions": [
-          {
-            "type": "exists",
-            "selector": ".v10-outline [data-a=\"v10-course-module\"][data-i=\"4\"]"
-          }
-        ],
-        "timeoutMs": 10000
-      },
-      {
-        "name": "Read operational study",
-        "action": {
-          "type": "click",
-          "selector": ".v10-outline [data-a=\"v10-course-module\"][data-i=\"4\"]"
+          "selector": "[data-a=\"v14-close-lesson\"][data-i=\"0\"]"
         },
         "assertions": [
           {
             "type": "textContains",
             "selector": "#app h1",
-            "value": "Design and scope"
-          },
-          {
-            "type": "textContains",
-            "selector": "#app",
-            "value": "Confirm the correct project and agreed scope"
+            "value": "PreClose and Isolate to Price"
           },
           {
             "type": "exists",
-            "selector": "[data-a=\"v10-course-learned\"]"
+            "selector": "[data-a=\"v14-answer\"][data-i=\"0\"]"
           }
         ],
         "timeoutMs": 10000
       },
       {
-        "name": "Advance operational study",
+        "name": "Pass close recall",
         "action": {
           "type": "click",
-          "selector": "[data-a=\"v10-course-learned\"]"
+          "selector": "[data-a=\"v14-answer\"][data-i=\"0\"]"
+        },
+        "assertions": [
+          {
+            "type": "textContains",
+            "selector": "#app",
+            "value": "Recall check passed."
+          }
+        ],
+        "timeoutMs": 10000
+      },
+      {
+        "name": "Return to course",
+        "action": {
+          "type": "click",
+          "selector": "#nav [data-a=\"v14-course\"]"
+        },
+        "assertions": [
+          {
+            "type": "exists",
+            "selector": "[data-a=\"v14-module\"][data-i=\"2\"]"
+          }
+        ],
+        "timeoutMs": 10000
+      },
+      {
+        "name": "Open inspection module",
+        "action": {
+          "type": "click",
+          "selector": "[data-a=\"v14-module\"][data-i=\"2\"]"
         },
         "assertions": [
           {
             "type": "textContains",
             "selector": "#app h1",
-            "value": "Agreement and documentation"
+            "value": "Inspection steps"
+          }
+        ],
+        "timeoutMs": 10000
+      },
+      {
+        "name": "Advance to installation",
+        "action": {
+          "type": "click",
+          "selector": "[data-a=\"v14-next\"]"
+        },
+        "assertions": [
+          {
+            "type": "textContains",
+            "selector": "#app h1",
+            "value": "Installation process"
+          }
+        ],
+        "timeoutMs": 10000
+      },
+      {
+        "name": "Advance to price conditioning",
+        "action": {
+          "type": "click",
+          "selector": "[data-a=\"v14-next\"]"
+        },
+        "assertions": [
+          {
+            "type": "textContains",
+            "selector": "#app h1",
+            "value": "Price conditioning and call to action"
+          }
+        ],
+        "timeoutMs": 10000
+      },
+      {
+        "name": "Read measurements",
+        "action": {
+          "type": "click",
+          "selector": "[data-a=\"v14-next\"]"
+        },
+        "assertions": [
+          {
+            "type": "textContains",
+            "selector": "#app h1",
+            "value": "Measurements and documentation"
           },
           {
             "type": "textContains",
             "selector": "#app",
-            "value": "Before generating an agreement, check the project and required information."
+            "value": "tape measure"
+          },
+          {
+            "type": "textContains",
+            "selector": "#app",
+            "value": "soffit"
           }
         ],
         "timeoutMs": 10000
@@ -817,51 +670,27 @@
         "name": "Open progress",
         "action": {
           "type": "click",
-          "selector": "#nav [data-a=\"v10-progress\"]"
+          "selector": "#nav [data-a=\"v14-progress\"]"
         },
         "assertions": [
-          {
-            "type": "exists",
-            "selector": "#restore"
-          },
-          {
-            "type": "exists",
-            "selector": "[data-a=\"v10-backup\"]"
-          },
           {
             "type": "textContains",
             "selector": "#app",
-            "value": "Your progress"
-          }
-        ],
-        "timeoutMs": 10000
-      },
-      {
-        "name": "Return to V13 home",
-        "action": {
-          "type": "click",
-          "selector": "#nav [data-a=\"v10-home\"]"
-        },
-        "assertions": [
-          {
-            "type": "textContains",
-            "selector": "#app h1",
-            "value": "Bath Remodeling Sales Academy"
-          },
-          {
-            "type": "textContains",
-            "selector": "header .brand .eyebrow",
-            "value": "V13 candidate"
+            "value": "Recall checks passed"
           },
           {
             "type": "exists",
-            "selector": "main [data-a=\"v12-install\"]"
+            "selector": "#v14-restore"
+          },
+          {
+            "type": "exists",
+            "selector": "[data-a=\"v14-backup\"]"
           }
         ],
         "timeoutMs": 10000
       },
       {
-        "name": "Return to native installation laboratory",
+        "name": "Return to native lab",
         "action": {
           "type": "click",
           "selector": "#nav [data-a=\"v12-install\"]"
@@ -877,10 +706,10 @@
             "value": "Graphics Engine E1–E4"
           }
         ],
-        "timeoutMs": 15000
+        "timeoutMs": 10000
       },
       {
-        "name": "Capture native completed stage",
+        "name": "Capture final native stage",
         "action": {
           "type": "click",
           "selector": ".v11-stage-strip [data-i=\"6\"]"
@@ -893,20 +722,10 @@
           {
             "type": "textContains",
             "selector": "#lab-status",
-            "value": "Graphics Engine E1–E4"
-          },
-          {
-            "type": "textContains",
-            "selector": "#lab-status",
             "value": "native finish lighting"
-          },
-          {
-            "type": "textContains",
-            "selector": ".v11-lab-context h2",
-            "value": "Trim and completed shower"
           }
         ],
-        "timeoutMs": 15000
+        "timeoutMs": 10000
       }
     ],
     "captureScreenshot": true

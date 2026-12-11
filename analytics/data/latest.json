@@ -1,9 +1,9 @@
 {
   "schema": "DGB_PUBLIC_ANALYTICS_V1",
-  "generatedAt": "2026-12-11T17:28:21Z",
+  "generatedAt": "2026-12-11T18:33:45Z",
   "window30d": {
-    "start": "2026-11-11T17:28:21Z",
-    "end": "2026-12-11T17:28:21Z"
+    "start": "2026-11-11T18:33:45Z",
+    "end": "2026-12-11T18:33:45Z"
   },
   "daily": [
     {
@@ -92,7 +92,7 @@
     },
     {
       "date": "2026-12-03",
-      "pageLoads": 48
+      "pageLoads": 47
     },
     {
       "date": "2026-12-04",
@@ -124,19 +124,19 @@
     },
     {
       "date": "2026-12-11",
-      "pageLoads": 49
+      "pageLoads": 62
     }
   ],
   "summary": {
-    "pageLoads": 1107,
-    "botPageLoads": 752,
-    "nonBotPageLoads": 355
+    "pageLoads": 1120,
+    "botPageLoads": 757,
+    "nonBotPageLoads": 363
   },
   "referrers": [
     {
       "host": "(none)",
-      "pageLoads": 966,
-      "visits": 966
+      "pageLoads": 978,
+      "visits": 978
     },
     {
       "host": "diamondgatebridge.com",
@@ -145,8 +145,8 @@
     },
     {
       "host": "bing.com",
-      "pageLoads": 40,
-      "visits": 40
+      "pageLoads": 30,
+      "visits": 30
     },
     {
       "host": "www.google.com",
@@ -162,8 +162,8 @@
     },
     {
       "path": "/showroom/globe/h-earth/",
-      "pageLoads": 162,
-      "visits": 72
+      "pageLoads": 152,
+      "visits": 62
     },
     {
       "path": "/nine-summits/generosity-harvest/",
@@ -177,8 +177,8 @@
     },
     {
       "path": "/products/education/leaf-home-bath/",
-      "pageLoads": 43,
-      "visits": 43
+      "pageLoads": 50,
+      "visits": 50
     },
     {
       "path": "/explore/",
@@ -186,12 +186,12 @@
       "visits": 21
     },
     {
-      "path": "/research/industry-context/",
+      "path": "/governance-bridge/governance/",
       "pageLoads": 10,
       "visits": 10
     },
     {
-      "path": "/governance-bridge/governance/",
+      "path": "/research/industry-context/",
       "pageLoads": 10,
       "visits": 10
     }

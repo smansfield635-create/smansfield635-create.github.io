@@ -96,7 +96,7 @@ console.log('PASS V15.2 isolated laboratory state and persistence:',JSON.stringi
 
 // V16.2 retained runtime reconstruction: core/lab repairs intentionally change this digest; unchanged geometry and historical data are pinned above.
 const retained=html.replace(/<style id="v16-style">[\s\S]*?<\/style>/,'').replace(/\nconst V16_CURRICULUM=[\s\S]*?(?=\np1Start\(\);)/,'');
-assert.equal(createHash('sha256').update(retained).digest('hex'),'0cdf05649ae82512599a1aa912d9aa5fa37dbb24135472da585cff34594ee947');
+assert.equal(createHash('sha256').update(retained).digest('hex'),'b9ae73e0ba2543b3a7653cb39097eac5c32f7e8ccb02bfa313ad48901fe2d258');
 const v16=JSON.parse(html.match(/const V16_CURRICULUM=([^\n]+);/)[1]);
 assert.equal(v16.lessons.length,47);assert.equal(v16.script.length,15);assert.equal(new Set(v16.lessons.map(l=>l.id)).size,47);
 for(const [m,mod] of v14.modules.entries())for(const [j] of mod[1].entries())assert.equal(v16.lessons.filter(l=>l.id===`m${m+1}-${j}`).length,1);

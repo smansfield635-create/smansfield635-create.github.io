@@ -3,7 +3,6 @@
   "requestId": "education-v16-deploy-20261211",
   "capabilityId": "PAGES_EXACT_HEAD_DEPLOY",
   "inputs": {
-    "target_sha": "4f04f67b5d537f6276221cc4c27a6ae0fae532f1",
     "surface_id": "leaf-home-bath"
   }
 }

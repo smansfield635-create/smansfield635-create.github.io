@@ -6,9 +6,9 @@
   "repository": "smansfield635-create/smansfield635-create.github.io",
   "transportPullRequest": 7842,
   "requestBranch": "ai-dispatch-request-education-v16-deploy-20261211",
-  "requestCommit": "b8e5c7757c0b611909eeb7d7a963d6af2eaf5a11",
+  "requestCommit": "63dd72d7f91e48e25a0664a71fa3e9dc28e97bea",
   "currentMainSha": "4f04f67b5d537f6276221cc4c27a6ae0fae532f1",
-  "bridgeRunId": "48848328766",
-  "error": "Input may not be user supplied: target_sha",
-  "failedAt": "2026-12-11T18:32:15.007Z"
+  "bridgeRunId": "48848577166",
+  "error": "Stale dispatch request: parent b8e5c7757c0b611909eeb7d7a963d6af2eaf5a11 != current main 4f04f67b5d537f6276221cc4c27a6ae0fae532f1",
+  "failedAt": "2026-12-11T18:33:35.229Z"
 }

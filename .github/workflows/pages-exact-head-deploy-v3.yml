@@ -78,6 +78,45 @@ jobs:
           echo "target_sha=$requested" >> "$GITHUB_OUTPUT"
           echo "EXACT_DISPATCH_HEAD_VERIFIED=$requested"
 
+      - name: Detect cancelled Pages identity before payload work
+        if: steps.dedupe.outputs.duplicate != 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TARGET_SHA: ${{ steps.resolve.outputs.target_sha }}
+          PAGES_PROBE_PHASE: before
+        shell: bash
+        run: |
+          set -euo pipefail
+          cat > "$RUNNER_TEMP/pages-provider-state.mjs" <<'NODE'
+          const {GH_TOKEN,TARGET_SHA,GITHUB_REPOSITORY,GITHUB_RUN_ID,PAGES_PROBE_PHASE}=process.env;
+          if (!/^[0-9a-f]{40}$/.test(TARGET_SHA || '') || !/^[A-Za-z0-9_.-]+\/[A-Za-z0-9_.-]+$/.test(GITHUB_REPOSITORY || '') || !['before','after_failure'].includes(PAGES_PROBE_PHASE)) throw new Error('PAGES_PROVIDER_PROBE_BINDING_INVALID');
+          let httpStatus=null,providerStatus=null,requestId=null,observation='UNAVAILABLE';
+          try {
+            const response=await fetch('https://api.github.com/repos/'+GITHUB_REPOSITORY+'/pages/deployments/'+TARGET_SHA,{
+              headers:{Accept:'application/vnd.github+json',Authorization:'Bearer '+GH_TOKEN,'X-GitHub-Api-Version':'2022-11-28'},
+              redirect:'error',signal:AbortSignal.timeout(20000)
+            });
+            httpStatus=response.status;
+            const rid=response.headers.get('x-github-request-id');
+            if (rid && /^[A-Za-z0-9:_-]{1,128}$/.test(rid)) requestId=rid;
+            if (httpStatus===404) observation='NO_DEPLOYMENT_OBSERVED';
+            if (httpStatus===200) {
+              const data=await response.json();
+              if (typeof data.status==='string' && /^[a-z_]{1,64}$/.test(data.status)) {
+                providerStatus=data.status; observation='STATUS_OBSERVED';
+              }
+            }
+          } catch { /* Provider telemetry is advisory unless a terminal cancellation is actually observed. */ }
+          const cancelled=observation==='STATUS_OBSERVED' && providerStatus==='deployment_cancelled';
+          const receipt={schema:'PAGES_PROVIDER_STATE_OBSERVATION_v1',targetSha:TARGET_SHA,runId:GITHUB_RUN_ID,phase:PAGES_PROBE_PHASE,httpStatus,providerStatus,requestId,observation,decision:PAGES_PROBE_PHASE==='before'&&cancelled?'STOP_CANCELLED_IDENTITY':'OBSERVE_ONLY'};
+          console.log(JSON.stringify(receipt));
+          if (receipt.decision==='STOP_CANCELLED_IDENTITY') {
+            console.error('PAGES_CANCELLED_DEPLOYMENT_IDENTITY: preserve qualified payload; use a legitimate subsequent exact head or provider recovery, not a blind same-head retry.');
+            process.exitCode=1;
+          }
+          NODE
+          node "$RUNNER_TEMP/pages-provider-state.mjs"
+
       - name: Materialize bounded publication sparse index
         env:
           TARGET_SHA: ${{ steps.resolve.outputs.target_sha }}
@@ -667,3 +706,14 @@ jobs:
           path: /tmp/public-alias-convergence-receipt.json
           if-no-files-found: warn
           retention-days: 90
+
+      - name: Record Pages provider state after deployment failure
+        if: ${{ failure() && (steps.deploy.outcome == 'failure' || steps.deploy_final.outcome == 'failure') }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TARGET_SHA: ${{ steps.resolve.outputs.target_sha }}
+          PAGES_PROBE_PHASE: after_failure
+        shell: bash
+        run: |
+          set -euo pipefail
+          node "$RUNNER_TEMP/pages-provider-state.mjs"

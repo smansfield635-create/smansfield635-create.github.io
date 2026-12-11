@@ -1,0 +1,25 @@
+{
+  "schema": "AI_ENTRY_WORKFLOW_DISPATCH_RECEIPT_v1",
+  "result": "NATIVE_WORKFLOW_DISPATCH_ACCEPTED_AND_RUN_RESOLVED",
+  "requestId": "education-v161-deploy-exact-20261211",
+  "capabilityId": "PAGES_EXACT_HEAD_DEPLOY",
+  "repository": "smansfield635-create/smansfield635-create.github.io",
+  "transportPullRequest": 7848,
+  "requestBranch": "ai-dispatch-request-education-v161-deploy-exact-20261211",
+  "requestCommit": "2c2de1ddc2cc64c0d1269f20878faa80518ea0a7",
+  "requestCommitParent": "af7b13dc35a1b94ef9c2e4f00aaf5ec613e09932",
+  "requestParentWasCurrent": true,
+  "currentMainSha": "af7b13dc35a1b94ef9c2e4f00aaf5ec613e09932",
+  "workflow": "pages-exact-head-deploy-v3.yml",
+  "ref": "main",
+  "inputs": {
+    "target_sha": "af7b13dc35a1b94ef9c2e4f00aaf5ec613e09932",
+    "surface_id": "leaf-home-bath"
+  },
+  "bridgeRunId": "48858415791",
+  "dispatchedRunId": 48858441999,
+  "dispatchedRunUrl": "https://github.com/smansfield635-create/smansfield635-create.github.io/actions/runs/48858441999",
+  "dispatchedRunHeadSha": "af7b13dc35a1b94ef9c2e4f00aaf5ec613e09932",
+  "dispatchedAt": "2026-12-11T19:27:50.898Z",
+  "resolvedAt": "2026-12-11T19:27:57.309Z"
+}

@@ -2,7 +2,7 @@ import fs from 'node:fs';
 import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
 const raw=fs.readFileSync(new URL('./index.html',import.meta.url));
-assert.equal(createHash('sha256').update(raw).digest('hex'),'1ed1998c67a107cb318b5591fc8f50f95b28d10ed00f307a9f267ec8c5002fde');
+assert.equal(createHash('sha256').update(raw).digest('hex'),'e8fd70f33b2e1ef8d5300f0570be9bc8b8c6e80f2ffc73ec5f079372d5af6e60');
 const html=raw.toString('utf8');
 const d=JSON.parse(html.match(/<script type="application\/json" id="data">([\s\S]*?)<\/script>/)[1]);
 assert.equal(d.schema,'LHB_STUDIO_PUBLIC_V9');assert.equal(d.sourceUrl,'');assert.equal(d.assembly.length,7);
@@ -37,7 +37,7 @@ for(const t of ['id="lab-transition"','id="lab-recap"','id="lab-selection-recap"
 console.log('PASS seven source-specific installation lessons, assessment explanations, distinct first-person rehearsal and visual exercise, inspection transition, complete recap, separate source notes.');
 
 // V15.2 exact source-preservation and candidate static checks.
-assert.equal(createHash('sha256').update(html.match(/const LAB_LESSONS=([^\n]+);/)[1]).digest('hex'),'37d29618cd8dc54b30934c250c5ae99d4f982ddc7ba8e6ec7ea8409ebfda3b9d');
+assert.equal(createHash('sha256').update(html.match(/const LAB_LESSONS=([^\n]+);/)[1]).digest('hex'),'2a6c3918e6120057a979432ea7e3dee4a6365a2eb9896368c8f90bdb6adf9e8b');
 assert.equal(createHash('sha256').update(html.match(/const LAB_CONCEPTS=([^\n]+);/)[1]).digest('hex'),'e0e012c9b624f6a3ae9d8a02b33a846b5c98b6e3d92ce4f7951f369d97f0d96a');
 assert.equal(createHash('sha256').update(html.match(/const V151_NOTES=([^\n]+);/)[1]).digest('hex'),'5c6f969e18b8f3006a9274b37b4486b31255b5f23af7e3459ee68022692a8c05');
 assert.equal(createHash('sha256').update(html.match(/const V151_TRANSITION=([^\n]+);/)[1]).digest('hex'),'7f82e68fb8e2c4472748e24e43e713efbf2775bdb051c954e83fe4a66ab44c9a');
@@ -188,3 +188,5 @@ assert.ok(html.includes('class="v152-authored"'));assert.ok(html.includes('kind=
 assert.ok(!html.includes('class="v16-spoken">'));
 assert.ok(html.includes('V162_QUICK_REFERENCE_NOTES[l.id]'));
 console.log('PASS public semantic class separation, 70 authored spoken rows, all 47 lessons, 12 product presentations and 47 quick references; private exact-source qualification is separate.');
+
+assert.ok(lessons.every(l=>!internalSpeech.test(l[1])&&!internalSpeech.test(l[2])&&!internalSpeech.test(l[4])),'direct lab instruction and authored speech');

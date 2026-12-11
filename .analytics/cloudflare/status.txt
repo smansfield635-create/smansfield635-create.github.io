@@ -1,4 +1,4 @@
 PASS
 schema=DGB_CLOUDFLARE_RUM_BRIDGE_V3
-generatedAt=2026-12-11T12:37:05Z
+generatedAt=2026-12-11T13:29:50Z
 accounts=1

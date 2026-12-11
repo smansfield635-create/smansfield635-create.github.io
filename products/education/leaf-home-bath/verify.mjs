@@ -2,7 +2,7 @@ import fs from 'node:fs';
 import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
 const raw=fs.readFileSync(new URL('./index.html',import.meta.url));
-assert.equal(createHash('sha256').update(raw).digest('hex'),'e17b57a25952cc8c9792e21ddb609673d307a0bab998a716042ff04bdbc7a501');
+assert.equal(createHash('sha256').update(raw).digest('hex'),'3b45d9eccdef3fd67fcc40b452ee5d1ae767698eb0565035e5a13a56a3c75e2f');
 const html=raw.toString('utf8');
 const d=JSON.parse(html.match(/<script type="application\/json" id="data">([\s\S]*?)<\/script>/)[1]);
 assert.equal(d.schema,'LHB_STUDIO_PUBLIC_V9');assert.equal(d.sourceUrl,'');assert.equal(d.assembly.length,7);
@@ -96,7 +96,7 @@ console.log('PASS V15.2 isolated laboratory state and persistence:',JSON.stringi
 
 // V16.2 retained runtime reconstruction: core/lab repairs intentionally change this digest; unchanged geometry and historical data are pinned above.
 const retained=html.replace(/<style id="v16-style">[\s\S]*?<\/style>/,'').replace(/\nconst V16_CURRICULUM=[\s\S]*?(?=\np1Start\(\);)/,'');
-assert.equal(createHash('sha256').update(retained).digest('hex'),'b424f9de53758c487f5f9dace59fc1354385c25659d3b30ed1e1e229c6bd5969');
+assert.equal(createHash('sha256').update(retained).digest('hex'),'0cdf05649ae82512599a1aa912d9aa5fa37dbb24135472da585cff34594ee947');
 const v16=JSON.parse(html.match(/const V16_CURRICULUM=([^\n]+);/)[1]);
 assert.equal(v16.lessons.length,47);assert.equal(v16.script.length,15);assert.equal(new Set(v16.lessons.map(l=>l.id)).size,47);
 for(const [m,mod] of v14.modules.entries())for(const [j] of mod[1].entries())assert.equal(v16.lessons.filter(l=>l.id===`m${m+1}-${j}`).length,1);

@@ -1,15 +1,17 @@
 {
   "schema": "PUBLICATION_SURFACE_VERIFICATION_v1",
   "surfaceId": "leaf-home-bath",
-  "description": "Independent public-safe V12 instructional demonstration, candidate 02",
+  "description": "V13 bounded native rendering and substantive product lesson qualification",
   "checks": [
     {
       "path": "/products/education/leaf-home-bath/index.html",
       "includes": [
-        "V12 | Bath Remodeling Sales Academy",
-        "V12 · Public demonstration",
+        "V13 candidate | Bath Remodeling Sales Academy",
+        "V13 candidate · Public demonstration",
         "Interactive Installation Laboratory",
-        "v12InstructionalNotes"
+        "v12InstructionalNotes",
+        "v13ProductNotes",
+        "native finish lighting"
       ],
       "excludes": [
         "drive.google.com",
@@ -31,7 +33,7 @@
     "failOnPageErrors": true,
     "interactions": [
       {
-        "name": "Open V12 course",
+        "name": "Open V13 course",
         "action": {
           "type": "click",
           "selector": "#nav [data-a=\"v10-home\"]"
@@ -40,7 +42,7 @@
           {
             "type": "textContains",
             "selector": "header .brand .eyebrow",
-            "value": "V12"
+            "value": "V13 candidate"
           },
           {
             "type": "textContains",
@@ -158,9 +160,18 @@
           {
             "type": "exists",
             "selector": ".v11-stage-strip [data-a=\"lab-go\"][data-i=\"6\"]"
+          },
+          {
+            "type": "exists",
+            "selector": "#lab-gpu:not([hidden])"
+          },
+          {
+            "type": "textContains",
+            "selector": "#lab-status",
+            "value": "Graphics Engine E1–E4"
           }
         ],
-        "timeoutMs": 10000
+        "timeoutMs": 15000
       },
       {
         "name": "Installation stage 2",
@@ -181,9 +192,18 @@
           {
             "type": "exists",
             "selector": "#lab-canvas"
+          },
+          {
+            "type": "exists",
+            "selector": "#lab-gpu:not([hidden])"
+          },
+          {
+            "type": "textContains",
+            "selector": "#lab-status",
+            "value": "Graphics Engine E1–E4"
           }
         ],
-        "timeoutMs": 10000
+        "timeoutMs": 15000
       },
       {
         "name": "Installation stage 3",
@@ -204,9 +224,18 @@
           {
             "type": "exists",
             "selector": "#lab-canvas"
+          },
+          {
+            "type": "exists",
+            "selector": "#lab-gpu:not([hidden])"
+          },
+          {
+            "type": "textContains",
+            "selector": "#lab-status",
+            "value": "Graphics Engine E1–E4"
           }
         ],
-        "timeoutMs": 10000
+        "timeoutMs": 15000
       },
       {
         "name": "Installation stage 4",
@@ -227,9 +256,18 @@
           {
             "type": "exists",
             "selector": "#lab-canvas"
+          },
+          {
+            "type": "exists",
+            "selector": "#lab-gpu:not([hidden])"
+          },
+          {
+            "type": "textContains",
+            "selector": "#lab-status",
+            "value": "Graphics Engine E1–E4"
           }
         ],
-        "timeoutMs": 10000
+        "timeoutMs": 15000
       },
       {
         "name": "Installation stage 5",
@@ -250,9 +288,18 @@
           {
             "type": "exists",
             "selector": "#lab-canvas"
+          },
+          {
+            "type": "exists",
+            "selector": "#lab-gpu:not([hidden])"
+          },
+          {
+            "type": "textContains",
+            "selector": "#lab-status",
+            "value": "Graphics Engine E1–E4"
           }
         ],
-        "timeoutMs": 10000
+        "timeoutMs": 15000
       },
       {
         "name": "Installation stage 6",
@@ -273,9 +320,18 @@
           {
             "type": "exists",
             "selector": "#lab-canvas"
+          },
+          {
+            "type": "exists",
+            "selector": "#lab-gpu:not([hidden])"
+          },
+          {
+            "type": "textContains",
+            "selector": "#lab-status",
+            "value": "Graphics Engine E1–E4"
           }
         ],
-        "timeoutMs": 10000
+        "timeoutMs": 15000
       },
       {
         "name": "Installation stage 7",
@@ -301,9 +357,23 @@
             "type": "textContains",
             "selector": "#app",
             "value": "Completed appearance"
+          },
+          {
+            "type": "exists",
+            "selector": "#lab-gpu:not([hidden])"
+          },
+          {
+            "type": "textContains",
+            "selector": "#lab-status",
+            "value": "Graphics Engine E1–E4"
+          },
+          {
+            "type": "textContains",
+            "selector": "#lab-status",
+            "value": "native finish lighting"
           }
         ],
-        "timeoutMs": 10000
+        "timeoutMs": 15000
       },
       {
         "name": "Reveal underlying framing",
@@ -320,6 +390,15 @@
           {
             "type": "exists",
             "selector": "#lab-canvas"
+          },
+          {
+            "type": "exists",
+            "selector": "#lab-gpu:not([hidden])"
+          },
+          {
+            "type": "textContains",
+            "selector": "#lab-status",
+            "value": "Graphics Engine E1–E4"
           }
         ],
         "timeoutMs": 10000
@@ -340,6 +419,15 @@
             "type": "textContains",
             "selector": "#app",
             "value": "Completed appearance"
+          },
+          {
+            "type": "exists",
+            "selector": "#lab-gpu:not([hidden])"
+          },
+          {
+            "type": "textContains",
+            "selector": "#lab-status",
+            "value": "Graphics Engine E1–E4"
           }
         ],
         "timeoutMs": 10000
@@ -355,6 +443,15 @@
             "type": "textContains",
             "selector": "#app",
             "value": "Assemble layers"
+          },
+          {
+            "type": "exists",
+            "selector": "#lab-gpu:not([hidden])"
+          },
+          {
+            "type": "textContains",
+            "selector": "#lab-status",
+            "value": "Graphics Engine E1–E4"
           }
         ],
         "timeoutMs": 10000
@@ -375,6 +472,15 @@
             "type": "textContains",
             "selector": "#app",
             "value": "Completed appearance"
+          },
+          {
+            "type": "exists",
+            "selector": "#lab-gpu:not([hidden])"
+          },
+          {
+            "type": "textContains",
+            "selector": "#lab-status",
+            "value": "Graphics Engine E1–E4"
           }
         ],
         "timeoutMs": 10000
@@ -602,7 +708,21 @@
           {
             "type": "textContains",
             "selector": "#app",
-            "value": "Study points"
+            "value": "Product construction and function"
+          },
+          {
+            "type": "textContains",
+            "selector": "#app",
+            "value": "Continuous acrylic sheet"
+          },
+          {
+            "type": "textContains",
+            "selector": "#app",
+            "value": "Interlocking wall panels"
+          },
+          {
+            "type": "exists",
+            "selector": ".v13-product-facts dt"
           },
           {
             "type": "exists",
@@ -622,6 +742,11 @@
             "type": "textContains",
             "selector": "#app",
             "value": "Observe the product"
+          },
+          {
+            "type": "textContains",
+            "selector": "#app",
+            "value": "Inspect the panel face"
           },
           {
             "type": "exists",
@@ -712,7 +837,7 @@
         "timeoutMs": 10000
       },
       {
-        "name": "Return to V12 home",
+        "name": "Return to V13 home",
         "action": {
           "type": "click",
           "selector": "#nav [data-a=\"v10-home\"]"
@@ -726,7 +851,7 @@
           {
             "type": "textContains",
             "selector": "header .brand .eyebrow",
-            "value": "V12"
+            "value": "V13 candidate"
           },
           {
             "type": "exists",
@@ -734,7 +859,56 @@
           }
         ],
         "timeoutMs": 10000
+      },
+      {
+        "name": "Return to native installation laboratory",
+        "action": {
+          "type": "click",
+          "selector": "#nav [data-a=\"v12-install\"]"
+        },
+        "assertions": [
+          {
+            "type": "exists",
+            "selector": "#lab-gpu:not([hidden])"
+          },
+          {
+            "type": "textContains",
+            "selector": "#lab-status",
+            "value": "Graphics Engine E1–E4"
+          }
+        ],
+        "timeoutMs": 15000
+      },
+      {
+        "name": "Capture native completed stage",
+        "action": {
+          "type": "click",
+          "selector": ".v11-stage-strip [data-i=\"6\"]"
+        },
+        "assertions": [
+          {
+            "type": "exists",
+            "selector": "#lab-gpu:not([hidden])"
+          },
+          {
+            "type": "textContains",
+            "selector": "#lab-status",
+            "value": "Graphics Engine E1–E4"
+          },
+          {
+            "type": "textContains",
+            "selector": "#lab-status",
+            "value": "native finish lighting"
+          },
+          {
+            "type": "textContains",
+            "selector": ".v11-lab-context h2",
+            "value": "Trim and completed shower"
+          }
+        ],
+        "timeoutMs": 15000
       }
-    ]
+    ],
+    "captureScreenshot": true
   }
 }

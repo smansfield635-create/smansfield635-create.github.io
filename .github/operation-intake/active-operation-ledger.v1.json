@@ -29120,6 +29120,50 @@
       "scopeHash": "af3632c086cc36cadab053257fd002f6b2bdd0085f6119079e46d1034f463aa3",
       "state": "ADMITTED_LOCKED"
     },
+    "af703307ff860d53aa0283d9f296f25a63cc37c37036f3647cdddc82c9c6ec77": {
+      "authorityProvenance": {
+        "authorityIdentity": {
+          "governingHead": "6f55ef04b04ad9fe849f5acd0dc069172421ba05",
+          "lockGeneration": 3588,
+          "lockScope": "REPOSITORY_AI_ROUTER_INFRASTRUCTURE:PAGES_CANCELLED_IDENTITY_RECOVERY:20261211",
+          "operationId": "PAGES_CANCELLED_IDENTITY_RECOVERY_20261211_001",
+          "procedureLocatorDigest": "167ab38f0ae60133d7329deb4fc2dddd790b64054797bbac5e9834cc153e3311",
+          "requestDigest": "9a7e0df3922bb8f92583efd1973b5396fb9471b824f09487551ade61dcca286d",
+          "scopeHash": "af703307ff860d53aa0283d9f296f25a63cc37c37036f3647cdddc82c9c6ec77"
+        },
+        "bindingDigest": "b8500efd33cf32a7962ab4985b2c476f2cdd22f41c9bb29b3bd9f5ee93955da5",
+        "invocation": {
+          "commentAuthorAssociation": "OWNER",
+          "commentAuthorLogin": "smansfield635-create",
+          "commentBodySha256": "54a5fee0b7f240353eb384300e8d3e810416d454f72c02dad4f9632665354357",
+          "commentId": 7628301335,
+          "dispatchActorLogin": "github-actions[bot]",
+          "eventAction": "dispatched",
+          "eventName": "workflow_dispatch",
+          "issueNumber": 7791,
+          "marker": "CANONICAL_OPERATION_INTAKE_REQUEST_V1",
+          "repository": "smansfield635-create/smansfield635-create.github.io",
+          "schema": "REPOSITORY_OPERATION_AUTHORITY_INVOCATION_v1",
+          "workflowRef": "smansfield635-create/smansfield635-create.github.io/.github/workflows/canonical-operation-intake-transport-v1.yml@refs/heads/main",
+          "workflowRunAttempt": 1,
+          "workflowRunId": 48833093156,
+          "workflowSha": "6f55ef04b04ad9fe849f5acd0dc069172421ba05"
+        },
+        "lineageAnchorCommitSha": "cf8162047a8cb0ce58deb8e9af37e4f8ce2da862",
+        "origin": "CANONICAL_INTAKE",
+        "schema": "REPOSITORY_OPERATION_AUTHORITY_PROVENANCE_v1"
+      },
+      "governingHead": "6f55ef04b04ad9fe849f5acd0dc069172421ba05",
+      "lockGeneration": 3588,
+      "lockScope": "REPOSITORY_AI_ROUTER_INFRASTRUCTURE:PAGES_CANCELLED_IDENTITY_RECOVERY:20261211",
+      "operationId": "PAGES_CANCELLED_IDENTITY_RECOVERY_20261211_001",
+      "procedureLocatorDigest": "167ab38f0ae60133d7329deb4fc2dddd790b64054797bbac5e9834cc153e3311",
+      "released": false,
+      "requestDigest": "9a7e0df3922bb8f92583efd1973b5396fb9471b824f09487551ade61dcca286d",
+      "schema": "REPOSITORY_OPERATION_LOCK_v1",
+      "scopeHash": "af703307ff860d53aa0283d9f296f25a63cc37c37036f3647cdddc82c9c6ec77",
+      "state": "ADMITTED_LOCKED"
+    },
     "afebb75353c0777f364859df0802a53eeff1b884a353004c963a12662d19a5ab": {
       "authorityProvenance": {
         "authorityIdentity": {
@@ -41988,7 +42032,7 @@
   "allowedChangedPaths": [
     ".github/operation-intake/active-operation-ledger.v1.json"
   ],
-  "lockGeneration": 3587,
+  "lockGeneration": 3588,
   "lockRef": "refs/heads/operation-locks/repository-operation-intake-v1",
   "schema": "REPOSITORY_ACTIVE_OPERATION_LEDGER_v1",
   "terminalHistory": [

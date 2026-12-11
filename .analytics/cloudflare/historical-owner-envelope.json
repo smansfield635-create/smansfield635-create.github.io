@@ -1,9 +1,9 @@
 {
   "schema": "DGB_HISTORICAL_OWNER_ENVELOPE_V1",
-  "generatedAt": "2026-12-11T18:33:45Z",
+  "generatedAt": "2026-12-11T19:27:17Z",
   "window": {
-    "start": "2026-09-12T18:33:45Z",
-    "end": "2026-12-11T18:33:45Z"
+    "start": "2026-09-12T19:27:17Z",
+    "end": "2026-12-11T19:27:17Z"
   },
   "knownOwnerFootprint": {
     "country": "US",
@@ -17,26 +17,26 @@
   },
   "interpretation": "Upper bound only: traffic outside this intersection is definitely not from the three known owner devices; traffic inside remains owner-compatible, not owner-proven.",
   "candidate": {
-    "pageLoads": 1456,
-    "visits": 486,
+    "pageLoads": 1526,
+    "visits": 466,
     "byDevice": {
       "tablet": {
-        "pageLoads": 1456,
-        "visits": 486
+        "pageLoads": 1526,
+        "visits": 466
       }
     },
     "byPath": {
       "/showroom/globe/h-earth/awards/": {
-        "pageLoads": 200,
+        "pageLoads": 190,
         "visits": 0
       },
       "/": {
-        "pageLoads": 180,
+        "pageLoads": 170,
         "visits": 160
       },
       "/campaigns/consider-the-energy/": {
-        "pageLoads": 200,
-        "visits": 20
+        "pageLoads": 250,
+        "visits": 10
       },
       "/showroom/globe/hearth/": {
         "pageLoads": 20,
@@ -51,20 +51,20 @@
         "visits": 0
       },
       "/campaigns/rob/": {
-        "pageLoads": 10,
+        "pageLoads": 100,
         "visits": 0
       },
       "/products/on-your-side-ai/native-chat/": {
         "pageLoads": 40,
         "visits": 30
       },
-      "/products/on-your-side-ai/": {
-        "pageLoads": 30,
-        "visits": 0
-      },
       "/products/": {
         "pageLoads": 30,
         "visits": 10
+      },
+      "/products/on-your-side-ai/": {
+        "pageLoads": 30,
+        "visits": 0
       },
       "/products/archcoin/receivable/": {
         "pageLoads": 50,
@@ -114,14 +114,6 @@
         "pageLoads": 20,
         "visits": 0
       },
-      "/analytics/": {
-        "pageLoads": 40,
-        "visits": 0
-      },
-      "/prototypes/abc-roofing/": {
-        "pageLoads": 10,
-        "visits": 10
-      },
       "/about-this-underdog/": {
         "pageLoads": 10,
         "visits": 0
@@ -133,7 +125,7 @@
     },
     "byReferer": {
       "diamondgatebridge.com": {
-        "pageLoads": 970,
+        "pageLoads": 1060,
         "visits": 0
       },
       "www.google.com": {
@@ -141,8 +133,8 @@
         "visits": 140
       },
       "(none)": {
-        "pageLoads": 346,
-        "visits": 346
+        "pageLoads": 326,
+        "visits": 326
       }
     }
   }

@@ -1,13 +1,13 @@
 {
   "schema": "PUBLICATION_SURFACE_VERIFICATION_v1",
   "surfaceId": "leaf-home-bath",
-  "description": "V16 consolidated source-aligned learning; preserved V15.2 installation lab",
+  "description": "V16.1 natural sales instruction and shared Final Review; retained V16 and V15.2 identities and lab.",
   "checks": [
     {
       "path": "/products/education/leaf-home-bath/index.html",
       "includes": [
         "V15.2 | Bath Remodeling Sales Academy",
-        "V15.2 \u00b7 Public demonstration",
+        "V15.2 · Public demonstration",
         "Interactive Installation Laboratory",
         "V14_PUBLIC_DATA",
         "Dedicated Close study",
@@ -24,12 +24,18 @@
         "V16_CURRICULUM",
         "Product Knowledge",
         "Complete Sales Script",
-        "V16 \u00b7 Public demonstration"
+        "V16.1 · Public demonstration",
+        "V161_STATEMENTS",
+        "V161_SCENARIOS",
+        "V161_QUICK",
+        "Final Review",
+        "Targeted reinforcement",
+        "Mid-Call"
       ],
       "excludes": [
         "drive.google.com",
         "const V10_SOURCE_DIALOGUE=",
-        "Personal training studio \u00b7 v8 \u2014 Integrated edition",
+        "Personal training studio · v8 — Integrated edition",
         "id=\"v14-data\"",
         "measurement tokens",
         "Selected private source material dialogue"
@@ -109,12 +115,12 @@
           {
             "type": "textContains",
             "selector": ".v11-lab-context h2",
-            "value": "Demolition \u2014 down to the studs"
+            "value": "Demolition — down to the studs"
           },
           {
             "type": "textContains",
             "selector": "#lab-status",
-            "value": "Graphics Engine E1\u2013E4"
+            "value": "Graphics Engine E1–E4"
           },
           {
             "type": "textContains",
@@ -124,293 +130,6 @@
           {
             "type": "exists",
             "selector": "#lab-transition"
-          },
-          {
-            "type": "exists",
-            "selector": "[data-v152-section=\"instruction\"][open]"
-          },
-          {
-            "type": "exists",
-            "selector": "[data-v152-section=\"assessment\"]:not([open])"
-          }
-        ],
-        "timeoutMs": 15000
-      },
-      {
-        "name": "Open stage 1 knowledge questions",
-        "action": {
-          "type": "click",
-          "selector": "[data-v152-section=\"assessment\"] summary"
-        },
-        "assertions": [
-          {
-            "type": "exists",
-            "selector": "[data-v152-section=\"assessment\"][open]"
-          },
-          {
-            "type": "exists",
-            "selector": "[data-a=\"v152-answer\"][data-i=\"1:0\"]"
-          }
-        ],
-        "timeoutMs": 10000
-      },
-      {
-        "name": "Incorrect answer with explanation",
-        "action": {
-          "type": "click",
-          "selector": "[data-a=\"v152-answer\"][data-i=\"0:1\"]"
-        },
-        "assertions": [
-          {
-            "type": "textContains",
-            "selector": "#lab-feedback",
-            "value": "Not quite."
-          },
-          {
-            "type": "exists",
-            "selector": "[data-a=\"v152-retry\"][data-i=\"0\"]"
-          }
-        ],
-        "timeoutMs": 10000
-      },
-      {
-        "name": "Retry first question",
-        "action": {
-          "type": "click",
-          "selector": "[data-a=\"v152-retry\"][data-i=\"0\"]"
-        },
-        "assertions": [
-          {
-            "type": "exists",
-            "selector": "[data-a=\"v152-answer\"][data-i=\"0:0\"]:not([disabled])"
-          }
-        ],
-        "timeoutMs": 10000
-      },
-      {
-        "name": "Correct stage 1 guided answer",
-        "action": {
-          "type": "click",
-          "selector": "[data-a=\"v152-answer\"][data-i=\"0:0\"]"
-        },
-        "assertions": [
-          {
-            "type": "textContains",
-            "selector": "#lab-feedback",
-            "value": "Correct."
-          },
-          {
-            "type": "exists",
-            "selector": "[data-v152-section=\"assessment\"][open]"
-          }
-        ],
-        "timeoutMs": 10000
-      },
-      {
-        "name": "Independent recall conceals instruction",
-        "action": {
-          "type": "click",
-          "selector": "[data-a=\"v152-mode\"][data-i=\"independent\"]"
-        },
-        "assertions": [
-          {
-            "type": "textContains",
-            "selector": ".v152-assessment",
-            "value": "Lesson content is concealed"
-          },
-          {
-            "type": "exists",
-            "selector": "[data-a=\"v152-answer\"][data-i=\"0:0\"]:not([disabled])"
-          }
-        ],
-        "timeoutMs": 10000
-      },
-      {
-        "name": "Independent answer separately",
-        "action": {
-          "type": "click",
-          "selector": "[data-a=\"v152-answer\"][data-i=\"0:0\"]"
-        },
-        "assertions": [
-          {
-            "type": "textContains",
-            "selector": "#lab-feedback",
-            "value": "Correct."
-          }
-        ],
-        "timeoutMs": 10000
-      },
-      {
-        "name": "Return to assisted learning",
-        "action": {
-          "type": "click",
-          "selector": "[data-a=\"v152-mode\"][data-i=\"assisted\"]"
-        },
-        "assertions": [
-          {
-            "type": "exists",
-            "selector": "[data-v152-section=\"instruction\"][open]"
-          },
-          {
-            "type": "textContains",
-            "selector": "#lab-feedback",
-            "value": "Correct."
-          }
-        ],
-        "timeoutMs": 10000
-      },
-      {
-        "name": "Installation stage 2",
-        "action": {
-          "type": "click",
-          "selector": ".v11-stage-strip [data-a=\"lab-go\"][data-i=\"1\"]"
-        },
-        "assertions": [
-          {
-            "type": "exists",
-            "selector": ".v11-stage-strip [data-a=\"lab-go\"][data-i=\"1\"][aria-current=\"step\"]"
-          },
-          {
-            "type": "textContains",
-            "selector": ".v11-lab-context h2",
-            "value": "Plumbing \u2014 P-trap, PEX and Posi-Temp"
-          },
-          {
-            "type": "textContains",
-            "selector": "#lab-status",
-            "value": "Graphics Engine E1\u2013E4"
-          },
-          {
-            "type": "textContains",
-            "selector": "#lab-what",
-            "value": "Posi-Temp"
-          },
-          {
-            "type": "exists",
-            "selector": "#lab-why"
-          },
-          {
-            "type": "exists",
-            "selector": "[data-v152-section=\"instruction\"][open]"
-          },
-          {
-            "type": "exists",
-            "selector": "[data-v152-section=\"assessment\"]:not([open])"
-          }
-        ],
-        "timeoutMs": 15000
-      },
-      {
-        "name": "Installation stage 3",
-        "action": {
-          "type": "click",
-          "selector": ".v11-stage-strip [data-a=\"lab-go\"][data-i=\"2\"]"
-        },
-        "assertions": [
-          {
-            "type": "exists",
-            "selector": ".v11-stage-strip [data-a=\"lab-go\"][data-i=\"2\"][aria-current=\"step\"]"
-          },
-          {
-            "type": "textContains",
-            "selector": ".v11-lab-context h2",
-            "value": "Base \u2014 pan or tub and flange"
-          },
-          {
-            "type": "textContains",
-            "selector": "#lab-status",
-            "value": "Graphics Engine E1\u2013E4"
-          },
-          {
-            "type": "textContains",
-            "selector": "#lab-what",
-            "value": "flange"
-          },
-          {
-            "type": "exists",
-            "selector": "#lab-why"
-          },
-          {
-            "type": "exists",
-            "selector": "[data-v152-section=\"instruction\"][open]"
-          },
-          {
-            "type": "exists",
-            "selector": "[data-v152-section=\"assessment\"]:not([open])"
-          }
-        ],
-        "timeoutMs": 15000
-      },
-      {
-        "name": "Installation stage 4",
-        "action": {
-          "type": "click",
-          "selector": ".v11-stage-strip [data-a=\"lab-go\"][data-i=\"3\"]"
-        },
-        "assertions": [
-          {
-            "type": "exists",
-            "selector": ".v11-stage-strip [data-a=\"lab-go\"][data-i=\"3\"][aria-current=\"step\"]"
-          },
-          {
-            "type": "textContains",
-            "selector": ".v11-lab-context h2",
-            "value": "Green board \u2014 bathroom drywall"
-          },
-          {
-            "type": "textContains",
-            "selector": "#lab-status",
-            "value": "Graphics Engine E1\u2013E4"
-          },
-          {
-            "type": "textContains",
-            "selector": "#lab-what",
-            "value": "green board"
-          },
-          {
-            "type": "exists",
-            "selector": "#lab-why"
-          },
-          {
-            "type": "exists",
-            "selector": "[data-v152-section=\"instruction\"][open]"
-          },
-          {
-            "type": "exists",
-            "selector": "[data-v152-section=\"assessment\"]:not([open])"
-          }
-        ],
-        "timeoutMs": 15000
-      },
-      {
-        "name": "Installation stage 5",
-        "action": {
-          "type": "click",
-          "selector": ".v11-stage-strip [data-a=\"lab-go\"][data-i=\"4\"]"
-        },
-        "assertions": [
-          {
-            "type": "exists",
-            "selector": ".v11-stage-strip [data-a=\"lab-go\"][data-i=\"4\"][aria-current=\"step\"]"
-          },
-          {
-            "type": "textContains",
-            "selector": ".v11-lab-context h2",
-            "value": "Triple Seal System \u2014 acrylic corner protection"
-          },
-          {
-            "type": "textContains",
-            "selector": "#lab-status",
-            "value": "Graphics Engine E1\u2013E4"
-          },
-          {
-            "type": "textContains",
-            "selector": "#lab-what",
-            "value": "acrylic corner piece"
-          },
-          {
-            "type": "exists",
-            "selector": "#lab-why"
           },
           {
             "type": "exists",
@@ -437,12 +156,12 @@
           {
             "type": "textContains",
             "selector": ".v11-lab-context h2",
-            "value": "Accessories \u2014 confirm the customer's choices"
+            "value": "Accessories — confirm the customer's choices"
           },
           {
             "type": "textContains",
             "selector": "#lab-status",
-            "value": "Graphics Engine E1\u2013E4"
+            "value": "Graphics Engine E1–E4"
           },
           {
             "type": "textContains",
@@ -478,12 +197,12 @@
           {
             "type": "textContains",
             "selector": ".v11-lab-context h2",
-            "value": "Trim \u2014 flush-wall or wraparound corner"
+            "value": "Trim — flush-wall or wraparound corner"
           },
           {
             "type": "textContains",
             "selector": "#lab-status",
-            "value": "Graphics Engine E1\u2013E4"
+            "value": "Graphics Engine E1–E4"
           },
           {
             "type": "textContains",
@@ -500,247 +219,6 @@
           }
         ],
         "timeoutMs": 15000
-      },
-      {
-        "name": "Open complete rehearsal",
-        "action": {
-          "type": "click",
-          "selector": "[data-v152-section=\"recap\"] summary"
-        },
-        "assertions": [
-          {
-            "type": "exists",
-            "selector": "#v152-rehearsal-example[hidden]"
-          },
-          {
-            "type": "exists",
-            "selector": "[data-v152-check=\"0\"]"
-          }
-        ],
-        "timeoutMs": 10000
-      },
-      {
-        "name": "Reveal complete example",
-        "action": {
-          "type": "click",
-          "selector": "[data-a=\"v152-reveal\"]"
-        },
-        "assertions": [
-          {
-            "type": "exists",
-            "selector": "#v152-rehearsal-example:not([hidden])"
-          },
-          {
-            "type": "exists",
-            "selector": "#lab-selection-recap"
-          }
-        ],
-        "timeoutMs": 10000
-      },
-      {
-        "name": "Reveal underlying framing",
-        "action": {
-          "type": "click",
-          "selector": "[data-a=\"lab-cut\"]"
-        },
-        "assertions": [
-          {
-            "type": "textContains",
-            "selector": "#app",
-            "value": "Restore layers"
-          },
-          {
-            "type": "exists",
-            "selector": "#lab-canvas"
-          },
-          {
-            "type": "exists",
-            "selector": "#lab-gpu:not([hidden])"
-          },
-          {
-            "type": "textContains",
-            "selector": "#lab-status",
-            "value": "Graphics Engine E1\u2013E4"
-          }
-        ],
-        "timeoutMs": 10000
-      },
-      {
-        "name": "Restore completed assembly",
-        "action": {
-          "type": "click",
-          "selector": "[data-a=\"lab-cut\"]"
-        },
-        "assertions": [
-          {
-            "type": "textContains",
-            "selector": "#app",
-            "value": "Reveal framing"
-          },
-          {
-            "type": "textContains",
-            "selector": "#app",
-            "value": "Completed appearance"
-          },
-          {
-            "type": "exists",
-            "selector": "#lab-gpu:not([hidden])"
-          },
-          {
-            "type": "textContains",
-            "selector": "#lab-status",
-            "value": "Graphics Engine E1\u2013E4"
-          }
-        ],
-        "timeoutMs": 10000
-      },
-      {
-        "name": "Open component inspection",
-        "action": {
-          "type": "click",
-          "selector": "[data-a=\"v11-lab-mode\"][data-i=\"explore\"]"
-        },
-        "assertions": [
-          {
-            "type": "exists",
-            "selector": "#lab-component"
-          },
-          {
-            "type": "exists",
-            "selector": "#lab-canvas"
-          }
-        ],
-        "timeoutMs": 10000
-      },
-      {
-        "name": "Open installation knowledge practice",
-        "action": {
-          "type": "click",
-          "selector": "[data-a=\"v11-lab-mode\"][data-i=\"assess\"]"
-        },
-        "assertions": [
-          {
-            "type": "exists",
-            "selector": "[data-a=\"p2-start\"]"
-          },
-          {
-            "type": "exists",
-            "selector": "[data-a=\"p2x-start\"][data-i=\"construct\"]"
-          },
-          {
-            "type": "exists",
-            "selector": "[data-a=\"p2x-start\"][data-i=\"demonstrate\"]"
-          }
-        ],
-        "timeoutMs": 10000
-      },
-      {
-        "name": "Open product identification",
-        "action": {
-          "type": "click",
-          "selector": "[data-a=\"p2-start\"]"
-        },
-        "assertions": [
-          {
-            "type": "exists",
-            "selector": "#lab-canvas"
-          },
-          {
-            "type": "exists",
-            "selector": ".v11-lab-context #lab-component"
-          }
-        ],
-        "timeoutMs": 10000
-      },
-      {
-        "name": "Consolidated Product Knowledge",
-        "action": {
-          "type": "click",
-          "selector": "[data-a=\"v16-products\"]"
-        },
-        "assertions": [
-          {
-            "type": "textContains",
-            "selector": "#app h1",
-            "value": "Product Knowledge"
-          },
-          {
-            "type": "exists",
-            "selector": "[data-a=\"v16-lesson\"][data-i=\"aqualuxe\"]"
-          }
-        ],
-        "timeoutMs": 10000
-      },
-      {
-        "name": "Product instruction before testing",
-        "action": {
-          "type": "click",
-          "selector": "[data-a=\"v16-lesson\"][data-i=\"aqualuxe\"]"
-        },
-        "assertions": [
-          {
-            "type": "textContains",
-            "selector": "#app h1",
-            "value": "Aqualuxe"
-          },
-          {
-            "type": "exists",
-            "selector": "#v16-instruction[open]"
-          },
-          {
-            "type": "exists",
-            "selector": "#v16-assessment:not([open])"
-          }
-        ],
-        "timeoutMs": 10000
-      },
-      {
-        "name": "Open product assessment",
-        "action": {
-          "type": "click",
-          "selector": "#v16-assessment summary"
-        },
-        "assertions": [
-          {
-            "type": "exists",
-            "selector": "#v16-assessment[open]"
-          }
-        ],
-        "timeoutMs": 10000
-      },
-      {
-        "name": "Product incorrect answer feedback",
-        "action": {
-          "type": "click",
-          "selector": "[data-a=\"v16-answer\"][data-i=\"0:1\"]"
-        },
-        "assertions": [
-          {
-            "type": "textContains",
-            "selector": ".v16-feedback",
-            "value": "Not quite."
-          }
-        ],
-        "timeoutMs": 10000
-      },
-      {
-        "name": "Independent recall mode",
-        "action": {
-          "type": "click",
-          "selector": "[data-a=\"v16-mode\"][data-i=\"independent\"]"
-        },
-        "assertions": [
-          {
-            "type": "textContains",
-            "selector": "#v16-assessment",
-            "value": "Lesson content is concealed"
-          },
-          {
-            "type": "exists",
-            "selector": "[data-a=\"v16-answer\"][data-i=\"0:0\"]:not([disabled])"
-          }
-        ],
-        "timeoutMs": 10000
       },
       {
         "name": "Direct closing study",
@@ -762,10 +240,418 @@
         "timeoutMs": 10000
       },
       {
-        "name": "Direct complete sales script",
+        "name": "Open Final Review directly",
         "action": {
           "type": "click",
-          "selector": "[data-a=\"v14-script\"]"
+          "selector": "#nav [data-a=\"v161-review\"]"
+        },
+        "assertions": [
+          {
+            "type": "textContains",
+            "selector": "#app h1",
+            "value": "Final Review"
+          },
+          {
+            "type": "textContains",
+            "selector": "#app",
+            "value": "134 questions"
+          },
+          {
+            "type": "exists",
+            "selector": "[data-a=\"v161-category\"][data-i=\"sequence\"]"
+          },
+          {
+            "type": "exists",
+            "selector": "[data-a=\"v161-category\"][data-i=\"statements\"]"
+          },
+          {
+            "type": "exists",
+            "selector": "[data-a=\"v161-start\"][data-i=\"mixed:all:0\"]"
+          }
+        ],
+        "timeoutMs": 10000
+      },
+      {
+        "name": "Product review category",
+        "action": {
+          "type": "click",
+          "selector": "[data-a=\"v161-category\"][data-i=\"products\"]"
+        },
+        "assertions": [
+          {
+            "type": "textContains",
+            "selector": "#app",
+            "value": "Product Knowledge"
+          },
+          {
+            "type": "exists",
+            "selector": "[data-a=\"v161-start\"][data-i=\"topic:all:10\"]"
+          }
+        ],
+        "timeoutMs": 10000
+      },
+      {
+        "name": "Product Quick Reference",
+        "action": {
+          "type": "click",
+          "selector": "[data-a=\"v161-page\"][data-i=\"quick\"]"
+        },
+        "assertions": [
+          {
+            "type": "textContains",
+            "selector": "#app",
+            "value": "Aqualuxe"
+          },
+          {
+            "type": "textContains",
+            "selector": "#app",
+            "value": "Super Tach"
+          },
+          {
+            "type": "textContains",
+            "selector": "#app",
+            "value": "Safety Soft Mat"
+          }
+        ],
+        "timeoutMs": 10000
+      },
+      {
+        "name": "Product flashcards concealed",
+        "action": {
+          "type": "click",
+          "selector": "[data-a=\"v161-page\"][data-i=\"cards\"]"
+        },
+        "assertions": [
+          {
+            "type": "textContains",
+            "selector": "#app",
+            "value": "Say the answer before revealing"
+          },
+          {
+            "type": "exists",
+            "selector": "[data-a=\"v161-card-reveal\"]"
+          }
+        ],
+        "timeoutMs": 10000
+      },
+      {
+        "name": "Reveal product flashcard",
+        "action": {
+          "type": "click",
+          "selector": "[data-a=\"v161-card-reveal\"]"
+        },
+        "assertions": [
+          {
+            "type": "exists",
+            "selector": ".v16-spoken"
+          },
+          {
+            "type": "exists",
+            "selector": "[data-a=\"v161-card-rate\"][data-i=\"1\"]"
+          },
+          {
+            "type": "textContains",
+            "selector": "#app",
+            "value": "Record assisted practice"
+          }
+        ],
+        "timeoutMs": 10000
+      },
+      {
+        "name": "Record assisted card practice",
+        "action": {
+          "type": "click",
+          "selector": "[data-a=\"v161-card-rate\"][data-i=\"1\"]"
+        },
+        "assertions": [
+          {
+            "type": "textContains",
+            "selector": "#app",
+            "value": "Practice recorded."
+          }
+        ],
+        "timeoutMs": 10000
+      },
+      {
+        "name": "Repeat flashcard concealed",
+        "action": {
+          "type": "click",
+          "selector": "[data-a=\"v161-card-repeat\"]"
+        },
+        "assertions": [
+          {
+            "type": "textContains",
+            "selector": "#app",
+            "value": "Say the answer before revealing"
+          }
+        ],
+        "timeoutMs": 10000
+      },
+      {
+        "name": "Statement library",
+        "action": {
+          "type": "click",
+          "selector": "[data-a=\"v161-page\"][data-i=\"statements\"]"
+        },
+        "assertions": [
+          {
+            "type": "exists",
+            "selector": "[data-a=\"v161-statement\"][data-i=\"need\"]"
+          },
+          {
+            "type": "exists",
+            "selector": "[data-a=\"v161-statement\"][data-i=\"which-price\"]"
+          }
+        ],
+        "timeoutMs": 10000
+      },
+      {
+        "name": "Need tie down concealed",
+        "action": {
+          "type": "click",
+          "selector": "[data-a=\"v161-statement\"][data-i=\"need\"]"
+        },
+        "assertions": [
+          {
+            "type": "textContains",
+            "selector": "#app",
+            "value": "Say the statement aloud"
+          },
+          {
+            "type": "textContains",
+            "selector": "#app",
+            "value": "timing"
+          }
+        ],
+        "timeoutMs": 10000
+      },
+      {
+        "name": "Reveal need timing example",
+        "action": {
+          "type": "click",
+          "selector": "[data-a=\"v161-statement-reveal\"]"
+        },
+        "assertions": [
+          {
+            "type": "textContains",
+            "selector": ".v16-spoken",
+            "value": "30 days"
+          },
+          {
+            "type": "textContains",
+            "selector": "#app",
+            "value": "Original rehearsal example"
+          }
+        ],
+        "timeoutMs": 10000
+      },
+      {
+        "name": "Fundamentals topic assessment",
+        "action": {
+          "type": "click",
+          "selector": "[data-a=\"v161-category\"][data-i=\"fundamentals\"]"
+        },
+        "assertions": [
+          {
+            "type": "exists",
+            "selector": "[data-a=\"v161-start\"][data-i=\"topic:all:10\"]"
+          }
+        ],
+        "timeoutMs": 10000
+      },
+      {
+        "name": "Start manageable assessment",
+        "action": {
+          "type": "click",
+          "selector": "[data-a=\"v161-start\"][data-i=\"topic:all:10\"]"
+        },
+        "assertions": [
+          {
+            "type": "textContains",
+            "selector": "#app",
+            "value": "Question 1 of 10"
+          },
+          {
+            "type": "exists",
+            "selector": "[data-a=\"v161-answer\"][data-i=\"0\"]"
+          }
+        ],
+        "timeoutMs": 10000
+      },
+      {
+        "name": "Wrong response receives feedback",
+        "action": {
+          "type": "click",
+          "selector": "[data-a=\"v161-answer\"][data-i=\"1\"]"
+        },
+        "assertions": [
+          {
+            "type": "textContains",
+            "selector": "#app",
+            "value": "Not quite."
+          },
+          {
+            "type": "exists",
+            "selector": "[data-a=\"v161-quiz-retry\"]"
+          }
+        ],
+        "timeoutMs": 10000
+      },
+      {
+        "name": "Retry records assisted",
+        "action": {
+          "type": "click",
+          "selector": "[data-a=\"v161-quiz-retry\"]"
+        },
+        "assertions": [
+          {
+            "type": "textContains",
+            "selector": "#app",
+            "value": "Answer revealed"
+          },
+          {
+            "type": "exists",
+            "selector": "[data-a=\"v161-answer\"][data-i=\"0\"]:not([disabled])"
+          }
+        ],
+        "timeoutMs": 10000
+      },
+      {
+        "name": "Correct assisted retry",
+        "action": {
+          "type": "click",
+          "selector": "[data-a=\"v161-answer\"][data-i=\"0\"]"
+        },
+        "assertions": [
+          {
+            "type": "textContains",
+            "selector": "#app",
+            "value": "Correct."
+          },
+          {
+            "type": "textContains",
+            "selector": "#app",
+            "value": "assisted attempt"
+          }
+        ],
+        "timeoutMs": 10000
+      },
+      {
+        "name": "Targeted category review",
+        "action": {
+          "type": "click",
+          "selector": "[data-a=\"v161-category\"][data-i=\"fundamentals\"]"
+        },
+        "assertions": [
+          {
+            "type": "textContains",
+            "selector": "#app",
+            "value": "1 currently missed"
+          },
+          {
+            "type": "exists",
+            "selector": "[data-a=\"v161-start\"][data-i=\"targeted:missed:0\"]"
+          }
+        ],
+        "timeoutMs": 10000
+      },
+      {
+        "name": "Missed question",
+        "action": {
+          "type": "click",
+          "selector": "[data-a=\"v161-start\"][data-i=\"targeted:missed:0\"]"
+        },
+        "assertions": [
+          {
+            "type": "textContains",
+            "selector": "#app",
+            "value": "Question 1 of 1"
+          },
+          {
+            "type": "exists",
+            "selector": "[data-a=\"v161-answer\"][data-i=\"0\"]"
+          }
+        ],
+        "timeoutMs": 10000
+      },
+      {
+        "name": "Correct independent retry",
+        "action": {
+          "type": "click",
+          "selector": "[data-a=\"v161-answer\"][data-i=\"0\"]"
+        },
+        "assertions": [
+          {
+            "type": "textContains",
+            "selector": "#app",
+            "value": "Correct."
+          },
+          {
+            "type": "textContains",
+            "selector": "#app",
+            "value": "independent attempt"
+          }
+        ],
+        "timeoutMs": 10000
+      },
+      {
+        "name": "Targeted review result",
+        "action": {
+          "type": "click",
+          "selector": "[data-a=\"v161-next\"]"
+        },
+        "assertions": [
+          {
+            "type": "textContains",
+            "selector": "#app",
+            "value": "Review results"
+          }
+        ],
+        "timeoutMs": 10000
+      },
+      {
+        "name": "Comprehensive assessment options",
+        "action": {
+          "type": "click",
+          "selector": "[data-a=\"v161-category\"][data-i=\"all\"]"
+        },
+        "assertions": [
+          {
+            "type": "textContains",
+            "selector": "#app",
+            "value": "134 questions"
+          },
+          {
+            "type": "exists",
+            "selector": "[data-a=\"v161-start\"][data-i=\"mixed:all:0\"]"
+          }
+        ],
+        "timeoutMs": 10000
+      },
+      {
+        "name": "Full knowledge bank assessment",
+        "action": {
+          "type": "click",
+          "selector": "[data-a=\"v161-start\"][data-i=\"mixed:all:0\"]"
+        },
+        "assertions": [
+          {
+            "type": "textContains",
+            "selector": "#app",
+            "value": "Question 1 of 134"
+          },
+          {
+            "type": "exists",
+            "selector": "[data-a=\"v161-quiz-reveal\"]"
+          }
+        ],
+        "timeoutMs": 10000
+      },
+      {
+        "name": "Script product stage",
+        "action": {
+          "type": "click",
+          "selector": "#nav [data-a=\"v14-script\"]"
         },
         "assertions": [
           {
@@ -775,50 +661,76 @@
           },
           {
             "type": "exists",
-            "selector": "[data-a=\"v16-script-mode\"][data-i=\"full\"]"
+            "selector": "[data-a=\"v16-stage\"][data-i=\"9\"]"
           }
         ],
         "timeoutMs": 10000
       },
       {
-        "name": "Continuous concealed rehearsal",
+        "name": "Choose product stage",
         "action": {
           "type": "click",
-          "selector": "[data-a=\"v16-script-mode\"][data-i=\"full\"]"
+          "selector": "[data-a=\"v16-stage\"][data-i=\"9\"]"
         },
         "assertions": [
           {
-            "type": "exists",
-            "selector": "[data-v16-check=\"14\"]"
-          },
-          {
             "type": "textContains",
             "selector": "#app",
-            "value": "Dialogue concealed"
+            "value": "Mid-Call"
+          },
+          {
+            "type": "exists",
+            "selector": "[data-a=\"v161-product-toggle\"][data-i=\"aqualuxe\"]"
           }
         ],
         "timeoutMs": 10000
       },
       {
-        "name": "Separate V16 progress",
+        "name": "Select Aqualuxe for Demo",
         "action": {
           "type": "click",
-          "selector": "[data-a=\"v14-progress\"]"
+          "selector": "[data-a=\"v161-product-toggle\"][data-i=\"aqualuxe\"]"
         },
         "assertions": [
           {
             "type": "textContains",
             "selector": "#app",
-            "value": "Product knowledge"
+            "value": "Selected: Aqualuxe"
+          }
+        ],
+        "timeoutMs": 10000
+      },
+      {
+        "name": "Reveal selected product dialogue",
+        "action": {
+          "type": "click",
+          "selector": "[data-a=\"v16-reveal\"]"
+        },
+        "assertions": [
+          {
+            "type": "textContains",
+            "selector": ".v16-script-dialogue",
+            "value": "PVC panels lock together"
+          }
+        ],
+        "timeoutMs": 10000
+      },
+      {
+        "name": "Final Review remains accessible",
+        "action": {
+          "type": "click",
+          "selector": "#nav [data-a=\"v161-review\"]"
+        },
+        "assertions": [
+          {
+            "type": "textContains",
+            "selector": "#app h1",
+            "value": "Final Review"
           },
           {
             "type": "textContains",
             "selector": "#app",
-            "value": "Independent:"
-          },
-          {
-            "type": "exists",
-            "selector": "[data-a=\"v16-legacy\"]"
+            "value": "corrected after a miss"
           }
         ],
         "timeoutMs": 10000

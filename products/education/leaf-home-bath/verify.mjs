@@ -2,7 +2,7 @@ import fs from 'node:fs';
 import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
 const raw=fs.readFileSync(new URL('./index.html',import.meta.url));
-assert.equal(createHash('sha256').update(raw).digest('hex'),'3b45d9eccdef3fd67fcc40b452ee5d1ae767698eb0565035e5a13a56a3c75e2f');
+assert.equal(createHash('sha256').update(raw).digest('hex'),'1ed1998c67a107cb318b5591fc8f50f95b28d10ed00f307a9f267ec8c5002fde');
 const html=raw.toString('utf8');
 const d=JSON.parse(html.match(/<script type="application\/json" id="data">([\s\S]*?)<\/script>/)[1]);
 assert.equal(d.schema,'LHB_STUDIO_PUBLIC_V9');assert.equal(d.sourceUrl,'');assert.equal(d.assembly.length,7);
@@ -41,7 +41,7 @@ assert.equal(createHash('sha256').update(html.match(/const LAB_LESSONS=([^\n]+);
 assert.equal(createHash('sha256').update(html.match(/const LAB_CONCEPTS=([^\n]+);/)[1]).digest('hex'),'e0e012c9b624f6a3ae9d8a02b33a846b5c98b6e3d92ce4f7951f369d97f0d96a');
 assert.equal(createHash('sha256').update(html.match(/const V151_NOTES=([^\n]+);/)[1]).digest('hex'),'5c6f969e18b8f3006a9274b37b4486b31255b5f23af7e3459ee68022692a8c05');
 assert.equal(createHash('sha256').update(html.match(/const V151_TRANSITION=([^\n]+);/)[1]).digest('hex'),'7f82e68fb8e2c4472748e24e43e713efbf2775bdb051c954e83fe4a66ab44c9a');
-assert.equal(createHash('sha256').update(html.match(/const V151_RECAP=([^\n]+);/)[1]).digest('hex'),'e396f10631cec85579af6d3dabdc8d0381fe54caffe123b61499dabc25aa80dc');
+assert.equal(createHash('sha256').update(html.match(/const V151_RECAP=([^\n]+);/)[1]).digest('hex'),'b535951bb2b9fe2f715867a6ab6be2493b4c21855c4ba9c27f66bbdbf627e55c');
 const additional=JSON.parse(html.match(/const V152_ADDITIONAL=([\s\S]*?);\nconst V162_DISPOSITIONS=/)[1]);
 assert.equal(additional.length,7);assert.equal(additional.reduce((n,q)=>n+q.length,7),18);
 for(let i=0;i<7;i++){assert.ok(additional[i].length>=1&&additional[i].length<=3);for(const q of additional[i]){assert.equal(q.length,4);assert.equal(q[1].length,3);assert.ok(q[2]>=0&&q[2]<3);assert.ok(q[3].length>40);}}
@@ -121,13 +121,13 @@ render();assert.equal((N.innerHTML.match(/data-a=/g)||[]).length,7);action('v14-
 action('v16-products','');action('v16-lesson','aqualuxe');action('v16-reviewed','');action('v14-module','1');assert.ok(A.innerHTML.includes('Aqualuxe'));assert.ok(A.innerHTML.includes('Instruction reviewed'));action('v14-close','');action('v16-lesson','m6-0');action('v16-reviewed','');action('v14-module','5');assert.ok(A.innerHTML.includes('Instruction reviewed'));action('v14-script','');assert.ok(!A.innerHTML.includes('v16-script-dialogue'));action('v16-reveal','');assert.ok(A.innerHTML.includes('v16-script-dialogue'));action('v16-script-mode','full');assert.equal((A.innerHTML.match(/data-v16-check=/g)||[]).length,15);assert.ok(!A.innerHTML.includes('v16-script-dialogue'));action('v16-rehearsal','');assert.equal(p1.snapshot().units['v16:rehearsal-concealed:full'],undefined);action('v14-progress','');assert.ok(A.innerHTML.includes('Reviewed 3/47'));assert.ok(p1.load());assert.deepEqual(p1.snapshot().units['v152-review:0'],retained);assert.equal(p1.snapshot().attempts['v16:assisted:m1-0:0'].count,3);assert.equal(p1.snapshot().attempts['v16:independent:m1-0:0'].count,1);
 action('v161-review','');assert.ok(A.innerHTML.includes('Final Review'));assert.ok(A.innerHTML.includes('150 questions'));assert.ok(A.innerHTML.includes('Appointment Sequence and Transitions'));
 action('v161-category','products');action('v161-page','quick');assert.ok(A.innerHTML.includes('Aqualuxe'));assert.ok(A.innerHTML.includes('Super Tach'));action('v161-quick-record','');assert.ok(p1.snapshot().units['v161:quick:products'].completedAt!==undefined);
-action('v161-page','cards');assert.ok(!A.innerHTML.includes('class="v16-spoken"'));action('v161-card-reveal','');assert.ok(A.innerHTML.includes('class="v16-spoken"'));action('v161-card-rate','1');assert.ok(Object.keys(p1.snapshot().attempts).some(k=>k.startsWith('v161:card:revealed:')));action('v161-card-repeat','');assert.ok(!A.innerHTML.includes('class="v16-spoken"'));action('v161-card-next','');
-action('v161-page','statements');action('v161-statement','need');assert.ok(!A.innerHTML.includes('class="v16-spoken"'));action('v161-statement-reveal','');assert.ok(A.innerHTML.includes('30 days'));action('v161-statement-rate','1');assert.equal(p1.snapshot().attempts['v161:statement:revealed:need'].assisted,1);action('v161-statement-next','');
+action('v161-page','cards');assert.ok(!A.innerHTML.includes('class="v16-spoken"'));action('v161-card-reveal','');assert.ok(A.innerHTML.includes('class="v16-teach"'));assert.ok(!A.innerHTML.includes('class="v16-spoken"'));action('v161-card-rate','1');assert.ok(Object.keys(p1.snapshot().attempts).some(k=>k.startsWith('v161:card:revealed:')));action('v161-card-repeat','');assert.ok(!A.innerHTML.includes('class="v16-spoken"'));action('v161-card-next','');
+action('v161-page','statements');action('v161-statement','need');assert.ok(!A.innerHTML.includes('class="v16-spoken"'));action('v161-statement-reveal','');assert.ok(A.innerHTML.includes('30 days'));assert.ok(A.innerHTML.includes('class="v16-authored"'));assert.ok(!A.innerHTML.includes('class="v16-spoken"'));action('v161-statement-rate','1');assert.equal(p1.snapshot().attempts['v161:statement:revealed:need'].assisted,1);action('v161-statement-next','');
 action('v161-category','fundamentals');action('v161-start','topic:all:10');assert.ok(A.innerHTML.includes('Question 1 of 10'));action('v161-answer','1');assert.ok(A.innerHTML.includes('Not quite.'));action('v161-quiz-retry','');assert.ok(A.innerHTML.includes('Answer revealed'));action('v161-answer','0');assert.ok(A.innerHTML.includes('Correct.'));assert.ok(Object.keys(p1.snapshot().attempts).some(k=>k.startsWith('v161:topic:assisted:')));assert.ok(Object.keys(p1.snapshot().attempts).some(k=>k.startsWith('v161:topic:independent:')));action('v161-next','');
 action('v161-category','all');action('v161-start','mixed:all:0');assert.ok(A.innerHTML.includes('Question 1 of 150'));action('v161-quiz-reveal','');assert.ok(A.innerHTML.includes('Answer:'));action('v161-answer','0');assert.ok(A.innerHTML.includes('assisted attempt'));for(let j=0;j<150;j++)action('v161-skip','');assert.ok(A.innerHTML.includes('Review results'));
 action('v161-category','fundamentals');action('v161-start','targeted:missed:0');assert.ok(A.innerHTML.includes('Question 1 of 1'));action('v161-answer','0');assert.ok(A.innerHTML.includes('Correct.'));action('v161-next','');assert.ok(A.innerHTML.includes('Review results'));action('v161-category','fundamentals');action('v161-start','targeted:corrected:0');assert.ok(A.innerHTML.includes('Question 1 of 1'));action('v161-category','all');action('v161-start','targeted:unanswered:0');assert.ok(A.innerHTML.includes('Question 1 of'));
 action('v14-script','9');assert.ok(A.innerHTML.includes('Mid-Call'));assert.ok(A.innerHTML.includes('Select products relevant'));action('v161-product-toggle','aqualuxe');action('v16-reveal','');assert.ok(A.innerHTML.includes('locking edges'));assert.ok(!A.innerHTML.includes('continuous finished surface'));
-const beforeReviewReload=p1.snapshot();assert.ok(p1.load());assert.deepEqual(p1.snapshot().attempts,beforeReviewReload.attempts);assert.deepEqual(p1.snapshot().units['v152-review:0'],retained);
+assert.ok(A.innerHTML.includes('class="v16-authored"'));assert.ok(!A.innerHTML.includes('class="v16-spoken"'));for(let i=0;i<15;i++){action('v16-stage',String(i));action('v16-reveal','');assert.ok(A.innerHTML.includes('v16-authored'),i);assert.ok(!A.innerHTML.includes('class="v16-spoken"'),i)}action('v16-script-mode','full');action('v16-reveal','');assert.equal((A.innerHTML.match(/data-v16-check=/g)||[]).length,15);assert.ok(!A.innerHTML.includes('class="v16-spoken"'));const beforeReviewReload=p1.snapshot();assert.ok(p1.load());assert.deepEqual(p1.snapshot().attempts,beforeReviewReload.attempts);assert.deepEqual(p1.snapshot().units['v152-review:0'],retained);
 return {lessons:47,questions:104,reviewQuestions:150,sections:7,scriptStages:15,statementCards:20,retainedLabRecord:true,assistedIndependent:true};`);
 console.log('PASS V16.2 exact baseline restoration, shared review, script selection and isolated UI/state transitions:',JSON.stringify(testV16(assert)));
 
@@ -154,7 +154,7 @@ for(const [id,pg,lessonIds,stages,groups,checks,description] of completeness){
  assert.ok(stages.every(x=>x>=1&&x<=15),id);
  for(const q of checks){assert.ok(additionalChecks[q]?.pages,id+q);assert.ok(lessonIds.includes(additionalChecks[q].lesson)||allIds.has(additionalChecks[q].lesson),q);assert.ok(addedScenarios.some(x=>x[0]===q),q);}
 }
-const teachFor=id=>v16.lessons.find(x=>x.id===id).teach.join(' ');
+const teachFor=id=>{const l=v16.lessons.find(x=>x.id===id);return l.teach.join(' ')+' '+l.notes};
 const requireTerms=(t,terms)=>{for(const token of terms)assert.ok(t.includes(token),token)};
 requireTerms(teachFor('m1-1'),['20 minutes','five steps']);
 requireTerms(teachFor('m1-4'),['how they found','future tenure','other home projects']);
@@ -175,3 +175,16 @@ requireTerms(productSpeech.aqualuxe,['protective top layer','decorative printed 
 assert.ok(html.includes('V162_MEASUREMENT_DIAGRAM')&&html.includes('V162_BENCHMARK_TABLE'));
 assert.ok(!html.includes('630) 246-7807'));
 console.log('PASS implemented 11-topic source crosswalk, 16 new assessment identities, active lesson and rehearsal specificity, original diagram/table and restricted contact exclusion. Source claim currency remains unverified.');
+
+// Gen3593: public semantic classification, separate from native browser qualification.
+const internalSpeech=/\b(?:manual|training (?:material|document|graphic|cutaway|example)|the source|source version)\b/i;
+assert.equal(script.flat().filter(x=>x[0]==='dialogue').length,70);
+assert.ok(script.flat().every(x=>['dialogue','action','source'].includes(x[0])));
+for(const [kind,label,page,s] of script.flat())if(kind==='dialogue')assert.ok(!internalSpeech.test(s),label);
+for(const [id,s] of Object.entries(productSpeech))assert.ok(!internalSpeech.test(s),id);
+for(const l of v16.lessons){assert.ok(l.teach.every(t=>!internalSpeech.test(t)),l.id);assert.ok(!internalSpeech.test(l.dialogue),l.id);}
+for(const [id,s] of Object.entries(quick))assert.ok(!internalSpeech.test(s),id);
+assert.ok(html.includes('class="v152-authored"'));assert.ok(html.includes('kind===\'original\'&&V162_PRIVATE_SCRIPT?\'v16-spoken\''));
+assert.ok(!html.includes('class="v16-spoken">'));
+assert.ok(html.includes('V162_QUICK_REFERENCE_NOTES[l.id]'));
+console.log('PASS public semantic class separation, 70 authored spoken rows, all 47 lessons, 12 product presentations and 47 quick references; private exact-source qualification is separate.');

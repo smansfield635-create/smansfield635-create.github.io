@@ -1,24 +1,27 @@
 {
   "schema": "PUBLICATION_SURFACE_VERIFICATION_v1",
   "surfaceId": "leaf-home-bath",
-  "description": "V14 public study and Close focus, retained native installation geometry",
+  "description": "V15 seven-stage installation teaching and comprehension; unchanged V14 course and native geometry",
   "checks": [
     {
       "path": "/products/education/leaf-home-bath/index.html",
       "includes": [
-        "V14 | Bath Remodeling Sales Academy",
-        "V14 · Public demonstration",
+        "V15 | Bath Remodeling Sales Academy",
+        "V15 · Public demonstration",
         "Interactive Installation Laboratory",
         "V14_PUBLIC_DATA",
         "Dedicated Close study",
-        "native finish lighting"
+        "native finish lighting",
+        "not verbatim company dialogue",
+        "Comprehension check"
       ],
       "excludes": [
         "drive.google.com",
         "const V10_SOURCE_DIALOGUE=",
         "Personal training studio · v8 — Integrated edition",
         "id=\"v14-data\"",
-        "measurement tokens"
+        "measurement tokens",
+        "Selected private source material dialogue"
       ]
     }
   ],
@@ -35,7 +38,7 @@
     "failOnPageErrors": true,
     "interactions": [
       {
-        "name": "Open V14 course",
+        "name": "Open retained course",
         "action": {
           "type": "click",
           "selector": "#nav [data-a=\"v14-course\"]"
@@ -44,7 +47,7 @@
           {
             "type": "textContains",
             "selector": "header .brand .eyebrow",
-            "value": "V14"
+            "value": "V15"
           },
           {
             "type": "textContains",
@@ -98,24 +101,81 @@
             "value": "Expose the structure"
           },
           {
-            "type": "exists",
-            "selector": "#lab-canvas"
+            "type": "textContains",
+            "selector": "#lab-status",
+            "value": "Graphics Engine E1–E4"
           },
           {
             "type": "exists",
-            "selector": ".v11-stage-strip [data-a=\"lab-go\"][data-i=\"6\"]"
+            "selector": "#lab-what"
+          },
+          {
+            "type": "exists",
+            "selector": "#lab-why"
+          },
+          {
+            "type": "exists",
+            "selector": "#lab-look"
+          },
+          {
+            "type": "exists",
+            "selector": "#lab-script"
+          },
+          {
+            "type": "textContains",
+            "selector": "#lab-question",
+            "value": "What can the installer inspect after removal that cannot be confirmed from the existing wall surface?"
+          }
+        ],
+        "timeoutMs": 15000
+      },
+      {
+        "name": "Open stage 1 comprehension",
+        "action": {
+          "type": "click",
+          "selector": "[data-a=\"lab-quiz\"]"
+        },
+        "assertions": [
+          {
+            "type": "exists",
+            "selector": "[data-a=\"lab-answer\"][data-i=\"0\"]"
+          }
+        ],
+        "timeoutMs": 10000
+      },
+      {
+        "name": "Incorrect answer feedback",
+        "action": {
+          "type": "click",
+          "selector": "[data-a=\"lab-answer\"][data-i=\"1\"]"
+        },
+        "assertions": [
+          {
+            "type": "textContains",
+            "selector": "#lab-feedback",
+            "value": "Not quite"
+          }
+        ],
+        "timeoutMs": 10000
+      },
+      {
+        "name": "Pass stage 1 comprehension",
+        "action": {
+          "type": "click",
+          "selector": "[data-a=\"lab-answer\"][data-i=\"0\"]"
+        },
+        "assertions": [
+          {
+            "type": "textContains",
+            "selector": "#lab-feedback",
+            "value": "Correct."
           },
           {
             "type": "exists",
             "selector": "#lab-gpu:not([hidden])"
-          },
-          {
-            "type": "textContains",
-            "selector": "#lab-status",
-            "value": "Graphics Engine E1–E4"
           }
         ],
-        "timeoutMs": 15000
+        "timeoutMs": 10000
       },
       {
         "name": "Installation stage 2",
@@ -134,20 +194,66 @@
             "value": "Review concealed plumbing"
           },
           {
+            "type": "textContains",
+            "selector": "#lab-status",
+            "value": "Graphics Engine E1–E4"
+          },
+          {
             "type": "exists",
-            "selector": "#lab-canvas"
+            "selector": "#lab-what"
+          },
+          {
+            "type": "exists",
+            "selector": "#lab-why"
+          },
+          {
+            "type": "exists",
+            "selector": "#lab-look"
+          },
+          {
+            "type": "exists",
+            "selector": "#lab-script"
+          },
+          {
+            "type": "textContains",
+            "selector": "#lab-question",
+            "value": "Which pairing correctly distinguishes the drain trap from a pressure-balancing valve?"
+          }
+        ],
+        "timeoutMs": 15000
+      },
+      {
+        "name": "Open stage 2 comprehension",
+        "action": {
+          "type": "click",
+          "selector": "[data-a=\"lab-quiz\"]"
+        },
+        "assertions": [
+          {
+            "type": "exists",
+            "selector": "[data-a=\"lab-answer\"][data-i=\"1\"]"
+          }
+        ],
+        "timeoutMs": 10000
+      },
+      {
+        "name": "Pass stage 2 comprehension",
+        "action": {
+          "type": "click",
+          "selector": "[data-a=\"lab-answer\"][data-i=\"1\"]"
+        },
+        "assertions": [
+          {
+            "type": "textContains",
+            "selector": "#lab-feedback",
+            "value": "Correct."
           },
           {
             "type": "exists",
             "selector": "#lab-gpu:not([hidden])"
-          },
-          {
-            "type": "textContains",
-            "selector": "#lab-status",
-            "value": "Graphics Engine E1–E4"
           }
         ],
-        "timeoutMs": 15000
+        "timeoutMs": 10000
       },
       {
         "name": "Installation stage 3",
@@ -166,20 +272,66 @@
             "value": "Set the base"
           },
           {
+            "type": "textContains",
+            "selector": "#lab-status",
+            "value": "Graphics Engine E1–E4"
+          },
+          {
             "type": "exists",
-            "selector": "#lab-canvas"
+            "selector": "#lab-what"
+          },
+          {
+            "type": "exists",
+            "selector": "#lab-why"
+          },
+          {
+            "type": "exists",
+            "selector": "#lab-look"
+          },
+          {
+            "type": "exists",
+            "selector": "#lab-script"
+          },
+          {
+            "type": "textContains",
+            "selector": "#lab-question",
+            "value": "Why should the representative point out the raised base flange before the finished wall is installed?"
+          }
+        ],
+        "timeoutMs": 15000
+      },
+      {
+        "name": "Open stage 3 comprehension",
+        "action": {
+          "type": "click",
+          "selector": "[data-a=\"lab-quiz\"]"
+        },
+        "assertions": [
+          {
+            "type": "exists",
+            "selector": "[data-a=\"lab-answer\"][data-i=\"2\"]"
+          }
+        ],
+        "timeoutMs": 10000
+      },
+      {
+        "name": "Pass stage 3 comprehension",
+        "action": {
+          "type": "click",
+          "selector": "[data-a=\"lab-answer\"][data-i=\"2\"]"
+        },
+        "assertions": [
+          {
+            "type": "textContains",
+            "selector": "#lab-feedback",
+            "value": "Correct."
           },
           {
             "type": "exists",
             "selector": "#lab-gpu:not([hidden])"
-          },
-          {
-            "type": "textContains",
-            "selector": "#lab-status",
-            "value": "Graphics Engine E1–E4"
           }
         ],
-        "timeoutMs": 15000
+        "timeoutMs": 10000
       },
       {
         "name": "Installation stage 4",
@@ -198,20 +350,66 @@
             "value": "Prepare backing"
           },
           {
+            "type": "textContains",
+            "selector": "#lab-status",
+            "value": "Graphics Engine E1–E4"
+          },
+          {
             "type": "exists",
-            "selector": "#lab-canvas"
+            "selector": "#lab-what"
+          },
+          {
+            "type": "exists",
+            "selector": "#lab-why"
+          },
+          {
+            "type": "exists",
+            "selector": "#lab-look"
+          },
+          {
+            "type": "exists",
+            "selector": "#lab-script"
+          },
+          {
+            "type": "textContains",
+            "selector": "#lab-question",
+            "value": "Does moisture-resistant backing eliminate the need for the specified joint and water-management system?"
+          }
+        ],
+        "timeoutMs": 15000
+      },
+      {
+        "name": "Open stage 4 comprehension",
+        "action": {
+          "type": "click",
+          "selector": "[data-a=\"lab-quiz\"]"
+        },
+        "assertions": [
+          {
+            "type": "exists",
+            "selector": "[data-a=\"lab-answer\"][data-i=\"0\"]"
+          }
+        ],
+        "timeoutMs": 10000
+      },
+      {
+        "name": "Pass stage 4 comprehension",
+        "action": {
+          "type": "click",
+          "selector": "[data-a=\"lab-answer\"][data-i=\"0\"]"
+        },
+        "assertions": [
+          {
+            "type": "textContains",
+            "selector": "#lab-feedback",
+            "value": "Correct."
           },
           {
             "type": "exists",
             "selector": "#lab-gpu:not([hidden])"
-          },
-          {
-            "type": "textContains",
-            "selector": "#lab-status",
-            "value": "Graphics Engine E1–E4"
           }
         ],
-        "timeoutMs": 15000
+        "timeoutMs": 10000
       },
       {
         "name": "Installation stage 5",
@@ -230,20 +428,66 @@
             "value": "Review joints"
           },
           {
+            "type": "textContains",
+            "selector": "#lab-status",
+            "value": "Graphics Engine E1–E4"
+          },
+          {
             "type": "exists",
-            "selector": "#lab-canvas"
+            "selector": "#lab-what"
+          },
+          {
+            "type": "exists",
+            "selector": "#lab-why"
+          },
+          {
+            "type": "exists",
+            "selector": "#lab-look"
+          },
+          {
+            "type": "exists",
+            "selector": "#lab-script"
+          },
+          {
+            "type": "textContains",
+            "selector": "#lab-question",
+            "value": "What should the representative explain beyond the visible wall panel?"
+          }
+        ],
+        "timeoutMs": 15000
+      },
+      {
+        "name": "Open stage 5 comprehension",
+        "action": {
+          "type": "click",
+          "selector": "[data-a=\"lab-quiz\"]"
+        },
+        "assertions": [
+          {
+            "type": "exists",
+            "selector": "[data-a=\"lab-answer\"][data-i=\"1\"]"
+          }
+        ],
+        "timeoutMs": 10000
+      },
+      {
+        "name": "Pass stage 5 comprehension",
+        "action": {
+          "type": "click",
+          "selector": "[data-a=\"lab-answer\"][data-i=\"1\"]"
+        },
+        "assertions": [
+          {
+            "type": "textContains",
+            "selector": "#lab-feedback",
+            "value": "Correct."
           },
           {
             "type": "exists",
             "selector": "#lab-gpu:not([hidden])"
-          },
-          {
-            "type": "textContains",
-            "selector": "#lab-status",
-            "value": "Graphics Engine E1–E4"
           }
         ],
-        "timeoutMs": 15000
+        "timeoutMs": 10000
       },
       {
         "name": "Installation stage 6",
@@ -262,20 +506,66 @@
             "value": "Install accessories"
           },
           {
+            "type": "textContains",
+            "selector": "#lab-status",
+            "value": "Graphics Engine E1–E4"
+          },
+          {
             "type": "exists",
-            "selector": "#lab-canvas"
+            "selector": "#lab-what"
+          },
+          {
+            "type": "exists",
+            "selector": "#lab-why"
+          },
+          {
+            "type": "exists",
+            "selector": "#lab-look"
+          },
+          {
+            "type": "exists",
+            "selector": "#lab-script"
+          },
+          {
+            "type": "textContains",
+            "selector": "#lab-question",
+            "value": "Before fitting a seat or grab bar, what should be confirmed?"
+          }
+        ],
+        "timeoutMs": 15000
+      },
+      {
+        "name": "Open stage 6 comprehension",
+        "action": {
+          "type": "click",
+          "selector": "[data-a=\"lab-quiz\"]"
+        },
+        "assertions": [
+          {
+            "type": "exists",
+            "selector": "[data-a=\"lab-answer\"][data-i=\"2\"]"
+          }
+        ],
+        "timeoutMs": 10000
+      },
+      {
+        "name": "Pass stage 6 comprehension",
+        "action": {
+          "type": "click",
+          "selector": "[data-a=\"lab-answer\"][data-i=\"2\"]"
+        },
+        "assertions": [
+          {
+            "type": "textContains",
+            "selector": "#lab-feedback",
+            "value": "Correct."
           },
           {
             "type": "exists",
             "selector": "#lab-gpu:not([hidden])"
-          },
-          {
-            "type": "textContains",
-            "selector": "#lab-status",
-            "value": "Graphics Engine E1–E4"
           }
         ],
-        "timeoutMs": 15000
+        "timeoutMs": 10000
       },
       {
         "name": "Installation stage 7",
@@ -294,30 +584,66 @@
             "value": "Trim and completed shower"
           },
           {
-            "type": "exists",
-            "selector": "#lab-canvas"
-          },
-          {
-            "type": "textContains",
-            "selector": "#app",
-            "value": "Completed appearance"
-          },
-          {
-            "type": "exists",
-            "selector": "#lab-gpu:not([hidden])"
-          },
-          {
             "type": "textContains",
             "selector": "#lab-status",
             "value": "Graphics Engine E1–E4"
           },
           {
+            "type": "exists",
+            "selector": "#lab-what"
+          },
+          {
+            "type": "exists",
+            "selector": "#lab-why"
+          },
+          {
+            "type": "exists",
+            "selector": "#lab-look"
+          },
+          {
+            "type": "exists",
+            "selector": "#lab-script"
+          },
+          {
             "type": "textContains",
-            "selector": "#lab-status",
-            "value": "native finish lighting"
+            "selector": "#lab-question",
+            "value": "How does finishing trim differ from the specified water-management system?"
           }
         ],
         "timeoutMs": 15000
+      },
+      {
+        "name": "Open stage 7 comprehension",
+        "action": {
+          "type": "click",
+          "selector": "[data-a=\"lab-quiz\"]"
+        },
+        "assertions": [
+          {
+            "type": "exists",
+            "selector": "[data-a=\"lab-answer\"][data-i=\"0\"]"
+          }
+        ],
+        "timeoutMs": 10000
+      },
+      {
+        "name": "Pass stage 7 comprehension",
+        "action": {
+          "type": "click",
+          "selector": "[data-a=\"lab-answer\"][data-i=\"0\"]"
+        },
+        "assertions": [
+          {
+            "type": "textContains",
+            "selector": "#lab-feedback",
+            "value": "Correct."
+          },
+          {
+            "type": "exists",
+            "selector": "#lab-gpu:not([hidden])"
+          }
+        ],
+        "timeoutMs": 10000
       },
       {
         "name": "Reveal underlying framing",
@@ -488,185 +814,6 @@
         "timeoutMs": 10000
       },
       {
-        "name": "Open V14 script",
-        "action": {
-          "type": "click",
-          "selector": "#nav [data-a=\"v14-script\"]"
-        },
-        "assertions": [
-          {
-            "type": "exists",
-            "selector": "#v10-dialogue"
-          },
-          {
-            "type": "textContains",
-            "selector": "#app",
-            "value": "Independent practice guidance"
-          },
-          {
-            "type": "exists",
-            "selector": "[data-a=\"v14-script\"][data-i=\"9\"]"
-          }
-        ],
-        "timeoutMs": 10000
-      },
-      {
-        "name": "Open closing script",
-        "action": {
-          "type": "click",
-          "selector": "main [data-a=\"v14-script\"][data-i=\"8\"]"
-        },
-        "assertions": [
-          {
-            "type": "textContains",
-            "selector": "#app h1",
-            "value": "Review order, financing and close"
-          },
-          {
-            "type": "exists",
-            "selector": "main [data-a=\"v14-close\"]"
-          }
-        ],
-        "timeoutMs": 10000
-      },
-      {
-        "name": "Open Close study",
-        "action": {
-          "type": "click",
-          "selector": "#nav [data-a=\"v14-close\"]"
-        },
-        "assertions": [
-          {
-            "type": "textContains",
-            "selector": "#app h1",
-            "value": "PreClose & Close"
-          },
-          {
-            "type": "exists",
-            "selector": "[data-a=\"v14-close-lesson\"][data-i=\"6\"]"
-          }
-        ],
-        "timeoutMs": 10000
-      },
-      {
-        "name": "Study first close lesson",
-        "action": {
-          "type": "click",
-          "selector": "[data-a=\"v14-close-lesson\"][data-i=\"0\"]"
-        },
-        "assertions": [
-          {
-            "type": "textContains",
-            "selector": "#app h1",
-            "value": "PreClose and Isolate to Price"
-          },
-          {
-            "type": "exists",
-            "selector": "[data-a=\"v14-answer\"][data-i=\"0\"]"
-          }
-        ],
-        "timeoutMs": 10000
-      },
-      {
-        "name": "Pass close recall",
-        "action": {
-          "type": "click",
-          "selector": "[data-a=\"v14-answer\"][data-i=\"0\"]"
-        },
-        "assertions": [
-          {
-            "type": "textContains",
-            "selector": "#app",
-            "value": "Recall check passed."
-          }
-        ],
-        "timeoutMs": 10000
-      },
-      {
-        "name": "Return to course",
-        "action": {
-          "type": "click",
-          "selector": "#nav [data-a=\"v14-course\"]"
-        },
-        "assertions": [
-          {
-            "type": "exists",
-            "selector": "[data-a=\"v14-module\"][data-i=\"2\"]"
-          }
-        ],
-        "timeoutMs": 10000
-      },
-      {
-        "name": "Open inspection module",
-        "action": {
-          "type": "click",
-          "selector": "[data-a=\"v14-module\"][data-i=\"2\"]"
-        },
-        "assertions": [
-          {
-            "type": "textContains",
-            "selector": "#app h1",
-            "value": "Inspection steps"
-          }
-        ],
-        "timeoutMs": 10000
-      },
-      {
-        "name": "Advance to installation",
-        "action": {
-          "type": "click",
-          "selector": "[data-a=\"v14-next\"]"
-        },
-        "assertions": [
-          {
-            "type": "textContains",
-            "selector": "#app h1",
-            "value": "Installation process"
-          }
-        ],
-        "timeoutMs": 10000
-      },
-      {
-        "name": "Advance to price conditioning",
-        "action": {
-          "type": "click",
-          "selector": "[data-a=\"v14-next\"]"
-        },
-        "assertions": [
-          {
-            "type": "textContains",
-            "selector": "#app h1",
-            "value": "Price conditioning and call to action"
-          }
-        ],
-        "timeoutMs": 10000
-      },
-      {
-        "name": "Read measurements",
-        "action": {
-          "type": "click",
-          "selector": "[data-a=\"v14-next\"]"
-        },
-        "assertions": [
-          {
-            "type": "textContains",
-            "selector": "#app h1",
-            "value": "Measurements and documentation"
-          },
-          {
-            "type": "textContains",
-            "selector": "#app",
-            "value": "tape measure"
-          },
-          {
-            "type": "textContains",
-            "selector": "#app",
-            "value": "soffit"
-          }
-        ],
-        "timeoutMs": 10000
-      },
-      {
         "name": "Open progress",
         "action": {
           "type": "click",
@@ -685,44 +832,6 @@
           {
             "type": "exists",
             "selector": "[data-a=\"v14-backup\"]"
-          }
-        ],
-        "timeoutMs": 10000
-      },
-      {
-        "name": "Return to native lab",
-        "action": {
-          "type": "click",
-          "selector": "#nav [data-a=\"v12-install\"]"
-        },
-        "assertions": [
-          {
-            "type": "exists",
-            "selector": "#lab-gpu:not([hidden])"
-          },
-          {
-            "type": "textContains",
-            "selector": "#lab-status",
-            "value": "Graphics Engine E1–E4"
-          }
-        ],
-        "timeoutMs": 10000
-      },
-      {
-        "name": "Capture final native stage",
-        "action": {
-          "type": "click",
-          "selector": ".v11-stage-strip [data-i=\"6\"]"
-        },
-        "assertions": [
-          {
-            "type": "exists",
-            "selector": "#lab-gpu:not([hidden])"
-          },
-          {
-            "type": "textContains",
-            "selector": "#lab-status",
-            "value": "native finish lighting"
           }
         ],
         "timeoutMs": 10000

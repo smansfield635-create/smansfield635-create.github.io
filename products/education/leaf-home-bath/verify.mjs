@@ -2,7 +2,7 @@ import fs from 'node:fs';
 import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
 const raw=fs.readFileSync(new URL('./index.html',import.meta.url));
-assert.equal(createHash('sha256').update(raw).digest('hex'),'c84fb679afbd580a24be51c43e44c634fbedaa6629f71d0820566a611fec796f');
+assert.equal(createHash('sha256').update(raw).digest('hex'),'6d38f13b32d2e8c763c64e8e45609bcbbc34da06685b9cc12a79115bbbb74e9f');
 const html=raw.toString('utf8');
 const d=JSON.parse(html.match(/<script type="application\/json" id="data">([\s\S]*?)<\/script>/)[1]);
 assert.equal(d.schema,'LHB_STUDIO_PUBLIC_V9');assert.equal(d.sourceUrl,'');assert.equal(d.assembly.length,7);
@@ -16,7 +16,7 @@ for(const token of ['kind:\'LIT_SPECULAR\'','cameraPosition:[0,0,5]','native fin
 const v14=JSON.parse(html.match(/const V14_PUBLIC_DATA=([^\n]+);/)[1]);
 assert.equal(v14.modules.reduce((a,m)=>a+m[1].length,0),33);assert.equal(v14.modules.at(-1)[1].length,7);assert.equal(v14.script.length,10);assert.ok(!html.includes('id="v14-data"'));assert.ok(!html.includes('measurement tokens'));
 for(const m of html.matchAll(/<script\b([^>]*)>([\s\S]*?)<\/script>/gi))if(!m[1].includes('application/json'))new Function(m[2]);
-console.log('PASS exact public V15.2 installation laboratory hash, public source separation, seven-stage geometry, active study scope, script selector, historical state and retry guards, script syntax. No native-runtime claim.');
+console.log('PASS exact V16 candidate hash, public source separation, seven-stage geometry, active study scope, script selector, historical state and retry guards, script syntax. No native-runtime claim.');
 
 const lessons=JSON.parse(html.match(/const LAB_LESSONS=([^\n]+);/)[1]), concepts=JSON.parse(html.match(/const LAB_CONCEPTS=([^\n]+);/)[1]);
 assert.equal(lessons.length,7);assert.equal(concepts.length,7);assert.equal(new Set(concepts.map(q=>q[0])).size,7);
@@ -64,7 +64,7 @@ const btn=(t,a,i='',c='')=>'<button data-a="'+a+'" data-i="'+i+'">'+esc(t)+'</bu
 const v11StageNames=LAB_LESSONS.map(l=>l[0]);const v11Canvas=()=>'<canvas id="lab-canvas"></canvas>',v11Selector=()=>'',v11HiddenStage=()=>'';
 let v11Install=()=>'',v11Explore=()=>'',action=()=>{},render=()=>{};const view='spatial';
 const A={querySelector:()=>null};const document={activeElement:null};const window={addEventListener:()=>{}};
-${region('// V15.2 laboratory presentation and recall','\np1Start();')}
+${region('// V15.2 laboratory presentation and recall','\nconst V16_CURRICULUM=')}
 p1.load();p1.status(true,true);
 assert.equal(V152_QUESTIONS.reduce((n,q)=>n+q.length,0),18);
 assert.equal(new Set(P2_ITEMS.map(q=>q.id)).size,P2_ITEMS.length);
@@ -91,3 +91,26 @@ assert.ok(p1.load());assert.deepEqual(p1.snapshot().attempts,before.attempts);
 return {questions:18,identificationItems:P2_ITEMS.length,checklistPoints:V152_CHECKLIST.length,assistedAttempts:36,independentAttempts:18};
 `);
 console.log('PASS V15.2 isolated laboratory state and persistence:',JSON.stringify(runLogic(assert)));
+
+// V16 exact retained-byte reconstruction and curriculum / runtime checks.
+const retained=html.replace(/<style id="v16-style">[\s\S]*?<\/style>/,'').replace(/\nconst V16_CURRICULUM=[\s\S]*?(?=\np1Start\(\);)/,'');
+assert.equal(createHash('sha256').update(retained).digest('hex'),'c84fb679afbd580a24be51c43e44c634fbedaa6629f71d0820566a611fec796f');
+const v16=JSON.parse(html.match(/const V16_CURRICULUM=([^\n]+);/)[1]);
+assert.equal(v16.lessons.length,47);assert.equal(v16.script.length,15);assert.equal(new Set(v16.lessons.map(l=>l.id)).size,47);
+for(const [m,mod] of v14.modules.entries())for(const [j] of mod[1].entries())assert.equal(v16.lessons.filter(l=>l.id===`m${m+1}-${j}`).length,1);
+const qs=v16.lessons.flatMap(l=>l.questions);assert.equal(qs.length,104);assert.equal(new Set(qs.map(q=>q.prompt)).size,104);
+for(const l of v16.lessons){assert.ok(l.teach.length>=2&&l.teach.join(' ').length>250);assert.ok(l.terms&&l.practice&&l.dialogue&&l.notes&&l.pages);assert.ok(l.questions.length>=2&&l.questions.length<=4);for(const q of l.questions){assert.equal(new Set(q.options).size,3);assert.ok(q.correct>=0&&q.correct<3&&q.feedback.length>=45)}}
+for(const term of ['Aqualuxe','Acrylic wall systems','Sim-Tile','Laser Etched Reveal','Spray Foam Acrylic Base','Safety Soft Mat','Super Tach Adhesive','DuraFlex Sealant','Showerheads and fixtures','Seats and grab bars','Shower doors and curtain systems','Trim and configuration choices'])assert.ok(v16.lessons.some(l=>l.product&&l.title===term));
+for(const s of v16.script)assert.ok(v16.lessons.some(l=>l.id===s[1]));
+const testV16=new Function('assert',`
+${region('function createProgressCore(','// P1 integration')}
+const V14_PUBLIC_DATA=${JSON.stringify(v14)},V16_CURRICULUM=${JSON.stringify(v16)}, LAB_LESSONS=${JSON.stringify(lessons)},V151_TRANSITION=${JSON.stringify(transition)},V151_RECAP=${JSON.stringify(recap)};
+const p1Catalog={},p1Section={};function p1Add(k,section,coverage){p1Catalog[k]={section,coverage}}
+let saved=null,t=1000000;const p1=createProgressCore({read:()=>saved,write:s=>saved=s,now:()=>t,wall:()=>t,catalog:p1Catalog});
+const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;');const btn=(t,a,i='',c='')=>'<button data-a="'+a+'" data-i="'+i+'">'+esc(t)+'</button>';const v10Shell=(k,t,b)=>'<h1>'+esc(t)+'</h1>'+b;
+let view='academy',p2Exam=null,p2Extra=null,p1Ready=true,p1LockError='',render=()=>{},action=()=>{},p1Current=()=>null;const v10Stop=()=>{},A={innerHTML:'',classList:{add:()=>{}},querySelector:()=>null,addEventListener:()=>{}},N={innerHTML:'',style:{}},document={querySelector:()=>({textContent:''})},window={scrollTo:()=>{}},alert=()=>{};
+p1Add('v152-review:0','lab',true);p1.load();p1.status(true,true);p1.visit('v152-review:0');p1.complete('v152-review:0');const retained=p1.snapshot().units['v152-review:0'];
+${region('// V16 instructional consolidation','\\np1Start();'.replace('\\n','\n'))}
+render();assert.equal((N.innerHTML.match(/data-a=/g)||[]).length,6);action('v14-module','0');action('v16-lesson','m1-0');assert.ok(A.innerHTML.includes('id="v16-instruction"'));assert.ok(!p1.snapshot().units['v16:review:m1-0']);action('v16-reviewed','');assert.ok(p1.snapshot().units['v16:review:m1-0'].completedAt!==undefined);action('v16-answer','0:1');assert.ok(A.innerHTML.includes('Not quite.'));action('v16-retry','0');action('v16-answer','0:0');assert.ok(A.innerHTML.includes('Correct.'));action('v16-mode','independent');assert.ok(!A.innerHTML.includes('id="v16-instruction"'));action('v16-answer','0:0');const a=p1.snapshot().attempts;assert.equal(a['v16:assisted:m1-0:0'].count,2);assert.equal(a['v16:independent:m1-0:0'].count,1);assert.equal(a['v16:assisted:m1-0:0'].first,false);assert.equal(a['v16:independent:m1-0:0'].first,true);
+action('v16-products','');action('v16-lesson','aqualuxe');action('v16-reviewed','');action('v14-module','1');assert.ok(A.innerHTML.includes('Aqualuxe'));assert.ok(A.innerHTML.includes('Reviewed'));action('v14-close','');action('v16-lesson','m6-0');action('v16-reviewed','');action('v14-module','5');assert.ok(A.innerHTML.includes('Reviewed'));action('v14-script','');assert.ok(!A.innerHTML.includes('v16-script-dialogue'));action('v16-reveal','');assert.ok(A.innerHTML.includes('v16-script-dialogue'));action('v16-script-mode','full');assert.equal((A.innerHTML.match(/data-v16-check=/g)||[]).length,15);assert.ok(!A.innerHTML.includes('v16-script-dialogue'));action('v16-rehearsal','');assert.equal(p1.snapshot().units['v16:rehearsal-concealed:full'],undefined);action('v14-progress','');assert.ok(A.innerHTML.includes('Reviewed 3/47'));assert.ok(p1.load());assert.deepEqual(p1.snapshot().units['v152-review:0'],retained);assert.deepEqual(p1.snapshot().attempts,a);return {lessons:47,questions:104,sections:6,scriptStages:15,retainedLabRecord:true,assistedIndependent:true};`);
+console.log('PASS V16 exact baseline restoration, original curriculum mapping, product coverage and isolated UI/state transitions:',JSON.stringify(testV16(assert)));

@@ -1,13 +1,13 @@
 {
   "schema": "PUBLICATION_SURFACE_VERIFICATION_v1",
   "surfaceId": "leaf-home-bath",
-  "description": "V15.2 installation lab: exact source-aligned lesson retention, disclosure presentation, component identification, assisted/independent assessment and rehearsal",
+  "description": "V16 consolidated source-aligned learning; preserved V15.2 installation lab",
   "checks": [
     {
       "path": "/products/education/leaf-home-bath/index.html",
       "includes": [
         "V15.2 | Bath Remodeling Sales Academy",
-        "V15.2 · Public demonstration",
+        "V15.2 \u00b7 Public demonstration",
         "Interactive Installation Laboratory",
         "V14_PUBLIC_DATA",
         "Dedicated Close study",
@@ -20,12 +20,16 @@
         "id=\"lab-selection-recap\"",
         "V152_ADDITIONAL",
         "v152-rehearsal-example",
-        "v152-spoken"
+        "v152-spoken",
+        "V16_CURRICULUM",
+        "Product Knowledge",
+        "Complete Sales Script",
+        "V16 \u00b7 Public demonstration"
       ],
       "excludes": [
         "drive.google.com",
         "const V10_SOURCE_DIALOGUE=",
-        "Personal training studio · v8 — Integrated edition",
+        "Personal training studio \u00b7 v8 \u2014 Integrated edition",
         "id=\"v14-data\"",
         "measurement tokens",
         "Selected private source material dialogue"
@@ -54,7 +58,7 @@
           {
             "type": "textContains",
             "selector": "header .brand .eyebrow",
-            "value": "V15.2"
+            "value": "V16"
           },
           {
             "type": "textContains",
@@ -105,12 +109,12 @@
           {
             "type": "textContains",
             "selector": ".v11-lab-context h2",
-            "value": "Demolition — down to the studs"
+            "value": "Demolition \u2014 down to the studs"
           },
           {
             "type": "textContains",
             "selector": "#lab-status",
-            "value": "Graphics Engine E1–E4"
+            "value": "Graphics Engine E1\u2013E4"
           },
           {
             "type": "textContains",
@@ -269,12 +273,12 @@
           {
             "type": "textContains",
             "selector": ".v11-lab-context h2",
-            "value": "Plumbing — P-trap, PEX and Posi-Temp"
+            "value": "Plumbing \u2014 P-trap, PEX and Posi-Temp"
           },
           {
             "type": "textContains",
             "selector": "#lab-status",
-            "value": "Graphics Engine E1–E4"
+            "value": "Graphics Engine E1\u2013E4"
           },
           {
             "type": "textContains",
@@ -297,43 +301,6 @@
         "timeoutMs": 15000
       },
       {
-        "name": "Open stage 2 knowledge questions",
-        "action": {
-          "type": "click",
-          "selector": "[data-v152-section=\"assessment\"] summary"
-        },
-        "assertions": [
-          {
-            "type": "exists",
-            "selector": "[data-v152-section=\"assessment\"][open]"
-          },
-          {
-            "type": "exists",
-            "selector": "[data-a=\"v152-answer\"][data-i=\"1:0\"]"
-          }
-        ],
-        "timeoutMs": 10000
-      },
-      {
-        "name": "Correct stage 2 guided answer",
-        "action": {
-          "type": "click",
-          "selector": "[data-a=\"v152-answer\"][data-i=\"0:1\"]"
-        },
-        "assertions": [
-          {
-            "type": "textContains",
-            "selector": "#lab-feedback",
-            "value": "Correct."
-          },
-          {
-            "type": "exists",
-            "selector": "[data-v152-section=\"assessment\"][open]"
-          }
-        ],
-        "timeoutMs": 10000
-      },
-      {
         "name": "Installation stage 3",
         "action": {
           "type": "click",
@@ -347,12 +314,12 @@
           {
             "type": "textContains",
             "selector": ".v11-lab-context h2",
-            "value": "Base — pan or tub and flange"
+            "value": "Base \u2014 pan or tub and flange"
           },
           {
             "type": "textContains",
             "selector": "#lab-status",
-            "value": "Graphics Engine E1–E4"
+            "value": "Graphics Engine E1\u2013E4"
           },
           {
             "type": "textContains",
@@ -388,12 +355,12 @@
           {
             "type": "textContains",
             "selector": ".v11-lab-context h2",
-            "value": "Green board — bathroom drywall"
+            "value": "Green board \u2014 bathroom drywall"
           },
           {
             "type": "textContains",
             "selector": "#lab-status",
-            "value": "Graphics Engine E1–E4"
+            "value": "Graphics Engine E1\u2013E4"
           },
           {
             "type": "textContains",
@@ -429,12 +396,12 @@
           {
             "type": "textContains",
             "selector": ".v11-lab-context h2",
-            "value": "Triple Seal System — acrylic corner protection"
+            "value": "Triple Seal System \u2014 acrylic corner protection"
           },
           {
             "type": "textContains",
             "selector": "#lab-status",
-            "value": "Graphics Engine E1–E4"
+            "value": "Graphics Engine E1\u2013E4"
           },
           {
             "type": "textContains",
@@ -470,12 +437,12 @@
           {
             "type": "textContains",
             "selector": ".v11-lab-context h2",
-            "value": "Accessories — confirm the customer's choices"
+            "value": "Accessories \u2014 confirm the customer's choices"
           },
           {
             "type": "textContains",
             "selector": "#lab-status",
-            "value": "Graphics Engine E1–E4"
+            "value": "Graphics Engine E1\u2013E4"
           },
           {
             "type": "textContains",
@@ -498,43 +465,6 @@
         "timeoutMs": 15000
       },
       {
-        "name": "Open stage 6 knowledge questions",
-        "action": {
-          "type": "click",
-          "selector": "[data-v152-section=\"assessment\"] summary"
-        },
-        "assertions": [
-          {
-            "type": "exists",
-            "selector": "[data-v152-section=\"assessment\"][open]"
-          },
-          {
-            "type": "exists",
-            "selector": "[data-a=\"v152-answer\"][data-i=\"1:0\"]"
-          }
-        ],
-        "timeoutMs": 10000
-      },
-      {
-        "name": "Correct stage 6 guided answer",
-        "action": {
-          "type": "click",
-          "selector": "[data-a=\"v152-answer\"][data-i=\"0:2\"]"
-        },
-        "assertions": [
-          {
-            "type": "textContains",
-            "selector": "#lab-feedback",
-            "value": "Correct."
-          },
-          {
-            "type": "exists",
-            "selector": "[data-v152-section=\"assessment\"][open]"
-          }
-        ],
-        "timeoutMs": 10000
-      },
-      {
         "name": "Installation stage 7",
         "action": {
           "type": "click",
@@ -548,12 +478,12 @@
           {
             "type": "textContains",
             "selector": ".v11-lab-context h2",
-            "value": "Trim — flush-wall or wraparound corner"
+            "value": "Trim \u2014 flush-wall or wraparound corner"
           },
           {
             "type": "textContains",
             "selector": "#lab-status",
-            "value": "Graphics Engine E1–E4"
+            "value": "Graphics Engine E1\u2013E4"
           },
           {
             "type": "textContains",
@@ -570,43 +500,6 @@
           }
         ],
         "timeoutMs": 15000
-      },
-      {
-        "name": "Open stage 7 knowledge questions",
-        "action": {
-          "type": "click",
-          "selector": "[data-v152-section=\"assessment\"] summary"
-        },
-        "assertions": [
-          {
-            "type": "exists",
-            "selector": "[data-v152-section=\"assessment\"][open]"
-          },
-          {
-            "type": "exists",
-            "selector": "[data-a=\"v152-answer\"][data-i=\"1:0\"]"
-          }
-        ],
-        "timeoutMs": 10000
-      },
-      {
-        "name": "Correct stage 7 guided answer",
-        "action": {
-          "type": "click",
-          "selector": "[data-a=\"v152-answer\"][data-i=\"0:0\"]"
-        },
-        "assertions": [
-          {
-            "type": "textContains",
-            "selector": "#lab-feedback",
-            "value": "Correct."
-          },
-          {
-            "type": "exists",
-            "selector": "[data-v152-section=\"assessment\"][open]"
-          }
-        ],
-        "timeoutMs": 10000
       },
       {
         "name": "Open complete rehearsal",
@@ -667,7 +560,7 @@
           {
             "type": "textContains",
             "selector": "#lab-status",
-            "value": "Graphics Engine E1–E4"
+            "value": "Graphics Engine E1\u2013E4"
           }
         ],
         "timeoutMs": 10000
@@ -696,60 +589,7 @@
           {
             "type": "textContains",
             "selector": "#lab-status",
-            "value": "Graphics Engine E1–E4"
-          }
-        ],
-        "timeoutMs": 10000
-      },
-      {
-        "name": "Separate layers",
-        "action": {
-          "type": "click",
-          "selector": "[data-a=\"lab-explode\"]"
-        },
-        "assertions": [
-          {
-            "type": "textContains",
-            "selector": "#app",
-            "value": "Assemble layers"
-          },
-          {
-            "type": "exists",
-            "selector": "#lab-gpu:not([hidden])"
-          },
-          {
-            "type": "textContains",
-            "selector": "#lab-status",
-            "value": "Graphics Engine E1–E4"
-          }
-        ],
-        "timeoutMs": 10000
-      },
-      {
-        "name": "Restore layered assembly",
-        "action": {
-          "type": "click",
-          "selector": "[data-a=\"lab-explode\"]"
-        },
-        "assertions": [
-          {
-            "type": "textContains",
-            "selector": "#app",
-            "value": "Separate layers"
-          },
-          {
-            "type": "textContains",
-            "selector": "#app",
-            "value": "Completed appearance"
-          },
-          {
-            "type": "exists",
-            "selector": "#lab-gpu:not([hidden])"
-          },
-          {
-            "type": "textContains",
-            "selector": "#lab-status",
-            "value": "Graphics Engine E1–E4"
+            "value": "Graphics Engine E1\u2013E4"
           }
         ],
         "timeoutMs": 10000
@@ -813,24 +653,172 @@
         "timeoutMs": 10000
       },
       {
-        "name": "Open progress",
+        "name": "Consolidated Product Knowledge",
         "action": {
           "type": "click",
-          "selector": "#nav [data-a=\"v14-progress\"]"
+          "selector": "[data-a=\"v16-products\"]"
+        },
+        "assertions": [
+          {
+            "type": "textContains",
+            "selector": "#app h1",
+            "value": "Product Knowledge"
+          },
+          {
+            "type": "exists",
+            "selector": "[data-a=\"v16-lesson\"][data-i=\"aqualuxe\"]"
+          }
+        ],
+        "timeoutMs": 10000
+      },
+      {
+        "name": "Product instruction before testing",
+        "action": {
+          "type": "click",
+          "selector": "[data-a=\"v16-lesson\"][data-i=\"aqualuxe\"]"
+        },
+        "assertions": [
+          {
+            "type": "textContains",
+            "selector": "#app h1",
+            "value": "Aqualuxe"
+          },
+          {
+            "type": "exists",
+            "selector": "#v16-instruction[open]"
+          },
+          {
+            "type": "exists",
+            "selector": "#v16-assessment:not([open])"
+          }
+        ],
+        "timeoutMs": 10000
+      },
+      {
+        "name": "Open product assessment",
+        "action": {
+          "type": "click",
+          "selector": "#v16-assessment summary"
+        },
+        "assertions": [
+          {
+            "type": "exists",
+            "selector": "#v16-assessment[open]"
+          }
+        ],
+        "timeoutMs": 10000
+      },
+      {
+        "name": "Product incorrect answer feedback",
+        "action": {
+          "type": "click",
+          "selector": "[data-a=\"v16-answer\"][data-i=\"0:1\"]"
+        },
+        "assertions": [
+          {
+            "type": "textContains",
+            "selector": ".v16-feedback",
+            "value": "Not quite."
+          }
+        ],
+        "timeoutMs": 10000
+      },
+      {
+        "name": "Independent recall mode",
+        "action": {
+          "type": "click",
+          "selector": "[data-a=\"v16-mode\"][data-i=\"independent\"]"
+        },
+        "assertions": [
+          {
+            "type": "textContains",
+            "selector": "#v16-assessment",
+            "value": "Lesson content is concealed"
+          },
+          {
+            "type": "exists",
+            "selector": "[data-a=\"v16-answer\"][data-i=\"0:0\"]:not([disabled])"
+          }
+        ],
+        "timeoutMs": 10000
+      },
+      {
+        "name": "Direct closing study",
+        "action": {
+          "type": "click",
+          "selector": "[data-a=\"v14-close\"]"
+        },
+        "assertions": [
+          {
+            "type": "textContains",
+            "selector": "#app h1",
+            "value": "PreClose & Close"
+          },
+          {
+            "type": "exists",
+            "selector": "[data-a=\"v16-lesson\"][data-i=\"m6-0\"]"
+          }
+        ],
+        "timeoutMs": 10000
+      },
+      {
+        "name": "Direct complete sales script",
+        "action": {
+          "type": "click",
+          "selector": "[data-a=\"v14-script\"]"
+        },
+        "assertions": [
+          {
+            "type": "textContains",
+            "selector": "#app h1",
+            "value": "Complete Sales Script"
+          },
+          {
+            "type": "exists",
+            "selector": "[data-a=\"v16-script-mode\"][data-i=\"full\"]"
+          }
+        ],
+        "timeoutMs": 10000
+      },
+      {
+        "name": "Continuous concealed rehearsal",
+        "action": {
+          "type": "click",
+          "selector": "[data-a=\"v16-script-mode\"][data-i=\"full\"]"
+        },
+        "assertions": [
+          {
+            "type": "exists",
+            "selector": "[data-v16-check=\"14\"]"
+          },
+          {
+            "type": "textContains",
+            "selector": "#app",
+            "value": "Dialogue concealed"
+          }
+        ],
+        "timeoutMs": 10000
+      },
+      {
+        "name": "Separate V16 progress",
+        "action": {
+          "type": "click",
+          "selector": "[data-a=\"v14-progress\"]"
         },
         "assertions": [
           {
             "type": "textContains",
             "selector": "#app",
-            "value": "Recall checks passed"
+            "value": "Product knowledge"
+          },
+          {
+            "type": "textContains",
+            "selector": "#app",
+            "value": "Independent:"
           },
           {
             "type": "exists",
-            "selector": "#v14-restore"
-          },
-          {
-            "type": "exists",
-            "selector": "[data-a=\"v14-backup\"]"
+            "selector": "[data-a=\"v16-legacy\"]"
           }
         ],
         "timeoutMs": 10000

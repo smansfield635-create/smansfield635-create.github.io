@@ -1,14 +1,14 @@
 {
   "schema": "DGB_PUBLIC_ANALYTICS_V1",
-  "generatedAt": "2026-12-12T00:51:07Z",
+  "generatedAt": "2026-12-12T01:30:31Z",
   "window30d": {
-    "start": "2026-11-12T00:51:07Z",
-    "end": "2026-12-12T00:51:07Z"
+    "start": "2026-11-12T01:30:31Z",
+    "end": "2026-12-12T01:30:31Z"
   },
   "daily": [
     {
       "date": "2026-11-13",
-      "pageLoads": 30
+      "pageLoads": 20
     },
     {
       "date": "2026-11-14",
@@ -92,7 +92,7 @@
     },
     {
       "date": "2026-12-04",
-      "pageLoads": 24
+      "pageLoads": 33
     },
     {
       "date": "2026-12-05",
@@ -124,19 +124,19 @@
     },
     {
       "date": "2026-12-12",
-      "pageLoads": 2
+      "pageLoads": 4
     }
   ],
   "summary": {
-    "pageLoads": 1147,
-    "botPageLoads": 768,
+    "pageLoads": 1158,
+    "botPageLoads": 779,
     "nonBotPageLoads": 379
   },
   "referrers": [
     {
       "host": "(none)",
-      "pageLoads": 1023,
-      "visits": 1023
+      "pageLoads": 1044,
+      "visits": 1044
     },
     {
       "host": "diamondgatebridge.com",
@@ -162,8 +162,8 @@
   "topPages": [
     {
       "path": "/analytics/",
-      "pageLoads": 681,
-      "visits": 681
+      "pageLoads": 691,
+      "visits": 691
     },
     {
       "path": "/showroom/globe/h-earth/",
@@ -177,8 +177,8 @@
     },
     {
       "path": "/products/education/leaf-home-bath/",
-      "pageLoads": 85,
-      "visits": 85
+      "pageLoads": 86,
+      "visits": 86
     },
     {
       "path": "/",

@@ -1,14 +1,14 @@
 {
   "schema": "DGB_PUBLIC_ANALYTICS_V1",
-  "generatedAt": "2026-12-12T01:30:31Z",
+  "generatedAt": "2026-12-12T02:33:27Z",
   "window30d": {
-    "start": "2026-11-12T01:30:31Z",
-    "end": "2026-12-12T01:30:31Z"
+    "start": "2026-11-12T02:33:27Z",
+    "end": "2026-12-12T02:33:27Z"
   },
   "daily": [
     {
       "date": "2026-11-13",
-      "pageLoads": 20
+      "pageLoads": 30
     },
     {
       "date": "2026-11-14",
@@ -92,7 +92,7 @@
     },
     {
       "date": "2026-12-04",
-      "pageLoads": 33
+      "pageLoads": 32
     },
     {
       "date": "2026-12-05",
@@ -124,19 +124,19 @@
     },
     {
       "date": "2026-12-12",
-      "pageLoads": 4
+      "pageLoads": 11
     }
   ],
   "summary": {
-    "pageLoads": 1158,
+    "pageLoads": 1164,
     "botPageLoads": 779,
-    "nonBotPageLoads": 379
+    "nonBotPageLoads": 385
   },
   "referrers": [
     {
       "host": "(none)",
-      "pageLoads": 1044,
-      "visits": 1044
+      "pageLoads": 1040,
+      "visits": 1040
     },
     {
       "host": "diamondgatebridge.com",
@@ -177,8 +177,8 @@
     },
     {
       "path": "/products/education/leaf-home-bath/",
-      "pageLoads": 86,
-      "visits": 86
+      "pageLoads": 91,
+      "visits": 91
     },
     {
       "path": "/",
@@ -191,12 +191,12 @@
       "visits": 21
     },
     {
-      "path": "/research/industry-context/",
-      "pageLoads": 10,
-      "visits": 10
+      "path": "/laws/",
+      "pageLoads": 11,
+      "visits": 11
     },
     {
-      "path": "/governance-bridge/governance/",
+      "path": "/research/industry-context/",
       "pageLoads": 10,
       "visits": 10
     }

@@ -528,7 +528,7 @@
         "assertions": [
           {
             "type": "exists",
-            "selector": "details.v16-detail:has(svg[aria-label^=\"Generic Aqualuxe schematic\"]):not([open])"
+            "selector": "details.v16-exercise details.v16-detail:has(svg[aria-label^=\"Generic Aqualuxe schematic\"]):not([open])"
           },
           {
             "type": "exists",
@@ -550,7 +550,7 @@
           },
           {
             "type": "exists",
-            "selector": "details.v16-detail:has(svg[aria-label^=\"Generic Aqualuxe schematic\"]):not([open])"
+            "selector": "details.v16-exercise details.v16-detail:has(svg[aria-label^=\"Generic Aqualuxe schematic\"]):not([open])"
           }
         ],
         "timeoutMs": 10000
@@ -559,25 +559,25 @@
         "name": "Reveal visual comparison",
         "action": {
           "type": "click",
-          "selector": "details.v16-detail:has(svg[aria-label^=\"Generic Aqualuxe schematic\"]) > summary"
+          "selector": "details.v16-exercise details.v16-detail:has(svg[aria-label^=\"Generic Aqualuxe schematic\"]) > summary"
         },
         "assertions": [
           {
             "type": "exists",
-            "selector": "details.v16-detail:has(svg[aria-label^=\"Generic Aqualuxe schematic\"])[open]"
+            "selector": "details.v16-exercise details.v16-detail:has(svg[aria-label^=\"Generic Aqualuxe schematic\"])[open]"
           },
           {
             "type": "exists",
-            "selector": "details.v16-detail:has(svg[aria-label^=\"Generic Aqualuxe schematic\"]) svg[aria-label^=\"Generic acrylic schematic\"]"
+            "selector": "details.v16-exercise details.v16-detail:has(svg[aria-label^=\"Generic Aqualuxe schematic\"]) svg[aria-label^=\"Generic acrylic schematic\"]"
           },
           {
             "type": "textContains",
-            "selector": "details.v16-detail:has(svg[aria-label^=\"Generic Aqualuxe schematic\"])",
+            "selector": "details.v16-exercise details.v16-detail:has(svg[aria-label^=\"Generic Aqualuxe schematic\"])",
             "value": "Separate joined units"
           },
           {
             "type": "textContains",
-            "selector": "details.v16-detail:has(svg[aria-label^=\"Generic Aqualuxe schematic\"])",
+            "selector": "details.v16-exercise details.v16-detail:has(svg[aria-label^=\"Generic Aqualuxe schematic\"])",
             "value": "One continuous sheet"
           }
         ],
@@ -587,12 +587,12 @@
         "name": "Close visual comparison",
         "action": {
           "type": "click",
-          "selector": "details.v16-detail:has(svg[aria-label^=\"Generic Aqualuxe schematic\"]) > summary"
+          "selector": "details.v16-exercise details.v16-detail:has(svg[aria-label^=\"Generic Aqualuxe schematic\"]) > summary"
         },
         "assertions": [
           {
             "type": "exists",
-            "selector": "details.v16-detail:has(svg[aria-label^=\"Generic Aqualuxe schematic\"]):not([open])"
+            "selector": "details.v16-exercise details.v16-detail:has(svg[aria-label^=\"Generic Aqualuxe schematic\"]):not([open])"
           }
         ],
         "timeoutMs": 10000
@@ -643,7 +643,7 @@
         "assertions": [
           {
             "type": "exists",
-            "selector": "details.v16-detail:has(svg[aria-label^=\"Generic Aqualuxe schematic\"]):not([open])"
+            "selector": "details.v16-exercise details.v16-detail:has(svg[aria-label^=\"Generic Aqualuxe schematic\"]):not([open])"
           },
           {
             "type": "exists",
@@ -707,7 +707,7 @@
         "assertions": [
           {
             "type": "exists",
-            "selector": "details.v16-detail:has(svg[aria-label^=\"Generic Aqualuxe schematic\"]):not([open])"
+            "selector": "details.v16-exercise details.v16-detail:has(svg[aria-label^=\"Generic Aqualuxe schematic\"]):not([open])"
           }
         ],
         "timeoutMs": 10000
@@ -730,16 +730,16 @@
         "name": "Capture opened comparison",
         "action": {
           "type": "click",
-          "selector": "details.v16-detail:has(svg[aria-label^=\"Generic Aqualuxe schematic\"]) > summary"
+          "selector": "details.v16-exercise details.v16-detail:has(svg[aria-label^=\"Generic Aqualuxe schematic\"]) > summary"
         },
         "assertions": [
           {
             "type": "exists",
-            "selector": "details.v16-detail:has(svg[aria-label^=\"Generic Aqualuxe schematic\"])[open]"
+            "selector": "details.v16-exercise details.v16-detail:has(svg[aria-label^=\"Generic Aqualuxe schematic\"])[open]"
           },
           {
             "type": "textContains",
-            "selector": "details.v16-detail:has(svg[aria-label^=\"Generic Aqualuxe schematic\"])",
+            "selector": "details.v16-exercise details.v16-detail:has(svg[aria-label^=\"Generic Aqualuxe schematic\"])",
             "value": "Finish pattern"
           }
         ],

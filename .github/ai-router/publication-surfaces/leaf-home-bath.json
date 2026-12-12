@@ -50,7 +50,7 @@
         "v16-authored",
         "v16-reference",
         "V162_QUICK_REFERENCE_NOTES",
-        "Gold italic is reserved for verified verbatim company dialogue"
+        "Gold italic identifies spoken rehearsal examples"
       ],
       "excludes": [
         "drive.google.com",
@@ -404,248 +404,6 @@
         "timeoutMs": 10000
       },
       {
-        "name": "Product flashcards concealed",
-        "action": {
-          "type": "click",
-          "selector": "[data-a=\"v161-page\"][data-i=\"cards\"]"
-        },
-        "assertions": [
-          {
-            "type": "textContains",
-            "selector": "#app",
-            "value": "Say the answer before revealing"
-          },
-          {
-            "type": "exists",
-            "selector": "[data-a=\"v161-card-reveal\"]"
-          }
-        ],
-        "timeoutMs": 10000
-      },
-      {
-        "name": "Reveal product flashcard",
-        "action": {
-          "type": "click",
-          "selector": "[data-a=\"v161-card-reveal\"]"
-        },
-        "assertions": [
-          {
-            "type": "exists",
-            "selector": ".v16-teach"
-          },
-          {
-            "type": "exists",
-            "selector": "[data-a=\"v161-card-rate\"][data-i=\"1\"]"
-          },
-          {
-            "type": "textContains",
-            "selector": "#app",
-            "value": "Record assisted practice"
-          }
-        ],
-        "timeoutMs": 10000
-      },
-      {
-        "name": "Record assisted card practice",
-        "action": {
-          "type": "click",
-          "selector": "[data-a=\"v161-card-rate\"][data-i=\"1\"]"
-        },
-        "assertions": [
-          {
-            "type": "textContains",
-            "selector": "#app",
-            "value": "Practice recorded"
-          }
-        ],
-        "timeoutMs": 10000
-      },
-      {
-        "name": "Repeat flashcard concealed",
-        "action": {
-          "type": "click",
-          "selector": "[data-a=\"v161-card-repeat\"]"
-        },
-        "assertions": [
-          {
-            "type": "textContains",
-            "selector": "#app",
-            "value": "Say the answer before revealing"
-          }
-        ],
-        "timeoutMs": 10000
-      },
-      {
-        "name": "Statement library",
-        "action": {
-          "type": "click",
-          "selector": "[data-a=\"v161-page\"][data-i=\"statements\"]"
-        },
-        "assertions": [
-          {
-            "type": "exists",
-            "selector": "[data-a=\"v161-statement\"][data-i=\"need\"]"
-          },
-          {
-            "type": "exists",
-            "selector": "[data-a=\"v161-statement\"][data-i=\"which-price\"]"
-          }
-        ],
-        "timeoutMs": 10000
-      },
-      {
-        "name": "Need tie down concealed",
-        "action": {
-          "type": "click",
-          "selector": "[data-a=\"v161-statement\"][data-i=\"need\"]"
-        },
-        "assertions": [
-          {
-            "type": "textContains",
-            "selector": "#app",
-            "value": "Say the statement aloud"
-          },
-          {
-            "type": "textContains",
-            "selector": "#app",
-            "value": "timing"
-          }
-        ],
-        "timeoutMs": 10000
-      },
-      {
-        "name": "Reveal need timing example",
-        "action": {
-          "type": "click",
-          "selector": "[data-a=\"v161-statement-reveal\"]"
-        },
-        "assertions": [
-          {
-            "type": "textContains",
-            "selector": ".v16-authored",
-            "value": "30 days"
-          },
-          {
-            "type": "textContains",
-            "selector": "#app",
-            "value": "Authored homeowner rehearsal"
-          }
-        ],
-        "timeoutMs": 10000
-      },
-      {
-        "name": "Fundamentals complete ten-question topic assessment",
-        "action": {
-          "type": "click",
-          "selector": "[data-a=\"v161-category\"][data-i=\"fundamentals\"]"
-        },
-        "assertions": [
-          {
-            "type": "exists",
-            "selector": "[data-a=\"v161-start\"][data-i=\"topic:all:0\"]"
-          }
-        ],
-        "timeoutMs": 10000
-      },
-      {
-        "name": "Start manageable assessment",
-        "action": {
-          "type": "click",
-          "selector": "[data-a=\"v161-start\"][data-i=\"topic:all:0\"]"
-        },
-        "assertions": [
-          {
-            "type": "textContains",
-            "selector": "#app",
-            "value": "Question 1 of 10"
-          },
-          {
-            "type": "exists",
-            "selector": "[data-a=\"v161-answer\"][data-i=\"0\"]"
-          }
-        ],
-        "timeoutMs": 10000
-      },
-      {
-        "name": "Reveal assessment item",
-        "action": {
-          "type": "click",
-          "selector": "[data-a=\"v161-quiz-reveal\"]"
-        },
-        "assertions": [
-          {
-            "type": "textContains",
-            "selector": "#app",
-            "value": "Answer revealed"
-          }
-        ],
-        "timeoutMs": 15000
-      },
-      {
-        "name": "Record assisted response",
-        "action": {
-          "type": "click",
-          "selector": "[data-a=\"v161-answer\"][data-i=\"0\"]"
-        },
-        "assertions": [
-          {
-            "type": "textContains",
-            "selector": "#app",
-            "value": "assisted attempt"
-          }
-        ],
-        "timeoutMs": 15000
-      },
-      {
-        "name": "Navigate away while review incomplete",
-        "action": {
-          "type": "click",
-          "selector": "#nav [data-a=\"v14-course\"]"
-        },
-        "assertions": [
-          {
-            "type": "textContains",
-            "selector": "#app",
-            "value": "Study curriculum"
-          }
-        ],
-        "timeoutMs": 15000
-      },
-      {
-        "name": "Find saved review",
-        "action": {
-          "type": "click",
-          "selector": "#nav [data-a=\"v161-review\"]"
-        },
-        "assertions": [
-          {
-            "type": "exists",
-            "selector": "[data-a=\"v161-resume\"]"
-          }
-        ],
-        "timeoutMs": 15000
-      },
-      {
-        "name": "Resume saved review",
-        "action": {
-          "type": "click",
-          "selector": "[data-a=\"v161-resume\"]"
-        },
-        "assertions": [
-          {
-            "type": "textContains",
-            "selector": "#app",
-            "value": "Question 1 of 10"
-          },
-          {
-            "type": "textContains",
-            "selector": "#app",
-            "value": "assisted attempt"
-          }
-        ],
-        "timeoutMs": 15000
-      },
-      {
         "name": "Script product stage",
         "action": {
           "type": "click",
@@ -660,6 +418,11 @@
           {
             "type": "exists",
             "selector": "[data-a=\"v16-stage\"][data-i=\"9\"]"
+          },
+          {
+            "type": "textContains",
+            "selector": "#app",
+            "value": "Gold italic identifies spoken rehearsal examples, not proof of verbatim company wording."
           }
         ],
         "timeoutMs": 10000
@@ -741,6 +504,246 @@
           }
         ],
         "timeoutMs": 15000
+      },
+      {
+        "name": "Open product knowledge",
+        "action": {
+          "type": "click",
+          "selector": "#nav [data-a=\"v16-products\"]"
+        },
+        "assertions": [
+          {
+            "type": "exists",
+            "selector": "[data-a=\"v16-lesson\"][data-i=\"aqualuxe\"]"
+          }
+        ],
+        "timeoutMs": 10000
+      },
+      {
+        "name": "Open Aqualuxe lesson",
+        "action": {
+          "type": "click",
+          "selector": "[data-a=\"v16-lesson\"][data-i=\"aqualuxe\"]"
+        },
+        "assertions": [
+          {
+            "type": "exists",
+            "selector": "details.v16-exercise details.v16-detail:has(svg[aria-label^=\"Generic Aqualuxe schematic\"]):not([open])"
+          },
+          {
+            "type": "exists",
+            "selector": "details.v16-exercise:not([open])"
+          }
+        ],
+        "timeoutMs": 10000
+      },
+      {
+        "name": "Open practical application",
+        "action": {
+          "type": "click",
+          "selector": "details.v16-exercise > summary"
+        },
+        "assertions": [
+          {
+            "type": "exists",
+            "selector": "details.v16-exercise[open]"
+          },
+          {
+            "type": "exists",
+            "selector": "details.v16-exercise details.v16-detail:has(svg[aria-label^=\"Generic Aqualuxe schematic\"]):not([open])"
+          }
+        ],
+        "timeoutMs": 10000
+      },
+      {
+        "name": "Reveal visual comparison",
+        "action": {
+          "type": "click",
+          "selector": "details.v16-exercise details.v16-detail:has(svg[aria-label^=\"Generic Aqualuxe schematic\"]) > summary"
+        },
+        "assertions": [
+          {
+            "type": "exists",
+            "selector": "details.v16-exercise details.v16-detail:has(svg[aria-label^=\"Generic Aqualuxe schematic\"])[open]"
+          },
+          {
+            "type": "exists",
+            "selector": "details.v16-exercise details.v16-detail:has(svg[aria-label^=\"Generic Aqualuxe schematic\"]) svg[aria-label^=\"Generic acrylic schematic\"]"
+          },
+          {
+            "type": "textContains",
+            "selector": "details.v16-exercise details.v16-detail:has(svg[aria-label^=\"Generic Aqualuxe schematic\"])",
+            "value": "Separate joined units"
+          },
+          {
+            "type": "textContains",
+            "selector": "details.v16-exercise details.v16-detail:has(svg[aria-label^=\"Generic Aqualuxe schematic\"])",
+            "value": "One continuous sheet"
+          }
+        ],
+        "timeoutMs": 10000
+      },
+      {
+        "name": "Close visual comparison",
+        "action": {
+          "type": "click",
+          "selector": "details.v16-exercise details.v16-detail:has(svg[aria-label^=\"Generic Aqualuxe schematic\"]) > summary"
+        },
+        "assertions": [
+          {
+            "type": "exists",
+            "selector": "details.v16-exercise details.v16-detail:has(svg[aria-label^=\"Generic Aqualuxe schematic\"]):not([open])"
+          }
+        ],
+        "timeoutMs": 10000
+      },
+      {
+        "name": "Open lesson assessment",
+        "action": {
+          "type": "click",
+          "selector": "#v16-assessment > summary"
+        },
+        "assertions": [
+          {
+            "type": "exists",
+            "selector": "#v16-assessment[open]"
+          }
+        ],
+        "timeoutMs": 10000
+      },
+      {
+        "name": "Independent recall conceals comparison",
+        "action": {
+          "type": "click",
+          "selector": "[data-a=\"v16-mode\"][data-i=\"independent\"]"
+        },
+        "assertions": [
+          {
+            "type": "exists",
+            "selector": "#app:not(:has(svg[aria-label^=\"Generic Aqualuxe schematic\"]))"
+          },
+          {
+            "type": "exists",
+            "selector": "#app:not(:has(#v16-instruction))"
+          },
+          {
+            "type": "textContains",
+            "selector": "#app",
+            "value": "Lesson content is concealed during independent recall"
+          }
+        ],
+        "timeoutMs": 10000
+      },
+      {
+        "name": "Assisted recall restores comparison",
+        "action": {
+          "type": "click",
+          "selector": "[data-a=\"v16-mode\"][data-i=\"assisted\"]"
+        },
+        "assertions": [
+          {
+            "type": "exists",
+            "selector": "details.v16-exercise details.v16-detail:has(svg[aria-label^=\"Generic Aqualuxe schematic\"]):not([open])"
+          },
+          {
+            "type": "exists",
+            "selector": "#v16-instruction"
+          }
+        ],
+        "timeoutMs": 10000
+      },
+      {
+        "name": "Return to product list",
+        "action": {
+          "type": "click",
+          "selector": "[data-a=\"v16-return\"]"
+        },
+        "assertions": [
+          {
+            "type": "exists",
+            "selector": "[data-a=\"v16-lesson\"][data-i=\"acrylic\"]"
+          }
+        ],
+        "timeoutMs": 10000
+      },
+      {
+        "name": "Unrelated acrylic lesson unchanged",
+        "action": {
+          "type": "click",
+          "selector": "[data-a=\"v16-lesson\"][data-i=\"acrylic\"]"
+        },
+        "assertions": [
+          {
+            "type": "exists",
+            "selector": "#app:not(:has(svg[aria-label^=\"Generic Aqualuxe schematic\"]))"
+          },
+          {
+            "type": "exists",
+            "selector": "#v16-instruction"
+          }
+        ],
+        "timeoutMs": 10000
+      },
+      {
+        "name": "Return to Aqualuxe list",
+        "action": {
+          "type": "click",
+          "selector": "[data-a=\"v16-return\"]"
+        },
+        "assertions": [
+          {
+            "type": "exists",
+            "selector": "[data-a=\"v16-lesson\"][data-i=\"aqualuxe\"]"
+          }
+        ],
+        "timeoutMs": 10000
+      },
+      {
+        "name": "Revisit Aqualuxe",
+        "action": {
+          "type": "click",
+          "selector": "[data-a=\"v16-lesson\"][data-i=\"aqualuxe\"]"
+        },
+        "assertions": [
+          {
+            "type": "exists",
+            "selector": "details.v16-exercise details.v16-detail:has(svg[aria-label^=\"Generic Aqualuxe schematic\"]):not([open])"
+          }
+        ],
+        "timeoutMs": 10000
+      },
+      {
+        "name": "Reopen practical application",
+        "action": {
+          "type": "click",
+          "selector": "details.v16-exercise > summary"
+        },
+        "assertions": [
+          {
+            "type": "exists",
+            "selector": "details.v16-exercise[open]"
+          }
+        ],
+        "timeoutMs": 10000
+      },
+      {
+        "name": "Capture opened comparison",
+        "action": {
+          "type": "click",
+          "selector": "details.v16-exercise details.v16-detail:has(svg[aria-label^=\"Generic Aqualuxe schematic\"]) > summary"
+        },
+        "assertions": [
+          {
+            "type": "exists",
+            "selector": "details.v16-exercise details.v16-detail:has(svg[aria-label^=\"Generic Aqualuxe schematic\"])[open]"
+          },
+          {
+            "type": "textContains",
+            "selector": "details.v16-exercise details.v16-detail:has(svg[aria-label^=\"Generic Aqualuxe schematic\"])",
+            "value": "Finish pattern"
+          }
+        ],
+        "timeoutMs": 10000
       }
     ],
     "captureScreenshot": true

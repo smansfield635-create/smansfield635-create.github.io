@@ -1,9 +1,9 @@
 {
   "schema": "DGB_HISTORICAL_OWNER_ENVELOPE_V1",
-  "generatedAt": "2026-12-12T19:25:32Z",
+  "generatedAt": "2026-12-12T20:27:45Z",
   "window": {
-    "start": "2026-09-13T19:25:32Z",
-    "end": "2026-12-12T19:25:32Z"
+    "start": "2026-09-13T20:27:45Z",
+    "end": "2026-12-12T20:27:45Z"
   },
   "knownOwnerFootprint": {
     "country": "US",
@@ -18,21 +18,21 @@
   "interpretation": "Upper bound only: traffic outside this intersection is definitely not from the three known owner devices; traffic inside remains owner-compatible, not owner-proven.",
   "candidate": {
     "pageLoads": 1296,
-    "visits": 476,
+    "visits": 486,
     "byDevice": {
       "tablet": {
         "pageLoads": 1296,
-        "visits": 476
+        "visits": 486
       }
     },
     "byPath": {
-      "/showroom/globe/h-earth/awards/": {
-        "pageLoads": 50,
-        "visits": 0
-      },
       "/": {
-        "pageLoads": 170,
-        "visits": 150
+        "pageLoads": 210,
+        "visits": 180
+      },
+      "/showroom/globe/h-earth/awards/": {
+        "pageLoads": 40,
+        "visits": 0
       },
       "/campaigns/consider-the-energy/": {
         "pageLoads": 200,
@@ -51,20 +51,28 @@
         "visits": 0
       },
       "/campaigns/rob/": {
+        "pageLoads": 30,
+        "visits": 0
+      },
+      "/showroom/globe/audralia/": {
+        "pageLoads": 50,
+        "visits": 10
+      },
+      "/products/on-your-side-ai/native-chat/": {
+        "pageLoads": 30,
+        "visits": 20
+      },
+      "/products/on-your-side-ai/": {
+        "pageLoads": 40,
+        "visits": 0
+      },
+      "/door/": {
         "pageLoads": 10,
         "visits": 0
       },
-      "/products/on-your-side-ai/native-chat/": {
-        "pageLoads": 40,
-        "visits": 30
-      },
-      "/products/": {
-        "pageLoads": 30,
+      "/campaigns/consider-the-energy/secret-of-life-edition/": {
+        "pageLoads": 20,
         "visits": 10
-      },
-      "/products/on-your-side-ai/": {
-        "pageLoads": 30,
-        "visits": 0
       },
       "/products/archcoin/receivable/": {
         "pageLoads": 50,
@@ -74,29 +82,29 @@
         "pageLoads": 40,
         "visits": 0
       },
-      "/evidence/": {
-        "pageLoads": 10,
-        "visits": 0
+      "/products/": {
+        "pageLoads": 30,
+        "visits": 10
       },
       "/products/archcoin/allocation/": {
         "pageLoads": 10,
         "visits": 0
       },
       "/showroom/globe/h-earth/": {
-        "pageLoads": 40,
-        "visits": 10
-      },
-      "/showroom/globe/audralia/": {
-        "pageLoads": 30,
+        "pageLoads": 60,
         "visits": 10
       },
       "/products/education/": {
-        "pageLoads": 260,
-        "visits": 70
+        "pageLoads": 170,
+        "visits": 60
       },
       "/analytics-owner-device/": {
-        "pageLoads": 30,
-        "visits": 30
+        "pageLoads": 10,
+        "visits": 10
+      },
+      "/products/archcoin/": {
+        "pageLoads": 10,
+        "visits": 10
       },
       "/meet-sean-mansfield/": {
         "pageLoads": 10,
@@ -122,27 +130,23 @@
         "pageLoads": 10,
         "visits": 10
       },
-      "/about-this-underdog/": {
-        "pageLoads": 10,
-        "visits": 0
-      },
       "/products/education/leaf-home-bath/": {
         "pageLoads": 6,
         "visits": 6
       }
     },
     "byReferer": {
+      "www.google.com": {
+        "pageLoads": 160,
+        "visits": 160
+      },
       "diamondgatebridge.com": {
-        "pageLoads": 820,
+        "pageLoads": 810,
         "visits": 0
       },
-      "www.google.com": {
-        "pageLoads": 130,
-        "visits": 130
-      },
       "(none)": {
-        "pageLoads": 346,
-        "visits": 346
+        "pageLoads": 326,
+        "visits": 326
       }
     }
   }

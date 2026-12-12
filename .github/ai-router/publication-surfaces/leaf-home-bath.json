@@ -24,7 +24,7 @@
         "V16_CURRICULUM",
         "Product Knowledge",
         "Complete Sales Script",
-        "V16.2 semantic correction candidate · Public demonstration",
+        "Bath Remodeling Sales Academy | Independent Study",
         "V161_STATEMENTS",
         "V161_SCENARIOS",
         "V161_QUICK",
@@ -50,7 +50,10 @@
         "v16-authored",
         "v16-reference",
         "V162_QUICK_REFERENCE_NOTES",
-        "Gold italic identifies spoken rehearsal examples"
+        "Gold italic identifies spoken rehearsal examples",
+        "id=\"v16-stage-picker\"",
+        "id=\"v16-aqualuxe-comparison\"",
+        "id=\"v16-product-picker\""
       ],
       "excludes": [
         "drive.google.com",
@@ -86,7 +89,7 @@
           {
             "type": "textContains",
             "selector": "header .brand .eyebrow",
-            "value": "V16"
+            "value": "Bath Remodeling Sales Academy"
           },
           {
             "type": "textContains",
@@ -100,6 +103,10 @@
           {
             "type": "exists",
             "selector": "#nav [data-a=\"v14-close\"]"
+          },
+          {
+            "type": "exists",
+            "selector": "#nav:has(button:nth-child(7)):not(:has(button:nth-child(8)))"
           }
         ],
         "timeoutMs": 10000
@@ -423,6 +430,30 @@
             "type": "textContains",
             "selector": "#app",
             "value": "Gold italic identifies spoken rehearsal examples, not proof of verbatim company wording."
+          },
+          {
+            "type": "exists",
+            "selector": "#v16-stage-picker:not([open])"
+          },
+          {
+            "type": "textContains",
+            "selector": "#v16-stage-picker summary",
+            "value": "Stage 1 of 15"
+          }
+        ],
+        "timeoutMs": 10000
+      },
+      {
+        "name": "Keyboard opens compact stage selector",
+        "action": {
+          "type": "key",
+          "selector": "#v16-stage-picker > summary",
+          "key": "Enter"
+        },
+        "assertions": [
+          {
+            "type": "exists",
+            "selector": "#v16-stage-picker[open]"
           }
         ],
         "timeoutMs": 10000
@@ -442,6 +473,63 @@
           {
             "type": "exists",
             "selector": "[data-a=\"v161-product-toggle\"][data-i=\"aqualuxe\"]"
+          },
+          {
+            "type": "exists",
+            "selector": "#v16-stage-picker:not([open])"
+          },
+          {
+            "type": "exists",
+            "selector": "#v16-product-picker:not([open])"
+          },
+          {
+            "type": "textContains",
+            "selector": "#v16-stage-picker summary",
+            "value": "Stage 10 of 15"
+          }
+        ],
+        "timeoutMs": 10000
+      },
+      {
+        "name": "Next script stage",
+        "action": {
+          "type": "click",
+          "selector": ".v10-bottom [data-a=\"v16-stage\"][data-i=\"10\"]"
+        },
+        "assertions": [
+          {
+            "type": "textContains",
+            "selector": "#v16-stage-picker summary",
+            "value": "Stage 11 of 15"
+          }
+        ],
+        "timeoutMs": 10000
+      },
+      {
+        "name": "Previous script stage",
+        "action": {
+          "type": "click",
+          "selector": ".v10-bottom [data-a=\"v16-stage\"][data-i=\"9\"]"
+        },
+        "assertions": [
+          {
+            "type": "textContains",
+            "selector": "#v16-stage-picker summary",
+            "value": "Stage 10 of 15"
+          }
+        ],
+        "timeoutMs": 10000
+      },
+      {
+        "name": "Open compact product chooser",
+        "action": {
+          "type": "click",
+          "selector": "#v16-product-picker > summary"
+        },
+        "assertions": [
+          {
+            "type": "exists",
+            "selector": "#v16-product-picker[open]"
           }
         ],
         "timeoutMs": 10000
@@ -457,6 +545,34 @@
             "type": "textContains",
             "selector": "#app",
             "value": "Selected: Aqualuxe"
+          },
+          {
+            "type": "exists",
+            "selector": "#v16-product-picker[open]"
+          },
+          {
+            "type": "textContains",
+            "selector": "#v16-product-picker summary",
+            "value": "1 selected"
+          }
+        ],
+        "timeoutMs": 10000
+      },
+      {
+        "name": "Collapse product chooser",
+        "action": {
+          "type": "click",
+          "selector": "#v16-product-picker > summary"
+        },
+        "assertions": [
+          {
+            "type": "exists",
+            "selector": "#v16-product-picker:not([open])"
+          },
+          {
+            "type": "textContains",
+            "selector": "#v16-product-picker summary",
+            "value": "1 selected"
           }
         ],
         "timeoutMs": 10000
@@ -520,7 +636,7 @@
         "timeoutMs": 10000
       },
       {
-        "name": "Open Aqualuxe lesson",
+        "name": "Aqualuxe comparison directly in instruction",
         "action": {
           "type": "click",
           "selector": "[data-a=\"v16-lesson\"][data-i=\"aqualuxe\"]"
@@ -528,71 +644,24 @@
         "assertions": [
           {
             "type": "exists",
-            "selector": "details.v16-exercise details.v16-detail:has(svg[aria-label^=\"Generic Aqualuxe schematic\"]):not([open])"
+            "selector": "#v16-instruction[open] #v16-aqualuxe-comparison"
+          },
+          {
+            "type": "exists",
+            "selector": "#v16-aqualuxe-comparison svg[aria-label^=\"Generic acrylic schematic\"]"
+          },
+          {
+            "type": "textContains",
+            "selector": "#v16-aqualuxe-comparison",
+            "value": "In plain English:"
           },
           {
             "type": "exists",
             "selector": "details.v16-exercise:not([open])"
-          }
-        ],
-        "timeoutMs": 10000
-      },
-      {
-        "name": "Open practical application",
-        "action": {
-          "type": "click",
-          "selector": "details.v16-exercise > summary"
-        },
-        "assertions": [
-          {
-            "type": "exists",
-            "selector": "details.v16-exercise[open]"
           },
           {
             "type": "exists",
-            "selector": "details.v16-exercise details.v16-detail:has(svg[aria-label^=\"Generic Aqualuxe schematic\"]):not([open])"
-          }
-        ],
-        "timeoutMs": 10000
-      },
-      {
-        "name": "Reveal visual comparison",
-        "action": {
-          "type": "click",
-          "selector": "details.v16-exercise details.v16-detail:has(svg[aria-label^=\"Generic Aqualuxe schematic\"]) > summary"
-        },
-        "assertions": [
-          {
-            "type": "exists",
-            "selector": "details.v16-exercise details.v16-detail:has(svg[aria-label^=\"Generic Aqualuxe schematic\"])[open]"
-          },
-          {
-            "type": "exists",
-            "selector": "details.v16-exercise details.v16-detail:has(svg[aria-label^=\"Generic Aqualuxe schematic\"]) svg[aria-label^=\"Generic acrylic schematic\"]"
-          },
-          {
-            "type": "textContains",
-            "selector": "details.v16-exercise details.v16-detail:has(svg[aria-label^=\"Generic Aqualuxe schematic\"])",
-            "value": "Separate joined units"
-          },
-          {
-            "type": "textContains",
-            "selector": "details.v16-exercise details.v16-detail:has(svg[aria-label^=\"Generic Aqualuxe schematic\"])",
-            "value": "One continuous sheet"
-          }
-        ],
-        "timeoutMs": 10000
-      },
-      {
-        "name": "Close visual comparison",
-        "action": {
-          "type": "click",
-          "selector": "details.v16-exercise details.v16-detail:has(svg[aria-label^=\"Generic Aqualuxe schematic\"]) > summary"
-        },
-        "assertions": [
-          {
-            "type": "exists",
-            "selector": "details.v16-exercise details.v16-detail:has(svg[aria-label^=\"Generic Aqualuxe schematic\"]):not([open])"
+            "selector": ".v16-exercise:not(:has(#v16-aqualuxe-comparison))"
           }
         ],
         "timeoutMs": 10000
@@ -635,7 +704,7 @@
         "timeoutMs": 10000
       },
       {
-        "name": "Assisted recall restores comparison",
+        "name": "Assisted recall restores visible comparison",
         "action": {
           "type": "click",
           "selector": "[data-a=\"v16-mode\"][data-i=\"assisted\"]"
@@ -643,11 +712,7 @@
         "assertions": [
           {
             "type": "exists",
-            "selector": "details.v16-exercise details.v16-detail:has(svg[aria-label^=\"Generic Aqualuxe schematic\"]):not([open])"
-          },
-          {
-            "type": "exists",
-            "selector": "#v16-instruction"
+            "selector": "#v16-instruction[open] #v16-aqualuxe-comparison"
           }
         ],
         "timeoutMs": 10000
@@ -699,7 +764,7 @@
         "timeoutMs": 10000
       },
       {
-        "name": "Revisit Aqualuxe",
+        "name": "Revisit Aqualuxe comparison",
         "action": {
           "type": "click",
           "selector": "[data-a=\"v16-lesson\"][data-i=\"aqualuxe\"]"
@@ -707,39 +772,11 @@
         "assertions": [
           {
             "type": "exists",
-            "selector": "details.v16-exercise details.v16-detail:has(svg[aria-label^=\"Generic Aqualuxe schematic\"]):not([open])"
-          }
-        ],
-        "timeoutMs": 10000
-      },
-      {
-        "name": "Reopen practical application",
-        "action": {
-          "type": "click",
-          "selector": "details.v16-exercise > summary"
-        },
-        "assertions": [
-          {
-            "type": "exists",
-            "selector": "details.v16-exercise[open]"
-          }
-        ],
-        "timeoutMs": 10000
-      },
-      {
-        "name": "Capture opened comparison",
-        "action": {
-          "type": "click",
-          "selector": "details.v16-exercise details.v16-detail:has(svg[aria-label^=\"Generic Aqualuxe schematic\"]) > summary"
-        },
-        "assertions": [
-          {
-            "type": "exists",
-            "selector": "details.v16-exercise details.v16-detail:has(svg[aria-label^=\"Generic Aqualuxe schematic\"])[open]"
+            "selector": "#v16-instruction[open] #v16-aqualuxe-comparison"
           },
           {
             "type": "textContains",
-            "selector": "details.v16-exercise details.v16-detail:has(svg[aria-label^=\"Generic Aqualuxe schematic\"])",
+            "selector": "#v16-aqualuxe-comparison",
             "value": "Finish pattern"
           }
         ],

@@ -1,9 +1,8 @@
 {
   "schema": "AI_ENTRY_WORKFLOW_DISPATCH_REQUEST_v1",
-  "requestId": "gen3594-aqualuxe-deploy-85fa876",
+  "requestId": "gen3594-aqualuxe-deploy-85fa876-current-main",
   "capabilityId": "PAGES_EXACT_HEAD_DEPLOY",
   "inputs": {
-    "target_sha": "85fa876fc7e7dadbffd7fa854cbf8b965891d31b",
     "surface_id": "leaf-home-bath"
   }
 }

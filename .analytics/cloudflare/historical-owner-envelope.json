@@ -1,9 +1,9 @@
 {
   "schema": "DGB_HISTORICAL_OWNER_ENVELOPE_V1",
-  "generatedAt": "2026-12-12T15:27:19Z",
+  "generatedAt": "2026-12-12T16:28:02Z",
   "window": {
-    "start": "2026-09-13T15:27:19Z",
-    "end": "2026-12-12T15:27:19Z"
+    "start": "2026-09-13T16:28:02Z",
+    "end": "2026-12-12T16:28:02Z"
   },
   "knownOwnerFootprint": {
     "country": "US",
@@ -17,25 +17,25 @@
   },
   "interpretation": "Upper bound only: traffic outside this intersection is definitely not from the three known owner devices; traffic inside remains owner-compatible, not owner-proven.",
   "candidate": {
-    "pageLoads": 946,
-    "visits": 506,
+    "pageLoads": 1166,
+    "visits": 456,
     "byDevice": {
       "tablet": {
-        "pageLoads": 946,
-        "visits": 506
+        "pageLoads": 1166,
+        "visits": 456
       }
     },
     "byPath": {
       "/showroom/globe/h-earth/awards/": {
-        "pageLoads": 60,
+        "pageLoads": 50,
         "visits": 0
       },
       "/": {
-        "pageLoads": 210,
-        "visits": 200
+        "pageLoads": 200,
+        "visits": 160
       },
       "/campaigns/consider-the-energy/": {
-        "pageLoads": 190,
+        "pageLoads": 200,
         "visits": 20
       },
       "/showroom/globe/hearth/": {
@@ -43,35 +43,59 @@
         "visits": 0
       },
       "/showroom/globe/h-earth/diagnostic/": {
-        "pageLoads": 10,
+        "pageLoads": 20,
         "visits": 0
       },
       "/about/": {
         "pageLoads": 10,
         "visits": 0
       },
-      "/products/on-your-side-ai/native-chat/": {
-        "pageLoads": 20,
-        "visits": 20
-      },
       "/campaigns/rob/": {
         "pageLoads": 10,
         "visits": 0
       },
-      "/meet-sean-mansfield/": {
-        "pageLoads": 100,
+      "/products/on-your-side-ai/native-chat/": {
+        "pageLoads": 40,
+        "visits": 30
+      },
+      "/products/on-your-side-ai/": {
+        "pageLoads": 30,
+        "visits": 0
+      },
+      "/products/": {
+        "pageLoads": 30,
+        "visits": 10
+      },
+      "/products/archcoin/receivable/": {
+        "pageLoads": 30,
+        "visits": 0
+      },
+      "/evidence/": {
+        "pageLoads": 10,
+        "visits": 0
+      },
+      "/showroom/globe/h-earth/": {
+        "pageLoads": 50,
+        "visits": 10
+      },
+      "/showroom/globe/audralia/": {
+        "pageLoads": 30,
+        "visits": 10
+      },
+      "/products/education/": {
+        "pageLoads": 170,
+        "visits": 60
+      },
+      "/products/archcoin/payable/": {
+        "pageLoads": 20,
         "visits": 0
       },
       "/analytics-owner-device/": {
-        "pageLoads": 100,
-        "visits": 100
+        "pageLoads": 30,
+        "visits": 30
       },
-      "/products/education/": {
-        "pageLoads": 130,
-        "visits": 120
-      },
-      "/showroom/globe/audralia/": {
-        "pageLoads": 20,
+      "/meet-sean-mansfield/": {
+        "pageLoads": 10,
         "visits": 0
       },
       "/home/": {
@@ -79,19 +103,19 @@
         "visits": 10
       },
       "/governance-bridge/": {
-        "pageLoads": 10,
-        "visits": 10
+        "pageLoads": 110,
+        "visits": 100
       },
-      "/prototypes/abc-roofing/": {
-        "pageLoads": 10,
-        "visits": 10
+      "/analytics/": {
+        "pageLoads": 60,
+        "visits": 0
       },
-      "/about-this-underdog/": {
+      "/governance-bridge/governance/": {
         "pageLoads": 10,
         "visits": 0
       },
-      "/showroom/globe/h-earth/": {
-        "pageLoads": 20,
+      "/prototypes/abc-roofing/": {
+        "pageLoads": 10,
         "visits": 10
       },
       "/products/education/leaf-home-bath/": {
@@ -101,16 +125,16 @@
     },
     "byReferer": {
       "diamondgatebridge.com": {
-        "pageLoads": 440,
+        "pageLoads": 710,
         "visits": 0
       },
       "www.google.com": {
-        "pageLoads": 190,
-        "visits": 190
+        "pageLoads": 150,
+        "visits": 150
       },
       "(none)": {
-        "pageLoads": 316,
-        "visits": 316
+        "pageLoads": 306,
+        "visits": 306
       }
     }
   }

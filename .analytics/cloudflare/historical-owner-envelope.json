@@ -1,9 +1,9 @@
 {
   "schema": "DGB_HISTORICAL_OWNER_ENVELOPE_V1",
-  "generatedAt": "2026-12-13T02:34:19Z",
+  "generatedAt": "2026-12-13T03:34:45Z",
   "window": {
-    "start": "2026-09-14T02:34:19Z",
-    "end": "2026-12-13T02:34:19Z"
+    "start": "2026-09-14T03:34:45Z",
+    "end": "2026-12-13T03:34:45Z"
   },
   "knownOwnerFootprint": {
     "country": "US",
@@ -50,13 +50,13 @@
         "pageLoads": 10,
         "visits": 0
       },
-      "/showroom/globe/h-earth/awards/": {
-        "pageLoads": 10,
-        "visits": 0
-      },
       "/products/on-your-side-ai/native-chat/": {
         "pageLoads": 40,
         "visits": 30
+      },
+      "/showroom/globe/h-earth/awards/": {
+        "pageLoads": 10,
+        "visits": 0
       },
       "/products/on-your-side-ai/": {
         "pageLoads": 30,
@@ -110,12 +110,12 @@
         "pageLoads": 150,
         "visits": 120
       },
-      "/governance-bridge/governance/": {
-        "pageLoads": 20,
-        "visits": 0
-      },
       "/analytics/": {
         "pageLoads": 40,
+        "visits": 0
+      },
+      "/governance-bridge/governance/": {
+        "pageLoads": 20,
         "visits": 0
       },
       "/prototypes/abc-roofing/": {

@@ -1,9 +1,9 @@
 {
   "schema": "DGB_HISTORICAL_OWNER_ENVELOPE_V1",
-  "generatedAt": "2026-12-13T21:25:27Z",
+  "generatedAt": "2026-12-13T22:27:15Z",
   "window": {
-    "start": "2026-09-14T21:25:27Z",
-    "end": "2026-12-13T21:25:27Z"
+    "start": "2026-09-14T22:27:15Z",
+    "end": "2026-12-13T22:27:15Z"
   },
   "knownOwnerFootprint": {
     "country": "US",
@@ -58,16 +58,16 @@
         "pageLoads": 40,
         "visits": 30
       },
+      "/products/on-your-side-ai/": {
+        "pageLoads": 30,
+        "visits": 0
+      },
       "/products/": {
         "pageLoads": 30,
         "visits": 10
       },
       "/evidence/": {
         "pageLoads": 10,
-        "visits": 0
-      },
-      "/products/on-your-side-ai/": {
-        "pageLoads": 30,
         "visits": 0
       },
       "/products/archcoin/receivable/": {
@@ -132,13 +132,13 @@
       }
     },
     "byReferer": {
-      "diamondgatebridge.com": {
-        "pageLoads": 740,
-        "visits": 0
-      },
       "(none)": {
         "pageLoads": 346,
         "visits": 346
+      },
+      "diamondgatebridge.com": {
+        "pageLoads": 740,
+        "visits": 0
       },
       "www.google.com": {
         "pageLoads": 100,

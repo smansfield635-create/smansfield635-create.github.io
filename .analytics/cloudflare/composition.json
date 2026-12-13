@@ -1,9 +1,9 @@
 {
   "schema": "DGB_CLOUDFLARE_RUM_COMPOSITION_V2",
-  "generatedAt": "2026-12-13T22:27:15Z",
+  "generatedAt": "2026-12-13T23:26:29Z",
   "window": {
-    "start": "2026-11-13T22:27:15Z",
-    "end": "2026-12-13T22:27:15Z"
+    "start": "2026-11-13T23:26:29Z",
+    "end": "2026-12-13T23:26:29Z"
   },
   "dimensions": {
     "requestPath": [
@@ -43,12 +43,12 @@
         "visits": 11
       },
       {
-        "value": "/governance-bridge/governance/",
+        "value": "/research/industry-context/",
         "pageLoads": 10,
         "visits": 10
       },
       {
-        "value": "/research/industry-context/",
+        "value": "/governance-bridge/governance/",
         "pageLoads": 10,
         "visits": 10
       },

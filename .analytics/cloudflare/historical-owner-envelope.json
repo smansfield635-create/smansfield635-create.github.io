@@ -1,9 +1,9 @@
 {
   "schema": "DGB_HISTORICAL_OWNER_ENVELOPE_V1",
-  "generatedAt": "2026-12-13T01:31:32Z",
+  "generatedAt": "2026-12-13T02:34:19Z",
   "window": {
-    "start": "2026-09-14T01:31:32Z",
-    "end": "2026-12-13T01:31:32Z"
+    "start": "2026-09-14T02:34:19Z",
+    "end": "2026-12-13T02:34:19Z"
   },
   "knownOwnerFootprint": {
     "country": "US",
@@ -17,12 +17,12 @@
   },
   "interpretation": "Upper bound only: traffic outside this intersection is definitely not from the three known owner devices; traffic inside remains owner-compatible, not owner-proven.",
   "candidate": {
-    "pageLoads": 1276,
-    "visits": 516,
+    "pageLoads": 1246,
+    "visits": 476,
     "byDevice": {
       "tablet": {
-        "pageLoads": 1276,
-        "visits": 516
+        "pageLoads": 1246,
+        "visits": 476
       }
     },
     "byPath": {
@@ -70,6 +70,10 @@
         "pageLoads": 10,
         "visits": 0
       },
+      "/showroom/globe/audralia/": {
+        "pageLoads": 30,
+        "visits": 10
+      },
       "/products/archcoin/receivable/": {
         "pageLoads": 50,
         "visits": 0
@@ -78,21 +82,17 @@
         "pageLoads": 40,
         "visits": 0
       },
+      "/products/education/": {
+        "pageLoads": 260,
+        "visits": 70
+      },
       "/products/archcoin/allocation/": {
         "pageLoads": 10,
         "visits": 0
       },
       "/showroom/globe/h-earth/": {
-        "pageLoads": 30,
+        "pageLoads": 40,
         "visits": 10
-      },
-      "/showroom/globe/audralia/": {
-        "pageLoads": 30,
-        "visits": 10
-      },
-      "/products/education/": {
-        "pageLoads": 260,
-        "visits": 70
       },
       "/analytics-owner-device/": {
         "pageLoads": 30,
@@ -107,8 +107,8 @@
         "visits": 10
       },
       "/governance-bridge/": {
-        "pageLoads": 190,
-        "visits": 160
+        "pageLoads": 150,
+        "visits": 120
       },
       "/governance-bridge/governance/": {
         "pageLoads": 20,
@@ -137,16 +137,12 @@
         "visits": 130
       },
       "diamondgatebridge.com": {
-        "pageLoads": 760,
+        "pageLoads": 770,
         "visits": 0
       },
       "(none)": {
-        "pageLoads": 376,
-        "visits": 376
-      },
-      "com.google.android.googlequicksearchbox": {
-        "pageLoads": 10,
-        "visits": 10
+        "pageLoads": 346,
+        "visits": 346
       }
     }
   }

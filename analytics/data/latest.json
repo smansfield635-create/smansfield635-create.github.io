@@ -1,9 +1,9 @@
 {
   "schema": "DGB_PUBLIC_ANALYTICS_V1",
-  "generatedAt": "2026-12-13T18:30:23Z",
+  "generatedAt": "2026-12-13T19:24:53Z",
   "window30d": {
-    "start": "2026-11-13T18:30:23Z",
-    "end": "2026-12-13T18:30:23Z"
+    "start": "2026-11-13T19:24:53Z",
+    "end": "2026-12-13T19:24:53Z"
   },
   "daily": [
     {
@@ -68,7 +68,7 @@
     },
     {
       "date": "2026-11-29",
-      "pageLoads": 90
+      "pageLoads": 60
     },
     {
       "date": "2026-11-30",
@@ -92,7 +92,7 @@
     },
     {
       "date": "2026-12-05",
-      "pageLoads": 16
+      "pageLoads": 25
     },
     {
       "date": "2026-12-06",
@@ -124,23 +124,23 @@
     },
     {
       "date": "2026-12-13",
-      "pageLoads": 33
+      "pageLoads": 34
     }
   ],
   "summary": {
-    "pageLoads": 1171,
-    "botPageLoads": 788,
+    "pageLoads": 1181,
+    "botPageLoads": 798,
     "nonBotPageLoads": 383
   },
   "referrers": [
     {
       "host": "(none)",
-      "pageLoads": 1042,
-      "visits": 1042
+      "pageLoads": 1072,
+      "visits": 1072
     },
     {
       "host": "diamondgatebridge.com",
-      "pageLoads": 93,
+      "pageLoads": 83,
       "visits": 0
     },
     {
@@ -167,12 +167,12 @@
   "topPages": [
     {
       "path": "/analytics/",
-      "pageLoads": 700,
-      "visits": 700
+      "pageLoads": 750,
+      "visits": 750
     },
     {
       "path": "/showroom/globe/h-earth/",
-      "pageLoads": 122,
+      "pageLoads": 102,
       "visits": 52
     },
     {
@@ -187,8 +187,8 @@
     },
     {
       "path": "/",
-      "pageLoads": 66,
-      "visits": 66
+      "pageLoads": 76,
+      "visits": 76
     },
     {
       "path": "/explore/",

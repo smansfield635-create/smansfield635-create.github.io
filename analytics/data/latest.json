@@ -1,9 +1,9 @@
 {
   "schema": "DGB_PUBLIC_ANALYTICS_V1",
-  "generatedAt": "2026-12-13T15:27:37Z",
+  "generatedAt": "2026-12-13T16:28:38Z",
   "window30d": {
-    "start": "2026-11-13T15:27:37Z",
-    "end": "2026-12-13T15:27:37Z"
+    "start": "2026-11-13T16:28:38Z",
+    "end": "2026-12-13T16:28:38Z"
   },
   "daily": [
     {
@@ -92,7 +92,7 @@
     },
     {
       "date": "2026-12-05",
-      "pageLoads": 20
+      "pageLoads": 18
     },
     {
       "date": "2026-12-06",
@@ -124,19 +124,19 @@
     },
     {
       "date": "2026-12-13",
-      "pageLoads": 30
+      "pageLoads": 31
     }
   ],
   "summary": {
-    "pageLoads": 1172,
+    "pageLoads": 1171,
     "botPageLoads": 788,
-    "nonBotPageLoads": 384
+    "nonBotPageLoads": 383
   },
   "referrers": [
     {
       "host": "(none)",
-      "pageLoads": 1043,
-      "visits": 1043
+      "pageLoads": 1042,
+      "visits": 1042
     },
     {
       "host": "diamondgatebridge.com",
@@ -172,8 +172,8 @@
     },
     {
       "path": "/showroom/globe/h-earth/",
-      "pageLoads": 123,
-      "visits": 53
+      "pageLoads": 122,
+      "visits": 52
     },
     {
       "path": "/nine-summits/generosity-harvest/",

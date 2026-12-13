@@ -1,9 +1,9 @@
 {
   "schema": "DGB_PUBLIC_ANALYTICS_V1",
-  "generatedAt": "2026-12-13T17:26:44Z",
+  "generatedAt": "2026-12-13T18:30:23Z",
   "window30d": {
-    "start": "2026-11-13T17:26:44Z",
-    "end": "2026-12-13T17:26:44Z"
+    "start": "2026-11-13T18:30:23Z",
+    "end": "2026-12-13T18:30:23Z"
   },
   "daily": [
     {
@@ -92,7 +92,7 @@
     },
     {
       "date": "2026-12-05",
-      "pageLoads": 17
+      "pageLoads": 16
     },
     {
       "date": "2026-12-06",
@@ -124,7 +124,7 @@
     },
     {
       "date": "2026-12-13",
-      "pageLoads": 32
+      "pageLoads": 33
     }
   ],
   "summary": {
@@ -167,8 +167,8 @@
   "topPages": [
     {
       "path": "/analytics/",
-      "pageLoads": 691,
-      "visits": 691
+      "pageLoads": 700,
+      "visits": 700
     },
     {
       "path": "/showroom/globe/h-earth/",
@@ -201,7 +201,7 @@
       "visits": 11
     },
     {
-      "path": "/research/industry-context/",
+      "path": "/governance-bridge/governance/",
       "pageLoads": 10,
       "visits": 10
     }

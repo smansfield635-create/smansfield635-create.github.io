@@ -1,16 +1,16 @@
 {
   "schema": "DGB_CLOUDFLARE_RUM_COMPOSITION_V2",
-  "generatedAt": "2026-12-13T17:26:44Z",
+  "generatedAt": "2026-12-13T18:30:23Z",
   "window": {
-    "start": "2026-11-13T17:26:44Z",
-    "end": "2026-12-13T17:26:44Z"
+    "start": "2026-11-13T18:30:23Z",
+    "end": "2026-12-13T18:30:23Z"
   },
   "dimensions": {
     "requestPath": [
       {
         "value": "/analytics/",
-        "pageLoads": 691,
-        "visits": 691
+        "pageLoads": 700,
+        "visits": 700
       },
       {
         "value": "/showroom/globe/h-earth/",
@@ -43,12 +43,12 @@
         "visits": 11
       },
       {
-        "value": "/research/industry-context/",
+        "value": "/governance-bridge/governance/",
         "pageLoads": 10,
         "visits": 10
       },
       {
-        "value": "/governance-bridge/governance/",
+        "value": "/research/industry-context/",
         "pageLoads": 10,
         "visits": 10
       },
@@ -143,8 +143,8 @@
     "countryName": [
       {
         "value": "US",
-        "pageLoads": 1141,
-        "visits": 1050
+        "pageLoads": 1131,
+        "visits": 1040
       },
       {
         "value": "CN",
@@ -175,8 +175,8 @@
     "deviceType": [
       {
         "value": "desktop",
-        "pageLoads": 1096,
-        "visits": 1005
+        "pageLoads": 1076,
+        "visits": 985
       },
       {
         "value": "mobile",
@@ -192,33 +192,33 @@
     "userAgentBrowser": [
       {
         "value": "ChromeHeadless",
-        "pageLoads": 828,
-        "visits": 808
+        "pageLoads": 788,
+        "visits": 768
       },
       {
         "value": "Chrome",
-        "pageLoads": 149,
-        "visits": 139
+        "pageLoads": 169,
+        "visits": 159
       },
       {
         "value": "Edge",
-        "pageLoads": 87,
-        "visits": 37
+        "pageLoads": 97,
+        "visits": 47
       },
       {
         "value": "ChromeMobile",
-        "pageLoads": 67,
-        "visits": 67
-      },
-      {
-        "value": "Firefox",
         "pageLoads": 37,
-        "visits": 27
+        "visits": 37
       },
       {
         "value": "MobileSafari",
         "pageLoads": 35,
         "visits": 35
+      },
+      {
+        "value": "Firefox",
+        "pageLoads": 27,
+        "visits": 17
       },
       {
         "value": "Unknown",

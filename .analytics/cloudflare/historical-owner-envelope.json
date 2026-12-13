@@ -1,9 +1,9 @@
 {
   "schema": "DGB_HISTORICAL_OWNER_ENVELOPE_V1",
-  "generatedAt": "2026-12-13T07:28:10Z",
+  "generatedAt": "2026-12-13T08:32:57Z",
   "window": {
-    "start": "2026-09-14T07:28:10Z",
-    "end": "2026-12-13T07:28:10Z"
+    "start": "2026-09-14T08:32:57Z",
+    "end": "2026-12-13T08:32:57Z"
   },
   "knownOwnerFootprint": {
     "country": "US",
@@ -17,21 +17,21 @@
   },
   "interpretation": "Upper bound only: traffic outside this intersection is definitely not from the three known owner devices; traffic inside remains owner-compatible, not owner-proven.",
   "candidate": {
-    "pageLoads": 1246,
-    "visits": 436,
+    "pageLoads": 1226,
+    "visits": 466,
     "byDevice": {
       "tablet": {
-        "pageLoads": 1246,
-        "visits": 436
+        "pageLoads": 1226,
+        "visits": 466
       }
     },
     "byPath": {
       "/": {
-        "pageLoads": 170,
-        "visits": 150
+        "pageLoads": 150,
+        "visits": 140
       },
       "/campaigns/consider-the-energy/": {
-        "pageLoads": 200,
+        "pageLoads": 190,
         "visits": 20
       },
       "/showroom/globe/hearth/": {
@@ -39,12 +39,8 @@
         "visits": 0
       },
       "/showroom/globe/h-earth/diagnostic/": {
-        "pageLoads": 20,
+        "pageLoads": 10,
         "visits": 0
-      },
-      "/showroom/globe/audralia/": {
-        "pageLoads": 40,
-        "visits": 10
       },
       "/about/": {
         "pageLoads": 10,
@@ -79,7 +75,11 @@
         "visits": 0
       },
       "/showroom/globe/h-earth/": {
-        "pageLoads": 60,
+        "pageLoads": 40,
+        "visits": 10
+      },
+      "/showroom/globe/audralia/": {
+        "pageLoads": 30,
         "visits": 10
       },
       "/products/archcoin/contract/": {
@@ -107,15 +107,15 @@
         "visits": 10
       },
       "/governance-bridge/": {
-        "pageLoads": 90,
-        "visits": 80
+        "pageLoads": 150,
+        "visits": 120
       },
       "/analytics/": {
-        "pageLoads": 60,
+        "pageLoads": 40,
         "visits": 0
       },
       "/governance-bridge/governance/": {
-        "pageLoads": 10,
+        "pageLoads": 20,
         "visits": 0
       },
       "/prototypes/abc-roofing/": {
@@ -133,16 +133,16 @@
     },
     "byReferer": {
       "www.google.com": {
-        "pageLoads": 140,
-        "visits": 140
+        "pageLoads": 120,
+        "visits": 120
       },
       "diamondgatebridge.com": {
-        "pageLoads": 810,
+        "pageLoads": 760,
         "visits": 0
       },
       "(none)": {
-        "pageLoads": 296,
-        "visits": 296
+        "pageLoads": 346,
+        "visits": 346
       }
     }
   }

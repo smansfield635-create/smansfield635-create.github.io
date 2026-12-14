@@ -1,9 +1,9 @@
 {
   "schema": "DGB_PUBLIC_ANALYTICS_V1",
-  "generatedAt": "2026-12-14T13:31:39Z",
+  "generatedAt": "2026-12-14T14:32:22Z",
   "window30d": {
-    "start": "2026-11-14T13:31:39Z",
-    "end": "2026-12-14T13:31:39Z"
+    "start": "2026-11-14T14:32:22Z",
+    "end": "2026-12-14T14:32:22Z"
   },
   "daily": [
     {
@@ -92,7 +92,7 @@
     },
     {
       "date": "2026-12-06",
-      "pageLoads": 31
+      "pageLoads": 30
     },
     {
       "date": "2026-12-07",
@@ -124,29 +124,34 @@
     },
     {
       "date": "2026-12-14",
-      "pageLoads": 24
+      "pageLoads": 25
     }
   ],
   "summary": {
-    "pageLoads": 1151,
-    "botPageLoads": 807,
-    "nonBotPageLoads": 344
+    "pageLoads": 1152,
+    "botPageLoads": 818,
+    "nonBotPageLoads": 334
   },
   "referrers": [
     {
       "host": "(none)",
-      "pageLoads": 1052,
-      "visits": 1052
+      "pageLoads": 1082,
+      "visits": 1082
     },
     {
       "host": "diamondgatebridge.com",
-      "pageLoads": 73,
+      "pageLoads": 63,
       "visits": 0
     },
     {
       "host": "bing.com",
       "pageLoads": 20,
       "visits": 20
+    },
+    {
+      "host": "www.facebook.com",
+      "pageLoads": 10,
+      "visits": 10
     },
     {
       "host": "www.google.com",
@@ -167,8 +172,8 @@
   "topPages": [
     {
       "path": "/analytics/",
-      "pageLoads": 720,
-      "visits": 720
+      "pageLoads": 710,
+      "visits": 710
     },
     {
       "path": "/products/education/leaf-home-bath/",

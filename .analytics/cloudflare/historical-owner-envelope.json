@@ -1,9 +1,9 @@
 {
   "schema": "DGB_HISTORICAL_OWNER_ENVELOPE_V1",
-  "generatedAt": "2026-12-14T13:31:39Z",
+  "generatedAt": "2026-12-14T14:32:22Z",
   "window": {
-    "start": "2026-09-15T13:31:39Z",
-    "end": "2026-12-14T13:31:39Z"
+    "start": "2026-09-15T14:32:22Z",
+    "end": "2026-12-14T14:32:22Z"
   },
   "knownOwnerFootprint": {
     "country": "US",
@@ -18,11 +18,11 @@
   "interpretation": "Upper bound only: traffic outside this intersection is definitely not from the three known owner devices; traffic inside remains owner-compatible, not owner-proven.",
   "candidate": {
     "pageLoads": 1186,
-    "visits": 446,
+    "visits": 436,
     "byDevice": {
       "tablet": {
         "pageLoads": 1186,
-        "visits": 446
+        "visits": 436
       }
     },
     "byPath": {
@@ -39,8 +39,8 @@
         "visits": 0
       },
       "/": {
-        "pageLoads": 130,
-        "visits": 120
+        "pageLoads": 120,
+        "visits": 110
       },
       "/about/": {
         "pageLoads": 10,
@@ -79,7 +79,7 @@
         "visits": 10
       },
       "/showroom/globe/audralia/": {
-        "pageLoads": 30,
+        "pageLoads": 10,
         "visits": 10
       },
       "/products/archcoin/contract/": {
@@ -87,7 +87,7 @@
         "visits": 0
       },
       "/products/education/": {
-        "pageLoads": 260,
+        "pageLoads": 250,
         "visits": 70
       },
       "/products/archcoin/allocation/": {
@@ -102,6 +102,10 @@
         "pageLoads": 10,
         "visits": 0
       },
+      "/analytics/": {
+        "pageLoads": 80,
+        "visits": 0
+      },
       "/home/": {
         "pageLoads": 10,
         "visits": 10
@@ -109,10 +113,6 @@
       "/governance-bridge/": {
         "pageLoads": 150,
         "visits": 120
-      },
-      "/analytics/": {
-        "pageLoads": 40,
-        "visits": 0
       },
       "/governance-bridge/governance/": {
         "pageLoads": 20,
@@ -133,7 +133,7 @@
     },
     "byReferer": {
       "diamondgatebridge.com": {
-        "pageLoads": 740,
+        "pageLoads": 750,
         "visits": 0
       },
       "(none)": {
@@ -141,8 +141,8 @@
         "visits": 346
       },
       "www.google.com": {
-        "pageLoads": 100,
-        "visits": 100
+        "pageLoads": 90,
+        "visits": 90
       }
     }
   }

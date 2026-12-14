@@ -1,0 +1,78 @@
+{
+  "schema": "PUBLICATION_SURFACE_VERIFICATION_v1",
+  "surfaceId": "bath-remodeling-101",
+  "description": "Exact audited CP3 Day 1 standalone public study application; authorized original source stays local; existing Academy remains separate.",
+  "checks": [
+    {
+      "path": "/products/education/bath-remodeling-101/index.html",
+      "includes": [
+        "Bath Remodeling 101 | Day 1 prototype",
+        "Choose your learning track",
+        "Post-Training Academy",
+        "Authorized local file only",
+        "connect-src 'none'",
+        "First impressions & discovery"
+      ],
+      "excludes": [
+        "drive.google.com"
+      ]
+    }
+  ],
+  "runtime": {
+    "enabled": true,
+    "path": "/products/education/bath-remodeling-101/",
+    "timeoutMs": 30000,
+    "readySelector": "#gateway #enter",
+    "binding": {
+      "mode": "direct-document",
+      "path": "/products/education/bath-remodeling-101/"
+    },
+    "failOnConsoleErrors": true,
+    "failOnPageErrors": true,
+    "interactions": [
+      {
+        "name": "Enter Day 1",
+        "action": {
+          "type": "click",
+          "selector": "#enter"
+        },
+        "assertions": [
+          {
+            "type": "exists",
+            "selector": "#training:not([hidden]) #pick"
+          },
+          {
+            "type": "textContains",
+            "selector": "#training h2",
+            "value": "First impressions & discovery"
+          },
+          {
+            "type": "textContains",
+            "selector": "#sourceStatus",
+            "value": "Public authored study"
+          }
+        ],
+        "timeoutMs": 10000
+      },
+      {
+        "name": "Return to gateway",
+        "action": {
+          "type": "click",
+          "selector": "#home"
+        },
+        "assertions": [
+          {
+            "type": "exists",
+            "selector": "#gateway:not([hidden]) a[href=\"https://diamondgatebridge.com/products/education/leaf-home-bath/\"]"
+          },
+          {
+            "type": "exists",
+            "selector": "#training[hidden]"
+          }
+        ],
+        "timeoutMs": 10000
+      }
+    ],
+    "captureScreenshot": true
+  }
+}

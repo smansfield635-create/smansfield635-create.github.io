@@ -1,9 +1,9 @@
 {
   "schema": "DGB_CLOUDFLARE_RUM_COMPOSITION_V2",
-  "generatedAt": "2026-12-14T16:30:29Z",
+  "generatedAt": "2026-12-14T17:28:31Z",
   "window": {
-    "start": "2026-11-14T16:30:29Z",
-    "end": "2026-12-14T16:30:29Z"
+    "start": "2026-11-14T17:28:31Z",
+    "end": "2026-12-14T17:28:31Z"
   },
   "dimensions": {
     "requestPath": [
@@ -131,8 +131,8 @@
     "refererHost": [
       {
         "value": "(none)",
-        "pageLoads": 1054,
-        "visits": 1054
+        "pageLoads": 1074,
+        "visits": 1074
       },
       {
         "value": "diamondgatebridge.com",
@@ -163,18 +163,18 @@
     "countryName": [
       {
         "value": "US",
-        "pageLoads": 1106,
-        "visits": 1035
+        "pageLoads": 1143,
+        "visits": 1073
       },
       {
         "value": "CN",
-        "pageLoads": 35,
-        "visits": 33
+        "pageLoads": 41,
+        "visits": 31
       },
       {
         "value": "CA",
-        "pageLoads": 7,
-        "visits": 7
+        "pageLoads": 15,
+        "visits": 15
       },
       {
         "value": "BR",
@@ -195,13 +195,13 @@
     "deviceType": [
       {
         "value": "desktop",
-        "pageLoads": 1055,
-        "visits": 984
+        "pageLoads": 711,
+        "visits": 670
       },
       {
         "value": "mobile",
-        "pageLoads": 88,
-        "visits": 88
+        "pageLoads": 58,
+        "visits": 58
       },
       {
         "value": "tablet",
@@ -212,38 +212,38 @@
     "userAgentBrowser": [
       {
         "value": "ChromeHeadless",
-        "pageLoads": 715,
-        "visits": 695
+        "pageLoads": 768,
+        "visits": 748
       },
       {
         "value": "Chrome",
-        "pageLoads": 158,
-        "visits": 148
+        "pageLoads": 138,
+        "visits": 128
       },
       {
         "value": "Edge",
-        "pageLoads": 87,
+        "pageLoads": 77,
         "visits": 47
       },
       {
         "value": "ChromeMobile",
-        "pageLoads": 28,
-        "visits": 28
+        "pageLoads": 39,
+        "visits": 39
       },
       {
         "value": "MobileSafari",
-        "pageLoads": 25,
-        "visits": 25
+        "pageLoads": 35,
+        "visits": 35
       },
       {
         "value": "Unknown",
-        "pageLoads": 7,
-        "visits": 4
+        "pageLoads": 17,
+        "visits": 14
       },
       {
         "value": "Firefox",
-        "pageLoads": 6,
-        "visits": 6
+        "pageLoads": 17,
+        "visits": 17
       },
       {
         "value": "ChromeMobileWebview",
@@ -254,23 +254,23 @@
     "userAgentOS": [
       {
         "value": "Linux",
-        "pageLoads": 914,
-        "visits": 904
+        "pageLoads": 874,
+        "visits": 854
       },
       {
         "value": "Windows",
-        "pageLoads": 166,
+        "pageLoads": 176,
         "visits": 126
+      },
+      {
+        "value": "iOS",
+        "pageLoads": 45,
+        "visits": 45
       },
       {
         "value": "Android",
         "pageLoads": 37,
         "visits": 37
-      },
-      {
-        "value": "iOS",
-        "pageLoads": 35,
-        "visits": 35
       },
       {
         "value": "Unknown",
@@ -286,12 +286,12 @@
     "bot": [
       {
         "value": "1",
-        "pageLoads": 788,
-        "visits": 768
+        "pageLoads": 808,
+        "visits": 788
       },
       {
         "value": "0",
-        "pageLoads": 325,
+        "pageLoads": 345,
         "visits": 292
       }
     ],
@@ -315,8 +315,8 @@
     "deliveryType": [
       {
         "value": "unknown",
-        "pageLoads": 1088,
-        "visits": 1015
+        "pageLoads": 1118,
+        "visits": 1045
       },
       {
         "value": "cache",
@@ -332,15 +332,15 @@
     "requestHost": [
       {
         "value": "diamondgatebridge.com",
-        "pageLoads": 1133,
-        "visits": 1060
+        "pageLoads": 1164,
+        "visits": 1111
       }
     ],
     "siteTag": [
       {
         "value": "2599e14d0b404cc095e40d92300679b7",
-        "pageLoads": 1153,
-        "visits": 1080
+        "pageLoads": 1173,
+        "visits": 1110
       }
     ]
   }

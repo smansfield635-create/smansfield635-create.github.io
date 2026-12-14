@@ -1,9 +1,9 @@
 {
   "schema": "DGB_HISTORICAL_OWNER_ENVELOPE_V1",
-  "generatedAt": "2026-12-14T16:30:29Z",
+  "generatedAt": "2026-12-14T17:28:31Z",
   "window": {
-    "start": "2026-09-15T16:30:29Z",
-    "end": "2026-12-14T16:30:29Z"
+    "start": "2026-09-15T17:28:31Z",
+    "end": "2026-12-14T17:28:31Z"
   },
   "knownOwnerFootprint": {
     "country": "US",
@@ -17,12 +17,12 @@
   },
   "interpretation": "Upper bound only: traffic outside this intersection is definitely not from the three known owner devices; traffic inside remains owner-compatible, not owner-proven.",
   "candidate": {
-    "pageLoads": 1186,
-    "visits": 446,
+    "pageLoads": 1046,
+    "visits": 426,
     "byDevice": {
       "tablet": {
-        "pageLoads": 1186,
-        "visits": 446
+        "pageLoads": 1046,
+        "visits": 426
       }
     },
     "byPath": {
@@ -50,6 +50,10 @@
         "pageLoads": 10,
         "visits": 0
       },
+      "/showroom/globe/h-earth/awards/": {
+        "pageLoads": 10,
+        "visits": 0
+      },
       "/products/on-your-side-ai/native-chat/": {
         "pageLoads": 40,
         "visits": 30
@@ -58,19 +62,23 @@
         "pageLoads": 30,
         "visits": 0
       },
-      "/showroom/globe/h-earth/awards/": {
-        "pageLoads": 10,
-        "visits": 0
-      },
       "/products/": {
         "pageLoads": 30,
         "visits": 10
       },
       "/products/archcoin/receivable/": {
-        "pageLoads": 50,
+        "pageLoads": 30,
+        "visits": 0
+      },
+      "/products/archcoin/contract/": {
+        "pageLoads": 10,
         "visits": 0
       },
       "/evidence/": {
+        "pageLoads": 10,
+        "visits": 0
+      },
+      "/products/archcoin/allocation/": {
         "pageLoads": 10,
         "visits": 0
       },
@@ -83,20 +91,16 @@
         "visits": 10
       },
       "/products/education/": {
-        "pageLoads": 260,
+        "pageLoads": 170,
         "visits": 70
       },
-      "/products/archcoin/contract/": {
-        "pageLoads": 40,
-        "visits": 0
-      },
-      "/products/archcoin/allocation/": {
-        "pageLoads": 10,
+      "/products/archcoin/payable/": {
+        "pageLoads": 20,
         "visits": 0
       },
       "/analytics-owner-device/": {
-        "pageLoads": 30,
-        "visits": 30
+        "pageLoads": 10,
+        "visits": 10
       },
       "/meet-sean-mansfield/": {
         "pageLoads": 10,
@@ -133,12 +137,12 @@
     },
     "byReferer": {
       "diamondgatebridge.com": {
-        "pageLoads": 740,
+        "pageLoads": 620,
         "visits": 0
       },
       "(none)": {
-        "pageLoads": 346,
-        "visits": 346
+        "pageLoads": 326,
+        "visits": 326
       },
       "www.google.com": {
         "pageLoads": 100,

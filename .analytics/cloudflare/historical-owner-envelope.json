@@ -1,9 +1,9 @@
 {
   "schema": "DGB_HISTORICAL_OWNER_ENVELOPE_V1",
-  "generatedAt": "2026-12-14T22:28:20Z",
+  "generatedAt": "2026-12-14T23:27:21Z",
   "window": {
-    "start": "2026-09-15T22:28:20Z",
-    "end": "2026-12-14T22:28:20Z"
+    "start": "2026-09-15T23:27:21Z",
+    "end": "2026-12-14T23:27:21Z"
   },
   "knownOwnerFootprint": {
     "country": "US",
@@ -17,30 +17,22 @@
   },
   "interpretation": "Upper bound only: traffic outside this intersection is definitely not from the three known owner devices; traffic inside remains owner-compatible, not owner-proven.",
   "candidate": {
-    "pageLoads": 1176,
-    "visits": 436,
+    "pageLoads": 1236,
+    "visits": 516,
     "byDevice": {
       "tablet": {
-        "pageLoads": 1176,
-        "visits": 436
+        "pageLoads": 1236,
+        "visits": 516
       }
     },
     "byPath": {
       "/campaigns/consider-the-energy/": {
-        "pageLoads": 160,
+        "pageLoads": 110,
         "visits": 10
       },
-      "/showroom/globe/hearth/": {
-        "pageLoads": 20,
-        "visits": 0
-      },
-      "/showroom/globe/h-earth/diagnostic/": {
-        "pageLoads": 10,
-        "visits": 0
-      },
       "/": {
-        "pageLoads": 130,
-        "visits": 120
+        "pageLoads": 220,
+        "visits": 210
       },
       "/about/": {
         "pageLoads": 10,
@@ -83,15 +75,15 @@
         "visits": 0
       },
       "/showroom/globe/h-earth/": {
-        "pageLoads": 40,
-        "visits": 10
-      },
-      "/showroom/globe/audralia/": {
         "pageLoads": 30,
         "visits": 10
       },
+      "/showroom/globe/audralia/": {
+        "pageLoads": 20,
+        "visits": 10
+      },
       "/products/education/": {
-        "pageLoads": 260,
+        "pageLoads": 250,
         "visits": 70
       },
       "/analytics-owner-device/": {
@@ -99,7 +91,7 @@
         "visits": 30
       },
       "/meet-sean-mansfield/": {
-        "pageLoads": 10,
+        "pageLoads": 100,
         "visits": 0
       },
       "/home/": {
@@ -118,10 +110,6 @@
         "pageLoads": 40,
         "visits": 0
       },
-      "/prototypes/abc-roofing/": {
-        "pageLoads": 10,
-        "visits": 10
-      },
       "/about-this-underdog/": {
         "pageLoads": 10,
         "visits": 0
@@ -133,16 +121,16 @@
     },
     "byReferer": {
       "diamondgatebridge.com": {
-        "pageLoads": 740,
+        "pageLoads": 720,
         "visits": 0
       },
       "www.google.com": {
-        "pageLoads": 100,
-        "visits": 100
+        "pageLoads": 190,
+        "visits": 190
       },
       "(none)": {
-        "pageLoads": 336,
-        "visits": 336
+        "pageLoads": 326,
+        "visits": 326
       }
     }
   }

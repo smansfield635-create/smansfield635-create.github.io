@@ -1,9 +1,9 @@
 {
   "schema": "DGB_PUBLIC_ANALYTICS_V1",
-  "generatedAt": "2026-12-14T22:28:20Z",
+  "generatedAt": "2026-12-14T23:27:21Z",
   "window30d": {
-    "start": "2026-11-14T22:28:20Z",
-    "end": "2026-12-14T22:28:20Z"
+    "start": "2026-11-14T23:27:21Z",
+    "end": "2026-12-14T23:27:21Z"
   },
   "daily": [
     {
@@ -92,7 +92,7 @@
     },
     {
       "date": "2026-12-06",
-      "pageLoads": 23
+      "pageLoads": 21
     },
     {
       "date": "2026-12-07",
@@ -124,19 +124,19 @@
     },
     {
       "date": "2026-12-14",
-      "pageLoads": 36
+      "pageLoads": 38
     }
   ],
   "summary": {
-    "pageLoads": 1145,
-    "botPageLoads": 808,
-    "nonBotPageLoads": 337
+    "pageLoads": 1135,
+    "botPageLoads": 799,
+    "nonBotPageLoads": 336
   },
   "referrers": [
     {
       "host": "(none)",
-      "pageLoads": 1056,
-      "visits": 1056
+      "pageLoads": 1046,
+      "visits": 1046
     },
     {
       "host": "diamondgatebridge.com",
@@ -167,8 +167,8 @@
   "topPages": [
     {
       "path": "/analytics/",
-      "pageLoads": 721,
-      "visits": 721
+      "pageLoads": 711,
+      "visits": 711
     },
     {
       "path": "/products/education/leaf-home-bath/",
@@ -187,8 +187,8 @@
     },
     {
       "path": "/showroom/globe/h-earth/",
-      "pageLoads": 62,
-      "visits": 22
+      "pageLoads": 61,
+      "visits": 21
     },
     {
       "path": "/explore/",
@@ -201,7 +201,7 @@
       "visits": 11
     },
     {
-      "path": "/governance-bridge/governance/",
+      "path": "/research/industry-context/",
       "pageLoads": 10,
       "visits": 10
     }

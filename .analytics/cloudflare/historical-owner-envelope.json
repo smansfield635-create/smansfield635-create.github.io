@@ -1,9 +1,9 @@
 {
   "schema": "DGB_HISTORICAL_OWNER_ENVELOPE_V1",
-  "generatedAt": "2026-12-14T18:30:52Z",
+  "generatedAt": "2026-12-14T19:26:11Z",
   "window": {
-    "start": "2026-09-15T18:30:52Z",
-    "end": "2026-12-14T18:30:52Z"
+    "start": "2026-09-15T19:26:11Z",
+    "end": "2026-12-14T19:26:11Z"
   },
   "knownOwnerFootprint": {
     "country": "US",
@@ -17,12 +17,12 @@
   },
   "interpretation": "Upper bound only: traffic outside this intersection is definitely not from the three known owner devices; traffic inside remains owner-compatible, not owner-proven.",
   "candidate": {
-    "pageLoads": 1186,
-    "visits": 446,
+    "pageLoads": 1226,
+    "visits": 436,
     "byDevice": {
       "tablet": {
-        "pageLoads": 1186,
-        "visits": 446
+        "pageLoads": 1226,
+        "visits": 436
       }
     },
     "byPath": {
@@ -39,31 +39,39 @@
         "visits": 0
       },
       "/": {
-        "pageLoads": 130,
-        "visits": 120
+        "pageLoads": 140,
+        "visits": 130
       },
       "/about/": {
         "pageLoads": 10,
         "visits": 0
       },
       "/campaigns/rob/": {
-        "pageLoads": 10,
+        "pageLoads": 30,
         "visits": 0
       },
       "/showroom/globe/h-earth/awards/": {
         "pageLoads": 10,
         "visits": 0
       },
-      "/products/on-your-side-ai/native-chat/": {
-        "pageLoads": 40,
-        "visits": 30
-      },
       "/products/on-your-side-ai/": {
-        "pageLoads": 30,
+        "pageLoads": 40,
         "visits": 0
       },
-      "/products/": {
-        "pageLoads": 30,
+      "/door/": {
+        "pageLoads": 10,
+        "visits": 0
+      },
+      "/showroom/globe/audralia/": {
+        "pageLoads": 40,
+        "visits": 10
+      },
+      "/campaigns/consider-the-energy/secret-of-life-edition/": {
+        "pageLoads": 10,
+        "visits": 0
+      },
+      "/products/on-your-side-ai/native-chat/": {
+        "pageLoads": 20,
         "visits": 10
       },
       "/products/archcoin/receivable/": {
@@ -73,6 +81,10 @@
       "/products/archcoin/contract/": {
         "pageLoads": 40,
         "visits": 0
+      },
+      "/products/": {
+        "pageLoads": 20,
+        "visits": 10
       },
       "/evidence/": {
         "pageLoads": 10,
@@ -84,10 +96,6 @@
       },
       "/showroom/globe/h-earth/": {
         "pageLoads": 40,
-        "visits": 10
-      },
-      "/showroom/globe/audralia/": {
-        "pageLoads": 30,
         "visits": 10
       },
       "/products/education/": {
@@ -133,16 +141,16 @@
     },
     "byReferer": {
       "diamondgatebridge.com": {
-        "pageLoads": 740,
+        "pageLoads": 790,
         "visits": 0
       },
       "(none)": {
-        "pageLoads": 346,
-        "visits": 346
+        "pageLoads": 326,
+        "visits": 326
       },
       "www.google.com": {
-        "pageLoads": 100,
-        "visits": 100
+        "pageLoads": 110,
+        "visits": 110
       }
     }
   }

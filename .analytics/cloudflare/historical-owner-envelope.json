@@ -1,9 +1,9 @@
 {
   "schema": "DGB_HISTORICAL_OWNER_ENVELOPE_V1",
-  "generatedAt": "2026-12-14T03:37:12Z",
+  "generatedAt": "2026-12-14T04:35:05Z",
   "window": {
-    "start": "2026-09-15T03:37:12Z",
-    "end": "2026-12-14T03:37:12Z"
+    "start": "2026-09-15T04:35:05Z",
+    "end": "2026-12-14T04:35:05Z"
   },
   "knownOwnerFootprint": {
     "country": "US",
@@ -17,11 +17,11 @@
   },
   "interpretation": "Upper bound only: traffic outside this intersection is definitely not from the three known owner devices; traffic inside remains owner-compatible, not owner-proven.",
   "candidate": {
-    "pageLoads": 1256,
+    "pageLoads": 1186,
     "visits": 446,
     "byDevice": {
       "tablet": {
-        "pageLoads": 1256,
+        "pageLoads": 1186,
         "visits": 446
       }
     },
@@ -31,48 +31,52 @@
         "visits": 0
       },
       "/campaigns/consider-the-energy/": {
-        "pageLoads": 150,
+        "pageLoads": 170,
         "visits": 20
-      },
-      "/": {
-        "pageLoads": 140,
-        "visits": 130
       },
       "/showroom/globe/h-earth/diagnostic/": {
         "pageLoads": 10,
         "visits": 0
       },
-      "/about/": {
-        "pageLoads": 30,
-        "visits": 0
+      "/": {
+        "pageLoads": 130,
+        "visits": 120
       },
-      "/campaigns/consider-the-energy/jen-leney/": {
+      "/about/": {
         "pageLoads": 10,
         "visits": 0
       },
       "/campaigns/rob/": {
-        "pageLoads": 30,
+        "pageLoads": 10,
         "visits": 0
       },
       "/products/on-your-side-ai/native-chat/": {
-        "pageLoads": 60,
-        "visits": 40
+        "pageLoads": 40,
+        "visits": 30
       },
       "/showroom/globe/h-earth/awards/": {
         "pageLoads": 10,
         "visits": 0
       },
       "/products/on-your-side-ai/": {
-        "pageLoads": 50,
-        "visits": 0
-      },
-      "/showroom/globe/audralia/": {
-        "pageLoads": 40,
+        "pageLoads": 30,
         "visits": 0
       },
       "/products/": {
+        "pageLoads": 30,
+        "visits": 10
+      },
+      "/evidence/": {
         "pageLoads": 10,
         "visits": 0
+      },
+      "/showroom/globe/h-earth/": {
+        "pageLoads": 40,
+        "visits": 10
+      },
+      "/showroom/globe/audralia/": {
+        "pageLoads": 30,
+        "visits": 10
       },
       "/products/archcoin/receivable/": {
         "pageLoads": 50,
@@ -89,10 +93,6 @@
       "/products/archcoin/allocation/": {
         "pageLoads": 10,
         "visits": 0
-      },
-      "/showroom/globe/h-earth/": {
-        "pageLoads": 50,
-        "visits": 10
       },
       "/analytics-owner-device/": {
         "pageLoads": 30,
@@ -133,16 +133,16 @@
     },
     "byReferer": {
       "diamondgatebridge.com": {
-        "pageLoads": 810,
+        "pageLoads": 740,
         "visits": 0
       },
       "(none)": {
-        "pageLoads": 336,
-        "visits": 336
+        "pageLoads": 346,
+        "visits": 346
       },
       "www.google.com": {
-        "pageLoads": 110,
-        "visits": 110
+        "pageLoads": 100,
+        "visits": 100
       }
     }
   }

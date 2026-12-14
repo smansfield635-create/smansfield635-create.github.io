@@ -1,9 +1,9 @@
 {
   "schema": "DGB_HISTORICAL_OWNER_ENVELOPE_V1",
-  "generatedAt": "2026-12-14T14:32:22Z",
+  "generatedAt": "2026-12-14T15:30:25Z",
   "window": {
-    "start": "2026-09-15T14:32:22Z",
-    "end": "2026-12-14T14:32:22Z"
+    "start": "2026-09-15T15:30:25Z",
+    "end": "2026-12-14T15:30:25Z"
   },
   "knownOwnerFootprint": {
     "country": "US",
@@ -18,11 +18,11 @@
   "interpretation": "Upper bound only: traffic outside this intersection is definitely not from the three known owner devices; traffic inside remains owner-compatible, not owner-proven.",
   "candidate": {
     "pageLoads": 1186,
-    "visits": 436,
+    "visits": 446,
     "byDevice": {
       "tablet": {
         "pageLoads": 1186,
-        "visits": 436
+        "visits": 446
       }
     },
     "byPath": {
@@ -39,8 +39,8 @@
         "visits": 0
       },
       "/": {
-        "pageLoads": 120,
-        "visits": 110
+        "pageLoads": 130,
+        "visits": 120
       },
       "/about/": {
         "pageLoads": 10,
@@ -79,16 +79,16 @@
         "visits": 10
       },
       "/showroom/globe/audralia/": {
-        "pageLoads": 10,
+        "pageLoads": 30,
         "visits": 10
+      },
+      "/products/education/": {
+        "pageLoads": 260,
+        "visits": 70
       },
       "/products/archcoin/contract/": {
         "pageLoads": 40,
         "visits": 0
-      },
-      "/products/education/": {
-        "pageLoads": 250,
-        "visits": 70
       },
       "/products/archcoin/allocation/": {
         "pageLoads": 10,
@@ -102,10 +102,6 @@
         "pageLoads": 10,
         "visits": 0
       },
-      "/analytics/": {
-        "pageLoads": 80,
-        "visits": 0
-      },
       "/home/": {
         "pageLoads": 10,
         "visits": 10
@@ -113,6 +109,10 @@
       "/governance-bridge/": {
         "pageLoads": 150,
         "visits": 120
+      },
+      "/analytics/": {
+        "pageLoads": 40,
+        "visits": 0
       },
       "/governance-bridge/governance/": {
         "pageLoads": 20,
@@ -133,7 +133,7 @@
     },
     "byReferer": {
       "diamondgatebridge.com": {
-        "pageLoads": 750,
+        "pageLoads": 740,
         "visits": 0
       },
       "(none)": {
@@ -141,8 +141,8 @@
         "visits": 346
       },
       "www.google.com": {
-        "pageLoads": 90,
-        "visits": 90
+        "pageLoads": 100,
+        "visits": 100
       }
     }
   }

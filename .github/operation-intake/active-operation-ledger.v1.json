@@ -5462,6 +5462,50 @@
       "scopeHash": "23e3e4f589e2cb85c88882f994f099e16b45eee4ee97cd7b377e61be2f646306",
       "state": "ADMITTED_LOCKED"
     },
+    "24469d421fcb57099f988e2538aab1d6e2f38fb08e1563df8be8fb2c620d7474": {
+      "authorityProvenance": {
+        "authorityIdentity": {
+          "governingHead": "8c6b1b589c5f42f3011cc45a158f9a4db7ff7309",
+          "lockGeneration": 3597,
+          "lockScope": "EDUCATION:BATH_REMODELING_101",
+          "operationId": "BATH_REMODELING_101_P3_PRODUCTION_CONSTRUCTION_20261214_001",
+          "procedureLocatorDigest": "b0601b55130a548fb48272cb2ade68dc618612954853f5b239f289b728969e65",
+          "requestDigest": "69d34981b25e7317fc7801142dd3c9f23f6e4905af439d1367a8fc2f32bd573c",
+          "scopeHash": "24469d421fcb57099f988e2538aab1d6e2f38fb08e1563df8be8fb2c620d7474"
+        },
+        "bindingDigest": "9bc42b0a33eb447b1bf7c0feb5ef599bbdd086c48e2a7f688b4ff39368f5d1e8",
+        "invocation": {
+          "commentAuthorAssociation": "OWNER",
+          "commentAuthorLogin": "smansfield635-create",
+          "commentBodySha256": "9c117a336291089e8827ec4a25c7d57232eba53959ea96b6f3a1d68c9f21ecaf",
+          "commentId": 7717848726,
+          "dispatchActorLogin": "github-actions[bot]",
+          "eventAction": "dispatched",
+          "eventName": "workflow_dispatch",
+          "issueNumber": 7780,
+          "marker": "CANONICAL_OPERATION_INTAKE_REQUEST_V1",
+          "repository": "smansfield635-create/smansfield635-create.github.io",
+          "schema": "REPOSITORY_OPERATION_AUTHORITY_INVOCATION_v1",
+          "workflowRef": "smansfield635-create/smansfield635-create.github.io/.github/workflows/canonical-operation-intake-transport-v1.yml@refs/heads/main",
+          "workflowRunAttempt": 1,
+          "workflowRunId": 49422937442,
+          "workflowSha": "8c6b1b589c5f42f3011cc45a158f9a4db7ff7309"
+        },
+        "lineageAnchorCommitSha": "568de682cdf62cecb93e96c1e84ac3bd5c46f95b",
+        "origin": "CANONICAL_INTAKE",
+        "schema": "REPOSITORY_OPERATION_AUTHORITY_PROVENANCE_v1"
+      },
+      "governingHead": "8c6b1b589c5f42f3011cc45a158f9a4db7ff7309",
+      "lockGeneration": 3597,
+      "lockScope": "EDUCATION:BATH_REMODELING_101",
+      "operationId": "BATH_REMODELING_101_P3_PRODUCTION_CONSTRUCTION_20261214_001",
+      "procedureLocatorDigest": "b0601b55130a548fb48272cb2ade68dc618612954853f5b239f289b728969e65",
+      "released": false,
+      "requestDigest": "69d34981b25e7317fc7801142dd3c9f23f6e4905af439d1367a8fc2f32bd573c",
+      "schema": "REPOSITORY_OPERATION_LOCK_v1",
+      "scopeHash": "24469d421fcb57099f988e2538aab1d6e2f38fb08e1563df8be8fb2c620d7474",
+      "state": "ADMITTED_LOCKED"
+    },
     "245996906bc945b46a18d977e2bc8295a743aa475a7cfeaf266c045b6a54002b": {
       "governingHead": "f0fe69232f5249f8f5c7ca15a2b87c983ffeb3ae",
       "independentAuthorityProvenance": {
@@ -41988,7 +42032,7 @@
   "allowedChangedPaths": [
     ".github/operation-intake/active-operation-ledger.v1.json"
   ],
-  "lockGeneration": 3596,
+  "lockGeneration": 3597,
   "lockRef": "refs/heads/operation-locks/repository-operation-intake-v1",
   "schema": "REPOSITORY_ACTIVE_OPERATION_LEDGER_v1",
   "terminalHistory": [

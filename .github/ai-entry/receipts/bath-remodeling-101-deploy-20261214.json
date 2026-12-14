@@ -1,0 +1,25 @@
+{
+  "schema": "AI_ENTRY_WORKFLOW_DISPATCH_RECEIPT_v1",
+  "result": "NATIVE_WORKFLOW_DISPATCH_ACCEPTED_AND_RUN_RESOLVED",
+  "requestId": "bath-remodeling-101-deploy-20261214",
+  "capabilityId": "PAGES_EXACT_HEAD_DEPLOY",
+  "repository": "smansfield635-create/smansfield635-create.github.io",
+  "transportPullRequest": 7889,
+  "requestBranch": "ai-dispatch-request-bath-remodeling-101-deploy-20261214",
+  "requestCommit": "8d128183823a13f2d01acaee35b0ef8e2d5b3fa2",
+  "requestCommitParent": "0974eabb714b8d30ac2e7b364f51933c987ca6a5",
+  "requestParentWasCurrent": true,
+  "currentMainSha": "0974eabb714b8d30ac2e7b364f51933c987ca6a5",
+  "workflow": "pages-exact-head-deploy-v3.yml",
+  "ref": "main",
+  "inputs": {
+    "target_sha": "0974eabb714b8d30ac2e7b364f51933c987ca6a5",
+    "surface_id": "bath-remodeling-101"
+  },
+  "bridgeRunId": "49414298902",
+  "dispatchedRunId": 49414346091,
+  "dispatchedRunUrl": "https://github.com/smansfield635-create/smansfield635-create.github.io/actions/runs/49414346091",
+  "dispatchedRunHeadSha": "0974eabb714b8d30ac2e7b364f51933c987ca6a5",
+  "dispatchedAt": "2026-12-14T22:58:05.962Z",
+  "resolvedAt": "2026-12-14T22:58:12.566Z"
+}

@@ -1,9 +1,9 @@
 {
   "schema": "DGB_HISTORICAL_OWNER_ENVELOPE_V1",
-  "generatedAt": "2026-12-14T21:27:02Z",
+  "generatedAt": "2026-12-14T22:28:20Z",
   "window": {
-    "start": "2026-09-15T21:27:02Z",
-    "end": "2026-12-14T21:27:02Z"
+    "start": "2026-09-15T22:28:20Z",
+    "end": "2026-12-14T22:28:20Z"
   },
   "knownOwnerFootprint": {
     "country": "US",
@@ -17,18 +17,18 @@
   },
   "interpretation": "Upper bound only: traffic outside this intersection is definitely not from the three known owner devices; traffic inside remains owner-compatible, not owner-proven.",
   "candidate": {
-    "pageLoads": 1186,
-    "visits": 446,
+    "pageLoads": 1176,
+    "visits": 436,
     "byDevice": {
       "tablet": {
-        "pageLoads": 1186,
-        "visits": 446
+        "pageLoads": 1176,
+        "visits": 436
       }
     },
     "byPath": {
       "/campaigns/consider-the-energy/": {
-        "pageLoads": 170,
-        "visits": 20
+        "pageLoads": 160,
+        "visits": 10
       },
       "/showroom/globe/hearth/": {
         "pageLoads": 20,
@@ -58,16 +58,16 @@
         "pageLoads": 40,
         "visits": 30
       },
+      "/products/on-your-side-ai/": {
+        "pageLoads": 30,
+        "visits": 0
+      },
       "/products/": {
         "pageLoads": 30,
         "visits": 10
       },
       "/evidence/": {
         "pageLoads": 10,
-        "visits": 0
-      },
-      "/products/on-your-side-ai/": {
-        "pageLoads": 30,
         "visits": 0
       },
       "/products/archcoin/receivable/": {
@@ -136,13 +136,13 @@
         "pageLoads": 740,
         "visits": 0
       },
-      "(none)": {
-        "pageLoads": 346,
-        "visits": 346
-      },
       "www.google.com": {
         "pageLoads": 100,
         "visits": 100
+      },
+      "(none)": {
+        "pageLoads": 336,
+        "visits": 336
       }
     }
   }

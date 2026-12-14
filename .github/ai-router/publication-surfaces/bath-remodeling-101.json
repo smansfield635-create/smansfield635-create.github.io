@@ -1,0 +1,91 @@
+{
+  "schema": "PUBLICATION_SURFACE_VERIFICATION_v1",
+  "surfaceId": "bath-remodeling-101",
+  "description": "Standalone ten-day Bath Remodeling 101. Exact audited HTML reconstructed from 15 same-origin payload parts and SHA-256 verified before opening; original Post-Training Academy unchanged.",
+  "checks": [
+    {
+      "path": "/bath-remodeling-101/index.html",
+      "includes": [
+        "Bath Remodeling 101",
+        "4ef4ca04dad54bb4bee0974907178f0a8fa29823579c233ad9d099ea2d11dc5c",
+        "size=16020857",
+        "partSize=1125000",
+        "crypto.subtle.digest",
+        "document.write(html)"
+      ],
+      "excludes": []
+    }
+  ],
+  "runtime": {
+    "enabled": true,
+    "path": "/bath-remodeling-101/",
+    "timeoutMs": 120000,
+    "readySelector": "#gateway #enter",
+    "binding": {
+      "mode": "direct-document",
+      "path": "/bath-remodeling-101/"
+    },
+    "failOnConsoleErrors": true,
+    "failOnPageErrors": true,
+    "interactions": [
+      {
+        "name": "Open ten-day course",
+        "action": {
+          "type": "click",
+          "selector": "#enter"
+        },
+        "assertions": [
+          {
+            "type": "exists",
+            "selector": "#dashboard:not([hidden])"
+          },
+          {
+            "type": "exists",
+            "selector": "#dayGrid button:nth-of-type(10)"
+          },
+          {
+            "type": "textContains",
+            "selector": "#dashboard",
+            "value": "Training days"
+          }
+        ],
+        "timeoutMs": 15000
+      },
+      {
+        "name": "Start next incomplete day",
+        "action": {
+          "type": "click",
+          "selector": "#nextStudy"
+        },
+        "assertions": [
+          {
+            "type": "exists",
+            "selector": "#training:not([hidden])"
+          },
+          {
+            "type": "textContains",
+            "selector": "#dayTitle",
+            "value": "First impressions"
+          }
+        ],
+        "timeoutMs": 15000
+      },
+      {
+        "name": "Flip practice card",
+        "action": {
+          "type": "click",
+          "selector": "#flip"
+        },
+        "assertions": [
+          {
+            "type": "attributeEquals",
+            "selector": "#back",
+            "name": "aria-hidden",
+            "value": "false"
+          }
+        ],
+        "timeoutMs": 15000
+      }
+    ]
+  }
+}

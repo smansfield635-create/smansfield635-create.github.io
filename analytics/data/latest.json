@@ -1,9 +1,9 @@
 {
   "schema": "DGB_PUBLIC_ANALYTICS_V1",
-  "generatedAt": "2026-12-14T17:28:31Z",
+  "generatedAt": "2026-12-14T18:30:52Z",
   "window30d": {
-    "start": "2026-11-14T17:28:31Z",
-    "end": "2026-12-14T17:28:31Z"
+    "start": "2026-11-14T18:30:52Z",
+    "end": "2026-12-14T18:30:52Z"
   },
   "daily": [
     {
@@ -92,7 +92,7 @@
     },
     {
       "date": "2026-12-06",
-      "pageLoads": 28
+      "pageLoads": 27
     },
     {
       "date": "2026-12-07",
@@ -124,7 +124,7 @@
     },
     {
       "date": "2026-12-14",
-      "pageLoads": 29
+      "pageLoads": 30
     }
   ],
   "summary": {
@@ -135,8 +135,8 @@
   "referrers": [
     {
       "host": "(none)",
-      "pageLoads": 1074,
-      "visits": 1074
+      "pageLoads": 1054,
+      "visits": 1054
     },
     {
       "host": "diamondgatebridge.com",
@@ -201,7 +201,7 @@
       "visits": 11
     },
     {
-      "path": "/research/industry-context/",
+      "path": "/governance-bridge/governance/",
       "pageLoads": 10,
       "visits": 10
     }

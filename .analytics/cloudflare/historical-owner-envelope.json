@@ -1,9 +1,9 @@
 {
   "schema": "DGB_HISTORICAL_OWNER_ENVELOPE_V1",
-  "generatedAt": "2026-12-14T17:28:31Z",
+  "generatedAt": "2026-12-14T18:30:52Z",
   "window": {
-    "start": "2026-09-15T17:28:31Z",
-    "end": "2026-12-14T17:28:31Z"
+    "start": "2026-09-15T18:30:52Z",
+    "end": "2026-12-14T18:30:52Z"
   },
   "knownOwnerFootprint": {
     "country": "US",
@@ -17,12 +17,12 @@
   },
   "interpretation": "Upper bound only: traffic outside this intersection is definitely not from the three known owner devices; traffic inside remains owner-compatible, not owner-proven.",
   "candidate": {
-    "pageLoads": 1046,
-    "visits": 426,
+    "pageLoads": 1186,
+    "visits": 446,
     "byDevice": {
       "tablet": {
-        "pageLoads": 1046,
-        "visits": 426
+        "pageLoads": 1186,
+        "visits": 446
       }
     },
     "byPath": {
@@ -67,11 +67,11 @@
         "visits": 10
       },
       "/products/archcoin/receivable/": {
-        "pageLoads": 30,
+        "pageLoads": 50,
         "visits": 0
       },
       "/products/archcoin/contract/": {
-        "pageLoads": 10,
+        "pageLoads": 40,
         "visits": 0
       },
       "/evidence/": {
@@ -91,16 +91,12 @@
         "visits": 10
       },
       "/products/education/": {
-        "pageLoads": 170,
+        "pageLoads": 260,
         "visits": 70
       },
-      "/products/archcoin/payable/": {
-        "pageLoads": 20,
-        "visits": 0
-      },
       "/analytics-owner-device/": {
-        "pageLoads": 10,
-        "visits": 10
+        "pageLoads": 30,
+        "visits": 30
       },
       "/meet-sean-mansfield/": {
         "pageLoads": 10,
@@ -114,12 +110,12 @@
         "pageLoads": 150,
         "visits": 120
       },
-      "/analytics/": {
-        "pageLoads": 40,
-        "visits": 0
-      },
       "/governance-bridge/governance/": {
         "pageLoads": 20,
+        "visits": 0
+      },
+      "/analytics/": {
+        "pageLoads": 40,
         "visits": 0
       },
       "/prototypes/abc-roofing/": {
@@ -137,12 +133,12 @@
     },
     "byReferer": {
       "diamondgatebridge.com": {
-        "pageLoads": 620,
+        "pageLoads": 740,
         "visits": 0
       },
       "(none)": {
-        "pageLoads": 326,
-        "visits": 326
+        "pageLoads": 346,
+        "visits": 346
       },
       "www.google.com": {
         "pageLoads": 100,

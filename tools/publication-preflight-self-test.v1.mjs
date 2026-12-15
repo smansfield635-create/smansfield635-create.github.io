@@ -4,7 +4,7 @@ import os from 'node:os';
 import path from 'node:path';
 import {spawn} from 'node:child_process';
 import {createServer} from 'node:net';
-import {buildPayload,sha256,validateSha,validateSurfaceId,waitForLocalHttpServer,createLocalPublicationServer} from './publication-preflight.v1.mjs';
+import {buildPayload,assembleBathTrainingDocument,sha256,validateSha,validateSurfaceId,waitForLocalHttpServer,createLocalPublicationServer} from './publication-preflight.v1.mjs';
 
 const checks=[];
 const check=(name,ok,detail=null)=>{checks.push({name,ok:Boolean(ok),detail});if(!ok)throw new Error(`SELF_TEST_FAILED:${name}${detail?':'+detail:''}`);};
@@ -49,6 +49,34 @@ try{
   const audraliaManifest={schema:'PUBLICATION_SURFACE_VERIFICATION_v1',surfaceId:'audralia',checks:[{path:'/showroom/globe/audralia/',includes:['LIVE BUILD'],excludes:[]}],runtime:{enabled:false}};
   fs.writeFileSync(path.join(repo,'.github/ai-router/publication-surfaces/demo.json'),JSON.stringify(manifest,null,2));
   fs.writeFileSync(path.join(repo,'.github/ai-router/publication-surfaces/audralia.json'),JSON.stringify(audraliaManifest,null,2));
+
+
+  // Transport assembly is byte-exact, scoped, and rejects corrupt input.
+  const assemblyStage=path.join(tmp,'assembly-fixture');
+  const trainingDir=path.join(assemblyStage,'bath-remodeling-101');
+  fs.mkdirSync(trainingDir,{recursive:true});
+  const trainingDocument=Buffer.from('<!doctype html><title>Exact training fixture</title>');
+  const partSize=32,count=Math.ceil(trainingDocument.length/partSize);
+  const trainingDigest=sha256(trainingDocument);
+  const declaration='<!-- DGB_DIRECT_DOCUMENT_ASSEMBLY_v1 count='+count+' size='+trainingDocument.length+' partSize='+partSize+' sha256='+trainingDigest+' -->';
+  const prepareTraining=(corrupt=false)=>{
+    fs.writeFileSync(path.join(trainingDir,'index.html'),declaration);
+    for(let i=0;i<count;i++){
+      const bytes=Buffer.from(trainingDocument.subarray(i*partSize,(i+1)*partSize));
+      if(corrupt&&i===0)bytes[0]^=1;
+      fs.writeFileSync(path.join(trainingDir,'payload-'+String(i).padStart(2,'0')+'.bin'),bytes);
+    }
+  };
+  prepareTraining(true);
+  let badTrainingRejected=false;
+  try{assembleBathTrainingDocument(assemblyStage);}catch(error){badTrainingRejected=String(error).includes('BATH_TRAINING_ASSEMBLY_DIGEST_MISMATCH');}
+  check('direct-training-corrupt-part-rejected',badTrainingRejected);
+  check('direct-training-corrupt-input-preserved',fs.readFileSync(path.join(trainingDir,'index.html'),'utf8')===declaration);
+  prepareTraining();
+  const trainingReceipt=assembleBathTrainingDocument(assemblyStage);
+  check('direct-training-exact-document',trainingReceipt.sha256===trainingDigest&&fs.readFileSync(path.join(trainingDir,'index.html')).equals(trainingDocument));
+  check('direct-training-no-browser-payload-parts',!fs.existsSync(path.join(trainingDir,'payload-00.bin')));
+  check('direct-training-ordinary-document-unchanged',assembleBathTrainingDocument(assemblyStage)===null);
 
   const demoSha='b'.repeat(40);
   const built=await buildPayload({repoRoot:repo,targetSha:demoSha,surfaceId:'demo',stage});

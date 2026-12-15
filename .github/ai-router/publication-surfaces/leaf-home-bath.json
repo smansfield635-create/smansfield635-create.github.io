@@ -83,9 +83,15 @@
     {
       "path": "/bath-remodeling-101/index.html",
       "includes": [
-        "96e555168c830cb2e61cb537e9d0119a9dd4f24c931f0dcd538cbca8b7aae3a2"
+        "Bath Remodeling 101 — Fourteen-day course",
+        "Your training journey",
+        "hssNTNmC8Urz0QH5WnwnBhhPj51NxsQ3y9YmxXp2ThY="
       ],
-      "excludes": []
+      "excludes": [
+        "DGB_DIRECT_DOCUMENT_ASSEMBLY_v1",
+        "Loading training application…",
+        "document.write(html)"
+      ]
     }
   ],
   "runtime": {

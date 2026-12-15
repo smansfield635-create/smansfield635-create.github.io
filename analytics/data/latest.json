@@ -1,9 +1,9 @@
 {
   "schema": "DGB_PUBLIC_ANALYTICS_V1",
-  "generatedAt": "2026-12-15T09:32:01Z",
+  "generatedAt": "2026-12-15T10:29:27Z",
   "window30d": {
-    "start": "2026-11-15T09:32:01Z",
-    "end": "2026-12-15T09:32:01Z"
+    "start": "2026-11-15T10:29:27Z",
+    "end": "2026-12-15T10:29:27Z"
   },
   "daily": [
     {
@@ -92,7 +92,7 @@
     },
     {
       "date": "2026-12-07",
-      "pageLoads": 20
+      "pageLoads": 19
     },
     {
       "date": "2026-12-08",
@@ -124,19 +124,19 @@
     },
     {
       "date": "2026-12-15",
-      "pageLoads": 22
+      "pageLoads": 24
     }
   ],
   "summary": {
-    "pageLoads": 1148,
+    "pageLoads": 1149,
     "botPageLoads": 806,
-    "nonBotPageLoads": 342
+    "nonBotPageLoads": 343
   },
   "referrers": [
     {
       "host": "(none)",
-      "pageLoads": 1059,
-      "visits": 1059
+      "pageLoads": 1030,
+      "visits": 1030
     },
     {
       "host": "diamondgatebridge.com",
@@ -192,8 +192,8 @@
     },
     {
       "path": "/explore/",
-      "pageLoads": 21,
-      "visits": 21
+      "pageLoads": 22,
+      "visits": 22
     },
     {
       "path": "/nine-summits/universe/",

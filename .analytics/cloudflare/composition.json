@@ -1,16 +1,16 @@
 {
   "schema": "DGB_CLOUDFLARE_RUM_COMPOSITION_V2",
-  "generatedAt": "2026-12-15T22:29:47Z",
+  "generatedAt": "2026-12-15T23:27:49Z",
   "window": {
-    "start": "2026-11-15T22:29:47Z",
-    "end": "2026-12-15T22:29:47Z"
+    "start": "2026-11-15T23:27:49Z",
+    "end": "2026-12-15T23:27:49Z"
   },
   "dimensions": {
     "requestPath": [
       {
         "value": "/analytics/",
-        "pageLoads": 661,
-        "visits": 661
+        "pageLoads": 711,
+        "visits": 711
       },
       {
         "value": "/products/education/leaf-home-bath/",
@@ -48,12 +48,12 @@
         "visits": 11
       },
       {
-        "value": "/governance-bridge/governance/",
+        "value": "/research/industry-context/",
         "pageLoads": 10,
         "visits": 10
       },
       {
-        "value": "/research/industry-context/",
+        "value": "/governance-bridge/governance/",
         "pageLoads": 10,
         "visits": 10
       },
@@ -156,12 +156,12 @@
     "refererHost": [
       {
         "value": "(none)",
-        "pageLoads": 1077,
-        "visits": 1077
+        "pageLoads": 1047,
+        "visits": 1047
       },
       {
         "value": "diamondgatebridge.com",
-        "pageLoads": 53,
+        "pageLoads": 63,
         "visits": 0
       },
       {

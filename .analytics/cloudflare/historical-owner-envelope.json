@@ -1,9 +1,9 @@
 {
   "schema": "DGB_HISTORICAL_OWNER_ENVELOPE_V1",
-  "generatedAt": "2026-12-15T22:29:47Z",
+  "generatedAt": "2026-12-15T23:27:49Z",
   "window": {
-    "start": "2026-09-16T22:29:47Z",
-    "end": "2026-12-15T22:29:47Z"
+    "start": "2026-09-16T23:27:49Z",
+    "end": "2026-12-15T23:27:49Z"
   },
   "knownOwnerFootprint": {
     "country": "US",
@@ -26,13 +26,13 @@
       }
     },
     "byPath": {
-      "/": {
-        "pageLoads": 130,
-        "visits": 120
-      },
       "/campaigns/consider-the-energy/": {
         "pageLoads": 110,
         "visits": 10
+      },
+      "/": {
+        "pageLoads": 130,
+        "visits": 120
       },
       "/about/": {
         "pageLoads": 10,
@@ -124,13 +124,13 @@
       }
     },
     "byReferer": {
-      "www.google.com": {
-        "pageLoads": 100,
-        "visits": 100
-      },
       "diamondgatebridge.com": {
         "pageLoads": 660,
         "visits": 0
+      },
+      "www.google.com": {
+        "pageLoads": 100,
+        "visits": 100
       },
       "(none)": {
         "pageLoads": 336,

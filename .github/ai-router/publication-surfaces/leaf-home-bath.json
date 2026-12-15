@@ -86,10 +86,14 @@
       "includes": [
         "Bath Remodeling 101 — Fourteen-day course",
         "Your training journey",
-        "hDpFa0ASvMbe67YuZByVlwFndnkR/Wo2atuy8RcVlEk=",
+        "stQPC0F+eCPsaNDX6XflYmMECsdKnQ84aGee5edcq8U=",
         "location.assign('/products/education/leaf-home-bath/academy.html')",
         "location.replace('/products/education/leaf-home-bath/')",
-        "returnQueue=null;view='gateway';day=1;bi=0;ix=0;quizOrders.clear()"
+        "returnQueue=null;view='gateway';day=1;bi=0;ix=0;quizOrders.clear()",
+        "function reconcileCardView(html)",
+        "function revealCurrent()",
+        "setPointerCapture(e.pointerId)",
+        "Progressive recall difficulty"
       ],
       "excludes": [
         "DGB_DIRECT_DOCUMENT_ASSEMBLY_v1",

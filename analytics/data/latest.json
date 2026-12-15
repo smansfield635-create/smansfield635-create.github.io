@@ -1,9 +1,9 @@
 {
   "schema": "DGB_PUBLIC_ANALYTICS_V1",
-  "generatedAt": "2026-12-15T15:29:42Z",
+  "generatedAt": "2026-12-15T16:31:56Z",
   "window30d": {
-    "start": "2026-11-15T15:29:42Z",
-    "end": "2026-12-15T15:29:42Z"
+    "start": "2026-11-15T16:31:56Z",
+    "end": "2026-12-15T16:31:56Z"
   },
   "daily": [
     {
@@ -12,15 +12,15 @@
     },
     {
       "date": "2026-11-17",
-      "pageLoads": 0
+      "pageLoads": 50
     },
     {
       "date": "2026-11-18",
-      "pageLoads": 30
+      "pageLoads": 40
     },
     {
       "date": "2026-11-19",
-      "pageLoads": 50
+      "pageLoads": 30
     },
     {
       "date": "2026-11-20",
@@ -28,35 +28,35 @@
     },
     {
       "date": "2026-11-21",
-      "pageLoads": 30
+      "pageLoads": 40
     },
     {
       "date": "2026-11-22",
-      "pageLoads": 0
+      "pageLoads": 50
     },
     {
       "date": "2026-11-23",
-      "pageLoads": 0
+      "pageLoads": 40
     },
     {
       "date": "2026-11-24",
-      "pageLoads": 20
+      "pageLoads": 30
     },
     {
       "date": "2026-11-25",
-      "pageLoads": 10
+      "pageLoads": 40
     },
     {
       "date": "2026-11-26",
-      "pageLoads": 20
+      "pageLoads": 40
     },
     {
       "date": "2026-11-27",
-      "pageLoads": 20
+      "pageLoads": 10
     },
     {
       "date": "2026-11-28",
-      "pageLoads": 20
+      "pageLoads": 40
     },
     {
       "date": "2026-11-29",
@@ -64,7 +64,7 @@
     },
     {
       "date": "2026-11-30",
-      "pageLoads": 130
+      "pageLoads": 70
     },
     {
       "date": "2026-12-01",
@@ -92,11 +92,11 @@
     },
     {
       "date": "2026-12-07",
-      "pageLoads": 10
+      "pageLoads": 22
     },
     {
       "date": "2026-12-08",
-      "pageLoads": 31
+      "pageLoads": 26
     },
     {
       "date": "2026-12-09",
@@ -104,15 +104,15 @@
     },
     {
       "date": "2026-12-10",
-      "pageLoads": 21
+      "pageLoads": 37
     },
     {
       "date": "2026-12-11",
-      "pageLoads": 120
+      "pageLoads": 104
     },
     {
       "date": "2026-12-12",
-      "pageLoads": 39
+      "pageLoads": 36
     },
     {
       "date": "2026-12-13",
@@ -124,13 +124,13 @@
     },
     {
       "date": "2026-12-15",
-      "pageLoads": 29
+      "pageLoads": 30
     }
   ],
   "summary": {
-    "pageLoads": 1089,
-    "botPageLoads": 767,
-    "nonBotPageLoads": 322
+    "pageLoads": 1138,
+    "botPageLoads": 796,
+    "nonBotPageLoads": 342
   },
   "referrers": [
     {
@@ -167,8 +167,13 @@
   "topPages": [
     {
       "path": "/analytics/",
-      "pageLoads": 711,
-      "visits": 711
+      "pageLoads": 671,
+      "visits": 671
+    },
+    {
+      "path": "/nine-summits/generosity-harvest/",
+      "pageLoads": 102,
+      "visits": 82
     },
     {
       "path": "/products/education/leaf-home-bath/",
@@ -176,19 +181,14 @@
       "visits": 102
     },
     {
-      "path": "/nine-summits/generosity-harvest/",
-      "pageLoads": 92,
-      "visits": 72
+      "path": "/showroom/globe/h-earth/",
+      "pageLoads": 71,
+      "visits": 31
     },
     {
       "path": "/",
-      "pageLoads": 65,
-      "visits": 65
-    },
-    {
-      "path": "/showroom/globe/h-earth/",
-      "pageLoads": 61,
-      "visits": 21
+      "pageLoads": 55,
+      "visits": 55
     },
     {
       "path": "/explore/",
@@ -196,14 +196,14 @@
       "visits": 22
     },
     {
-      "path": "/nine-summits/universe/",
-      "pageLoads": 12,
-      "visits": 12
-    },
-    {
       "path": "/laws/",
       "pageLoads": 11,
       "visits": 11
+    },
+    {
+      "path": "/research/industry-context/",
+      "pageLoads": 10,
+      "visits": 10
     }
   ],
   "ownerMeasurement": {

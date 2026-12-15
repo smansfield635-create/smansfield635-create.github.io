@@ -1,9 +1,9 @@
 {
   "schema": "DGB_HISTORICAL_OWNER_ENVELOPE_V1",
-  "generatedAt": "2026-12-15T08:34:17Z",
+  "generatedAt": "2026-12-15T09:32:01Z",
   "window": {
-    "start": "2026-09-16T08:34:17Z",
-    "end": "2026-12-15T08:34:17Z"
+    "start": "2026-09-16T09:32:01Z",
+    "end": "2026-12-15T09:32:01Z"
   },
   "knownOwnerFootprint": {
     "country": "US",
@@ -17,24 +17,28 @@
   },
   "interpretation": "Upper bound only: traffic outside this intersection is definitely not from the three known owner devices; traffic inside remains owner-compatible, not owner-proven.",
   "candidate": {
-    "pageLoads": 1136,
-    "visits": 436,
+    "pageLoads": 1176,
+    "visits": 456,
     "byDevice": {
       "tablet": {
-        "pageLoads": 1136,
-        "visits": 436
+        "pageLoads": 1176,
+        "visits": 456
       }
     },
     "byPath": {
       "/campaigns/consider-the-energy/": {
-        "pageLoads": 150,
+        "pageLoads": 140,
         "visits": 10
       },
       "/": {
-        "pageLoads": 130,
-        "visits": 120
+        "pageLoads": 150,
+        "visits": 140
       },
       "/about/": {
+        "pageLoads": 30,
+        "visits": 0
+      },
+      "/campaigns/consider-the-energy/jen-leney/": {
         "pageLoads": 10,
         "visits": 0
       },
@@ -125,12 +129,12 @@
     },
     "byReferer": {
       "diamondgatebridge.com": {
-        "pageLoads": 700,
+        "pageLoads": 720,
         "visits": 0
       },
       "www.google.com": {
-        "pageLoads": 100,
-        "visits": 100
+        "pageLoads": 120,
+        "visits": 120
       },
       "(none)": {
         "pageLoads": 336,

@@ -1,9 +1,9 @@
 {
   "schema": "DGB_HISTORICAL_OWNER_ENVELOPE_V1",
-  "generatedAt": "2026-12-15T03:34:19Z",
+  "generatedAt": "2026-12-15T04:32:00Z",
   "window": {
-    "start": "2026-09-16T03:34:19Z",
-    "end": "2026-12-15T03:34:19Z"
+    "start": "2026-09-16T04:32:00Z",
+    "end": "2026-12-15T04:32:00Z"
   },
   "knownOwnerFootprint": {
     "country": "US",
@@ -34,10 +34,6 @@
         "pageLoads": 130,
         "visits": 120
       },
-      "/showroom/globe/h-earth/diagnostic/": {
-        "pageLoads": 10,
-        "visits": 0
-      },
       "/about/": {
         "pageLoads": 10,
         "visits": 0
@@ -66,6 +62,10 @@
         "pageLoads": 10,
         "visits": 0
       },
+      "/showroom/globe/h-earth/": {
+        "pageLoads": 40,
+        "visits": 10
+      },
       "/showroom/globe/audralia/": {
         "pageLoads": 30,
         "visits": 10
@@ -85,10 +85,6 @@
       "/products/archcoin/allocation/": {
         "pageLoads": 10,
         "visits": 0
-      },
-      "/showroom/globe/h-earth/": {
-        "pageLoads": 30,
-        "visits": 10
       },
       "/analytics-owner-device/": {
         "pageLoads": 30,

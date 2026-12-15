@@ -256,11 +256,45 @@ async function bindBrainAsset(stage){
   if(text.split(old).length-1!==1)throw new Error('BRAIN_GEN1_SOURCE_REWRITE_CARDINALITY');
   fs.writeFileSync(runtime,text.replace(old,replacement));
 }
+
+// The repository connector transports the large training document as bounded
+// blobs. Assemble only this declared document in the staged publication tree,
+// never in a visitor's browser. Exact original bytes are the release contract.
+export function assembleBathTrainingDocument(stage){
+  const dir=path.join(stage,'bath-remodeling-101');
+  const file=path.join(dir,'index.html');
+  if(!fs.existsSync(file))return null;
+  const source=fs.readFileSync(file,'utf8');
+  if(!source.includes('DGB_DIRECT_DOCUMENT_ASSEMBLY_v1'))return null;
+  const re=/<!-- DGB_DIRECT_DOCUMENT_ASSEMBLY_v1 count=([1-9]\d*) size=([1-9]\d*) partSize=([1-9]\d*) sha256=([a-f0-9]{64}) -->/g;
+  const matches=[...source.matchAll(re)];
+  if(matches.length!==1)throw new Error('BATH_TRAINING_ASSEMBLY_DECLARATION_INVALID');
+  const [,countRaw,sizeRaw,partRaw,expected]=matches[0];
+  const count=Number(countRaw),size=Number(sizeRaw),partSize=Number(partRaw);
+  if(!Number.isSafeInteger(size)||!Number.isSafeInteger(partSize)||size>100*1024*1024||count>99||count!==Math.ceil(size/partSize))throw new Error('BATH_TRAINING_ASSEMBLY_BOUNDS_INVALID');
+  const files=[],parts=[];
+  for(let i=0;i<count;i++){
+    const filename=path.join(dir,'payload-'+String(i).padStart(2,'0')+'.bin');
+    const bytes=fs.readFileSync(filename);
+    if(bytes.length!==Math.min(partSize,size-i*partSize))throw new Error('BATH_TRAINING_ASSEMBLY_PART_SIZE:'+i);
+    files.push(filename);parts.push(bytes);
+  }
+  const document=Buffer.concat(parts);
+  if(document.length!==size||sha256(document)!==expected)throw new Error('BATH_TRAINING_ASSEMBLY_DIGEST_MISMATCH');
+  if(!document.subarray(0,15).toString('ascii').toLowerCase().startsWith('<!doctype html>'))throw new Error('BATH_TRAINING_ASSEMBLY_NOT_HTML');
+  fs.writeFileSync(file,document);
+  if(sha256(fs.readFileSync(file))!==expected)throw new Error('BATH_TRAINING_ASSEMBLY_READBACK_MISMATCH');
+  for(const filename of files)fs.unlinkSync(filename);
+  console.log('BATH_TRAINING_DIRECT_DOCUMENT_VERIFIED='+expected+' bytes='+size);
+  return {sha256:expected,bytes:size};
+}
+
 export async function buildPayload({repoRoot=REPO_ROOT,targetSha,surfaceId,stage}){
   if(!validateSha(targetSha))throw new Error('EXACT_SHA_INVALID');
   if(!validateSurfaceId(surfaceId))throw new Error('SURFACE_ID_INVALID');
   const {manifestPath,manifest}=loadSurfaceManifest(repoRoot,surfaceId);
   fs.rmSync(stage,{recursive:true,force:true});fs.mkdirSync(stage,{recursive:true});copyTree(repoRoot,stage);
+  assembleBathTrainingDocument(stage);
   const manifestSha256=sha256(fs.readFileSync(manifestPath));
   const markerPath=path.join(stage,RELEASE_MARKER);fs.mkdirSync(path.dirname(markerPath),{recursive:true});
   writeJson(markerPath,{schema:'DGB_PUBLIC_RELEASE_MARKER_v3',commit:targetSha,surface:surfaceId,verificationManifest:`${SURFACE_DIR}/${surfaceId}.json`,verificationManifestSha256:manifestSha256});

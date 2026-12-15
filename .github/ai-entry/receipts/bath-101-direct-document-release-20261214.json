@@ -1,0 +1,25 @@
+{
+  "schema": "AI_ENTRY_WORKFLOW_DISPATCH_RECEIPT_v1",
+  "result": "NATIVE_WORKFLOW_DISPATCH_ACCEPTED_AND_RUN_RESOLVED",
+  "requestId": "bath-101-direct-document-release-20261214",
+  "capabilityId": "PAGES_EXACT_HEAD_DEPLOY",
+  "repository": "smansfield635-create/smansfield635-create.github.io",
+  "transportPullRequest": 7897,
+  "requestBranch": "ai-dispatch-request-bath-101-direct-document-release-20261214",
+  "requestCommit": "ff421dd7c2d92fcccfbad42ff74550977c0b0a17",
+  "requestCommitParent": "33786371ff5c46e03930670e192f5dbe58851ec3",
+  "requestParentWasCurrent": true,
+  "currentMainSha": "33786371ff5c46e03930670e192f5dbe58851ec3",
+  "workflow": "pages-exact-head-deploy-v3.yml",
+  "ref": "main",
+  "inputs": {
+    "target_sha": "33786371ff5c46e03930670e192f5dbe58851ec3",
+    "surface_id": "bath-remodeling-101"
+  },
+  "bridgeRunId": "49431436301",
+  "dispatchedRunId": 49431457879,
+  "dispatchedRunUrl": "https://github.com/smansfield635-create/smansfield635-create.github.io/actions/runs/49431457879",
+  "dispatchedRunHeadSha": "33786371ff5c46e03930670e192f5dbe58851ec3",
+  "dispatchedAt": "2026-12-15T00:41:54.270Z",
+  "resolvedAt": "2026-12-15T00:42:00.491Z"
+}

@@ -1,7 +1,7 @@
 {
   "schema": "PUBLICATION_SURFACE_VERIFICATION_v1",
   "surfaceId": "bath-remodeling-101",
-  "description": "Simplified two-week learning experience: script cards only, expandable paired product knowledge, original curriculum, short progress transactions and preserved historical records. Sole management entrance and retained Academy.",
+  "description": "Independent fourteen-day Script and Product knowledge tracks selected before calendar. Centered dimensional gateway; original 102 script passages and swipe mechanics; 16 technical lessons including eight comparative alternatives, original source archive, compatible independent resume and retained Academy.",
   "checks": [
     {
       "path": "/products/education/leaf-home-bath/index.html",
@@ -22,15 +22,20 @@
       "path": "/bath-remodeling-101/index.html",
       "includes": [
         "Bath Remodeling 101 — Fourteen-day course",
-        "DwsmOZXUTp+qPKl6q0nWfnj8cI4lmhJN27QArCHmT2g=",
-        "Your two-week course",
+        "0kC0ML0NgmTR9mA0Eqa3xBxG2fG3+//hmCGiBKxTNK8=",
+        "Choose your learning track",
+        "aria-label=\"Learning tracks\"",
+        "data-a=\"track:script\"",
+        "data-a=\"track:product\"",
+        "function learningDeck(n,t)",
+        "function historicalPosition(t)",
+        "Original reference archive",
+        "Remodeling alternatives and tradeoffs",
+        "Optional knowledge check",
         "location.assign('/products/education/leaf-home-bath/academy.html')",
-        "aria-label=\"Learning area\"",
         "aria-label=\"Recall difficulty\"",
         "Swipe to flip",
         "setPointerCapture(e.pointerId)",
-        "Technical details & illustrations",
-        "Check your knowledge (optional)",
         "function migrateRecord(r)",
         "leaf-home-bath-101-simplified-progress-v4",
         "Post-Training Academy"
@@ -42,7 +47,10 @@
         "function revealCurrent()",
         "data-action=\"stageStart:",
         "Design preview · not the live release",
-        "bath101-simplicity-preview-v1"
+        "bath101-simplicity-preview-v1",
+        "data-a=\"kind:script\"",
+        "data-a=\"kind:product\"",
+        "aria-label=\"Learning area\""
       ]
     }
   ],
@@ -59,7 +67,7 @@
     "failOnPageErrors": true,
     "interactions": [
       {
-        "name": "Open two-week course",
+        "name": "Choose program before choosing subject",
         "action": {
           "type": "click",
           "selector": "[data-a=\"course\"]"
@@ -67,18 +75,48 @@
         "assertions": [
           {
             "type": "exists",
-            "selector": "[data-a=\"day:14\"]"
+            "selector": "[data-a=\"track:script\"]"
           },
           {
-            "type": "textContains",
-            "selector": "#app",
-            "value": "Your two-week course"
+            "type": "exists",
+            "selector": "[data-a=\"track:product\"]"
+          },
+          {
+            "type": "attributeEquals",
+            "selector": "body",
+            "name": "data-view",
+            "value": "tracks"
           }
         ],
         "timeoutMs": 15000
       },
       {
-        "name": "Day 1 opens directly to original script",
+        "name": "Independent script calendar",
+        "action": {
+          "type": "click",
+          "selector": "[data-a=\"track:script\"]"
+        },
+        "assertions": [
+          {
+            "type": "textContains",
+            "selector": ".course-head h1",
+            "value": "Script"
+          },
+          {
+            "type": "exists",
+            "selector": "[data-a=\"day:14\"]"
+          },
+          {
+            "type": "attributeEquals",
+            "selector": "body",
+            "name": "data-view",
+            "value": "course"
+          }
+        ],
+        "timeoutMs": 15000
+      },
+      {
+        "name": "Day 1 original script",
         "action": {
           "type": "click",
           "selector": "[data-a=\"day:1\"]"
@@ -90,19 +128,15 @@
           },
           {
             "type": "attributeEquals",
-            "selector": "#card",
-            "name": "data-face",
-            "value": "front"
-          },
-          {
-            "type": "exists",
-            "selector": "[data-a=\"kind:product\"]"
+            "selector": ".daily",
+            "name": "data-track",
+            "value": "script"
           }
         ],
         "timeoutMs": 15000
       },
       {
-        "name": "Keyboard flips card",
+        "name": "Flip original card",
         "action": {
           "type": "key",
           "selector": "#card",
@@ -179,7 +213,7 @@
         "timeoutMs": 15000
       },
       {
-        "name": "Flip to source",
+        "name": "Flip to original text",
         "action": {
           "type": "key",
           "selector": "#card",
@@ -196,7 +230,7 @@
         "timeoutMs": 15000
       },
       {
-        "name": "Next script passage, no rehearsal screen",
+        "name": "Next original passage",
         "action": {
           "type": "click",
           "selector": "[data-a=\"next\"]"
@@ -212,62 +246,224 @@
         "timeoutMs": 15000
       },
       {
-        "name": "Paired product knowledge",
+        "name": "Return to script calendar",
         "action": {
           "type": "click",
-          "selector": "[data-a=\"kind:product\"]"
+          "selector": "[data-a=\"calendar\"]"
         },
         "assertions": [
           {
-            "type": "exists",
-            "selector": "[data-product=\"K01\"]"
-          },
-          {
             "type": "textContains",
-            "selector": ".product",
-            "value": "Explain it to a customer"
+            "selector": ".course-head h1",
+            "value": "Script"
           }
         ],
         "timeoutMs": 15000
       },
       {
-        "name": "Expand customer explanation",
+        "name": "QWS in correct script day",
         "action": {
           "type": "click",
-          "selector": ".product > div > details:nth-of-type(1)>summary"
+          "selector": "[data-a=\"day:10\"]"
         },
         "assertions": [
           {
-            "type": "exists",
-            "selector": ".product > div > details[open]"
+            "type": "attributeEquals",
+            "selector": "#card",
+            "name": "data-id",
+            "value": "Q01"
           },
           {
-            "type": "textContains",
-            "selector": ".product > div > details[open]",
-            "value": "Customer benefit"
+            "type": "attributeEquals",
+            "selector": ".daily",
+            "name": "data-track",
+            "value": "script"
           }
         ],
         "timeoutMs": 15000
       },
       {
-        "name": "Expand technical material",
+        "name": "Return to script calendar again",
+        "action": {
+          "type": "click",
+          "selector": "[data-a=\"calendar\"]"
+        },
+        "assertions": [
+          {
+            "type": "textContains",
+            "selector": ".course-head h1",
+            "value": "Script"
+          }
+        ],
+        "timeoutMs": 15000
+      },
+      {
+        "name": "Script review reuses original cards",
+        "action": {
+          "type": "click",
+          "selector": "[data-a=\"day:14\"]"
+        },
+        "assertions": [
+          {
+            "type": "exists",
+            "selector": "#card[data-id]"
+          },
+          {
+            "type": "attributeEquals",
+            "selector": ".daily",
+            "name": "data-track",
+            "value": "script"
+          }
+        ],
+        "timeoutMs": 15000
+      },
+      {
+        "name": "Leave review for script calendar",
+        "action": {
+          "type": "click",
+          "selector": "[data-a=\"calendar\"]"
+        },
+        "assertions": [
+          {
+            "type": "textContains",
+            "selector": ".course-head h1",
+            "value": "Script"
+          }
+        ],
+        "timeoutMs": 15000
+      },
+      {
+        "name": "Choose track explicitly",
+        "action": {
+          "type": "click",
+          "selector": "[data-a=\"tracks\"]"
+        },
+        "assertions": [
+          {
+            "type": "attributeEquals",
+            "selector": "body",
+            "name": "data-view",
+            "value": "tracks"
+          },
+          {
+            "type": "exists",
+            "selector": "[data-a=\"track:product\"]"
+          }
+        ],
+        "timeoutMs": 15000
+      },
+      {
+        "name": "Independent product calendar",
+        "action": {
+          "type": "click",
+          "selector": "[data-a=\"track:product\"]"
+        },
+        "assertions": [
+          {
+            "type": "textContains",
+            "selector": ".course-head h1",
+            "value": "Product knowledge"
+          },
+          {
+            "type": "exists",
+            "selector": "[data-a=\"day:14\"]"
+          }
+        ],
+        "timeoutMs": 15000
+      },
+      {
+        "name": "Day 1 dedicated technical lesson",
+        "action": {
+          "type": "click",
+          "selector": "[data-a=\"day:1\"]"
+        },
+        "assertions": [
+          {
+            "type": "exists",
+            "selector": "[data-product=\"P01\"]"
+          },
+          {
+            "type": "attributeEquals",
+            "selector": ".daily",
+            "name": "data-track",
+            "value": "product"
+          },
+          {
+            "type": "textContains",
+            "selector": ".lesson-sections",
+            "value": "Accessibility"
+          }
+        ],
+        "timeoutMs": 15000
+      },
+      {
+        "name": "Product day end stays in product calendar",
+        "action": {
+          "type": "click",
+          "selector": "[data-a=\"next\"]"
+        },
+        "assertions": [
+          {
+            "type": "textContains",
+            "selector": ".course-head h1",
+            "value": "Product knowledge"
+          },
+          {
+            "type": "attributeEquals",
+            "selector": "body",
+            "name": "data-view",
+            "value": "course"
+          }
+        ],
+        "timeoutMs": 15000
+      },
+      {
+        "name": "Comparative remodeling alternatives",
+        "action": {
+          "type": "click",
+          "selector": "[data-a=\"day:5\"]"
+        },
+        "assertions": [
+          {
+            "type": "exists",
+            "selector": "[data-product=\"P08\"]"
+          },
+          {
+            "type": "exists",
+            "selector": "details[data-option=\"8\"]"
+          },
+          {
+            "type": "textContains",
+            "selector": ".lesson-sections",
+            "value": "Natural stone"
+          }
+        ],
+        "timeoutMs": 15000
+      },
+      {
+        "name": "Expand fiberglass option",
+        "action": {
+          "type": "click",
+          "selector": "details[data-option=\"3\"]>summary"
+        },
+        "assertions": [
+          {
+            "type": "exists",
+            "selector": "details[data-option=\"3\"][open]"
+          },
+          {
+            "type": "textContains",
+            "selector": "details[data-option=\"3\"][open]",
+            "value": "base support"
+          }
+        ],
+        "timeoutMs": 15000
+      },
+      {
+        "name": "Optional technical check",
         "action": {
           "type": "click",
           "selector": ".product > div > details:nth-of-type(2)>summary"
-        },
-        "assertions": [
-          {
-            "type": "exists",
-            "selector": ".product > div > details:nth-of-type(2)[open]"
-          }
-        ],
-        "timeoutMs": 15000
-      },
-      {
-        "name": "Optional product review",
-        "action": {
-          "type": "click",
-          "selector": ".product > div > details:nth-of-type(3)>summary"
         },
         "assertions": [
           {
@@ -278,7 +474,7 @@
         "timeoutMs": 15000
       },
       {
-        "name": "Product check",
+        "name": "Answer optional check",
         "action": {
           "type": "click",
           "selector": ".quiz button:first-of-type"
@@ -292,40 +488,89 @@
         "timeoutMs": 15000
       },
       {
-        "name": "Return to script retains position",
+        "name": "Return to product calendar",
         "action": {
           "type": "click",
-          "selector": "[data-a=\"kind:script\"]"
+          "selector": "[data-a=\"calendar\"]"
         },
         "assertions": [
           {
-            "type": "attributeEquals",
-            "selector": "#card",
-            "name": "data-id",
-            "value": "L004"
+            "type": "textContains",
+            "selector": ".course-head h1",
+            "value": "Product knowledge"
           }
         ],
         "timeoutMs": 15000
       },
       {
-        "name": "Course overview",
+        "name": "Independent product resume",
         "action": {
           "type": "click",
-          "selector": "[data-a=\"course\"]"
+          "selector": "[data-a=\"resume\"]"
         },
         "assertions": [
           {
             "type": "exists",
-            "selector": "[data-a=\"day:7\"]"
+            "selector": "[data-product=\"P08\"]"
+          },
+          {
+            "type": "attributeEquals",
+            "selector": ".daily",
+            "name": "data-track",
+            "value": "product"
           }
         ],
         "timeoutMs": 15000
       },
       {
-        "name": "Review reuses original cards",
+        "name": "Product calendar again",
         "action": {
           "type": "click",
-          "selector": "[data-a=\"day:7\"]"
+          "selector": "[data-a=\"calendar\"]"
+        },
+        "assertions": [
+          {
+            "type": "textContains",
+            "selector": ".course-head h1",
+            "value": "Product knowledge"
+          }
+        ],
+        "timeoutMs": 15000
+      },
+      {
+        "name": "Return to learning tracks",
+        "action": {
+          "type": "click",
+          "selector": "[data-a=\"tracks\"]"
+        },
+        "assertions": [
+          {
+            "type": "exists",
+            "selector": "[data-a=\"track:script\"]"
+          }
+        ],
+        "timeoutMs": 15000
+      },
+      {
+        "name": "Return to script",
+        "action": {
+          "type": "click",
+          "selector": "[data-a=\"track:script\"]"
+        },
+        "assertions": [
+          {
+            "type": "textContains",
+            "selector": ".course-head h1",
+            "value": "Script"
+          }
+        ],
+        "timeoutMs": 15000
+      },
+      {
+        "name": "Independent script resume",
+        "action": {
+          "type": "click",
+          "selector": "[data-a=\"resume\"]"
         },
         "assertions": [
           {
@@ -333,81 +578,32 @@
             "selector": "#card[data-id]"
           },
           {
-            "type": "exists",
-            "selector": "[data-a=\"kind:product\"]"
-          }
-        ],
-        "timeoutMs": 15000
-      },
-      {
-        "name": "All days",
-        "action": {
-          "type": "click",
-          "selector": "[data-a=\"course\"]"
-        },
-        "assertions": [
-          {
-            "type": "exists",
-            "selector": "[data-a=\"day:10\"]"
-          }
-        ],
-        "timeoutMs": 15000
-      },
-      {
-        "name": "QWS stays after product demonstration",
-        "action": {
-          "type": "click",
-          "selector": "[data-a=\"day:10\"]"
-        },
-        "assertions": [
-          {
             "type": "attributeEquals",
-            "selector": "#card",
-            "name": "data-id",
-            "value": "Q01"
-          }
-        ],
-        "timeoutMs": 15000
-      },
-      {
-        "name": "Course overview again",
-        "action": {
-          "type": "click",
-          "selector": "[data-a=\"course\"]"
-        },
-        "assertions": [
-          {
-            "type": "exists",
-            "selector": "[data-a=\"day:14\"]"
-          }
-        ],
-        "timeoutMs": 15000
-      },
-      {
-        "name": "Final review uses same cards",
-        "action": {
-          "type": "click",
-          "selector": "[data-a=\"day:14\"]"
-        },
-        "assertions": [
-          {
-            "type": "exists",
-            "selector": "#card[data-id]"
+            "selector": ".daily",
+            "name": "data-track",
+            "value": "script"
           },
           {
-            "type": "exists",
-            "selector": "[data-a=\"kind:product\"]"
+            "type": "textContains",
+            "selector": ".day-head .eyebrow",
+            "value": "Day 14"
           }
         ],
         "timeoutMs": 15000
       },
       {
-        "name": "Training home",
+        "name": "Training entrance",
         "action": {
           "type": "click",
           "selector": "#home"
         },
         "assertions": [
+          {
+            "type": "attributeEquals",
+            "selector": "body",
+            "name": "data-view",
+            "value": "gateway"
+          },
           {
             "type": "exists",
             "selector": "[data-a=\"course\"]"

@@ -1,15 +1,11 @@
 {
   "schema": "DGB_PUBLIC_ANALYTICS_V1",
-  "generatedAt": "2026-12-14T23:27:21Z",
+  "generatedAt": "2026-12-15T00:51:30Z",
   "window30d": {
-    "start": "2026-11-14T23:27:21Z",
-    "end": "2026-12-14T23:27:21Z"
+    "start": "2026-11-15T00:51:30Z",
+    "end": "2026-12-15T00:51:30Z"
   },
   "daily": [
-    {
-      "date": "2026-11-15",
-      "pageLoads": 30
-    },
     {
       "date": "2026-11-16",
       "pageLoads": 10
@@ -92,7 +88,7 @@
     },
     {
       "date": "2026-12-06",
-      "pageLoads": 21
+      "pageLoads": 20
     },
     {
       "date": "2026-12-07",
@@ -124,19 +120,23 @@
     },
     {
       "date": "2026-12-14",
-      "pageLoads": 38
+      "pageLoads": 39
+    },
+    {
+      "date": "2026-12-15",
+      "pageLoads": 2
     }
   ],
   "summary": {
-    "pageLoads": 1135,
-    "botPageLoads": 799,
+    "pageLoads": 1137,
+    "botPageLoads": 801,
     "nonBotPageLoads": 336
   },
   "referrers": [
     {
       "host": "(none)",
-      "pageLoads": 1046,
-      "visits": 1046
+      "pageLoads": 1048,
+      "visits": 1048
     },
     {
       "host": "diamondgatebridge.com",
@@ -167,8 +167,8 @@
   "topPages": [
     {
       "path": "/analytics/",
-      "pageLoads": 711,
-      "visits": 711
+      "pageLoads": 681,
+      "visits": 681
     },
     {
       "path": "/products/education/leaf-home-bath/",

@@ -1,0 +1,25 @@
+{
+  "schema": "AI_ENTRY_WORKFLOW_DISPATCH_RECEIPT_v1",
+  "result": "NATIVE_WORKFLOW_DISPATCH_ACCEPTED_AND_RUN_RESOLVED",
+  "requestId": "bath-card-recovery-preflight-7907",
+  "capabilityId": "PUBLICATION_FAST_PREFLIGHT",
+  "repository": "smansfield635-create/smansfield635-create.github.io",
+  "transportPullRequest": 7908,
+  "requestBranch": "ai-dispatch-request-bath-card-recovery-preflight-7907",
+  "requestCommit": "5d7d649d4609c8eb3da45262c79c263af5d63973",
+  "requestCommitParent": "21bb2d43240d4b4356cca1cea4e211e67b5c24bd",
+  "requestParentWasCurrent": true,
+  "currentMainSha": "21bb2d43240d4b4356cca1cea4e211e67b5c24bd",
+  "workflow": "publication-preflight-v1.yml",
+  "ref": "main",
+  "inputs": {
+    "target_sha": "9f94ac30e788b407e46bf825f0940a85d6dc85d3",
+    "surface_id": "bath-remodeling-101"
+  },
+  "bridgeRunId": "49438363471",
+  "dispatchedRunId": 49438385677,
+  "dispatchedRunUrl": "https://github.com/smansfield635-create/smansfield635-create.github.io/actions/runs/49438385677",
+  "dispatchedRunHeadSha": "21bb2d43240d4b4356cca1cea4e211e67b5c24bd",
+  "dispatchedAt": "2026-12-15T01:27:27.564Z",
+  "resolvedAt": "2026-12-15T01:27:33.963Z"
+}

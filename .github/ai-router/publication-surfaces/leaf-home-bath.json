@@ -1,10 +1,24 @@
 {
   "schema": "PUBLICATION_SURFACE_VERIFICATION_v1",
   "surfaceId": "leaf-home-bath",
-  "description": "V16.2 semantic correction: retained 47 lessons, 150 review questions, native geometry, historical learning identities and private source boundary; authored rehearsal and non-spoken reference semantics.",
+  "description": "Shared management entrance with direct 101 and Academy links; retained original V16.2 Academy verification at byte-identical sibling document.",
   "checks": [
     {
       "path": "/products/education/leaf-home-bath/index.html",
+      "includes": [
+        "Bath Remodeling Training",
+        "Bath Remodeling 101",
+        "Post-Training Academy",
+        "href=\"/bath-remodeling-101/\"",
+        "href=\"/products/education/leaf-home-bath/academy.html\""
+      ],
+      "excludes": [
+        "<script",
+        "<iframe"
+      ]
+    },
+    {
+      "path": "/products/education/leaf-home-bath/academy.html",
       "includes": [
         "V15.2 | Bath Remodeling Sales Academy",
         "V15.2 · Public demonstration",
@@ -65,16 +79,23 @@
         "const V162_SOURCE_IMAGES=",
         "Original restricted source pages (verify wording and illustrations)"
       ]
+    },
+    {
+      "path": "/bath-remodeling-101/index.html",
+      "includes": [
+        "96e555168c830cb2e61cb537e9d0119a9dd4f24c931f0dcd538cbca8b7aae3a2"
+      ],
+      "excludes": []
     }
   ],
   "runtime": {
     "enabled": true,
-    "path": "/products/education/leaf-home-bath/",
+    "path": "/products/education/leaf-home-bath/academy.html",
     "timeoutMs": 30000,
     "readySelector": "#app h1",
     "binding": {
       "mode": "direct-document",
-      "path": "/products/education/leaf-home-bath/"
+      "path": "/products/education/leaf-home-bath/academy.html"
     },
     "failOnConsoleErrors": true,
     "failOnPageErrors": true,

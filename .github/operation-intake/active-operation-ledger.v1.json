@@ -19867,43 +19867,56 @@
     "7cb79887d8e4f8f482433fb79007b6daa6b0456abbe9ac947ab8fb08a65a8228": {
       "authorityProvenance": {
         "authorityIdentity": {
-          "governingHead": "034036347bef8671b10411e182b069606147e8b0",
-          "lockGeneration": 3598,
+          "governingHead": "a38a00d9f2dc40ec20beb2b093b0baf0f3923483",
+          "lockGeneration": 3600,
           "lockScope": "EDUCATION:LEAF_HOME_BATH:SHARED_TRAINING_ENTRANCE",
-          "operationId": "EDUCATION_LEAF_HOME_BATH_SHARED_ENTRANCE_20261214_001",
-          "procedureLocatorDigest": "ae73d80bc3435d74b6e01d52cabd3da14ba79f110ce74498e2b1370d9e7d96eb",
-          "requestDigest": "ac6a0427cba952e32a88a83e6d0edf29aedb9c389325c96f616ea02b16c65a45",
+          "operationId": "EDUCATION_BATH_SINGLE_ENTRANCE_20261214_001",
+          "procedureLocatorDigest": "29f471d8c44619e493b5e50aeb528660f9ca002f5a1ed0328af33a0faccf09b7",
+          "requestDigest": "abd964c1a1a4839b9e8e79c62e3a0a67b51caa99e6cd315c3f8e1f91206577a6",
           "scopeHash": "7cb79887d8e4f8f482433fb79007b6daa6b0456abbe9ac947ab8fb08a65a8228"
         },
-        "bindingDigest": "bd6eb9db7feb13d26154f89c017e287603dc4209028d7581effc89bbf298e0fe",
+        "bindingDigest": "44ec3a951f8cc52e863c151269075e34bf27b52b1ebad24dd9dec3f58d73fd7f",
         "invocation": {
           "commentAuthorAssociation": "OWNER",
           "commentAuthorLogin": "smansfield635-create",
-          "commentBodySha256": "442583144f3e968361d08d34ba65ff1e4e439901986c6bcb231d75e09d20a7d6",
-          "commentId": 7718703272,
-          "dispatchActorLogin": "github-actions[bot]",
-          "eventAction": "dispatched",
-          "eventName": "workflow_dispatch",
+          "commentBodySha256": "ba992e1382fd0b18333fe5792fc4a6dc4c6c1446637a90eadbdc5c671c006f59",
+          "commentId": 7719521082,
+          "eventAction": "created",
+          "eventName": "issue_comment",
           "issueNumber": 7780,
-          "marker": "CANONICAL_OPERATION_INTAKE_REQUEST_V1",
+          "marker": "REMOTE_OPERATION_SUCCESSOR_REQUEST_V1",
           "repository": "smansfield635-create/smansfield635-create.github.io",
           "schema": "REPOSITORY_OPERATION_AUTHORITY_INVOCATION_v1",
-          "workflowRef": "smansfield635-create/smansfield635-create.github.io/.github/workflows/canonical-operation-intake-transport-v1.yml@refs/heads/main",
+          "workflowRef": "smansfield635-create/smansfield635-create.github.io/.github/workflows/remote-operation-successor-v1.yml@refs/heads/main",
           "workflowRunAttempt": 1,
-          "workflowRunId": 49429248948,
-          "workflowSha": "034036347bef8671b10411e182b069606147e8b0"
+          "workflowRunId": 49435326176,
+          "workflowSha": "a38a00d9f2dc40ec20beb2b093b0baf0f3923483"
         },
-        "lineageAnchorCommitSha": "4ffe644defab39fea3060dff35f106bf5d999a70",
-        "origin": "CANONICAL_INTAKE",
+        "lineageAnchorCommitSha": "e41ad4165415144e49f4d7b322e2e2122f499e66",
+        "origin": "CANONICAL_SUCCESSOR",
         "schema": "REPOSITORY_OPERATION_AUTHORITY_PROVENANCE_v1"
       },
-      "governingHead": "034036347bef8671b10411e182b069606147e8b0",
-      "lockGeneration": 3598,
+      "governingHead": "a38a00d9f2dc40ec20beb2b093b0baf0f3923483",
+      "lockGeneration": 3600,
       "lockScope": "EDUCATION:LEAF_HOME_BATH:SHARED_TRAINING_ENTRANCE",
-      "operationId": "EDUCATION_LEAF_HOME_BATH_SHARED_ENTRANCE_20261214_001",
-      "procedureLocatorDigest": "ae73d80bc3435d74b6e01d52cabd3da14ba79f110ce74498e2b1370d9e7d96eb",
+      "operationId": "EDUCATION_BATH_SINGLE_ENTRANCE_20261214_001",
+      "predecessor": {
+        "authorityInherited": false,
+        "exactHeadRevalidationRequired": true,
+        "governingHead": "034036347bef8671b10411e182b069606147e8b0",
+        "lockGeneration": 3598,
+        "lockScope": "EDUCATION:LEAF_HOME_BATH:SHARED_TRAINING_ENTRANCE",
+        "operationId": "EDUCATION_LEAF_HOME_BATH_SHARED_ENTRANCE_20261214_001",
+        "preservedEvidenceRefs": [
+          "https://github.com/smansfield635-create/smansfield635-create.github.io/actions/runs/49434493217"
+        ],
+        "schema": "REPOSITORY_OPERATION_PREDECESSOR_LINK_v1",
+        "terminalDisposition": "SUPERSEDED",
+        "transitionId": "EDUCATION_BATH_SINGLE_ENTRANCE_20261214_001_TRANSITION"
+      },
+      "procedureLocatorDigest": "29f471d8c44619e493b5e50aeb528660f9ca002f5a1ed0328af33a0faccf09b7",
       "released": false,
-      "requestDigest": "ac6a0427cba952e32a88a83e6d0edf29aedb9c389325c96f616ea02b16c65a45",
+      "requestDigest": "abd964c1a1a4839b9e8e79c62e3a0a67b51caa99e6cd315c3f8e1f91206577a6",
       "schema": "REPOSITORY_OPERATION_LOCK_v1",
       "scopeHash": "7cb79887d8e4f8f482433fb79007b6daa6b0456abbe9ac947ab8fb08a65a8228",
       "state": "ADMITTED_LOCKED"
@@ -42090,7 +42103,7 @@
   "allowedChangedPaths": [
     ".github/operation-intake/active-operation-ledger.v1.json"
   ],
-  "lockGeneration": 3599,
+  "lockGeneration": 3600,
   "lockRef": "refs/heads/operation-locks/repository-operation-intake-v1",
   "schema": "REPOSITORY_ACTIVE_OPERATION_LEDGER_v1",
   "terminalHistory": [
@@ -120668,6 +120681,65 @@
         "successorLockScope": "EDUCATION:BATH_REMODELING_101",
         "successorOperationId": "BATH_101_NAVIGATION_RECOVERY_20261214_002",
         "transitionId": "BATH_101_NAVIGATION_RECOVERY_20261214_002_TRANSITION"
+      },
+      "terminalDisposition": "SUPERSEDED"
+    },
+    {
+      "authorityProvenance": {
+        "authorityIdentity": {
+          "governingHead": "034036347bef8671b10411e182b069606147e8b0",
+          "lockGeneration": 3598,
+          "lockScope": "EDUCATION:LEAF_HOME_BATH:SHARED_TRAINING_ENTRANCE",
+          "operationId": "EDUCATION_LEAF_HOME_BATH_SHARED_ENTRANCE_20261214_001",
+          "procedureLocatorDigest": "ae73d80bc3435d74b6e01d52cabd3da14ba79f110ce74498e2b1370d9e7d96eb",
+          "requestDigest": "ac6a0427cba952e32a88a83e6d0edf29aedb9c389325c96f616ea02b16c65a45",
+          "scopeHash": "7cb79887d8e4f8f482433fb79007b6daa6b0456abbe9ac947ab8fb08a65a8228"
+        },
+        "bindingDigest": "bd6eb9db7feb13d26154f89c017e287603dc4209028d7581effc89bbf298e0fe",
+        "invocation": {
+          "commentAuthorAssociation": "OWNER",
+          "commentAuthorLogin": "smansfield635-create",
+          "commentBodySha256": "442583144f3e968361d08d34ba65ff1e4e439901986c6bcb231d75e09d20a7d6",
+          "commentId": 7718703272,
+          "dispatchActorLogin": "github-actions[bot]",
+          "eventAction": "dispatched",
+          "eventName": "workflow_dispatch",
+          "issueNumber": 7780,
+          "marker": "CANONICAL_OPERATION_INTAKE_REQUEST_V1",
+          "repository": "smansfield635-create/smansfield635-create.github.io",
+          "schema": "REPOSITORY_OPERATION_AUTHORITY_INVOCATION_v1",
+          "workflowRef": "smansfield635-create/smansfield635-create.github.io/.github/workflows/canonical-operation-intake-transport-v1.yml@refs/heads/main",
+          "workflowRunAttempt": 1,
+          "workflowRunId": 49429248948,
+          "workflowSha": "034036347bef8671b10411e182b069606147e8b0"
+        },
+        "lineageAnchorCommitSha": "4ffe644defab39fea3060dff35f106bf5d999a70",
+        "origin": "CANONICAL_INTAKE",
+        "schema": "REPOSITORY_OPERATION_AUTHORITY_PROVENANCE_v1"
+      },
+      "governingHead": "034036347bef8671b10411e182b069606147e8b0",
+      "lockGeneration": 3598,
+      "lockScope": "EDUCATION:LEAF_HOME_BATH:SHARED_TRAINING_ENTRANCE",
+      "operationId": "EDUCATION_LEAF_HOME_BATH_SHARED_ENTRANCE_20261214_001",
+      "procedureLocatorDigest": "ae73d80bc3435d74b6e01d52cabd3da14ba79f110ce74498e2b1370d9e7d96eb",
+      "released": true,
+      "requestDigest": "ac6a0427cba952e32a88a83e6d0edf29aedb9c389325c96f616ea02b16c65a45",
+      "schema": "REPOSITORY_OPERATION_LOCK_v1",
+      "scopeHash": "7cb79887d8e4f8f482433fb79007b6daa6b0456abbe9ac947ab8fb08a65a8228",
+      "state": "TERMINAL",
+      "supersession": {
+        "authorityInherited": false,
+        "exactHeadRevalidationRequired": true,
+        "preservedEvidenceRefs": [
+          "https://github.com/smansfield635-create/smansfield635-create.github.io/actions/runs/49434493217"
+        ],
+        "reasonCode": "GOVERNING_HEAD_ADVANCED",
+        "schema": "REPOSITORY_OPERATION_SUPERSESSION_LINK_v1",
+        "successorGoverningHead": "a38a00d9f2dc40ec20beb2b093b0baf0f3923483",
+        "successorLockGeneration": 3600,
+        "successorLockScope": "EDUCATION:LEAF_HOME_BATH:SHARED_TRAINING_ENTRANCE",
+        "successorOperationId": "EDUCATION_BATH_SINGLE_ENTRANCE_20261214_001",
+        "transitionId": "EDUCATION_BATH_SINGLE_ENTRANCE_20261214_001_TRANSITION"
       },
       "terminalDisposition": "SUPERSEDED"
     }

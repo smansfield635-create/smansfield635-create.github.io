@@ -1,9 +1,9 @@
 {
   "schema": "DGB_PUBLIC_ANALYTICS_V1",
-  "generatedAt": "2026-12-15T16:31:56Z",
+  "generatedAt": "2026-12-15T17:28:17Z",
   "window30d": {
-    "start": "2026-11-15T16:31:56Z",
-    "end": "2026-12-15T16:31:56Z"
+    "start": "2026-11-15T17:28:17Z",
+    "end": "2026-12-15T17:28:17Z"
   },
   "daily": [
     {
@@ -32,11 +32,11 @@
     },
     {
       "date": "2026-11-22",
-      "pageLoads": 50
+      "pageLoads": 40
     },
     {
       "date": "2026-11-23",
-      "pageLoads": 40
+      "pageLoads": 30
     },
     {
       "date": "2026-11-24",
@@ -92,7 +92,7 @@
     },
     {
       "date": "2026-12-07",
-      "pageLoads": 22
+      "pageLoads": 21
     },
     {
       "date": "2026-12-08",
@@ -124,13 +124,13 @@
     },
     {
       "date": "2026-12-15",
-      "pageLoads": 30
+      "pageLoads": 31
     }
   ],
   "summary": {
-    "pageLoads": 1138,
-    "botPageLoads": 796,
-    "nonBotPageLoads": 342
+    "pageLoads": 811,
+    "botPageLoads": 591,
+    "nonBotPageLoads": 220
   },
   "referrers": [
     {
@@ -167,13 +167,8 @@
   "topPages": [
     {
       "path": "/analytics/",
-      "pageLoads": 671,
-      "visits": 671
-    },
-    {
-      "path": "/nine-summits/generosity-harvest/",
-      "pageLoads": 102,
-      "visits": 82
+      "pageLoads": 711,
+      "visits": 711
     },
     {
       "path": "/products/education/leaf-home-bath/",
@@ -181,14 +176,19 @@
       "visits": 102
     },
     {
-      "path": "/showroom/globe/h-earth/",
-      "pageLoads": 71,
-      "visits": 31
+      "path": "/nine-summits/generosity-harvest/",
+      "pageLoads": 92,
+      "visits": 72
     },
     {
       "path": "/",
-      "pageLoads": 55,
-      "visits": 55
+      "pageLoads": 65,
+      "visits": 65
+    },
+    {
+      "path": "/showroom/globe/h-earth/",
+      "pageLoads": 61,
+      "visits": 21
     },
     {
       "path": "/explore/",
@@ -196,14 +196,14 @@
       "visits": 22
     },
     {
+      "path": "/nine-summits/universe/",
+      "pageLoads": 12,
+      "visits": 12
+    },
+    {
       "path": "/laws/",
       "pageLoads": 11,
       "visits": 11
-    },
-    {
-      "path": "/research/industry-context/",
-      "pageLoads": 10,
-      "visits": 10
     }
   ],
   "ownerMeasurement": {

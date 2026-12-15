@@ -23,10 +23,14 @@
       "includes": [
         "Bath Remodeling 101 — Fourteen-day course",
         "Your training journey",
-        "hDpFa0ASvMbe67YuZByVlwFndnkR/Wo2atuy8RcVlEk=",
+        "stQPC0F+eCPsaNDX6XflYmMECsdKnQ84aGee5edcq8U=",
         "location.assign('/products/education/leaf-home-bath/academy.html')",
         "location.replace('/products/education/leaf-home-bath/')",
-        "returnQueue=null;view='gateway';day=1;bi=0;ix=0;quizOrders.clear()"
+        "returnQueue=null;view='gateway';day=1;bi=0;ix=0;quizOrders.clear()",
+        "function reconcileCardView(html)",
+        "function revealCurrent()",
+        "setPointerCapture(e.pointerId)",
+        "Progressive recall difficulty"
       ],
       "excludes": [
         "DGB_DIRECT_DOCUMENT_ASSEMBLY_v1",
@@ -117,6 +121,76 @@
             "selector": "#back",
             "name": "aria-hidden",
             "value": "false"
+          }
+        ],
+        "timeoutMs": 15000
+      },
+      {
+        "name": "Blank practice conceals entire passage",
+        "action": {
+          "type": "click",
+          "selector": "[data-action=\"level:blank\"]"
+        },
+        "assertions": [
+          {
+            "type": "exists",
+            "selector": "#card[data-face=\"back\"] #back .mask"
+          },
+          {
+            "type": "textContains",
+            "selector": "#back .mask",
+            "value": "Recall the complete passage aloud."
+          }
+        ],
+        "timeoutMs": 15000
+      },
+      {
+        "name": "Tap card to reveal an assisted answer",
+        "action": {
+          "type": "click",
+          "selector": "#card"
+        },
+        "assertions": [
+          {
+            "type": "exists",
+            "selector": "#back .revealed-note"
+          },
+          {
+            "type": "textContains",
+            "selector": "#back .revealed-note",
+            "value": "assisted practice"
+          }
+        ],
+        "timeoutMs": 15000
+      },
+      {
+        "name": "Changing difficulty starts concealed practice",
+        "action": {
+          "type": "click",
+          "selector": "[data-action=\"level:medium\"]"
+        },
+        "assertions": [
+          {
+            "type": "exists",
+            "selector": "#back .mask span"
+          },
+          {
+            "type": "exists",
+            "selector": "#back:not(:has(.revealed-note))"
+          }
+        ],
+        "timeoutMs": 15000
+      },
+      {
+        "name": "Return to study face",
+        "action": {
+          "type": "click",
+          "selector": "[data-action=\"flip\"]"
+        },
+        "assertions": [
+          {
+            "type": "exists",
+            "selector": "#card[data-face=\"front\"] #front[aria-hidden=\"false\"]"
           }
         ],
         "timeoutMs": 15000

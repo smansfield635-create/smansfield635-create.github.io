@@ -1,9 +1,9 @@
 {
   "schema": "DGB_PUBLIC_ANALYTICS_V1",
-  "generatedAt": "2026-12-15T13:29:15Z",
+  "generatedAt": "2026-12-15T14:30:19Z",
   "window30d": {
-    "start": "2026-11-15T13:29:15Z",
-    "end": "2026-12-15T13:29:15Z"
+    "start": "2026-11-15T14:30:19Z",
+    "end": "2026-12-15T14:30:19Z"
   },
   "daily": [
     {
@@ -92,7 +92,7 @@
     },
     {
       "date": "2026-12-07",
-      "pageLoads": 25
+      "pageLoads": 24
     },
     {
       "date": "2026-12-08",
@@ -112,11 +112,11 @@
     },
     {
       "date": "2026-12-12",
-      "pageLoads": 35
+      "pageLoads": 36
     },
     {
       "date": "2026-12-13",
-      "pageLoads": 50
+      "pageLoads": 39
     },
     {
       "date": "2026-12-14",
@@ -124,19 +124,19 @@
     },
     {
       "date": "2026-12-15",
-      "pageLoads": 27
+      "pageLoads": 28
     }
   ],
   "summary": {
-    "pageLoads": 1208,
-    "botPageLoads": 866,
+    "pageLoads": 1148,
+    "botPageLoads": 806,
     "nonBotPageLoads": 342
   },
   "referrers": [
     {
       "host": "(none)",
-      "pageLoads": 1069,
-      "visits": 1069
+      "pageLoads": 1059,
+      "visits": 1059
     },
     {
       "host": "diamondgatebridge.com",
@@ -167,8 +167,8 @@
   "topPages": [
     {
       "path": "/analytics/",
-      "pageLoads": 431,
-      "visits": 431
+      "pageLoads": 711,
+      "visits": 711
     },
     {
       "path": "/products/education/leaf-home-bath/",
@@ -176,34 +176,34 @@
       "visits": 102
     },
     {
+      "path": "/nine-summits/generosity-harvest/",
+      "pageLoads": 92,
+      "visits": 72
+    },
+    {
       "path": "/",
-      "pageLoads": 55,
-      "visits": 55
+      "pageLoads": 65,
+      "visits": 65
     },
     {
       "path": "/showroom/globe/h-earth/",
-      "pageLoads": 41,
+      "pageLoads": 61,
       "visits": 21
     },
     {
-      "path": "/nine-summits/generosity-harvest/",
-      "pageLoads": 32,
-      "visits": 32
+      "path": "/explore/",
+      "pageLoads": 22,
+      "visits": 22
+    },
+    {
+      "path": "/nine-summits/universe/",
+      "pageLoads": 12,
+      "visits": 12
     },
     {
       "path": "/laws/",
       "pageLoads": 11,
       "visits": 11
-    },
-    {
-      "path": "/products/education/leaf-home-bath/index.html",
-      "pageLoads": 8,
-      "visits": 8
-    },
-    {
-      "path": "/bath-remodeling-101/",
-      "pageLoads": 5,
-      "visits": 5
     }
   ],
   "ownerMeasurement": {

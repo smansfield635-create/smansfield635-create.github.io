@@ -1,16 +1,16 @@
 {
   "schema": "DGB_CLOUDFLARE_RUM_COMPOSITION_V2",
-  "generatedAt": "2026-12-15T17:28:17Z",
+  "generatedAt": "2026-12-15T18:34:37Z",
   "window": {
-    "start": "2026-11-15T17:28:17Z",
-    "end": "2026-12-15T17:28:17Z"
+    "start": "2026-11-15T18:34:37Z",
+    "end": "2026-12-15T18:34:37Z"
   },
   "dimensions": {
     "requestPath": [
       {
         "value": "/analytics/",
-        "pageLoads": 711,
-        "visits": 711
+        "pageLoads": 691,
+        "visits": 691
       },
       {
         "value": "/products/education/leaf-home-bath/",
@@ -48,12 +48,12 @@
         "visits": 11
       },
       {
-        "value": "/research/industry-context/",
+        "value": "/governance-bridge/governance/",
         "pageLoads": 10,
         "visits": 10
       },
       {
-        "value": "/governance-bridge/governance/",
+        "value": "/research/industry-context/",
         "pageLoads": 10,
         "visits": 10
       },
@@ -183,8 +183,8 @@
     "countryName": [
       {
         "value": "US",
-        "pageLoads": 1094,
-        "visits": 1033
+        "pageLoads": 1086,
+        "visits": 1025
       },
       {
         "value": "CN",
@@ -279,52 +279,52 @@
     "userAgentOS": [
       {
         "value": "Linux",
-        "pageLoads": 762,
-        "visits": 742
+        "pageLoads": 873,
+        "visits": 853
       },
       {
         "value": "Windows",
-        "pageLoads": 147,
-        "visits": 107
-      },
-      {
-        "value": "Android",
-        "pageLoads": 40,
-        "visits": 40
+        "pageLoads": 171,
+        "visits": 131
       },
       {
         "value": "iOS",
-        "pageLoads": 34,
-        "visits": 34
+        "pageLoads": 45,
+        "visits": 45
+      },
+      {
+        "value": "Android",
+        "pageLoads": 37,
+        "visits": 37
       },
       {
         "value": "Unknown",
-        "pageLoads": 12,
-        "visits": 12
+        "pageLoads": 18,
+        "visits": 15
       },
       {
         "value": "MacOSX",
-        "pageLoads": 1,
-        "visits": 1
+        "pageLoads": 4,
+        "visits": 4
       }
     ],
     "bot": [
       {
         "value": "1",
-        "pageLoads": 591,
-        "visits": 571
+        "pageLoads": 806,
+        "visits": 786
       },
       {
         "value": "0",
-        "pageLoads": 220,
-        "visits": 187
+        "pageLoads": 342,
+        "visits": 299
       }
     ],
     "navigationType": [
       {
         "value": "navigate",
-        "pageLoads": 1103,
-        "visits": 1080
+        "pageLoads": 1163,
+        "visits": 1140
       },
       {
         "value": "routing-apis",

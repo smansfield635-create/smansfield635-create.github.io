@@ -111,7 +111,7 @@ export const validateDeclaredInteractions=interactions=>{
   });
 };
 
-export const runDeclaredInteractions=async(page,interactions)=>{
+export const runDeclaredInteractions=async(page,interactions,{stableClick=false}={})=>{
   const declared=validateDeclaredInteractions(interactions);
   const results=[];
   for(const interaction of declared){
@@ -122,7 +122,8 @@ export const runDeclaredInteractions=async(page,interactions)=>{
       const timeout=interaction.timeoutMs||5000;
       await page.waitForSelector(interaction.action.selector,{timeout});
       if(interaction.action.type==='click'){
-        await page.click(interaction.action.selector);
+        if(stableClick)await page.locator(interaction.action.selector).setTimeout(timeout).click();
+        else await page.click(interaction.action.selector);
       }else{
         await page.focus(interaction.action.selector);
         if(scrollEvidence){
@@ -808,7 +809,7 @@ export const main=async()=>{
     }
 
     await verifyEvidenceCarousel('AFTER_CONDITION_TERMINAL');
-    declaredInteractions=await runDeclaredInteractions(page,spec.interactions);
+    declaredInteractions=await runDeclaredInteractions(page,spec.interactions,{stableClick:manifest.surfaceId==='bath-remodeling-101'});
     trophyPredicate=await verifyTrophyPredicate(page,spec);
     sceneQualification=await runHEarthSceneQualification(page,manifest.surfaceId,spec.sceneQualification,sceneAssetObserver);
 

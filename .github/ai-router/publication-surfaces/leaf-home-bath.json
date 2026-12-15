@@ -85,15 +85,20 @@
       "path": "/bath-remodeling-101/index.html",
       "includes": [
         "Bath Remodeling 101 — Fourteen-day course",
-        "DwsmOZXUTp+qPKl6q0nWfnj8cI4lmhJN27QArCHmT2g=",
-        "Your two-week course",
+        "0kC0ML0NgmTR9mA0Eqa3xBxG2fG3+//hmCGiBKxTNK8=",
+        "Choose your learning track",
+        "aria-label=\"Learning tracks\"",
+        "data-a=\"track:script\"",
+        "data-a=\"track:product\"",
+        "function learningDeck(n,t)",
+        "function historicalPosition(t)",
+        "Original reference archive",
+        "Remodeling alternatives and tradeoffs",
+        "Optional knowledge check",
         "location.assign('/products/education/leaf-home-bath/academy.html')",
-        "aria-label=\"Learning area\"",
         "aria-label=\"Recall difficulty\"",
         "Swipe to flip",
         "setPointerCapture(e.pointerId)",
-        "Technical details & illustrations",
-        "Check your knowledge (optional)",
         "function migrateRecord(r)",
         "leaf-home-bath-101-simplified-progress-v4",
         "Post-Training Academy"
@@ -105,7 +110,10 @@
         "function revealCurrent()",
         "data-action=\"stageStart:",
         "Design preview · not the live release",
-        "bath101-simplicity-preview-v1"
+        "bath101-simplicity-preview-v1",
+        "data-a=\"kind:script\"",
+        "data-a=\"kind:product\"",
+        "aria-label=\"Learning area\""
       ]
     }
   ],

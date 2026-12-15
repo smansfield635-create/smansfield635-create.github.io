@@ -1,9 +1,9 @@
 {
   "schema": "DGB_HISTORICAL_OWNER_ENVELOPE_V1",
-  "generatedAt": "2026-12-15T21:28:20Z",
+  "generatedAt": "2026-12-15T22:29:47Z",
   "window": {
-    "start": "2026-09-16T21:28:20Z",
-    "end": "2026-12-15T21:28:20Z"
+    "start": "2026-09-16T22:29:47Z",
+    "end": "2026-12-15T22:29:47Z"
   },
   "knownOwnerFootprint": {
     "country": "US",
@@ -18,21 +18,21 @@
   "interpretation": "Upper bound only: traffic outside this intersection is definitely not from the three known owner devices; traffic inside remains owner-compatible, not owner-proven.",
   "candidate": {
     "pageLoads": 1096,
-    "visits": 426,
+    "visits": 436,
     "byDevice": {
       "tablet": {
         "pageLoads": 1096,
-        "visits": 426
+        "visits": 436
       }
     },
     "byPath": {
-      "/campaigns/consider-the-energy/": {
-        "pageLoads": 120,
-        "visits": 10
-      },
       "/": {
         "pageLoads": 130,
         "visits": 120
+      },
+      "/campaigns/consider-the-energy/": {
+        "pageLoads": 110,
+        "visits": 10
       },
       "/about/": {
         "pageLoads": 10,
@@ -50,16 +50,16 @@
         "pageLoads": 40,
         "visits": 30
       },
+      "/products/on-your-side-ai/": {
+        "pageLoads": 30,
+        "visits": 0
+      },
       "/products/": {
         "pageLoads": 30,
         "visits": 10
       },
       "/evidence/": {
         "pageLoads": 10,
-        "visits": 0
-      },
-      "/products/on-your-side-ai/": {
-        "pageLoads": 30,
         "visits": 0
       },
       "/products/archcoin/receivable/": {
@@ -75,8 +75,8 @@
         "visits": 0
       },
       "/showroom/globe/h-earth/": {
-        "pageLoads": 30,
-        "visits": 0
+        "pageLoads": 40,
+        "visits": 10
       },
       "/showroom/globe/audralia/": {
         "pageLoads": 30,
@@ -124,17 +124,17 @@
       }
     },
     "byReferer": {
-      "diamondgatebridge.com": {
-        "pageLoads": 670,
-        "visits": 0
-      },
       "www.google.com": {
         "pageLoads": 100,
         "visits": 100
       },
+      "diamondgatebridge.com": {
+        "pageLoads": 660,
+        "visits": 0
+      },
       "(none)": {
-        "pageLoads": 326,
-        "visits": 326
+        "pageLoads": 336,
+        "visits": 336
       }
     }
   }

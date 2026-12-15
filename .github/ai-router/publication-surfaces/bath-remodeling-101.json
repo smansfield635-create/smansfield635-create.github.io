@@ -463,7 +463,7 @@
         "name": "Optional technical check",
         "action": {
           "type": "click",
-          "selector": ".product > div > details:nth-of-type(2)>summary"
+          "selector": ".product > div:last-child > details:nth-of-type(2)>summary"
         },
         "assertions": [
           {

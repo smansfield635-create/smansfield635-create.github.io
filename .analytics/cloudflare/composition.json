@@ -1,16 +1,16 @@
 {
   "schema": "DGB_CLOUDFLARE_RUM_COMPOSITION_V2",
-  "generatedAt": "2026-12-15T05:31:21Z",
+  "generatedAt": "2026-12-15T06:43:09Z",
   "window": {
-    "start": "2026-11-15T05:31:21Z",
-    "end": "2026-12-15T05:31:21Z"
+    "start": "2026-11-15T06:43:09Z",
+    "end": "2026-12-15T06:43:09Z"
   },
   "dimensions": {
     "requestPath": [
       {
         "value": "/analytics/",
-        "pageLoads": 641,
-        "visits": 641
+        "pageLoads": 731,
+        "visits": 731
       },
       {
         "value": "/products/education/leaf-home-bath/",
@@ -23,24 +23,29 @@
         "visits": 72
       },
       {
+        "value": "/",
+        "pageLoads": 66,
+        "visits": 66
+      },
+      {
         "value": "/showroom/globe/h-earth/",
         "pageLoads": 61,
         "visits": 21
       },
       {
-        "value": "/",
-        "pageLoads": 56,
-        "visits": 56
-      },
-      {
-        "value": "/nine-summits/universe/",
-        "pageLoads": 22,
-        "visits": 22
-      },
-      {
         "value": "/explore/",
         "pageLoads": 21,
         "visits": 21
+      },
+      {
+        "value": "/nine-summits/universe/",
+        "pageLoads": 12,
+        "visits": 12
+      },
+      {
+        "value": "/laws/",
+        "pageLoads": 11,
+        "visits": 11
       },
       {
         "value": "/research/industry-context/",
@@ -83,14 +88,14 @@
         "visits": 2
       },
       {
-        "value": "/evidence/",
-        "pageLoads": 2,
-        "visits": 2
-      },
-      {
         "value": "/door/canonical-object.html",
         "pageLoads": 2,
         "visits": 0
+      },
+      {
+        "value": "/evidence/",
+        "pageLoads": 2,
+        "visits": 2
       },
       {
         "value": "/products/archcoin/",
@@ -98,19 +103,9 @@
         "visits": 2
       },
       {
-        "value": "/laws/",
-        "pageLoads": 1,
-        "visits": 1
-      },
-      {
         "value": "/preflight/app/",
         "pageLoads": 1,
         "visits": 0
-      },
-      {
-        "value": "/preflight/chamber/**",
-        "pageLoads": 1,
-        "visits": 1
       },
       {
         "value": "/showroom/globe/audralia/disposition/",
@@ -118,12 +113,7 @@
         "visits": 1
       },
       {
-        "value": "/products/education/leaf-home-bath/academy.html",
-        "pageLoads": 1,
-        "visits": 1
-      },
-      {
-        "value": "/products/five-flags/",
+        "value": "/preflight/chamber/**",
         "pageLoads": 1,
         "visits": 1
       },
@@ -138,6 +128,16 @@
         "visits": 1
       },
       {
+        "value": "/products/education/leaf-home-bath/academy.html",
+        "pageLoads": 1,
+        "visits": 1
+      },
+      {
+        "value": "/products/five-flags/",
+        "pageLoads": 1,
+        "visits": 1
+      },
+      {
         "value": "/products/education/",
         "pageLoads": 1,
         "visits": 1
@@ -146,8 +146,8 @@
     "refererHost": [
       {
         "value": "(none)",
-        "pageLoads": 1068,
-        "visits": 1068
+        "pageLoads": 1058,
+        "visits": 1058
       },
       {
         "value": "diamondgatebridge.com",

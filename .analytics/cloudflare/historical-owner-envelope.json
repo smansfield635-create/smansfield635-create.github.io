@@ -1,9 +1,9 @@
 {
   "schema": "DGB_HISTORICAL_OWNER_ENVELOPE_V1",
-  "generatedAt": "2026-12-15T12:37:15Z",
+  "generatedAt": "2026-12-15T13:29:15Z",
   "window": {
-    "start": "2026-09-16T12:37:15Z",
-    "end": "2026-12-15T12:37:15Z"
+    "start": "2026-09-16T13:29:15Z",
+    "end": "2026-12-15T13:29:15Z"
   },
   "knownOwnerFootprint": {
     "country": "US",
@@ -18,11 +18,11 @@
   "interpretation": "Upper bound only: traffic outside this intersection is definitely not from the three known owner devices; traffic inside remains owner-compatible, not owner-proven.",
   "candidate": {
     "pageLoads": 1136,
-    "visits": 406,
+    "visits": 436,
     "byDevice": {
       "tablet": {
         "pageLoads": 1136,
-        "visits": 406
+        "visits": 436
       }
     },
     "byPath": {
@@ -31,30 +31,22 @@
         "visits": 10
       },
       "/": {
-        "pageLoads": 120,
-        "visits": 110
+        "pageLoads": 130,
+        "visits": 120
       },
       "/about/": {
         "pageLoads": 10,
         "visits": 0
       },
-      "/showroom/globe/h-earth/awards/": {
-        "pageLoads": 20,
-        "visits": 0
-      },
-      "/door/": {
-        "pageLoads": 10,
-        "visits": 0
-      },
-      "/campaigns/wave/mr-lee/": {
-        "pageLoads": 10,
-        "visits": 0
-      },
-      "/showroom/globe/audralia/": {
+      "/products/on-your-side-ai/native-chat/": {
         "pageLoads": 40,
-        "visits": 10
+        "visits": 30
       },
-      "/campaigns/consider-the-energy/secret-of-life-edition/": {
+      "/campaigns/rob/": {
+        "pageLoads": 10,
+        "visits": 0
+      },
+      "/showroom/globe/h-earth/awards/": {
         "pageLoads": 10,
         "visits": 0
       },
@@ -75,11 +67,11 @@
         "visits": 0
       },
       "/showroom/globe/h-earth/": {
-        "pageLoads": 30,
+        "pageLoads": 40,
         "visits": 10
       },
-      "/products/on-your-side-ai/native-chat/": {
-        "pageLoads": 20,
+      "/showroom/globe/audralia/": {
+        "pageLoads": 30,
         "visits": 10
       },
       "/products/archcoin/contract/": {
@@ -133,7 +125,7 @@
     },
     "byReferer": {
       "diamondgatebridge.com": {
-        "pageLoads": 730,
+        "pageLoads": 700,
         "visits": 0
       },
       "www.google.com": {
@@ -141,8 +133,8 @@
         "visits": 100
       },
       "(none)": {
-        "pageLoads": 306,
-        "visits": 306
+        "pageLoads": 336,
+        "visits": 336
       }
     }
   }

@@ -234,16 +234,16 @@
         "name": "Expand customer explanation",
         "action": {
           "type": "click",
-          "selector": ".product details:nth-of-type(1)>summary"
+          "selector": ".product > div > details:nth-of-type(1)>summary"
         },
         "assertions": [
           {
             "type": "exists",
-            "selector": ".product details[open]"
+            "selector": ".product > div > details[open]"
           },
           {
             "type": "textContains",
-            "selector": ".product details[open]",
+            "selector": ".product > div > details[open]",
             "value": "Customer benefit"
           }
         ],
@@ -253,12 +253,12 @@
         "name": "Expand technical material",
         "action": {
           "type": "click",
-          "selector": ".product details:nth-of-type(2)>summary"
+          "selector": ".product > div > details:nth-of-type(2)>summary"
         },
         "assertions": [
           {
             "type": "exists",
-            "selector": ".product details:nth-of-type(2)[open]"
+            "selector": ".product > div > details:nth-of-type(2)[open]"
           }
         ],
         "timeoutMs": 15000
@@ -267,7 +267,7 @@
         "name": "Optional product review",
         "action": {
           "type": "click",
-          "selector": ".product details:nth-of-type(3)>summary"
+          "selector": ".product > div > details:nth-of-type(3)>summary"
         },
         "assertions": [
           {

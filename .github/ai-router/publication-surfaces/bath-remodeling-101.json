@@ -23,7 +23,7 @@
       "includes": [
         "Bath Remodeling 101 — Fourteen-day course",
         "Your training journey",
-        "6TyHkCUq5lCh6Ixnu66q2AKSbOFFnp2YU0WA5zKcoS4=",
+        "kuiBXQKjLBASzRBnT7ubUOkS6sawJ1K1tDCaI3QTAfQ=",
         "location.assign('/products/education/leaf-home-bath/academy.html')",
         "location.replace('/products/education/leaf-home-bath/')",
         "returnQueue=null;view='gateway';day=1;bi=0;ix=0;quizOrders.clear()",
@@ -186,6 +186,33 @@
           {
             "type": "exists",
             "selector": "#back:not(:has(.revealed-note))"
+          }
+        ],
+        "timeoutMs": 15000
+      },
+      {
+        "name": "Related material synchronizes assisted practice",
+        "action": {
+          "type": "click",
+          "selector": "[data-reference-group] > summary"
+        },
+        "assertions": [
+          {
+            "type": "exists",
+            "selector": "[data-reference-group][open] .reference-assisted"
+          },
+          {
+            "type": "exists",
+            "selector": "#back .revealed-note"
+          },
+          {
+            "type": "exists",
+            "selector": "[data-action=\"restart\"]"
+          },
+          {
+            "type": "textContains",
+            "selector": "#back .revealed-note",
+            "value": "assisted practice"
           }
         ],
         "timeoutMs": 15000

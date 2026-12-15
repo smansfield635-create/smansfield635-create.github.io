@@ -1,9 +1,9 @@
 {
   "schema": "DGB_PUBLIC_ANALYTICS_V1",
-  "generatedAt": "2026-12-15T00:51:30Z",
+  "generatedAt": "2026-12-15T01:31:43Z",
   "window30d": {
-    "start": "2026-11-15T00:51:30Z",
-    "end": "2026-12-15T00:51:30Z"
+    "start": "2026-11-15T01:31:43Z",
+    "end": "2026-12-15T01:31:43Z"
   },
   "daily": [
     {
@@ -32,7 +32,7 @@
     },
     {
       "date": "2026-11-22",
-      "pageLoads": 40
+      "pageLoads": 50
     },
     {
       "date": "2026-11-23",
@@ -64,11 +64,11 @@
     },
     {
       "date": "2026-11-30",
-      "pageLoads": 70
+      "pageLoads": 50
     },
     {
       "date": "2026-12-01",
-      "pageLoads": 20
+      "pageLoads": 50
     },
     {
       "date": "2026-12-02",
@@ -92,7 +92,7 @@
     },
     {
       "date": "2026-12-07",
-      "pageLoads": 29
+      "pageLoads": 27
     },
     {
       "date": "2026-12-08",
@@ -124,23 +124,23 @@
     },
     {
       "date": "2026-12-15",
-      "pageLoads": 2
+      "pageLoads": 5
     }
   ],
   "summary": {
-    "pageLoads": 1137,
+    "pageLoads": 1138,
     "botPageLoads": 801,
-    "nonBotPageLoads": 336
+    "nonBotPageLoads": 337
   },
   "referrers": [
     {
       "host": "(none)",
-      "pageLoads": 1048,
-      "visits": 1048
+      "pageLoads": 1089,
+      "visits": 1089
     },
     {
       "host": "diamondgatebridge.com",
-      "pageLoads": 63,
+      "pageLoads": 53,
       "visits": 0
     },
     {
@@ -167,28 +167,28 @@
   "topPages": [
     {
       "path": "/analytics/",
-      "pageLoads": 681,
-      "visits": 681
-    },
-    {
-      "path": "/products/education/leaf-home-bath/",
-      "pageLoads": 97,
-      "visits": 97
+      "pageLoads": 690,
+      "visits": 690
     },
     {
       "path": "/nine-summits/generosity-harvest/",
-      "pageLoads": 92,
-      "visits": 72
+      "pageLoads": 102,
+      "visits": 82
+    },
+    {
+      "path": "/products/education/leaf-home-bath/",
+      "pageLoads": 98,
+      "visits": 98
     },
     {
       "path": "/",
-      "pageLoads": 66,
-      "visits": 66
+      "pageLoads": 56,
+      "visits": 56
     },
     {
       "path": "/showroom/globe/h-earth/",
-      "pageLoads": 61,
-      "visits": 21
+      "pageLoads": 51,
+      "visits": 11
     },
     {
       "path": "/explore/",

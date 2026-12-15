@@ -1,14 +1,14 @@
 {
   "schema": "PUBLICATION_SURFACE_VERIFICATION_v1",
   "surfaceId": "bath-remodeling-101",
-  "description": "Standalone ten-day Bath Remodeling 101. Exact audited HTML reconstructed from 15 same-origin payload parts and SHA-256 verified before opening; original Post-Training Academy unchanged.",
+  "description": "Fourteen-day Bath Remodeling 101; same-origin integrity checked full replacement. Post-Training Academy unchanged. Local candidate, pending exact-origin qualification.",
   "checks": [
     {
       "path": "/bath-remodeling-101/index.html",
       "includes": [
         "Bath Remodeling 101",
-        "4ef4ca04dad54bb4bee0974907178f0a8fa29823579c233ad9d099ea2d11dc5c",
-        "size=16020857",
+        "96e555168c830cb2e61cb537e9d0119a9dd4f24c931f0dcd538cbca8b7aae3a2",
+        "size=16069011",
         "partSize=1125000",
         "crypto.subtle.digest",
         "document.write(html)"
@@ -20,7 +20,7 @@
     "enabled": true,
     "path": "/bath-remodeling-101/",
     "timeoutMs": 120000,
-    "readySelector": "#gateway #enter",
+    "readySelector": "[data-action=\"course\"], .daytile",
     "binding": {
       "mode": "direct-document",
       "path": "/bath-remodeling-101/"
@@ -29,43 +29,58 @@
     "failOnPageErrors": true,
     "interactions": [
       {
-        "name": "Open ten-day course",
+        "name": "Open fourteen-day course",
         "action": {
           "type": "click",
-          "selector": "#enter"
+          "selector": "[data-action=\"course\"]"
         },
         "assertions": [
           {
             "type": "exists",
-            "selector": "#dashboard:not([hidden])"
-          },
-          {
-            "type": "exists",
-            "selector": "#dayGrid button:nth-of-type(10)"
+            "selector": "[data-action=\"day:14\"]"
           },
           {
             "type": "textContains",
-            "selector": "#dashboard",
-            "value": "Training days"
+            "selector": "#app",
+            "value": "Your training journey"
           }
         ],
         "timeoutMs": 15000
       },
       {
-        "name": "Start next incomplete day",
+        "name": "Open Day 1 learning plan",
         "action": {
           "type": "click",
-          "selector": "#nextStudy"
+          "selector": "[data-action=\"day:1\"]"
         },
         "assertions": [
           {
             "type": "exists",
-            "selector": "#training:not([hidden])"
+            "selector": "[data-action=\"block:3\"]"
           },
           {
             "type": "textContains",
-            "selector": "#dayTitle",
-            "value": "First impressions"
+            "selector": "#app",
+            "value": "DAY 01 / 14"
+          }
+        ],
+        "timeoutMs": 15000
+      },
+      {
+        "name": "Start first learning block",
+        "action": {
+          "type": "click",
+          "selector": "[data-action=\"block:0\"]"
+        },
+        "assertions": [
+          {
+            "type": "exists",
+            "selector": "#card"
+          },
+          {
+            "type": "textContains",
+            "selector": "#app",
+            "value": "BLOCK 1 OF 4"
           }
         ],
         "timeoutMs": 15000
@@ -74,7 +89,7 @@
         "name": "Flip practice card",
         "action": {
           "type": "click",
-          "selector": "#flip"
+          "selector": "[data-action=\"flip\"]"
         },
         "assertions": [
           {

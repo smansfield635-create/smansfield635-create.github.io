@@ -1,0 +1,14 @@
+{
+  "schema": "AI_ENTRY_WORKFLOW_DISPATCH_RECEIPT_v1",
+  "result": "WORKFLOW_DISPATCH_FAILED",
+  "requestId": "bath-101-integrated-preflight-7910",
+  "capabilityId": "PUBLICATION_FAST_PREFLIGHT",
+  "repository": "smansfield635-create/smansfield635-create.github.io",
+  "transportPullRequest": 7911,
+  "requestBranch": "ai-dispatch-request-bath-101-integrated-preflight-7910",
+  "requestCommit": "830857aa4e21d855ce555b00f1b17f369311c6f8",
+  "currentMainSha": "561b565e92c40048c12ee5c411959259ec8cd7da",
+  "bridgeRunId": "49448343505",
+  "error": "Stale dispatch request: parent af0abaf34c597630d108f0877546a970f54f4bd5 != current main 561b565e92c40048c12ee5c411959259ec8cd7da",
+  "failedAt": "2026-12-15T02:37:58.595Z"
+}

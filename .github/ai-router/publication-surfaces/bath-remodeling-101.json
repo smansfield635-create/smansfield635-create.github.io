@@ -1,8 +1,23 @@
 {
   "schema": "PUBLICATION_SURFACE_VERIFICATION_v1",
   "surfaceId": "bath-remodeling-101",
-  "description": "Fourteen-day Bath Remodeling 101 served as a normal exact HTML document; SHA-256 checked during Pages staging, no client-side payload assembly.",
+  "description": "Fourteen-day Bath Remodeling 101 served as a normal exact HTML document. Original management URL redirects directly to its existing chooser; runtime verification enters via that URL and verifies the final course document.",
   "checks": [
+    {
+      "path": "/products/education/leaf-home-bath/index.html",
+      "includes": [
+        "<meta http-equiv=\"refresh\" content=\"0; url=/bath-remodeling-101/\">",
+        "<a href=\"/bath-remodeling-101/\">Open training</a>"
+      ],
+      "excludes": [
+        "<script",
+        "<iframe",
+        "class=\"choices\"",
+        "id=\"bath-101\"",
+        "id=\"academy\"",
+        "Choose your training program."
+      ]
+    },
     {
       "path": "/bath-remodeling-101/index.html",
       "includes": [
@@ -23,9 +38,9 @@
   ],
   "runtime": {
     "enabled": true,
-    "path": "/bath-remodeling-101/",
+    "path": "/products/education/leaf-home-bath/",
     "timeoutMs": 120000,
-    "readySelector": "[data-action=\"course\"], .daytile",
+    "readySelector": "[data-action=\"course\"]",
     "binding": {
       "mode": "direct-document",
       "path": "/bath-remodeling-101/"

@@ -285,7 +285,7 @@ export function assembleBathTrainingDocument(stage){
   fs.writeFileSync(file,document);
   if(sha256(fs.readFileSync(file))!==expected)throw new Error('BATH_TRAINING_ASSEMBLY_READBACK_MISMATCH');
   for(const filename of files)fs.unlinkSync(filename);
-  console.log('BATH_TRAINING_DIRECT_DOCUMENT_VERIFIED='+expected+' bytes='+size);
+  console.error('BATH_TRAINING_DIRECT_DOCUMENT_VERIFIED='+expected+' bytes='+size);
   return {sha256:expected,bytes:size};
 }
 

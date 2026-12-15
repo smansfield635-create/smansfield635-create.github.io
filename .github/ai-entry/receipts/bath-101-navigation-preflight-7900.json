@@ -1,0 +1,25 @@
+{
+  "schema": "AI_ENTRY_WORKFLOW_DISPATCH_RECEIPT_v1",
+  "result": "NATIVE_WORKFLOW_DISPATCH_ACCEPTED_AND_RUN_RESOLVED",
+  "requestId": "bath-101-navigation-preflight-7900",
+  "capabilityId": "PUBLICATION_FAST_PREFLIGHT",
+  "repository": "smansfield635-create/smansfield635-create.github.io",
+  "transportPullRequest": 7901,
+  "requestBranch": "ai-dispatch-request-bath-101-navigation-preflight-7900",
+  "requestCommit": "09b2ba8df0a811314b7831cc7944be5523455208",
+  "requestCommitParent": "cab95cf568283fbdf18388d97f0d99fd881794f8",
+  "requestParentWasCurrent": true,
+  "currentMainSha": "cab95cf568283fbdf18388d97f0d99fd881794f8",
+  "workflow": "publication-preflight-v1.yml",
+  "ref": "main",
+  "inputs": {
+    "target_sha": "b3503da97bed2cc0781e0fafd68c86d136c8b80d",
+    "surface_id": "bath-remodeling-101"
+  },
+  "bridgeRunId": "49434244459",
+  "dispatchedRunId": 49434270369,
+  "dispatchedRunUrl": "https://github.com/smansfield635-create/smansfield635-create.github.io/actions/runs/49434270369",
+  "dispatchedRunHeadSha": "cab95cf568283fbdf18388d97f0d99fd881794f8",
+  "dispatchedAt": "2026-12-15T01:00:10.298Z",
+  "resolvedAt": "2026-12-15T01:00:16.622Z"
+}

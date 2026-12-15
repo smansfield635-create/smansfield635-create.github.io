@@ -85,25 +85,27 @@
       "path": "/bath-remodeling-101/index.html",
       "includes": [
         "Bath Remodeling 101 — Fourteen-day course",
-        "Your training journey",
-        "kuiBXQKjLBASzRBnT7ubUOkS6sawJ1K1tDCaI3QTAfQ=",
+        "DwsmOZXUTp+qPKl6q0nWfnj8cI4lmhJN27QArCHmT2g=",
+        "Your two-week course",
         "location.assign('/products/education/leaf-home-bath/academy.html')",
-        "location.replace('/products/education/leaf-home-bath/')",
-        "returnQueue=null;view='gateway';day=1;bi=0;ix=0;quizOrders.clear()",
-        "function reconcileCardView(html)",
-        "function revealCurrent()",
+        "aria-label=\"Learning area\"",
+        "aria-label=\"Recall difficulty\"",
+        "Swipe to flip",
         "setPointerCapture(e.pointerId)",
-        "Progressive recall difficulty",
-        "class=\"outline day-outline\"",
-        "class=\"lesson-shell\"",
-        "Related learning material",
-        "Practice from memory"
+        "Technical details & illustrations",
+        "Check your knowledge (optional)",
+        "function migrateRecord(r)",
+        "leaf-home-bath-101-simplified-progress-v4",
+        "Post-Training Academy"
       ],
       "excludes": [
         "DGB_DIRECT_DOCUMENT_ASSEMBLY_v1",
         "Loading training application…",
         "document.write(html)",
-        "window.open('https://diamondgatebridge.com/products/education/leaf-home-bath/','_blank','noopener')"
+        "function revealCurrent()",
+        "data-action=\"stageStart:",
+        "Design preview · not the live release",
+        "bath101-simplicity-preview-v1"
       ]
     }
   ],

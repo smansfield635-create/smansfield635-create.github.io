@@ -1,7 +1,7 @@
 {
   "schema": "PUBLICATION_SURFACE_VERIFICATION_v1",
   "surfaceId": "bath-remodeling-101",
-  "description": "Integrated 101 presentation, one daily outline and Academy-derived semantic palette. Direct management entry and original Academy retained. Runtime checks cover primary learner screen families and progressive practice.",
+  "description": "Simplified two-week learning experience: script cards only, expandable paired product knowledge, original curriculum, short progress transactions and preserved historical records. Sole management entrance and retained Academy.",
   "checks": [
     {
       "path": "/products/education/leaf-home-bath/index.html",
@@ -22,25 +22,27 @@
       "path": "/bath-remodeling-101/index.html",
       "includes": [
         "Bath Remodeling 101 — Fourteen-day course",
-        "Your training journey",
-        "kuiBXQKjLBASzRBnT7ubUOkS6sawJ1K1tDCaI3QTAfQ=",
+        "DwsmOZXUTp+qPKl6q0nWfnj8cI4lmhJN27QArCHmT2g=",
+        "Your two-week course",
         "location.assign('/products/education/leaf-home-bath/academy.html')",
-        "location.replace('/products/education/leaf-home-bath/')",
-        "returnQueue=null;view='gateway';day=1;bi=0;ix=0;quizOrders.clear()",
-        "function reconcileCardView(html)",
-        "function revealCurrent()",
+        "aria-label=\"Learning area\"",
+        "aria-label=\"Recall difficulty\"",
+        "Swipe to flip",
         "setPointerCapture(e.pointerId)",
-        "Progressive recall difficulty",
-        "class=\"outline day-outline\"",
-        "class=\"lesson-shell\"",
-        "Related learning material",
-        "Practice from memory"
+        "Technical details & illustrations",
+        "Check your knowledge (optional)",
+        "function migrateRecord(r)",
+        "leaf-home-bath-101-simplified-progress-v4",
+        "Post-Training Academy"
       ],
       "excludes": [
         "DGB_DIRECT_DOCUMENT_ASSEMBLY_v1",
         "Loading training application…",
         "document.write(html)",
-        "window.open('https://diamondgatebridge.com/products/education/leaf-home-bath/','_blank','noopener')"
+        "function revealCurrent()",
+        "data-action=\"stageStart:",
+        "Design preview · not the live release",
+        "bath101-simplicity-preview-v1"
       ]
     }
   ],
@@ -48,7 +50,7 @@
     "enabled": true,
     "path": "/products/education/leaf-home-bath/",
     "timeoutMs": 120000,
-    "readySelector": "[data-action=\"course\"]",
+    "readySelector": "[data-a=\"course\"]",
     "binding": {
       "mode": "direct-document",
       "path": "/bath-remodeling-101/"
@@ -57,68 +59,50 @@
     "failOnPageErrors": true,
     "interactions": [
       {
-        "name": "Open course",
+        "name": "Open two-week course",
         "action": {
           "type": "click",
-          "selector": "[data-action=\"course\"]"
+          "selector": "[data-a=\"course\"]"
         },
         "assertions": [
           {
             "type": "exists",
-            "selector": "[data-action=\"day:14\"]"
+            "selector": "[data-a=\"day:14\"]"
           },
           {
             "type": "textContains",
             "selector": "#app",
-            "value": "Your training journey"
+            "value": "Your two-week course"
           }
         ],
         "timeoutMs": 15000
       },
       {
-        "name": "Day 1 single outline",
+        "name": "Day 1 opens directly to original script",
         "action": {
           "type": "click",
-          "selector": "[data-action=\"day:1\"]"
+          "selector": "[data-a=\"day:1\"]"
         },
         "assertions": [
           {
             "type": "exists",
-            "selector": ".day-outline"
+            "selector": "#card[data-id=\"L001\"]"
+          },
+          {
+            "type": "attributeEquals",
+            "selector": "#card",
+            "name": "data-face",
+            "value": "front"
           },
           {
             "type": "exists",
-            "selector": "[data-action=\"block:3\"]"
-          },
-          {
-            "type": "textContains",
-            "selector": "#app",
-            "value": "DAY 01 / 14"
+            "selector": "[data-a=\"kind:product\"]"
           }
         ],
         "timeoutMs": 15000
       },
       {
-        "name": "Introduction card",
-        "action": {
-          "type": "click",
-          "selector": "[data-action=\"block:0\"]"
-        },
-        "assertions": [
-          {
-            "type": "exists",
-            "selector": "#card[data-kind=\"script\"]"
-          },
-          {
-            "type": "textContains",
-            "selector": ".lesson-top",
-            "value": "Section 1 of 4"
-          }
-        ],
-        "timeoutMs": 15000
-      },
-      {
-        "name": "Keyboard practice flip",
+        "name": "Keyboard flips card",
         "action": {
           "type": "key",
           "selector": "#card",
@@ -127,7 +111,13 @@
         "assertions": [
           {
             "type": "attributeEquals",
-            "selector": "#back",
+            "selector": "#card",
+            "name": "data-face",
+            "value": "back"
+          },
+          {
+            "type": "attributeEquals",
+            "selector": ".reverse",
             "name": "aria-hidden",
             "value": "false"
           }
@@ -135,318 +125,216 @@
         "timeoutMs": 15000
       },
       {
-        "name": "Blank practice",
+        "name": "Blank concealment",
         "action": {
           "type": "click",
-          "selector": "[data-action=\"level:blank\"]"
+          "selector": "[data-a=\"level:blank\"]"
         },
         "assertions": [
           {
             "type": "exists",
-            "selector": "#card[data-face=\"back\"] #back .mask"
+            "selector": "#card .reverse .blank"
           },
           {
-            "type": "textContains",
-            "selector": "#back .mask",
-            "value": "Recall the complete passage aloud."
+            "type": "attributeEquals",
+            "selector": ".front",
+            "name": "aria-hidden",
+            "value": "true"
           }
         ],
         "timeoutMs": 15000
       },
       {
-        "name": "Tap to reveal",
+        "name": "Tap does not reveal",
         "action": {
           "type": "click",
           "selector": "#card"
         },
         "assertions": [
           {
-            "type": "exists",
-            "selector": "#back .revealed-note"
+            "type": "attributeEquals",
+            "selector": "#card",
+            "name": "data-face",
+            "value": "back"
           },
           {
-            "type": "textContains",
-            "selector": "#back .revealed-note",
-            "value": "assisted practice"
+            "type": "exists",
+            "selector": "#card .reverse .blank"
           }
         ],
         "timeoutMs": 15000
       },
       {
-        "name": "Difficulty resets answer",
+        "name": "Medium concealment",
         "action": {
           "type": "click",
-          "selector": "[data-action=\"level:medium\"]"
+          "selector": "[data-a=\"level:medium\"]"
         },
         "assertions": [
           {
             "type": "exists",
-            "selector": "#back .mask span"
-          },
-          {
-            "type": "exists",
-            "selector": "#back:not(:has(.revealed-note))"
+            "selector": "#card .reverse .mask"
           }
         ],
         "timeoutMs": 15000
       },
       {
-        "name": "Related material synchronizes assisted practice",
+        "name": "Flip to source",
         "action": {
-          "type": "click",
-          "selector": "[data-reference-group] > summary"
-        },
-        "assertions": [
-          {
-            "type": "exists",
-            "selector": "[data-reference-group][open] .reference-assisted"
-          },
-          {
-            "type": "exists",
-            "selector": "#back .revealed-note"
-          },
-          {
-            "type": "exists",
-            "selector": "[data-action=\"restart\"]"
-          },
-          {
-            "type": "textContains",
-            "selector": "#back .revealed-note",
-            "value": "assisted practice"
-          }
-        ],
-        "timeoutMs": 15000
-      },
-      {
-        "name": "Return to study",
-        "action": {
-          "type": "click",
-          "selector": "[data-action=\"flip\"]"
+          "type": "key",
+          "selector": "#card",
+          "key": "Enter"
         },
         "assertions": [
           {
             "type": "attributeEquals",
-            "selector": "#front",
-            "name": "aria-hidden",
-            "value": "false"
+            "selector": "#card",
+            "name": "data-face",
+            "value": "front"
           }
         ],
         "timeoutMs": 15000
       },
       {
-        "name": "Introduction rehearsal",
+        "name": "Next script passage, no rehearsal screen",
         "action": {
           "type": "click",
-          "selector": "[data-action=\"next\"]"
+          "selector": "[data-a=\"next\"]"
+        },
+        "assertions": [
+          {
+            "type": "attributeEquals",
+            "selector": "#card",
+            "name": "data-id",
+            "value": "L004"
+          }
+        ],
+        "timeoutMs": 15000
+      },
+      {
+        "name": "Paired product knowledge",
+        "action": {
+          "type": "click",
+          "selector": "[data-a=\"kind:product\"]"
         },
         "assertions": [
           {
             "type": "exists",
-            "selector": "[data-action=\"stageStart:0\"]"
+            "selector": "[data-product=\"K01\"]"
           },
           {
             "type": "textContains",
-            "selector": ".cardbody",
-            "value": "Start practice"
+            "selector": ".product",
+            "value": "Explain it to a customer"
           }
         ],
         "timeoutMs": 15000
       },
       {
-        "name": "Start single route",
+        "name": "Expand customer explanation",
         "action": {
           "type": "click",
-          "selector": "[data-action=\"stageStart:0\"]"
+          "selector": ".product > div > details:nth-of-type(1)>summary"
         },
         "assertions": [
           {
             "type": "exists",
-            "selector": "[data-action=\"stageReveal\"]"
+            "selector": ".product > div > details[open]"
           },
           {
             "type": "textContains",
-            "selector": ".cardbody",
-            "value": "Step 1 of 1"
-          }
-        ],
-        "timeoutMs": 15000
-      },
-      {
-        "name": "Reveal marks rehearsal assisted",
-        "action": {
-          "type": "click",
-          "selector": "[data-action=\"stageReveal\"]"
-        },
-        "assertions": [
-          {
-            "type": "textContains",
-            "selector": ".cardbody",
-            "value": "Assisted practice"
-          },
-          {
-            "type": "exists",
-            "selector": ".cardbody .source-section"
-          }
-        ],
-        "timeoutMs": 15000
-      },
-      {
-        "name": "Restart rehearsal",
-        "action": {
-          "type": "click",
-          "selector": "[data-action=\"stageRestart\"]"
-        },
-        "assertions": [
-          {
-            "type": "exists",
-            "selector": "[data-action=\"stageStart:0\"]"
-          }
-        ],
-        "timeoutMs": 15000
-      },
-      {
-        "name": "Return to Day 1",
-        "action": {
-          "type": "click",
-          "selector": "[data-action=\"dayplan\"]"
-        },
-        "assertions": [
-          {
-            "type": "exists",
-            "selector": ".day-outline"
-          }
-        ],
-        "timeoutMs": 15000
-      },
-      {
-        "name": "Discovery block",
-        "action": {
-          "type": "click",
-          "selector": "[data-action=\"block:2\"]"
-        },
-        "assertions": [
-          {
-            "type": "exists",
-            "selector": "#card"
-          },
-          {
-            "type": "textContains",
-            "selector": ".lesson-top",
-            "value": "Discovery / Needs Assessment"
-          }
-        ],
-        "timeoutMs": 15000
-      },
-      {
-        "name": "Open lesson selector",
-        "action": {
-          "type": "click",
-          "selector": ".lesson-selector > summary"
-        },
-        "assertions": [
-          {
-            "type": "exists",
-            "selector": "[data-action=\"item:8\"]"
-          }
-        ],
-        "timeoutMs": 15000
-      },
-      {
-        "name": "Discovery product topic",
-        "action": {
-          "type": "click",
-          "selector": "[data-action=\"item:8\"]"
-        },
-        "assertions": [
-          {
-            "type": "exists",
-            "selector": "#card[data-kind=\"product\"]"
-          },
-          {
-            "type": "exists",
-            "selector": "[data-action=\"tab:technical\"]"
-          }
-        ],
-        "timeoutMs": 15000
-      },
-      {
-        "name": "Practical product tab",
-        "action": {
-          "type": "click",
-          "selector": "[data-action=\"tab:practical\"]"
-        },
-        "assertions": [
-          {
-            "type": "textContains",
-            "selector": "#front",
+            "selector": ".product > div > details[open]",
             "value": "Customer benefit"
           }
         ],
         "timeoutMs": 15000
       },
       {
-        "name": "Product practice",
+        "name": "Expand technical material",
         "action": {
           "type": "click",
-          "selector": "[data-action=\"flip\"]"
+          "selector": ".product > div > details:nth-of-type(2)>summary"
+        },
+        "assertions": [
+          {
+            "type": "exists",
+            "selector": ".product > div > details:nth-of-type(2)[open]"
+          }
+        ],
+        "timeoutMs": 15000
+      },
+      {
+        "name": "Optional product review",
+        "action": {
+          "type": "click",
+          "selector": ".product > div > details:nth-of-type(3)>summary"
+        },
+        "assertions": [
+          {
+            "type": "exists",
+            "selector": ".quiz button"
+          }
+        ],
+        "timeoutMs": 15000
+      },
+      {
+        "name": "Product check",
+        "action": {
+          "type": "click",
+          "selector": ".quiz button:first-of-type"
+        },
+        "assertions": [
+          {
+            "type": "exists",
+            "selector": "#quiz-feedback:not([hidden])"
+          }
+        ],
+        "timeoutMs": 15000
+      },
+      {
+        "name": "Return to script retains position",
+        "action": {
+          "type": "click",
+          "selector": "[data-a=\"kind:script\"]"
         },
         "assertions": [
           {
             "type": "attributeEquals",
-            "selector": "#back",
-            "name": "aria-hidden",
-            "value": "false"
+            "selector": "#card",
+            "name": "data-id",
+            "value": "L004"
+          }
+        ],
+        "timeoutMs": 15000
+      },
+      {
+        "name": "Course overview",
+        "action": {
+          "type": "click",
+          "selector": "[data-a=\"course\"]"
+        },
+        "assertions": [
+          {
+            "type": "exists",
+            "selector": "[data-a=\"day:7\"]"
+          }
+        ],
+        "timeoutMs": 15000
+      },
+      {
+        "name": "Review reuses original cards",
+        "action": {
+          "type": "click",
+          "selector": "[data-a=\"day:7\"]"
+        },
+        "assertions": [
+          {
+            "type": "exists",
+            "selector": "#card[data-id]"
           },
           {
             "type": "exists",
-            "selector": "[data-action=\"recall\"]"
-          }
-        ],
-        "timeoutMs": 15000
-      },
-      {
-        "name": "Recall without help",
-        "action": {
-          "type": "click",
-          "selector": "[data-action=\"recall\"]"
-        },
-        "assertions": [
-          {
-            "type": "exists",
-            "selector": ".quiz"
-          },
-          {
-            "type": "exists",
-            "selector": "[data-action=\"answer:1\"]"
-          }
-        ],
-        "timeoutMs": 15000
-      },
-      {
-        "name": "Knowledge check",
-        "action": {
-          "type": "click",
-          "selector": "[data-action=\"answer:1\"]"
-        },
-        "assertions": [
-          {
-            "type": "textContains",
-            "selector": ".quiz",
-            "value": "Correct"
-          }
-        ],
-        "timeoutMs": 15000
-      },
-      {
-        "name": "Return to day plan",
-        "action": {
-          "type": "click",
-          "selector": "[data-action=\"dayplan\"]"
-        },
-        "assertions": [
-          {
-            "type": "exists",
-            "selector": ".day-outline"
+            "selector": "[data-a=\"kind:product\"]"
           }
         ],
         "timeoutMs": 15000
@@ -455,166 +343,78 @@
         "name": "All days",
         "action": {
           "type": "click",
-          "selector": "[data-action=\"course\"]"
+          "selector": "[data-a=\"course\"]"
         },
         "assertions": [
           {
             "type": "exists",
-            "selector": "[data-action=\"day:7\"]"
+            "selector": "[data-a=\"day:10\"]"
           }
         ],
         "timeoutMs": 15000
       },
       {
-        "name": "Day 7 review",
+        "name": "QWS stays after product demonstration",
         "action": {
           "type": "click",
-          "selector": "[data-action=\"day:7\"]"
+          "selector": "[data-a=\"day:10\"]"
         },
         "assertions": [
           {
-            "type": "textContains",
-            "selector": "#app",
-            "value": "Today's review"
+            "type": "attributeEquals",
+            "selector": "#card",
+            "name": "data-id",
+            "value": "Q01"
+          }
+        ],
+        "timeoutMs": 15000
+      },
+      {
+        "name": "Course overview again",
+        "action": {
+          "type": "click",
+          "selector": "[data-a=\"course\"]"
+        },
+        "assertions": [
+          {
+            "type": "exists",
+            "selector": "[data-a=\"day:14\"]"
+          }
+        ],
+        "timeoutMs": 15000
+      },
+      {
+        "name": "Final review uses same cards",
+        "action": {
+          "type": "click",
+          "selector": "[data-a=\"day:14\"]"
+        },
+        "assertions": [
+          {
+            "type": "exists",
+            "selector": "#card[data-id]"
           },
           {
             "type": "exists",
-            "selector": ".queue"
+            "selector": "[data-a=\"kind:product\"]"
           }
         ],
         "timeoutMs": 15000
       },
       {
-        "name": "All days from review",
+        "name": "Training home",
         "action": {
           "type": "click",
-          "selector": "[data-action=\"course\"]"
+          "selector": "#home"
         },
         "assertions": [
           {
             "type": "exists",
-            "selector": "[data-action=\"day:12\"]"
-          }
-        ],
-        "timeoutMs": 15000
-      },
-      {
-        "name": "Day 12 review",
-        "action": {
-          "type": "click",
-          "selector": "[data-action=\"day:12\"]"
-        },
-        "assertions": [
-          {
-            "type": "exists",
-            "selector": ".queue"
-          },
-          {
-            "type": "textContains",
-            "selector": "#app",
-            "value": "Today's review"
-          }
-        ],
-        "timeoutMs": 15000
-      },
-      {
-        "name": "All days from Day 12",
-        "action": {
-          "type": "click",
-          "selector": "[data-action=\"course\"]"
-        },
-        "assertions": [
-          {
-            "type": "exists",
-            "selector": "[data-action=\"day:13\"]"
-          }
-        ],
-        "timeoutMs": 15000
-      },
-      {
-        "name": "Final assessment",
-        "action": {
-          "type": "click",
-          "selector": "[data-action=\"day:13\"]"
-        },
-        "assertions": [
-          {
-            "type": "exists",
-            "selector": "[data-action=\"case:CASE-A\"]"
+            "selector": "[data-a=\"course\"]"
           },
           {
             "type": "exists",
-            "selector": "[data-action=\"case:CASE-D\"]"
-          },
-          {
-            "type": "textContains",
-            "selector": "#app",
-            "value": "Practice a sales appointment"
-          }
-        ],
-        "timeoutMs": 15000
-      },
-      {
-        "name": "Choose final scenario",
-        "action": {
-          "type": "click",
-          "selector": "[data-action=\"case:CASE-A\"]"
-        },
-        "assertions": [
-          {
-            "type": "exists",
-            "selector": "[data-action=\"caseReveal\"]"
-          },
-          {
-            "type": "exists",
-            "selector": ".cardbody"
-          }
-        ],
-        "timeoutMs": 15000
-      },
-      {
-        "name": "Scenario reveal",
-        "action": {
-          "type": "click",
-          "selector": "[data-action=\"caseReveal\"]"
-        },
-        "assertions": [
-          {
-            "type": "textContains",
-            "selector": ".cardbody",
-            "value": "Assisted practice"
-          }
-        ],
-        "timeoutMs": 15000
-      },
-      {
-        "name": "All days from final assessment",
-        "action": {
-          "type": "click",
-          "selector": "[data-action=\"course\"]"
-        },
-        "assertions": [
-          {
-            "type": "exists",
-            "selector": "[data-action=\"day:14\"]"
-          }
-        ],
-        "timeoutMs": 15000
-      },
-      {
-        "name": "Day 14 review and record",
-        "action": {
-          "type": "click",
-          "selector": "[data-action=\"day:14\"]"
-        },
-        "assertions": [
-          {
-            "type": "exists",
-            "selector": "[data-action=\"export\"]"
-          },
-          {
-            "type": "exists",
-            "selector": ".queue"
+            "selector": "[data-a=\"academy\"]"
           }
         ],
         "timeoutMs": 15000

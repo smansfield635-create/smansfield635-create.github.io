@@ -8,12 +8,16 @@
       "includes": [
         "Bath Remodeling 101 — Fourteen-day course",
         "Your training journey",
-        "hssNTNmC8Urz0QH5WnwnBhhPj51NxsQ3y9YmxXp2ThY="
+        "hDpFa0ASvMbe67YuZByVlwFndnkR/Wo2atuy8RcVlEk=",
+        "location.assign('/products/education/leaf-home-bath/academy.html')",
+        "location.replace('/products/education/leaf-home-bath/')",
+        "returnQueue=null;view='gateway';day=1;bi=0;ix=0;quizOrders.clear()"
       ],
       "excludes": [
         "DGB_DIRECT_DOCUMENT_ASSEMBLY_v1",
         "Loading training application…",
-        "document.write(html)"
+        "document.write(html)",
+        "window.open('https://diamondgatebridge.com/products/education/leaf-home-bath/','_blank','noopener')"
       ]
     }
   ],
@@ -102,6 +106,9 @@
         ],
         "timeoutMs": 15000
       }
+    ],
+    "ignoreConsoleErrorIncludes": [
+      "Loading the script 'https://static.cloudflareinsights.com/beacon.min.js/"
     ]
   }
 }

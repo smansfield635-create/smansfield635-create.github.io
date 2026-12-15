@@ -1,9 +1,9 @@
 {
   "schema": "DGB_PUBLIC_ANALYTICS_V1",
-  "generatedAt": "2026-12-15T20:29:39Z",
+  "generatedAt": "2026-12-15T21:28:20Z",
   "window30d": {
-    "start": "2026-11-15T20:29:39Z",
-    "end": "2026-12-15T20:29:39Z"
+    "start": "2026-11-15T21:28:20Z",
+    "end": "2026-12-15T21:28:20Z"
   },
   "daily": [
     {
@@ -32,15 +32,15 @@
     },
     {
       "date": "2026-11-22",
-      "pageLoads": 20
+      "pageLoads": 40
     },
     {
       "date": "2026-11-23",
-      "pageLoads": 0
+      "pageLoads": 40
     },
     {
       "date": "2026-11-24",
-      "pageLoads": 30
+      "pageLoads": 0
     },
     {
       "date": "2026-11-25",
@@ -88,11 +88,11 @@
     },
     {
       "date": "2026-12-06",
-      "pageLoads": 0
+      "pageLoads": 30
     },
     {
       "date": "2026-12-07",
-      "pageLoads": 17
+      "pageLoads": 6
     },
     {
       "date": "2026-12-08",
@@ -124,7 +124,7 @@
     },
     {
       "date": "2026-12-15",
-      "pageLoads": 35
+      "pageLoads": 36
     }
   ],
   "summary": {
@@ -167,8 +167,8 @@
   "topPages": [
     {
       "path": "/analytics/",
-      "pageLoads": 711,
-      "visits": 711
+      "pageLoads": 681,
+      "visits": 681
     },
     {
       "path": "/products/education/leaf-home-bath/",
@@ -187,8 +187,8 @@
     },
     {
       "path": "/",
-      "pageLoads": 55,
-      "visits": 55
+      "pageLoads": 45,
+      "visits": 45
     },
     {
       "path": "/explore/",
@@ -201,9 +201,9 @@
       "visits": 12
     },
     {
-      "path": "/laws/",
-      "pageLoads": 11,
-      "visits": 11
+      "path": "/governance-bridge/governance/",
+      "pageLoads": 10,
+      "visits": 10
     }
   ],
   "ownerMeasurement": {

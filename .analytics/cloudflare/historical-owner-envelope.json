@@ -1,9 +1,9 @@
 {
   "schema": "DGB_HISTORICAL_OWNER_ENVELOPE_V1",
-  "generatedAt": "2026-12-16T20:24:45Z",
+  "generatedAt": "2026-12-16T22:24:22Z",
   "window": {
-    "start": "2026-09-17T20:24:45Z",
-    "end": "2026-12-16T20:24:45Z"
+    "start": "2026-09-17T22:24:22Z",
+    "end": "2026-12-16T22:24:22Z"
   },
   "knownOwnerFootprint": {
     "country": "US",
@@ -17,11 +17,11 @@
   },
   "interpretation": "Upper bound only: traffic outside this intersection is definitely not from the three known owner devices; traffic inside remains owner-compatible, not owner-proven.",
   "candidate": {
-    "pageLoads": 1006,
+    "pageLoads": 1016,
     "visits": 396,
     "byDevice": {
       "tablet": {
-        "pageLoads": 1006,
+        "pageLoads": 1016,
         "visits": 396
       }
     },
@@ -42,16 +42,16 @@
         "pageLoads": 40,
         "visits": 30
       },
+      "/products/on-your-side-ai/": {
+        "pageLoads": 30,
+        "visits": 0
+      },
       "/products/": {
         "pageLoads": 30,
         "visits": 10
       },
       "/evidence/": {
         "pageLoads": 10,
-        "visits": 0
-      },
-      "/products/on-your-side-ai/": {
-        "pageLoads": 30,
         "visits": 0
       },
       "/products/archcoin/receivable/": {
@@ -71,7 +71,7 @@
         "visits": 0
       },
       "/showroom/globe/h-earth/": {
-        "pageLoads": 30,
+        "pageLoads": 40,
         "visits": 10
       },
       "/showroom/globe/audralia/": {
@@ -121,7 +121,7 @@
     },
     "byReferer": {
       "diamondgatebridge.com": {
-        "pageLoads": 610,
+        "pageLoads": 620,
         "visits": 0
       },
       "(none)": {

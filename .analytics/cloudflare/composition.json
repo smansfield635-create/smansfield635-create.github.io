@@ -1,16 +1,16 @@
 {
   "schema": "DGB_CLOUDFLARE_RUM_COMPOSITION_V2",
-  "generatedAt": "2026-12-16T04:26:00Z",
+  "generatedAt": "2026-12-16T05:25:16Z",
   "window": {
-    "start": "2026-11-16T04:26:00Z",
-    "end": "2026-12-16T04:26:00Z"
+    "start": "2026-11-16T05:25:16Z",
+    "end": "2026-12-16T05:25:16Z"
   },
   "dimensions": {
     "requestPath": [
       {
         "value": "/analytics/",
-        "pageLoads": 701,
-        "visits": 701
+        "pageLoads": 711,
+        "visits": 711
       },
       {
         "value": "/products/education/leaf-home-bath/",
@@ -188,8 +188,8 @@
     "countryName": [
       {
         "value": "US",
-        "pageLoads": 1061,
-        "visits": 1000
+        "pageLoads": 1080,
+        "visits": 1019
       },
       {
         "value": "CN",
@@ -225,8 +225,8 @@
     "deviceType": [
       {
         "value": "desktop",
-        "pageLoads": 1026,
-        "visits": 965
+        "pageLoads": 1036,
+        "visits": 975
       },
       {
         "value": "mobile",
@@ -242,8 +242,8 @@
     "userAgentBrowser": [
       {
         "value": "ChromeHeadless",
-        "pageLoads": 796,
-        "visits": 776
+        "pageLoads": 806,
+        "visits": 786
       },
       {
         "value": "Chrome",
@@ -284,8 +284,8 @@
     "userAgentOS": [
       {
         "value": "Linux",
-        "pageLoads": 813,
-        "visits": 793
+        "pageLoads": 863,
+        "visits": 843
       },
       {
         "value": "Windows",
@@ -316,13 +316,13 @@
     "bot": [
       {
         "value": "1",
-        "pageLoads": 766,
-        "visits": 746
+        "pageLoads": 806,
+        "visits": 786
       },
       {
         "value": "0",
-        "pageLoads": 319,
-        "visits": 276
+        "pageLoads": 329,
+        "visits": 286
       }
     ],
     "navigationType": [
@@ -345,8 +345,8 @@
     "deliveryType": [
       {
         "value": "unknown",
-        "pageLoads": 1071,
-        "visits": 1008
+        "pageLoads": 1131,
+        "visits": 1068
       },
       {
         "value": "cache",
@@ -357,15 +357,15 @@
     "requestHost": [
       {
         "value": "diamondgatebridge.com",
-        "pageLoads": 1115,
-        "visits": 1052
+        "pageLoads": 1135,
+        "visits": 1072
       }
     ],
     "siteTag": [
       {
         "value": "2599e14d0b404cc095e40d92300679b7",
-        "pageLoads": 1115,
-        "visits": 1052
+        "pageLoads": 1135,
+        "visits": 1072
       }
     ]
   }

@@ -1,9 +1,9 @@
 {
   "schema": "DGB_CLOUDFLARE_RUM_COMPOSITION_V2",
-  "generatedAt": "2026-12-16T00:43:43Z",
+  "generatedAt": "2026-12-16T01:24:52Z",
   "window": {
-    "start": "2026-11-16T00:43:43Z",
-    "end": "2026-12-16T00:43:43Z"
+    "start": "2026-11-16T01:24:52Z",
+    "end": "2026-12-16T01:24:52Z"
   },
   "dimensions": {
     "requestPath": [
@@ -156,8 +156,8 @@
     "refererHost": [
       {
         "value": "(none)",
-        "pageLoads": 1037,
-        "visits": 1037
+        "pageLoads": 1007,
+        "visits": 1007
       },
       {
         "value": "diamondgatebridge.com",
@@ -188,8 +188,8 @@
     "countryName": [
       {
         "value": "US",
-        "pageLoads": 1070,
-        "visits": 1009
+        "pageLoads": 1061,
+        "visits": 1000
       },
       {
         "value": "CN",
@@ -242,8 +242,8 @@
     "userAgentBrowser": [
       {
         "value": "ChromeHeadless",
-        "pageLoads": 796,
-        "visits": 776
+        "pageLoads": 806,
+        "visits": 786
       },
       {
         "value": "Chrome",
@@ -284,8 +284,8 @@
     "userAgentOS": [
       {
         "value": "Linux",
-        "pageLoads": 853,
-        "visits": 833
+        "pageLoads": 873,
+        "visits": 853
       },
       {
         "value": "Windows",
@@ -321,15 +321,15 @@
       },
       {
         "value": "0",
-        "pageLoads": 329,
-        "visits": 286
+        "pageLoads": 319,
+        "visits": 276
       }
     ],
     "navigationType": [
       {
         "value": "navigate",
-        "pageLoads": 1080,
-        "visits": 1057
+        "pageLoads": 1040,
+        "visits": 1017
       },
       {
         "value": "routing-apis",
@@ -345,8 +345,8 @@
     "deliveryType": [
       {
         "value": "unknown",
-        "pageLoads": 1121,
-        "visits": 1058
+        "pageLoads": 1141,
+        "visits": 1078
       },
       {
         "value": "cache",
@@ -357,15 +357,15 @@
     "requestHost": [
       {
         "value": "diamondgatebridge.com",
-        "pageLoads": 1125,
-        "visits": 1062
+        "pageLoads": 1145,
+        "visits": 1092
       }
     ],
     "siteTag": [
       {
         "value": "2599e14d0b404cc095e40d92300679b7",
-        "pageLoads": 1125,
-        "visits": 1062
+        "pageLoads": 1135,
+        "visits": 1072
       }
     ]
   }

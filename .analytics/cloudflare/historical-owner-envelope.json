@@ -1,9 +1,9 @@
 {
   "schema": "DGB_HISTORICAL_OWNER_ENVELOPE_V1",
-  "generatedAt": "2026-12-15T23:27:49Z",
+  "generatedAt": "2026-12-16T00:43:43Z",
   "window": {
-    "start": "2026-09-16T23:27:49Z",
-    "end": "2026-12-15T23:27:49Z"
+    "start": "2026-09-17T00:43:43Z",
+    "end": "2026-12-16T00:43:43Z"
   },
   "knownOwnerFootprint": {
     "country": "US",
@@ -17,12 +17,12 @@
   },
   "interpretation": "Upper bound only: traffic outside this intersection is definitely not from the three known owner devices; traffic inside remains owner-compatible, not owner-proven.",
   "candidate": {
-    "pageLoads": 1096,
-    "visits": 436,
+    "pageLoads": 1086,
+    "visits": 426,
     "byDevice": {
       "tablet": {
-        "pageLoads": 1096,
-        "visits": 436
+        "pageLoads": 1086,
+        "visits": 426
       }
     },
     "byPath": {
@@ -31,8 +31,8 @@
         "visits": 10
       },
       "/": {
-        "pageLoads": 130,
-        "visits": 120
+        "pageLoads": 120,
+        "visits": 110
       },
       "/about/": {
         "pageLoads": 10,
@@ -129,8 +129,8 @@
         "visits": 0
       },
       "www.google.com": {
-        "pageLoads": 100,
-        "visits": 100
+        "pageLoads": 90,
+        "visits": 90
       },
       "(none)": {
         "pageLoads": 336,

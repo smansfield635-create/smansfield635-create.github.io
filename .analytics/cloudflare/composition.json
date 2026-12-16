@@ -1,9 +1,9 @@
 {
   "schema": "DGB_CLOUDFLARE_RUM_COMPOSITION_V2",
-  "generatedAt": "2026-12-16T17:23:43Z",
+  "generatedAt": "2026-12-16T18:24:35Z",
   "window": {
-    "start": "2026-11-16T17:23:43Z",
-    "end": "2026-12-16T17:23:43Z"
+    "start": "2026-11-16T18:24:35Z",
+    "end": "2026-12-16T18:24:35Z"
   },
   "dimensions": {
     "requestPath": [
@@ -24,8 +24,8 @@
       },
       {
         "value": "/showroom/globe/h-earth/",
-        "pageLoads": 61,
-        "visits": 21
+        "pageLoads": 71,
+        "visits": 41
       },
       {
         "value": "/",
@@ -48,12 +48,12 @@
         "visits": 11
       },
       {
-        "value": "/research/industry-context/",
+        "value": "/governance-bridge/governance/",
         "pageLoads": 10,
         "visits": 10
       },
       {
-        "value": "/governance-bridge/governance/",
+        "value": "/research/industry-context/",
         "pageLoads": 10,
         "visits": 10
       },
@@ -338,12 +338,12 @@
     "navigationType": [
       {
         "value": "navigate",
-        "pageLoads": 1082,
-        "visits": 1059
+        "pageLoads": 1092,
+        "visits": 1069
       },
       {
         "value": "routing-apis",
-        "pageLoads": 30,
+        "pageLoads": 40,
         "visits": 0
       },
       {
@@ -355,8 +355,8 @@
     "deliveryType": [
       {
         "value": "unknown",
-        "pageLoads": 1113,
-        "visits": 1050
+        "pageLoads": 1133,
+        "visits": 1070
       },
       {
         "value": "cache",

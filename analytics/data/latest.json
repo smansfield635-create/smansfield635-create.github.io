@@ -1,9 +1,9 @@
 {
   "schema": "DGB_PUBLIC_ANALYTICS_V1",
-  "generatedAt": "2026-12-16T10:25:21Z",
+  "generatedAt": "2026-12-16T11:24:18Z",
   "window30d": {
-    "start": "2026-11-16T10:25:21Z",
-    "end": "2026-12-16T10:25:21Z"
+    "start": "2026-11-16T11:24:18Z",
+    "end": "2026-12-16T11:24:18Z"
   },
   "daily": [
     {
@@ -28,11 +28,11 @@
     },
     {
       "date": "2026-11-22",
-      "pageLoads": 60
+      "pageLoads": 40
     },
     {
       "date": "2026-11-23",
-      "pageLoads": 40
+      "pageLoads": 30
     },
     {
       "date": "2026-11-24",
@@ -92,7 +92,7 @@
     },
     {
       "date": "2026-12-08",
-      "pageLoads": 36
+      "pageLoads": 35
     },
     {
       "date": "2026-12-09",
@@ -124,13 +124,13 @@
     },
     {
       "date": "2026-12-16",
-      "pageLoads": 12
+      "pageLoads": 13
     }
   ],
   "summary": {
-    "pageLoads": 1157,
-    "botPageLoads": 816,
-    "nonBotPageLoads": 341
+    "pageLoads": 1137,
+    "botPageLoads": 806,
+    "nonBotPageLoads": 331
   },
   "referrers": [
     {
@@ -167,8 +167,8 @@
   "topPages": [
     {
       "path": "/analytics/",
-      "pageLoads": 741,
-      "visits": 741
+      "pageLoads": 711,
+      "visits": 711
     },
     {
       "path": "/products/education/leaf-home-bath/",
@@ -191,14 +191,14 @@
       "visits": 56
     },
     {
-      "path": "/nine-summits/universe/",
-      "pageLoads": 22,
-      "visits": 22
-    },
-    {
       "path": "/explore/",
       "pageLoads": 21,
       "visits": 21
+    },
+    {
+      "path": "/nine-summits/universe/",
+      "pageLoads": 12,
+      "visits": 12
     },
     {
       "path": "/laws/",

@@ -1,16 +1,16 @@
 {
   "schema": "DGB_CLOUDFLARE_RUM_COMPOSITION_V2",
-  "generatedAt": "2026-12-16T10:25:21Z",
+  "generatedAt": "2026-12-16T11:24:18Z",
   "window": {
-    "start": "2026-11-16T10:25:21Z",
-    "end": "2026-12-16T10:25:21Z"
+    "start": "2026-11-16T11:24:18Z",
+    "end": "2026-12-16T11:24:18Z"
   },
   "dimensions": {
     "requestPath": [
       {
         "value": "/analytics/",
-        "pageLoads": 741,
-        "visits": 741
+        "pageLoads": 711,
+        "visits": 711
       },
       {
         "value": "/products/education/leaf-home-bath/",
@@ -33,14 +33,14 @@
         "visits": 56
       },
       {
-        "value": "/nine-summits/universe/",
-        "pageLoads": 22,
-        "visits": 22
-      },
-      {
         "value": "/explore/",
         "pageLoads": 21,
         "visits": 21
+      },
+      {
+        "value": "/nine-summits/universe/",
+        "pageLoads": 12,
+        "visits": 12
       },
       {
         "value": "/laws/",
@@ -83,14 +83,14 @@
         "visits": 2
       },
       {
-        "value": "/door/canonical-object.html",
-        "pageLoads": 2,
-        "visits": 0
-      },
-      {
         "value": "/evidence/",
         "pageLoads": 2,
         "visits": 2
+      },
+      {
+        "value": "/door/canonical-object.html",
+        "pageLoads": 2,
+        "visits": 0
       },
       {
         "value": "/products/archcoin/",
@@ -193,8 +193,8 @@
     "countryName": [
       {
         "value": "US",
-        "pageLoads": 1062,
-        "visits": 1001
+        "pageLoads": 1081,
+        "visits": 1020
       },
       {
         "value": "CN",
@@ -230,13 +230,13 @@
     "deviceType": [
       {
         "value": "desktop",
-        "pageLoads": 977,
-        "visits": 916
+        "pageLoads": 1037,
+        "visits": 976
       },
       {
         "value": "mobile",
-        "pageLoads": 120,
-        "visits": 120
+        "pageLoads": 90,
+        "visits": 90
       },
       {
         "value": "tablet",
@@ -247,17 +247,17 @@
     "userAgentBrowser": [
       {
         "value": "ChromeHeadless",
-        "pageLoads": 706,
-        "visits": 686
+        "pageLoads": 806,
+        "visits": 786
       },
       {
         "value": "Chrome",
-        "pageLoads": 174,
-        "visits": 164
+        "pageLoads": 144,
+        "visits": 134
       },
       {
         "value": "Edge",
-        "pageLoads": 66,
+        "pageLoads": 76,
         "visits": 46
       },
       {
@@ -294,13 +294,18 @@
     "userAgentOS": [
       {
         "value": "Linux",
-        "pageLoads": 813,
-        "visits": 803
+        "pageLoads": 863,
+        "visits": 843
       },
       {
         "value": "Windows",
-        "pageLoads": 159,
-        "visits": 119
+        "pageLoads": 169,
+        "visits": 129
+      },
+      {
+        "value": "iOS",
+        "pageLoads": 46,
+        "visits": 46
       },
       {
         "value": "Android",
@@ -308,14 +313,9 @@
         "visits": 37
       },
       {
-        "value": "iOS",
-        "pageLoads": 16,
-        "visits": 16
-      },
-      {
         "value": "Unknown",
-        "pageLoads": 8,
-        "visits": 5
+        "pageLoads": 18,
+        "visits": 15
       },
       {
         "value": "MacOSX",
@@ -326,13 +326,13 @@
     "bot": [
       {
         "value": "1",
-        "pageLoads": 816,
-        "visits": 796
+        "pageLoads": 806,
+        "visits": 786
       },
       {
         "value": "0",
-        "pageLoads": 341,
-        "visits": 298
+        "pageLoads": 331,
+        "visits": 288
       }
     ],
     "navigationType": [
@@ -355,8 +355,8 @@
     "deliveryType": [
       {
         "value": "unknown",
-        "pageLoads": 1143,
-        "visits": 1090
+        "pageLoads": 1133,
+        "visits": 1070
       },
       {
         "value": "cache",
@@ -367,15 +367,15 @@
     "requestHost": [
       {
         "value": "diamondgatebridge.com",
-        "pageLoads": 1107,
-        "visits": 1044
+        "pageLoads": 1137,
+        "visits": 1074
       }
     ],
     "siteTag": [
       {
         "value": "2599e14d0b404cc095e40d92300679b7",
-        "pageLoads": 1088,
-        "visits": 1025
+        "pageLoads": 1137,
+        "visits": 1074
       }
     ]
   }

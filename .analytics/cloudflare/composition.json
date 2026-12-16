@@ -1,9 +1,9 @@
 {
   "schema": "DGB_CLOUDFLARE_RUM_COMPOSITION_V2",
-  "generatedAt": "2026-12-16T14:24:58Z",
+  "generatedAt": "2026-12-16T15:23:45Z",
   "window": {
-    "start": "2026-11-16T14:24:58Z",
-    "end": "2026-12-16T14:24:58Z"
+    "start": "2026-11-16T15:23:45Z",
+    "end": "2026-12-16T15:23:45Z"
   },
   "dimensions": {
     "requestPath": [
@@ -113,6 +113,11 @@
         "visits": 1
       },
       {
+        "value": "/products/five-flags/",
+        "pageLoads": 1,
+        "visits": 1
+      },
+      {
         "value": "/campaigns/rob/",
         "pageLoads": 1,
         "visits": 1
@@ -129,11 +134,6 @@
       },
       {
         "value": "/products/education/leaf-home-bath/academy.html",
-        "pageLoads": 1,
-        "visits": 1
-      },
-      {
-        "value": "/products/five-flags/",
         "pageLoads": 1,
         "visits": 1
       },

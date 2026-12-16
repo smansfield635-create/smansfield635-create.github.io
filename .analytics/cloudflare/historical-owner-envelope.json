@@ -1,9 +1,9 @@
 {
   "schema": "DGB_HISTORICAL_OWNER_ENVELOPE_V1",
-  "generatedAt": "2026-12-16T15:23:45Z",
+  "generatedAt": "2026-12-16T16:26:30Z",
   "window": {
-    "start": "2026-09-17T15:23:45Z",
-    "end": "2026-12-16T15:23:45Z"
+    "start": "2026-09-17T16:26:30Z",
+    "end": "2026-12-16T16:26:30Z"
   },
   "knownOwnerFootprint": {
     "country": "US",
@@ -17,20 +17,24 @@
   },
   "interpretation": "Upper bound only: traffic outside this intersection is definitely not from the three known owner devices; traffic inside remains owner-compatible, not owner-proven.",
   "candidate": {
-    "pageLoads": 1036,
+    "pageLoads": 1026,
     "visits": 396,
     "byDevice": {
       "tablet": {
-        "pageLoads": 1036,
+        "pageLoads": 1026,
         "visits": 396
       }
     },
     "byPath": {
       "/campaigns/consider-the-energy/": {
-        "pageLoads": 90,
+        "pageLoads": 80,
         "visits": 10
       },
       "/about/": {
+        "pageLoads": 10,
+        "visits": 0
+      },
+      "/campaigns/rob/": {
         "pageLoads": 10,
         "visits": 0
       },
@@ -38,16 +42,12 @@
         "pageLoads": 40,
         "visits": 30
       },
-      "/campaigns/rob/": {
-        "pageLoads": 10,
+      "/products/on-your-side-ai/": {
+        "pageLoads": 30,
         "visits": 0
       },
       "/showroom/globe/h-earth/awards/": {
         "pageLoads": 10,
-        "visits": 0
-      },
-      "/products/on-your-side-ai/": {
-        "pageLoads": 30,
         "visits": 0
       },
       "/": {
@@ -125,7 +125,7 @@
     },
     "byReferer": {
       "diamondgatebridge.com": {
-        "pageLoads": 640,
+        "pageLoads": 630,
         "visits": 0
       },
       "(none)": {

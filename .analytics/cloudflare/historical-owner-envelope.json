@@ -1,9 +1,9 @@
 {
   "schema": "DGB_HISTORICAL_OWNER_ENVELOPE_V1",
-  "generatedAt": "2026-12-16T16:26:30Z",
+  "generatedAt": "2026-12-16T17:23:43Z",
   "window": {
-    "start": "2026-09-17T16:26:30Z",
-    "end": "2026-12-16T16:26:30Z"
+    "start": "2026-09-17T17:23:43Z",
+    "end": "2026-12-16T17:23:43Z"
   },
   "knownOwnerFootprint": {
     "country": "US",
@@ -38,16 +38,16 @@
         "pageLoads": 10,
         "visits": 0
       },
+      "/showroom/globe/h-earth/awards/": {
+        "pageLoads": 10,
+        "visits": 0
+      },
       "/products/on-your-side-ai/native-chat/": {
         "pageLoads": 40,
         "visits": 30
       },
       "/products/on-your-side-ai/": {
         "pageLoads": 30,
-        "visits": 0
-      },
-      "/showroom/globe/h-earth/awards/": {
-        "pageLoads": 10,
         "visits": 0
       },
       "/": {
@@ -62,7 +62,15 @@
         "pageLoads": 50,
         "visits": 0
       },
+      "/products/archcoin/contract/": {
+        "pageLoads": 40,
+        "visits": 0
+      },
       "/evidence/": {
+        "pageLoads": 10,
+        "visits": 0
+      },
+      "/products/archcoin/allocation/": {
         "pageLoads": 10,
         "visits": 0
       },
@@ -77,14 +85,6 @@
       "/products/education/": {
         "pageLoads": 260,
         "visits": 70
-      },
-      "/products/archcoin/contract/": {
-        "pageLoads": 40,
-        "visits": 0
-      },
-      "/products/archcoin/allocation/": {
-        "pageLoads": 10,
-        "visits": 0
       },
       "/analytics-owner-device/": {
         "pageLoads": 30,

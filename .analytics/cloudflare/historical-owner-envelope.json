@@ -1,9 +1,9 @@
 {
   "schema": "DGB_HISTORICAL_OWNER_ENVELOPE_V1",
-  "generatedAt": "2026-12-16T06:31:29Z",
+  "generatedAt": "2026-12-16T07:24:51Z",
   "window": {
-    "start": "2026-09-17T06:31:29Z",
-    "end": "2026-12-16T06:31:29Z"
+    "start": "2026-09-17T07:24:51Z",
+    "end": "2026-12-16T07:24:51Z"
   },
   "knownOwnerFootprint": {
     "country": "US",
@@ -34,13 +34,13 @@
         "pageLoads": 10,
         "visits": 0
       },
-      "/campaigns/rob/": {
-        "pageLoads": 10,
-        "visits": 0
-      },
       "/products/on-your-side-ai/native-chat/": {
         "pageLoads": 40,
         "visits": 30
+      },
+      "/campaigns/rob/": {
+        "pageLoads": 10,
+        "visits": 0
       },
       "/showroom/globe/h-earth/awards/": {
         "pageLoads": 10,

@@ -1,9 +1,9 @@
 {
   "schema": "DGB_CLOUDFLARE_RUM_COMPOSITION_V2",
-  "generatedAt": "2026-12-16T06:31:29Z",
+  "generatedAt": "2026-12-16T07:24:51Z",
   "window": {
-    "start": "2026-11-16T06:31:29Z",
-    "end": "2026-12-16T06:31:29Z"
+    "start": "2026-11-16T07:24:51Z",
+    "end": "2026-12-16T07:24:51Z"
   },
   "dimensions": {
     "requestPath": [
@@ -151,13 +151,18 @@
         "value": "/showroom/h-earth",
         "pageLoads": 1,
         "visits": 1
+      },
+      {
+        "value": "/campaigns/consider-the-energy/secret-of-life-edition/",
+        "pageLoads": 1,
+        "visits": 1
       }
     ],
     "refererHost": [
       {
         "value": "(none)",
-        "pageLoads": 1048,
-        "visits": 1048
+        "pageLoads": 1049,
+        "visits": 1049
       },
       {
         "value": "diamondgatebridge.com",
@@ -193,8 +198,8 @@
       },
       {
         "value": "CN",
-        "pageLoads": 41,
-        "visits": 39
+        "pageLoads": 42,
+        "visits": 40
       },
       {
         "value": "CA",
@@ -225,8 +230,8 @@
     "deviceType": [
       {
         "value": "desktop",
-        "pageLoads": 1036,
-        "visits": 975
+        "pageLoads": 1037,
+        "visits": 976
       },
       {
         "value": "mobile",
@@ -247,8 +252,8 @@
       },
       {
         "value": "Chrome",
-        "pageLoads": 143,
-        "visits": 133
+        "pageLoads": 144,
+        "visits": 134
       },
       {
         "value": "Edge",
@@ -294,8 +299,8 @@
       },
       {
         "value": "Windows",
-        "pageLoads": 168,
-        "visits": 128
+        "pageLoads": 169,
+        "visits": 129
       },
       {
         "value": "iOS",
@@ -326,15 +331,15 @@
       },
       {
         "value": "0",
-        "pageLoads": 330,
-        "visits": 287
+        "pageLoads": 331,
+        "visits": 288
       }
     ],
     "navigationType": [
       {
         "value": "navigate",
-        "pageLoads": 1091,
-        "visits": 1068
+        "pageLoads": 1092,
+        "visits": 1069
       },
       {
         "value": "routing-apis",
@@ -350,8 +355,8 @@
     "deliveryType": [
       {
         "value": "unknown",
-        "pageLoads": 1132,
-        "visits": 1069
+        "pageLoads": 1133,
+        "visits": 1070
       },
       {
         "value": "cache",
@@ -362,15 +367,15 @@
     "requestHost": [
       {
         "value": "diamondgatebridge.com",
-        "pageLoads": 1136,
-        "visits": 1073
+        "pageLoads": 1137,
+        "visits": 1074
       }
     ],
     "siteTag": [
       {
         "value": "2599e14d0b404cc095e40d92300679b7",
-        "pageLoads": 1136,
-        "visits": 1073
+        "pageLoads": 1137,
+        "visits": 1074
       }
     ]
   }

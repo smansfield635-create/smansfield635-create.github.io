@@ -1,9 +1,9 @@
 {
   "schema": "DGB_HISTORICAL_OWNER_ENVELOPE_V1",
-  "generatedAt": "2026-12-16T19:24:28Z",
+  "generatedAt": "2026-12-16T20:24:45Z",
   "window": {
-    "start": "2026-09-17T19:24:28Z",
-    "end": "2026-12-16T19:24:28Z"
+    "start": "2026-09-17T20:24:45Z",
+    "end": "2026-12-16T20:24:45Z"
   },
   "knownOwnerFootprint": {
     "country": "US",
@@ -17,21 +17,25 @@
   },
   "interpretation": "Upper bound only: traffic outside this intersection is definitely not from the three known owner devices; traffic inside remains owner-compatible, not owner-proven.",
   "candidate": {
-    "pageLoads": 1146,
-    "visits": 386,
+    "pageLoads": 1006,
+    "visits": 396,
     "byDevice": {
       "tablet": {
-        "pageLoads": 1146,
-        "visits": 386
+        "pageLoads": 1006,
+        "visits": 396
       }
     },
     "byPath": {
+      "/campaigns/consider-the-energy/": {
+        "pageLoads": 80,
+        "visits": 10
+      },
       "/campaigns/rob/": {
-        "pageLoads": 100,
+        "pageLoads": 10,
         "visits": 0
       },
-      "/campaigns/consider-the-energy/": {
-        "pageLoads": 130,
+      "/showroom/globe/h-earth/awards/": {
+        "pageLoads": 10,
         "visits": 0
       },
       "/products/on-your-side-ai/native-chat/": {
@@ -41,6 +45,10 @@
       "/products/": {
         "pageLoads": 30,
         "visits": 10
+      },
+      "/evidence/": {
+        "pageLoads": 10,
+        "visits": 0
       },
       "/products/on-your-side-ai/": {
         "pageLoads": 30,
@@ -58,16 +66,12 @@
         "pageLoads": 90,
         "visits": 80
       },
-      "/evidence/": {
-        "pageLoads": 10,
-        "visits": 0
-      },
       "/products/archcoin/allocation/": {
         "pageLoads": 10,
         "visits": 0
       },
       "/showroom/globe/h-earth/": {
-        "pageLoads": 40,
+        "pageLoads": 30,
         "visits": 10
       },
       "/showroom/globe/audralia/": {
@@ -117,12 +121,12 @@
     },
     "byReferer": {
       "diamondgatebridge.com": {
-        "pageLoads": 760,
+        "pageLoads": 610,
         "visits": 0
       },
       "(none)": {
-        "pageLoads": 316,
-        "visits": 316
+        "pageLoads": 326,
+        "visits": 326
       },
       "www.google.com": {
         "pageLoads": 70,

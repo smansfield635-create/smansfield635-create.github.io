@@ -1,16 +1,16 @@
 {
   "schema": "DGB_CLOUDFLARE_RUM_COMPOSITION_V2",
-  "generatedAt": "2026-12-16T19:24:28Z",
+  "generatedAt": "2026-12-16T20:24:45Z",
   "window": {
-    "start": "2026-11-16T19:24:28Z",
-    "end": "2026-12-16T19:24:28Z"
+    "start": "2026-11-16T20:24:45Z",
+    "end": "2026-12-16T20:24:45Z"
   },
   "dimensions": {
     "requestPath": [
       {
         "value": "/analytics/",
-        "pageLoads": 711,
-        "visits": 711
+        "pageLoads": 661,
+        "visits": 661
       },
       {
         "value": "/products/education/leaf-home-bath/",
@@ -19,7 +19,7 @@
       },
       {
         "value": "/nine-summits/generosity-harvest/",
-        "pageLoads": 90,
+        "pageLoads": 80,
         "visits": 70
       },
       {
@@ -29,18 +29,18 @@
       },
       {
         "value": "/",
-        "pageLoads": 57,
-        "visits": 57
+        "pageLoads": 47,
+        "visits": 47
+      },
+      {
+        "value": "/nine-summits/universe/",
+        "pageLoads": 22,
+        "visits": 22
       },
       {
         "value": "/explore/",
         "pageLoads": 21,
         "visits": 21
-      },
-      {
-        "value": "/nine-summits/universe/",
-        "pageLoads": 12,
-        "visits": 12
       },
       {
         "value": "/laws/",
@@ -133,6 +133,11 @@
         "visits": 1
       },
       {
+        "value": "/products/education/",
+        "pageLoads": 1,
+        "visits": 1
+      },
+      {
         "value": "/campaigns/consider-the-energy/jen-leney/",
         "pageLoads": 1,
         "visits": 1
@@ -148,11 +153,6 @@
         "visits": 1
       },
       {
-        "value": "/products/education/",
-        "pageLoads": 1,
-        "visits": 1
-      },
-      {
         "value": "/campaigns/consider-the-energy/secret-of-life-edition/",
         "pageLoads": 1,
         "visits": 1
@@ -161,8 +161,8 @@
     "refererHost": [
       {
         "value": "(none)",
-        "pageLoads": 1050,
-        "visits": 1050
+        "pageLoads": 1040,
+        "visits": 1040
       },
       {
         "value": "diamondgatebridge.com",
@@ -171,8 +171,8 @@
       },
       {
         "value": "bing.com",
-        "pageLoads": 20,
-        "visits": 20
+        "pageLoads": 30,
+        "visits": 30
       },
       {
         "value": "www.google.com",
@@ -193,13 +193,13 @@
     "countryName": [
       {
         "value": "US",
-        "pageLoads": 1081,
-        "visits": 1020
+        "pageLoads": 1011,
+        "visits": 960
       },
       {
         "value": "CN",
-        "pageLoads": 42,
-        "visits": 40
+        "pageLoads": 22,
+        "visits": 20
       },
       {
         "value": "CA",
@@ -252,8 +252,8 @@
     "userAgentBrowser": [
       {
         "value": "ChromeHeadless",
-        "pageLoads": 806,
-        "visits": 786
+        "pageLoads": 786,
+        "visits": 756
       },
       {
         "value": "Chrome",
@@ -299,13 +299,13 @@
     "userAgentOS": [
       {
         "value": "Linux",
-        "pageLoads": 863,
-        "visits": 843
+        "pageLoads": 903,
+        "visits": 883
       },
       {
         "value": "Windows",
-        "pageLoads": 169,
-        "visits": 129
+        "pageLoads": 179,
+        "visits": 149
       },
       {
         "value": "iOS",
@@ -331,20 +331,20 @@
     "bot": [
       {
         "value": "1",
-        "pageLoads": 806,
-        "visits": 786
+        "pageLoads": 835,
+        "visits": 815
       },
       {
         "value": "0",
-        "pageLoads": 332,
-        "visits": 289
+        "pageLoads": 343,
+        "visits": 310
       }
     ],
     "navigationType": [
       {
         "value": "navigate",
-        "pageLoads": 1093,
-        "visits": 1070
+        "pageLoads": 1094,
+        "visits": 1071
       },
       {
         "value": "routing-apis",
@@ -360,8 +360,8 @@
     "deliveryType": [
       {
         "value": "unknown",
-        "pageLoads": 1134,
-        "visits": 1071
+        "pageLoads": 1024,
+        "visits": 951
       },
       {
         "value": "cache",
@@ -379,7 +379,7 @@
     "siteTag": [
       {
         "value": "2599e14d0b404cc095e40d92300679b7",
-        "pageLoads": 1138,
+        "pageLoads": 1128,
         "visits": 1075
       }
     ]

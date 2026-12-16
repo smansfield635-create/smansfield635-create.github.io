@@ -1,9 +1,9 @@
 {
   "schema": "DGB_HISTORICAL_OWNER_ENVELOPE_V1",
-  "generatedAt": "2026-12-16T03:25:26Z",
+  "generatedAt": "2026-12-16T04:26:00Z",
   "window": {
-    "start": "2026-09-17T03:25:26Z",
-    "end": "2026-12-16T03:25:26Z"
+    "start": "2026-09-17T04:26:00Z",
+    "end": "2026-12-16T04:26:00Z"
   },
   "knownOwnerFootprint": {
     "country": "US",
@@ -17,22 +17,18 @@
   },
   "interpretation": "Upper bound only: traffic outside this intersection is definitely not from the three known owner devices; traffic inside remains owner-compatible, not owner-proven.",
   "candidate": {
-    "pageLoads": 1076,
-    "visits": 426,
+    "pageLoads": 1046,
+    "visits": 396,
     "byDevice": {
       "tablet": {
-        "pageLoads": 1076,
-        "visits": 426
+        "pageLoads": 1046,
+        "visits": 396
       }
     },
     "byPath": {
       "/campaigns/consider-the-energy/": {
         "pageLoads": 100,
         "visits": 10
-      },
-      "/": {
-        "pageLoads": 120,
-        "visits": 110
       },
       "/about/": {
         "pageLoads": 10,
@@ -54,6 +50,10 @@
         "pageLoads": 30,
         "visits": 0
       },
+      "/": {
+        "pageLoads": 90,
+        "visits": 80
+      },
       "/products/": {
         "pageLoads": 30,
         "visits": 10
@@ -61,6 +61,10 @@
       "/evidence/": {
         "pageLoads": 10,
         "visits": 0
+      },
+      "/showroom/globe/h-earth/": {
+        "pageLoads": 40,
+        "visits": 10
       },
       "/showroom/globe/audralia/": {
         "pageLoads": 30,
@@ -81,10 +85,6 @@
       "/products/archcoin/allocation/": {
         "pageLoads": 10,
         "visits": 0
-      },
-      "/showroom/globe/h-earth/": {
-        "pageLoads": 40,
-        "visits": 10
       },
       "/analytics-owner-device/": {
         "pageLoads": 30,
@@ -128,13 +128,13 @@
         "pageLoads": 650,
         "visits": 0
       },
-      "www.google.com": {
-        "pageLoads": 90,
-        "visits": 90
-      },
       "(none)": {
-        "pageLoads": 336,
-        "visits": 336
+        "pageLoads": 326,
+        "visits": 326
+      },
+      "www.google.com": {
+        "pageLoads": 70,
+        "visits": 70
       }
     }
   }

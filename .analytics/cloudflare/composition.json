@@ -1,9 +1,9 @@
 {
   "schema": "DGB_CLOUDFLARE_RUM_COMPOSITION_V2",
-  "generatedAt": "2026-12-16T22:24:22Z",
+  "generatedAt": "2026-12-16T23:23:29Z",
   "window": {
-    "start": "2026-11-16T22:24:22Z",
-    "end": "2026-12-16T22:24:22Z"
+    "start": "2026-11-16T23:23:29Z",
+    "end": "2026-12-16T23:23:29Z"
   },
   "dimensions": {
     "requestPath": [
@@ -14,8 +14,8 @@
       },
       {
         "value": "/products/education/leaf-home-bath/",
-        "pageLoads": 101,
-        "visits": 101
+        "pageLoads": 100,
+        "visits": 100
       },
       {
         "value": "/nine-summits/generosity-harvest/",
@@ -48,12 +48,12 @@
         "visits": 11
       },
       {
-        "value": "/governance-bridge/governance/",
+        "value": "/research/industry-context/",
         "pageLoads": 10,
         "visits": 10
       },
       {
-        "value": "/research/industry-context/",
+        "value": "/governance-bridge/governance/",
         "pageLoads": 10,
         "visits": 10
       },
@@ -156,6 +156,11 @@
         "value": "/showroom/h-earth",
         "pageLoads": 1,
         "visits": 1
+      },
+      {
+        "value": "/door/",
+        "pageLoads": 1,
+        "visits": 1
       }
     ],
     "refererHost": [
@@ -235,13 +240,13 @@
     "deviceType": [
       {
         "value": "desktop",
-        "pageLoads": 1036,
-        "visits": 975
+        "pageLoads": 1037,
+        "visits": 976
       },
       {
         "value": "mobile",
-        "pageLoads": 91,
-        "visits": 91
+        "pageLoads": 90,
+        "visits": 90
       },
       {
         "value": "tablet",
@@ -257,8 +262,8 @@
       },
       {
         "value": "Chrome",
-        "pageLoads": 145,
-        "visits": 135
+        "pageLoads": 146,
+        "visits": 136
       },
       {
         "value": "Edge",
@@ -267,8 +272,8 @@
       },
       {
         "value": "ChromeMobile",
-        "pageLoads": 39,
-        "visits": 39
+        "pageLoads": 38,
+        "visits": 38
       },
       {
         "value": "MobileSafari",
@@ -299,8 +304,8 @@
     "userAgentOS": [
       {
         "value": "Linux",
-        "pageLoads": 862,
-        "visits": 842
+        "pageLoads": 863,
+        "visits": 843
       },
       {
         "value": "Windows",
@@ -314,8 +319,8 @@
       },
       {
         "value": "Android",
-        "pageLoads": 37,
-        "visits": 37
+        "pageLoads": 36,
+        "visits": 36
       },
       {
         "value": "Unknown",

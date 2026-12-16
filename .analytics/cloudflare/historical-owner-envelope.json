@@ -1,9 +1,9 @@
 {
   "schema": "DGB_HISTORICAL_OWNER_ENVELOPE_V1",
-  "generatedAt": "2026-12-16T02:26:30Z",
+  "generatedAt": "2026-12-16T03:25:26Z",
   "window": {
-    "start": "2026-09-17T02:26:30Z",
-    "end": "2026-12-16T02:26:30Z"
+    "start": "2026-09-17T03:25:26Z",
+    "end": "2026-12-16T03:25:26Z"
   },
   "knownOwnerFootprint": {
     "country": "US",
@@ -17,17 +17,17 @@
   },
   "interpretation": "Upper bound only: traffic outside this intersection is definitely not from the three known owner devices; traffic inside remains owner-compatible, not owner-proven.",
   "candidate": {
-    "pageLoads": 1086,
+    "pageLoads": 1076,
     "visits": 426,
     "byDevice": {
       "tablet": {
-        "pageLoads": 1086,
+        "pageLoads": 1076,
         "visits": 426
       }
     },
     "byPath": {
       "/campaigns/consider-the-energy/": {
-        "pageLoads": 110,
+        "pageLoads": 100,
         "visits": 10
       },
       "/": {
@@ -42,13 +42,13 @@
         "pageLoads": 10,
         "visits": 0
       },
-      "/showroom/globe/h-earth/awards/": {
-        "pageLoads": 10,
-        "visits": 0
-      },
       "/products/on-your-side-ai/native-chat/": {
         "pageLoads": 40,
         "visits": 30
+      },
+      "/showroom/globe/h-earth/awards/": {
+        "pageLoads": 10,
+        "visits": 0
       },
       "/products/on-your-side-ai/": {
         "pageLoads": 30,
@@ -74,6 +74,10 @@
         "pageLoads": 40,
         "visits": 0
       },
+      "/products/education/": {
+        "pageLoads": 260,
+        "visits": 70
+      },
       "/products/archcoin/allocation/": {
         "pageLoads": 10,
         "visits": 0
@@ -81,10 +85,6 @@
       "/showroom/globe/h-earth/": {
         "pageLoads": 40,
         "visits": 10
-      },
-      "/products/education/": {
-        "pageLoads": 260,
-        "visits": 70
       },
       "/analytics-owner-device/": {
         "pageLoads": 30,
@@ -102,12 +102,12 @@
         "pageLoads": 150,
         "visits": 120
       },
-      "/governance-bridge/governance/": {
-        "pageLoads": 20,
-        "visits": 0
-      },
       "/analytics/": {
         "pageLoads": 40,
+        "visits": 0
+      },
+      "/governance-bridge/governance/": {
+        "pageLoads": 20,
         "visits": 0
       },
       "/prototypes/abc-roofing/": {
@@ -125,7 +125,7 @@
     },
     "byReferer": {
       "diamondgatebridge.com": {
-        "pageLoads": 660,
+        "pageLoads": 650,
         "visits": 0
       },
       "www.google.com": {

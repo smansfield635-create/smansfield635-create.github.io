@@ -1,9 +1,9 @@
 {
   "schema": "DGB_CLOUDFLARE_RUM_COMPOSITION_V2",
-  "generatedAt": "2026-12-16T05:25:16Z",
+  "generatedAt": "2026-12-16T06:31:29Z",
   "window": {
-    "start": "2026-11-16T05:25:16Z",
-    "end": "2026-12-16T05:25:16Z"
+    "start": "2026-11-16T06:31:29Z",
+    "end": "2026-12-16T06:31:29Z"
   },
   "dimensions": {
     "requestPath": [
@@ -29,8 +29,8 @@
       },
       {
         "value": "/",
-        "pageLoads": 55,
-        "visits": 55
+        "pageLoads": 56,
+        "visits": 56
       },
       {
         "value": "/explore/",
@@ -83,14 +83,14 @@
         "visits": 2
       },
       {
-        "value": "/evidence/",
-        "pageLoads": 2,
-        "visits": 2
-      },
-      {
         "value": "/door/canonical-object.html",
         "pageLoads": 2,
         "visits": 0
+      },
+      {
+        "value": "/evidence/",
+        "pageLoads": 2,
+        "visits": 2
       },
       {
         "value": "/products/archcoin/",
@@ -103,22 +103,12 @@
         "visits": 0
       },
       {
-        "value": "/preflight/chamber/**",
-        "pageLoads": 1,
-        "visits": 1
-      },
-      {
         "value": "/showroom/globe/audralia/disposition/",
         "pageLoads": 1,
         "visits": 1
       },
       {
-        "value": "/products/education/leaf-home-bath/academy.html",
-        "pageLoads": 1,
-        "visits": 1
-      },
-      {
-        "value": "/products/five-flags/",
+        "value": "/preflight/chamber/**",
         "pageLoads": 1,
         "visits": 1
       },
@@ -134,6 +124,16 @@
       },
       {
         "value": "/campaigns/wave/",
+        "pageLoads": 1,
+        "visits": 1
+      },
+      {
+        "value": "/products/education/leaf-home-bath/academy.html",
+        "pageLoads": 1,
+        "visits": 1
+      },
+      {
+        "value": "/products/five-flags/",
         "pageLoads": 1,
         "visits": 1
       },
@@ -156,8 +156,8 @@
     "refererHost": [
       {
         "value": "(none)",
-        "pageLoads": 1047,
-        "visits": 1047
+        "pageLoads": 1048,
+        "visits": 1048
       },
       {
         "value": "diamondgatebridge.com",
@@ -188,8 +188,8 @@
     "countryName": [
       {
         "value": "US",
-        "pageLoads": 1080,
-        "visits": 1019
+        "pageLoads": 1081,
+        "visits": 1020
       },
       {
         "value": "CN",
@@ -230,8 +230,8 @@
       },
       {
         "value": "mobile",
-        "pageLoads": 89,
-        "visits": 89
+        "pageLoads": 90,
+        "visits": 90
       },
       {
         "value": "tablet",
@@ -279,6 +279,11 @@
         "value": "ChromeMobileWebview",
         "pageLoads": 2,
         "visits": 2
+      },
+      {
+        "value": "MobileSafariWebview",
+        "pageLoads": 1,
+        "visits": 1
       }
     ],
     "userAgentOS": [
@@ -294,8 +299,8 @@
       },
       {
         "value": "iOS",
-        "pageLoads": 45,
-        "visits": 45
+        "pageLoads": 46,
+        "visits": 46
       },
       {
         "value": "Android",
@@ -321,15 +326,15 @@
       },
       {
         "value": "0",
-        "pageLoads": 329,
-        "visits": 286
+        "pageLoads": 330,
+        "visits": 287
       }
     ],
     "navigationType": [
       {
         "value": "navigate",
-        "pageLoads": 1090,
-        "visits": 1067
+        "pageLoads": 1091,
+        "visits": 1068
       },
       {
         "value": "routing-apis",
@@ -345,8 +350,8 @@
     "deliveryType": [
       {
         "value": "unknown",
-        "pageLoads": 1131,
-        "visits": 1068
+        "pageLoads": 1132,
+        "visits": 1069
       },
       {
         "value": "cache",
@@ -357,15 +362,15 @@
     "requestHost": [
       {
         "value": "diamondgatebridge.com",
-        "pageLoads": 1135,
-        "visits": 1072
+        "pageLoads": 1136,
+        "visits": 1073
       }
     ],
     "siteTag": [
       {
         "value": "2599e14d0b404cc095e40d92300679b7",
-        "pageLoads": 1135,
-        "visits": 1072
+        "pageLoads": 1136,
+        "visits": 1073
       }
     ]
   }

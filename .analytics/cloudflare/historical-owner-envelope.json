@@ -1,9 +1,9 @@
 {
   "schema": "DGB_HISTORICAL_OWNER_ENVELOPE_V1",
-  "generatedAt": "2026-12-17T19:24:55Z",
+  "generatedAt": "2026-12-17T20:25:54Z",
   "window": {
-    "start": "2026-09-18T19:24:55Z",
-    "end": "2026-12-17T19:24:55Z"
+    "start": "2026-09-18T20:25:54Z",
+    "end": "2026-12-17T20:25:54Z"
   },
   "knownOwnerFootprint": {
     "country": "US",
@@ -17,12 +17,12 @@
   },
   "interpretation": "Upper bound only: traffic outside this intersection is definitely not from the three known owner devices; traffic inside remains owner-compatible, not owner-proven.",
   "candidate": {
-    "pageLoads": 986,
-    "visits": 416,
+    "pageLoads": 946,
+    "visits": 386,
     "byDevice": {
       "tablet": {
-        "pageLoads": 986,
-        "visits": 416
+        "pageLoads": 946,
+        "visits": 386
       }
     },
     "byPath": {
@@ -38,6 +38,10 @@
         "pageLoads": 30,
         "visits": 10
       },
+      "/evidence/": {
+        "pageLoads": 10,
+        "visits": 0
+      },
       "/products/on-your-side-ai/": {
         "pageLoads": 30,
         "visits": 0
@@ -52,11 +56,7 @@
       },
       "/": {
         "pageLoads": 90,
-        "visits": 70
-      },
-      "/evidence/": {
-        "pageLoads": 10,
-        "visits": 0
+        "visits": 80
       },
       "/products/archcoin/allocation/": {
         "pageLoads": 10,
@@ -71,8 +71,8 @@
         "visits": 10
       },
       "/products/education/": {
-        "pageLoads": 270,
-        "visits": 80
+        "pageLoads": 260,
+        "visits": 70
       },
       "/analytics-owner-device/": {
         "pageLoads": 30,
@@ -83,12 +83,12 @@
         "visits": 0
       },
       "/home/": {
-        "pageLoads": 20,
-        "visits": 20
+        "pageLoads": 10,
+        "visits": 10
       },
       "/governance-bridge/": {
-        "pageLoads": 170,
-        "visits": 140
+        "pageLoads": 150,
+        "visits": 120
       },
       "/governance-bridge/governance/": {
         "pageLoads": 20,
@@ -113,20 +113,16 @@
     },
     "byReferer": {
       "(none)": {
-        "pageLoads": 326,
-        "visits": 326
+        "pageLoads": 316,
+        "visits": 316
       },
       "diamondgatebridge.com": {
-        "pageLoads": 570,
+        "pageLoads": 560,
         "visits": 0
       },
       "www.google.com": {
-        "pageLoads": 80,
-        "visits": 80
-      },
-      "com.google.android.googlequicksearchbox": {
-        "pageLoads": 10,
-        "visits": 10
+        "pageLoads": 70,
+        "visits": 70
       }
     }
   }

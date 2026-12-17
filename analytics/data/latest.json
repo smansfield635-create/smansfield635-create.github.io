@@ -1,9 +1,9 @@
 {
   "schema": "DGB_PUBLIC_ANALYTICS_V1",
-  "generatedAt": "2026-12-17T17:25:02Z",
+  "generatedAt": "2026-12-17T18:25:11Z",
   "window30d": {
-    "start": "2026-11-17T17:25:02Z",
-    "end": "2026-12-17T17:25:02Z"
+    "start": "2026-11-17T18:25:11Z",
+    "end": "2026-12-17T18:25:11Z"
   },
   "daily": [
     {
@@ -92,7 +92,7 @@
     },
     {
       "date": "2026-12-09",
-      "pageLoads": 18
+      "pageLoads": 27
     },
     {
       "date": "2026-12-10",
@@ -124,19 +124,19 @@
     },
     {
       "date": "2026-12-17",
-      "pageLoads": 25
+      "pageLoads": 26
     }
   ],
   "summary": {
-    "pageLoads": 1105,
-    "botPageLoads": 805,
+    "pageLoads": 1115,
+    "botPageLoads": 815,
     "nonBotPageLoads": 300
   },
   "referrers": [
     {
       "host": "(none)",
-      "pageLoads": 1036,
-      "visits": 1036
+      "pageLoads": 1046,
+      "visits": 1046
     },
     {
       "host": "diamondgatebridge.com",
@@ -167,8 +167,8 @@
   "topPages": [
     {
       "path": "/analytics/",
-      "pageLoads": 720,
-      "visits": 720
+      "pageLoads": 730,
+      "visits": 730
     },
     {
       "path": "/products/education/leaf-home-bath/",

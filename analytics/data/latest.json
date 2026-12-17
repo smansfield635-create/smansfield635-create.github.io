@@ -1,9 +1,9 @@
 {
   "schema": "DGB_PUBLIC_ANALYTICS_V1",
-  "generatedAt": "2026-12-17T14:24:48Z",
+  "generatedAt": "2026-12-17T15:25:04Z",
   "window30d": {
-    "start": "2026-11-17T14:24:48Z",
-    "end": "2026-12-17T14:24:48Z"
+    "start": "2026-11-17T15:25:04Z",
+    "end": "2026-12-17T15:25:04Z"
   },
   "daily": [
     {
@@ -92,7 +92,7 @@
     },
     {
       "date": "2026-12-09",
-      "pageLoads": 21
+      "pageLoads": 20
     },
     {
       "date": "2026-12-10",
@@ -124,19 +124,19 @@
     },
     {
       "date": "2026-12-17",
-      "pageLoads": 18
+      "pageLoads": 19
     }
   ],
   "summary": {
-    "pageLoads": 1101,
-    "botPageLoads": 805,
-    "nonBotPageLoads": 296
+    "pageLoads": 1102,
+    "botPageLoads": 796,
+    "nonBotPageLoads": 306
   },
   "referrers": [
     {
       "host": "(none)",
-      "pageLoads": 1003,
-      "visits": 1003
+      "pageLoads": 1033,
+      "visits": 1033
     },
     {
       "host": "diamondgatebridge.com",
@@ -149,14 +149,14 @@
       "visits": 10
     },
     {
-      "host": "m.baidu.com",
+      "host": "www.google.com",
       "pageLoads": 2,
       "visits": 2
     },
     {
-      "host": "www.google.com",
-      "pageLoads": 1,
-      "visits": 1
+      "host": "m.baidu.com",
+      "pageLoads": 2,
+      "visits": 2
     },
     {
       "host": "l.instagram.com",

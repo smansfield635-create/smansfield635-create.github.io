@@ -1,9 +1,9 @@
 {
   "schema": "DGB_CLOUDFLARE_RUM_COMPOSITION_V2",
-  "generatedAt": "2026-12-17T03:24:40Z",
+  "generatedAt": "2026-12-17T04:26:33Z",
   "window": {
-    "start": "2026-11-17T03:24:40Z",
-    "end": "2026-12-17T03:24:40Z"
+    "start": "2026-11-17T04:26:33Z",
+    "end": "2026-12-17T04:26:33Z"
   },
   "dimensions": {
     "requestPath": [
@@ -23,14 +23,14 @@
         "visits": 70
       },
       {
-        "value": "/",
-        "pageLoads": 48,
-        "visits": 48
-      },
-      {
         "value": "/showroom/globe/h-earth/",
         "pageLoads": 41,
         "visits": 11
+      },
+      {
+        "value": "/",
+        "pageLoads": 38,
+        "visits": 38
       },
       {
         "value": "/explore/",
@@ -103,14 +103,14 @@
         "visits": 2
       },
       {
-        "value": "/preflight/chamber/**",
-        "pageLoads": 1,
-        "visits": 1
-      },
-      {
         "value": "/preflight/app/",
         "pageLoads": 1,
         "visits": 0
+      },
+      {
+        "value": "/preflight/chamber/**",
+        "pageLoads": 1,
+        "visits": 1
       },
       {
         "value": "/showroom/globe/audralia/disposition/",
@@ -176,8 +176,8 @@
       },
       {
         "value": "bing.com",
-        "pageLoads": 20,
-        "visits": 20
+        "pageLoads": 10,
+        "visits": 10
       },
       {
         "value": "www.google.com",
@@ -198,8 +198,8 @@
     "countryName": [
       {
         "value": "US",
-        "pageLoads": 1050,
-        "visits": 999
+        "pageLoads": 1040,
+        "visits": 989
       },
       {
         "value": "CN",
@@ -240,8 +240,8 @@
     "deviceType": [
       {
         "value": "desktop",
-        "pageLoads": 1007,
-        "visits": 956
+        "pageLoads": 997,
+        "visits": 946
       },
       {
         "value": "mobile",
@@ -262,8 +262,8 @@
       },
       {
         "value": "Chrome",
-        "pageLoads": 146,
-        "visits": 136
+        "pageLoads": 136,
+        "visits": 126
       },
       {
         "value": "Edge",
@@ -309,8 +309,8 @@
       },
       {
         "value": "Windows",
-        "pageLoads": 139,
-        "visits": 109
+        "pageLoads": 129,
+        "visits": 99
       },
       {
         "value": "iOS",
@@ -341,15 +341,15 @@
       },
       {
         "value": "0",
-        "pageLoads": 303,
-        "visits": 270
+        "pageLoads": 293,
+        "visits": 260
       }
     ],
     "navigationType": [
       {
         "value": "navigate",
-        "pageLoads": 1073,
-        "visits": 1050
+        "pageLoads": 1063,
+        "visits": 1040
       },
       {
         "value": "routing-apis",
@@ -365,8 +365,8 @@
     "deliveryType": [
       {
         "value": "unknown",
-        "pageLoads": 1104,
-        "visits": 1051
+        "pageLoads": 1094,
+        "visits": 1041
       },
       {
         "value": "cache",
@@ -377,15 +377,15 @@
     "requestHost": [
       {
         "value": "diamondgatebridge.com",
-        "pageLoads": 1108,
-        "visits": 1055
+        "pageLoads": 1098,
+        "visits": 1045
       }
     ],
     "siteTag": [
       {
         "value": "2599e14d0b404cc095e40d92300679b7",
-        "pageLoads": 1108,
-        "visits": 1055
+        "pageLoads": 1098,
+        "visits": 1045
       }
     ]
   }

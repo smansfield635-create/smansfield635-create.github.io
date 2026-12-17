@@ -1,9 +1,9 @@
 {
   "schema": "DGB_PUBLIC_ANALYTICS_V1",
-  "generatedAt": "2026-12-17T03:24:40Z",
+  "generatedAt": "2026-12-17T04:26:33Z",
   "window30d": {
-    "start": "2026-11-17T03:24:40Z",
-    "end": "2026-12-17T03:24:40Z"
+    "start": "2026-11-17T04:26:33Z",
+    "end": "2026-12-17T04:26:33Z"
   },
   "daily": [
     {
@@ -92,7 +92,7 @@
     },
     {
       "date": "2026-12-09",
-      "pageLoads": 22
+      "pageLoads": 21
     },
     {
       "date": "2026-12-10",
@@ -124,13 +124,13 @@
     },
     {
       "date": "2026-12-17",
-      "pageLoads": 4
+      "pageLoads": 5
     }
   ],
   "summary": {
-    "pageLoads": 1108,
+    "pageLoads": 1098,
     "botPageLoads": 805,
-    "nonBotPageLoads": 303
+    "nonBotPageLoads": 293
   },
   "referrers": [
     {
@@ -145,8 +145,8 @@
     },
     {
       "host": "bing.com",
-      "pageLoads": 20,
-      "visits": 20
+      "pageLoads": 10,
+      "visits": 10
     },
     {
       "host": "www.google.com",
@@ -181,14 +181,14 @@
       "visits": 70
     },
     {
-      "path": "/",
-      "pageLoads": 48,
-      "visits": 48
-    },
-    {
       "path": "/showroom/globe/h-earth/",
       "pageLoads": 41,
       "visits": 11
+    },
+    {
+      "path": "/",
+      "pageLoads": 38,
+      "visits": 38
     },
     {
       "path": "/explore/",

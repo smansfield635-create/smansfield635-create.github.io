@@ -1,9 +1,9 @@
 {
   "schema": "DGB_CLOUDFLARE_RUM_COMPOSITION_V2",
-  "generatedAt": "2026-12-17T22:24:38Z",
+  "generatedAt": "2026-12-17T23:25:32Z",
   "window": {
-    "start": "2026-11-17T22:24:38Z",
-    "end": "2026-12-17T22:24:38Z"
+    "start": "2026-11-17T23:25:32Z",
+    "end": "2026-12-17T23:25:32Z"
   },
   "dimensions": {
     "requestPath": [
@@ -14,8 +14,8 @@
       },
       {
         "value": "/products/education/leaf-home-bath/",
-        "pageLoads": 100,
-        "visits": 100
+        "pageLoads": 99,
+        "visits": 99
       },
       {
         "value": "/nine-summits/generosity-harvest/",
@@ -48,12 +48,12 @@
         "visits": 11
       },
       {
-        "value": "/governance-bridge/governance/",
+        "value": "/research/industry-context/",
         "pageLoads": 10,
         "visits": 10
       },
       {
-        "value": "/research/industry-context/",
+        "value": "/governance-bridge/governance/",
         "pageLoads": 10,
         "visits": 10
       },
@@ -163,12 +163,12 @@
         "visits": 1
       },
       {
-        "value": "/meet-sean-mansfield/",
+        "value": "/door/",
         "pageLoads": 1,
         "visits": 1
       },
       {
-        "value": "/door/",
+        "value": "/meet-sean-mansfield/",
         "pageLoads": 1,
         "visits": 1
       },
@@ -181,8 +181,8 @@
     "refererHost": [
       {
         "value": "(none)",
-        "pageLoads": 1046,
-        "visits": 1046
+        "pageLoads": 1045,
+        "visits": 1045
       },
       {
         "value": "diamondgatebridge.com",
@@ -213,8 +213,8 @@
     "countryName": [
       {
         "value": "US",
-        "pageLoads": 1013,
-        "visits": 972
+        "pageLoads": 1052,
+        "visits": 1001
       },
       {
         "value": "CN",
@@ -255,13 +255,13 @@
     "deviceType": [
       {
         "value": "desktop",
-        "pageLoads": 992,
-        "visits": 951
+        "pageLoads": 1011,
+        "visits": 960
       },
       {
         "value": "mobile",
-        "pageLoads": 83,
-        "visits": 83
+        "pageLoads": 93,
+        "visits": 93
       },
       {
         "value": "tablet",
@@ -272,13 +272,13 @@
     "userAgentBrowser": [
       {
         "value": "ChromeHeadless",
-        "pageLoads": 805,
+        "pageLoads": 815,
         "visits": 795
       },
       {
         "value": "Chrome",
-        "pageLoads": 130,
-        "visits": 120
+        "pageLoads": 139,
+        "visits": 129
       },
       {
         "value": "Edge",
@@ -286,14 +286,14 @@
         "visits": 27
       },
       {
+        "value": "MobileSafari",
+        "pageLoads": 39,
+        "visits": 39
+      },
+      {
         "value": "ChromeMobile",
         "pageLoads": 38,
         "visits": 38
-      },
-      {
-        "value": "MobileSafari",
-        "pageLoads": 29,
-        "visits": 29
       },
       {
         "value": "Unknown",
@@ -319,18 +319,18 @@
     "userAgentOS": [
       {
         "value": "Linux",
-        "pageLoads": 864,
-        "visits": 844
+        "pageLoads": 873,
+        "visits": 853
       },
       {
         "value": "Windows",
-        "pageLoads": 144,
-        "visits": 114
+        "pageLoads": 133,
+        "visits": 103
       },
       {
         "value": "iOS",
-        "pageLoads": 40,
-        "visits": 40
+        "pageLoads": 50,
+        "visits": 50
       },
       {
         "value": "Android",
@@ -338,37 +338,37 @@
         "visits": 36
       },
       {
-        "value": "MacOSX",
-        "pageLoads": 14,
-        "visits": 14
+        "value": "Unknown",
+        "pageLoads": 18,
+        "visits": 15
       },
       {
-        "value": "Unknown",
-        "pageLoads": 8,
-        "visits": 5
+        "value": "MacOSX",
+        "pageLoads": 4,
+        "visits": 4
       }
     ],
     "bot": [
       {
         "value": "1",
-        "pageLoads": 825,
-        "visits": 805
+        "pageLoads": 815,
+        "visits": 795
       },
       {
         "value": "0",
-        "pageLoads": 300,
-        "visits": 267
+        "pageLoads": 299,
+        "visits": 266
       }
     ],
     "navigationType": [
       {
         "value": "navigate",
-        "pageLoads": 1150,
-        "visits": 1127
+        "pageLoads": 1079,
+        "visits": 1056
       },
       {
         "value": "routing-apis",
-        "pageLoads": 20,
+        "pageLoads": 30,
         "visits": 0
       },
       {
@@ -380,8 +380,8 @@
     "deliveryType": [
       {
         "value": "unknown",
-        "pageLoads": 1091,
-        "visits": 1038
+        "pageLoads": 1110,
+        "visits": 1057
       },
       {
         "value": "cache",
@@ -392,15 +392,15 @@
     "requestHost": [
       {
         "value": "diamondgatebridge.com",
-        "pageLoads": 1105,
-        "visits": 1052
+        "pageLoads": 1114,
+        "visits": 1061
       }
     ],
     "siteTag": [
       {
         "value": "2599e14d0b404cc095e40d92300679b7",
-        "pageLoads": 1125,
-        "visits": 1072
+        "pageLoads": 1114,
+        "visits": 1061
       }
     ]
   }

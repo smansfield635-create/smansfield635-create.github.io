@@ -1,9 +1,9 @@
 {
   "schema": "DGB_HISTORICAL_OWNER_ENVELOPE_V1",
-  "generatedAt": "2026-12-17T10:24:39Z",
+  "generatedAt": "2026-12-17T11:24:42Z",
   "window": {
-    "start": "2026-09-18T10:24:39Z",
-    "end": "2026-12-17T10:24:39Z"
+    "start": "2026-09-18T11:24:42Z",
+    "end": "2026-12-17T11:24:42Z"
   },
   "knownOwnerFootprint": {
     "country": "US",
@@ -17,12 +17,12 @@
   },
   "interpretation": "Upper bound only: traffic outside this intersection is definitely not from the three known owner devices; traffic inside remains owner-compatible, not owner-proven.",
   "candidate": {
-    "pageLoads": 976,
-    "visits": 396,
+    "pageLoads": 966,
+    "visits": 386,
     "byDevice": {
       "tablet": {
-        "pageLoads": 976,
-        "visits": 396
+        "pageLoads": 966,
+        "visits": 386
       }
     },
     "byPath": {
@@ -47,8 +47,8 @@
         "visits": 0
       },
       "/": {
-        "pageLoads": 110,
-        "visits": 90
+        "pageLoads": 90,
+        "visits": 80
       },
       "/products/": {
         "pageLoads": 30,
@@ -110,6 +110,10 @@
         "pageLoads": 10,
         "visits": 10
       },
+      "/about-this-underdog/": {
+        "pageLoads": 10,
+        "visits": 0
+      },
       "/products/education/leaf-home-bath/": {
         "pageLoads": 6,
         "visits": 6
@@ -117,8 +121,8 @@
     },
     "byReferer": {
       "(none)": {
-        "pageLoads": 326,
-        "visits": 326
+        "pageLoads": 316,
+        "visits": 316
       },
       "diamondgatebridge.com": {
         "pageLoads": 580,

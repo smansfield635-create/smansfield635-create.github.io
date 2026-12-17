@@ -1,14 +1,14 @@
 {
   "schema": "DGB_PUBLIC_ANALYTICS_V1",
-  "generatedAt": "2026-12-17T05:25:29Z",
+  "generatedAt": "2026-12-17T06:33:28Z",
   "window30d": {
-    "start": "2026-11-17T05:25:29Z",
-    "end": "2026-12-17T05:25:29Z"
+    "start": "2026-11-17T06:33:28Z",
+    "end": "2026-12-17T06:33:28Z"
   },
   "daily": [
     {
       "date": "2026-11-18",
-      "pageLoads": 50
+      "pageLoads": 40
     },
     {
       "date": "2026-11-19",
@@ -52,7 +52,7 @@
     },
     {
       "date": "2026-11-29",
-      "pageLoads": 50
+      "pageLoads": 90
     },
     {
       "date": "2026-11-30",
@@ -64,11 +64,11 @@
     },
     {
       "date": "2026-12-02",
-      "pageLoads": 10
+      "pageLoads": 60
     },
     {
       "date": "2026-12-03",
-      "pageLoads": 70
+      "pageLoads": 50
     },
     {
       "date": "2026-12-04",
@@ -92,7 +92,7 @@
     },
     {
       "date": "2026-12-09",
-      "pageLoads": 20
+      "pageLoads": 19
     },
     {
       "date": "2026-12-10",
@@ -124,19 +124,19 @@
     },
     {
       "date": "2026-12-17",
-      "pageLoads": 7
+      "pageLoads": 8
     }
   ],
   "summary": {
-    "pageLoads": 1099,
-    "botPageLoads": 805,
+    "pageLoads": 1089,
+    "botPageLoads": 795,
     "nonBotPageLoads": 294
   },
   "referrers": [
     {
       "host": "(none)",
-      "pageLoads": 941,
-      "visits": 941
+      "pageLoads": 1021,
+      "visits": 1021
     },
     {
       "host": "diamondgatebridge.com",
@@ -167,8 +167,8 @@
   "topPages": [
     {
       "path": "/analytics/",
-      "pageLoads": 720,
-      "visits": 720
+      "pageLoads": 710,
+      "visits": 710
     },
     {
       "path": "/products/education/leaf-home-bath/",
@@ -181,14 +181,14 @@
       "visits": 70
     },
     {
-      "path": "/showroom/globe/h-earth/",
-      "pageLoads": 41,
-      "visits": 11
-    },
-    {
       "path": "/",
       "pageLoads": 38,
       "visits": 38
+    },
+    {
+      "path": "/showroom/globe/h-earth/",
+      "pageLoads": 31,
+      "visits": 1
     },
     {
       "path": "/explore/",

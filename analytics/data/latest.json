@@ -1,9 +1,9 @@
 {
   "schema": "DGB_PUBLIC_ANALYTICS_V1",
-  "generatedAt": "2026-12-17T11:24:42Z",
+  "generatedAt": "2026-12-17T12:28:40Z",
   "window30d": {
-    "start": "2026-11-17T11:24:42Z",
-    "end": "2026-12-17T11:24:42Z"
+    "start": "2026-11-17T12:28:40Z",
+    "end": "2026-12-17T12:28:40Z"
   },
   "daily": [
     {
@@ -32,11 +32,11 @@
     },
     {
       "date": "2026-11-24",
-      "pageLoads": 30
+      "pageLoads": 20
     },
     {
       "date": "2026-11-25",
-      "pageLoads": 40
+      "pageLoads": 20
     },
     {
       "date": "2026-11-26",
@@ -60,7 +60,7 @@
     },
     {
       "date": "2026-12-01",
-      "pageLoads": 20
+      "pageLoads": 60
     },
     {
       "date": "2026-12-02",
@@ -92,7 +92,7 @@
     },
     {
       "date": "2026-12-09",
-      "pageLoads": 24
+      "pageLoads": 23
     },
     {
       "date": "2026-12-10",
@@ -124,13 +124,13 @@
     },
     {
       "date": "2026-12-17",
-      "pageLoads": 14
+      "pageLoads": 15
     }
   ],
   "summary": {
-    "pageLoads": 1100,
-    "botPageLoads": 805,
-    "nonBotPageLoads": 295
+    "pageLoads": 1040,
+    "botPageLoads": 755,
+    "nonBotPageLoads": 285
   },
   "referrers": [
     {
@@ -167,8 +167,8 @@
   "topPages": [
     {
       "path": "/analytics/",
-      "pageLoads": 720,
-      "visits": 720
+      "pageLoads": 760,
+      "visits": 760
     },
     {
       "path": "/products/education/leaf-home-bath/",

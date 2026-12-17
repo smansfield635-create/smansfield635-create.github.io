@@ -1,16 +1,16 @@
 {
   "schema": "DGB_CLOUDFLARE_RUM_COMPOSITION_V2",
-  "generatedAt": "2026-12-17T09:25:36Z",
+  "generatedAt": "2026-12-17T10:24:39Z",
   "window": {
-    "start": "2026-11-17T09:25:36Z",
-    "end": "2026-12-17T09:25:36Z"
+    "start": "2026-11-17T10:24:39Z",
+    "end": "2026-12-17T10:24:39Z"
   },
   "dimensions": {
     "requestPath": [
       {
         "value": "/analytics/",
-        "pageLoads": 720,
-        "visits": 720
+        "pageLoads": 740,
+        "visits": 740
       },
       {
         "value": "/products/education/leaf-home-bath/",
@@ -103,17 +103,17 @@
         "visits": 2
       },
       {
+        "value": "/preflight/chamber/**",
+        "pageLoads": 1,
+        "visits": 1
+      },
+      {
         "value": "/preflight/app/",
         "pageLoads": 1,
         "visits": 0
       },
       {
         "value": "/showroom/globe/audralia/disposition/",
-        "pageLoads": 1,
-        "visits": 1
-      },
-      {
-        "value": "/preflight/chamber/**",
         "pageLoads": 1,
         "visits": 1
       },
@@ -171,8 +171,8 @@
     "refererHost": [
       {
         "value": "(none)",
-        "pageLoads": 1032,
-        "visits": 1032
+        "pageLoads": 1022,
+        "visits": 1022
       },
       {
         "value": "diamondgatebridge.com",
@@ -203,8 +203,8 @@
     "countryName": [
       {
         "value": "US",
-        "pageLoads": 1040,
-        "visits": 989
+        "pageLoads": 1070,
+        "visits": 1019
       },
       {
         "value": "CN",

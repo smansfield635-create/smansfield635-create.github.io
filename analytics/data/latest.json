@@ -1,9 +1,9 @@
 {
   "schema": "DGB_PUBLIC_ANALYTICS_V1",
-  "generatedAt": "2026-12-17T01:24:21Z",
+  "generatedAt": "2026-12-17T02:27:08Z",
   "window30d": {
-    "start": "2026-11-17T01:24:21Z",
-    "end": "2026-12-17T01:24:21Z"
+    "start": "2026-11-17T02:27:08Z",
+    "end": "2026-12-17T02:27:08Z"
   },
   "daily": [
     {
@@ -68,11 +68,11 @@
     },
     {
       "date": "2026-12-03",
-      "pageLoads": 50
+      "pageLoads": 30
     },
     {
       "date": "2026-12-04",
-      "pageLoads": 30
+      "pageLoads": 20
     },
     {
       "date": "2026-12-05",
@@ -92,7 +92,7 @@
     },
     {
       "date": "2026-12-09",
-      "pageLoads": 24
+      "pageLoads": 23
     },
     {
       "date": "2026-12-10",
@@ -124,19 +124,19 @@
     },
     {
       "date": "2026-12-17",
-      "pageLoads": 1
+      "pageLoads": 2
     }
   ],
   "summary": {
-    "pageLoads": 1117,
-    "botPageLoads": 805,
-    "nonBotPageLoads": 312
+    "pageLoads": 1137,
+    "botPageLoads": 815,
+    "nonBotPageLoads": 322
   },
   "referrers": [
     {
       "host": "(none)",
-      "pageLoads": 1039,
-      "visits": 1039
+      "pageLoads": 969,
+      "visits": 969
     },
     {
       "host": "diamondgatebridge.com",
@@ -145,8 +145,8 @@
     },
     {
       "host": "bing.com",
-      "pageLoads": 20,
-      "visits": 20
+      "pageLoads": 10,
+      "visits": 10
     },
     {
       "host": "www.google.com",
@@ -167,8 +167,8 @@
   "topPages": [
     {
       "path": "/analytics/",
-      "pageLoads": 710,
-      "visits": 710
+      "pageLoads": 690,
+      "visits": 690
     },
     {
       "path": "/products/education/leaf-home-bath/",
@@ -182,8 +182,8 @@
     },
     {
       "path": "/",
-      "pageLoads": 57,
-      "visits": 57
+      "pageLoads": 47,
+      "visits": 47
     },
     {
       "path": "/showroom/globe/h-earth/",
@@ -201,9 +201,9 @@
       "visits": 12
     },
     {
-      "path": "/laws/",
-      "pageLoads": 11,
-      "visits": 11
+      "path": "/research/industry-context/",
+      "pageLoads": 10,
+      "visits": 10
     }
   ],
   "ownerMeasurement": {

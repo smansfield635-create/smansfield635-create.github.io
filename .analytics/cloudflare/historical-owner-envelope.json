@@ -1,9 +1,9 @@
 {
   "schema": "DGB_HISTORICAL_OWNER_ENVELOPE_V1",
-  "generatedAt": "2026-12-17T01:24:21Z",
+  "generatedAt": "2026-12-17T02:27:08Z",
   "window": {
-    "start": "2026-09-18T01:24:21Z",
-    "end": "2026-12-17T01:24:21Z"
+    "start": "2026-09-18T02:27:08Z",
+    "end": "2026-12-17T02:27:08Z"
   },
   "knownOwnerFootprint": {
     "country": "US",
@@ -17,11 +17,11 @@
   },
   "interpretation": "Upper bound only: traffic outside this intersection is definitely not from the three known owner devices; traffic inside remains owner-compatible, not owner-proven.",
   "candidate": {
-    "pageLoads": 966,
+    "pageLoads": 956,
     "visits": 386,
     "byDevice": {
       "tablet": {
-        "pageLoads": 966,
+        "pageLoads": 956,
         "visits": 386
       }
     },
@@ -47,8 +47,8 @@
         "visits": 0
       },
       "/": {
-        "pageLoads": 90,
-        "visits": 80
+        "pageLoads": 100,
+        "visits": 90
       },
       "/products/": {
         "pageLoads": 30,
@@ -57,6 +57,10 @@
       "/evidence/": {
         "pageLoads": 10,
         "visits": 0
+      },
+      "/showroom/globe/audralia/": {
+        "pageLoads": 30,
+        "visits": 10
       },
       "/products/archcoin/receivable/": {
         "pageLoads": 50,
@@ -72,10 +76,6 @@
       },
       "/showroom/globe/h-earth/": {
         "pageLoads": 40,
-        "visits": 10
-      },
-      "/showroom/globe/audralia/": {
-        "pageLoads": 30,
         "visits": 10
       },
       "/products/education/": {
@@ -95,15 +95,15 @@
         "visits": 10
       },
       "/governance-bridge/": {
-        "pageLoads": 150,
-        "visits": 120
+        "pageLoads": 140,
+        "visits": 110
       },
       "/governance-bridge/governance/": {
         "pageLoads": 20,
         "visits": 0
       },
       "/analytics/": {
-        "pageLoads": 40,
+        "pageLoads": 30,
         "visits": 0
       },
       "/prototypes/abc-roofing/": {
@@ -121,16 +121,16 @@
     },
     "byReferer": {
       "diamondgatebridge.com": {
-        "pageLoads": 580,
+        "pageLoads": 570,
         "visits": 0
       },
       "(none)": {
-        "pageLoads": 316,
-        "visits": 316
+        "pageLoads": 306,
+        "visits": 306
       },
       "www.google.com": {
-        "pageLoads": 70,
-        "visits": 70
+        "pageLoads": 80,
+        "visits": 80
       }
     }
   }

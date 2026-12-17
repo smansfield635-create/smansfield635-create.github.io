@@ -1,9 +1,9 @@
 {
   "schema": "DGB_HISTORICAL_OWNER_ENVELOPE_V1",
-  "generatedAt": "2026-12-17T06:33:28Z",
+  "generatedAt": "2026-12-17T07:26:11Z",
   "window": {
-    "start": "2026-09-18T06:33:28Z",
-    "end": "2026-12-17T06:33:28Z"
+    "start": "2026-09-18T07:26:11Z",
+    "end": "2026-12-17T07:26:11Z"
   },
   "knownOwnerFootprint": {
     "country": "US",
@@ -26,6 +26,10 @@
       }
     },
     "byPath": {
+      "/products/on-your-side-ai/native-chat/": {
+        "pageLoads": 40,
+        "visits": 30
+      },
       "/campaigns/consider-the-energy/": {
         "pageLoads": 30,
         "visits": 0
@@ -33,10 +37,6 @@
       "/campaigns/rob/": {
         "pageLoads": 10,
         "visits": 0
-      },
-      "/products/on-your-side-ai/native-chat/": {
-        "pageLoads": 40,
-        "visits": 30
       },
       "/showroom/globe/h-earth/awards/": {
         "pageLoads": 10,
@@ -120,13 +120,13 @@
       }
     },
     "byReferer": {
-      "diamondgatebridge.com": {
-        "pageLoads": 580,
-        "visits": 0
-      },
       "(none)": {
         "pageLoads": 316,
         "visits": 316
+      },
+      "diamondgatebridge.com": {
+        "pageLoads": 580,
+        "visits": 0
       },
       "www.google.com": {
         "pageLoads": 70,

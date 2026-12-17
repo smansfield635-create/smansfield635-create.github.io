@@ -1,9 +1,9 @@
 {
   "schema": "DGB_HISTORICAL_OWNER_ENVELOPE_V1",
-  "generatedAt": "2026-12-17T20:25:54Z",
+  "generatedAt": "2026-12-17T21:24:59Z",
   "window": {
-    "start": "2026-09-18T20:25:54Z",
-    "end": "2026-12-17T20:25:54Z"
+    "start": "2026-09-18T21:24:59Z",
+    "end": "2026-12-17T21:24:59Z"
   },
   "knownOwnerFootprint": {
     "country": "US",
@@ -17,11 +17,11 @@
   },
   "interpretation": "Upper bound only: traffic outside this intersection is definitely not from the three known owner devices; traffic inside remains owner-compatible, not owner-proven.",
   "candidate": {
-    "pageLoads": 946,
+    "pageLoads": 926,
     "visits": 386,
     "byDevice": {
       "tablet": {
-        "pageLoads": 946,
+        "pageLoads": 926,
         "visits": 386
       }
     },
@@ -56,23 +56,23 @@
       },
       "/": {
         "pageLoads": 90,
-        "visits": 80
+        "visits": 70
       },
       "/products/archcoin/allocation/": {
         "pageLoads": 10,
         "visits": 0
       },
       "/showroom/globe/h-earth/": {
-        "pageLoads": 40,
-        "visits": 10
-      },
-      "/showroom/globe/audralia/": {
         "pageLoads": 30,
         "visits": 10
       },
+      "/showroom/globe/audralia/": {
+        "pageLoads": 20,
+        "visits": 10
+      },
       "/products/education/": {
-        "pageLoads": 260,
-        "visits": 70
+        "pageLoads": 270,
+        "visits": 80
       },
       "/analytics-owner-device/": {
         "pageLoads": 30,
@@ -102,10 +102,6 @@
         "pageLoads": 10,
         "visits": 10
       },
-      "/about-this-underdog/": {
-        "pageLoads": 10,
-        "visits": 0
-      },
       "/products/education/leaf-home-bath/": {
         "pageLoads": 6,
         "visits": 6
@@ -113,16 +109,16 @@
     },
     "byReferer": {
       "(none)": {
-        "pageLoads": 316,
-        "visits": 316
+        "pageLoads": 326,
+        "visits": 326
       },
       "diamondgatebridge.com": {
-        "pageLoads": 560,
+        "pageLoads": 540,
         "visits": 0
       },
       "www.google.com": {
-        "pageLoads": 70,
-        "visits": 70
+        "pageLoads": 60,
+        "visits": 60
       }
     }
   }

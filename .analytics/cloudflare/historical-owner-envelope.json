@@ -1,9 +1,9 @@
 {
   "schema": "DGB_HISTORICAL_OWNER_ENVELOPE_V1",
-  "generatedAt": "2026-12-17T13:27:40Z",
+  "generatedAt": "2026-12-17T14:24:48Z",
   "window": {
-    "start": "2026-09-18T13:27:40Z",
-    "end": "2026-12-17T13:27:40Z"
+    "start": "2026-09-18T14:24:48Z",
+    "end": "2026-12-17T14:24:48Z"
   },
   "knownOwnerFootprint": {
     "country": "US",
@@ -17,12 +17,12 @@
   },
   "interpretation": "Upper bound only: traffic outside this intersection is definitely not from the three known owner devices; traffic inside remains owner-compatible, not owner-proven.",
   "candidate": {
-    "pageLoads": 946,
-    "visits": 376,
+    "pageLoads": 966,
+    "visits": 386,
     "byDevice": {
       "tablet": {
-        "pageLoads": 946,
-        "visits": 376
+        "pageLoads": 966,
+        "visits": 386
       }
     },
     "byPath": {
@@ -47,8 +47,8 @@
         "visits": 0
       },
       "/": {
-        "pageLoads": 80,
-        "visits": 70
+        "pageLoads": 90,
+        "visits": 80
       },
       "/products/": {
         "pageLoads": 30,
@@ -63,7 +63,7 @@
         "visits": 0
       },
       "/showroom/globe/h-earth/": {
-        "pageLoads": 30,
+        "pageLoads": 40,
         "visits": 10
       },
       "/showroom/globe/audralia/": {
@@ -121,11 +121,11 @@
     },
     "byReferer": {
       "(none)": {
-        "pageLoads": 306,
-        "visits": 306
+        "pageLoads": 316,
+        "visits": 316
       },
       "diamondgatebridge.com": {
-        "pageLoads": 570,
+        "pageLoads": 580,
         "visits": 0
       },
       "www.google.com": {

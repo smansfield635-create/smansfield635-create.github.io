@@ -1,9 +1,9 @@
 {
   "schema": "DGB_HISTORICAL_OWNER_ENVELOPE_V1",
-  "generatedAt": "2026-12-17T21:24:59Z",
+  "generatedAt": "2026-12-17T22:24:38Z",
   "window": {
-    "start": "2026-09-18T21:24:59Z",
-    "end": "2026-12-17T21:24:59Z"
+    "start": "2026-09-18T22:24:38Z",
+    "end": "2026-12-17T22:24:38Z"
   },
   "knownOwnerFootprint": {
     "country": "US",
@@ -17,11 +17,11 @@
   },
   "interpretation": "Upper bound only: traffic outside this intersection is definitely not from the three known owner devices; traffic inside remains owner-compatible, not owner-proven.",
   "candidate": {
-    "pageLoads": 926,
+    "pageLoads": 946,
     "visits": 386,
     "byDevice": {
       "tablet": {
-        "pageLoads": 926,
+        "pageLoads": 946,
         "visits": 386
       }
     },
@@ -29,6 +29,10 @@
       "/products/on-your-side-ai/native-chat/": {
         "pageLoads": 40,
         "visits": 30
+      },
+      "/products/on-your-side-ai/": {
+        "pageLoads": 30,
+        "visits": 0
       },
       "/campaigns/consider-the-energy/": {
         "pageLoads": 30,
@@ -42,10 +46,6 @@
         "pageLoads": 10,
         "visits": 0
       },
-      "/products/on-your-side-ai/": {
-        "pageLoads": 30,
-        "visits": 0
-      },
       "/products/archcoin/receivable/": {
         "pageLoads": 50,
         "visits": 0
@@ -56,23 +56,23 @@
       },
       "/": {
         "pageLoads": 90,
-        "visits": 70
+        "visits": 80
       },
       "/products/archcoin/allocation/": {
         "pageLoads": 10,
         "visits": 0
       },
       "/showroom/globe/h-earth/": {
-        "pageLoads": 30,
+        "pageLoads": 40,
         "visits": 10
       },
       "/showroom/globe/audralia/": {
-        "pageLoads": 20,
+        "pageLoads": 30,
         "visits": 10
       },
       "/products/education/": {
-        "pageLoads": 270,
-        "visits": 80
+        "pageLoads": 260,
+        "visits": 70
       },
       "/analytics-owner-device/": {
         "pageLoads": 30,
@@ -102,6 +102,10 @@
         "pageLoads": 10,
         "visits": 10
       },
+      "/about-this-underdog/": {
+        "pageLoads": 10,
+        "visits": 0
+      },
       "/products/education/leaf-home-bath/": {
         "pageLoads": 6,
         "visits": 6
@@ -109,16 +113,16 @@
     },
     "byReferer": {
       "(none)": {
-        "pageLoads": 326,
-        "visits": 326
+        "pageLoads": 316,
+        "visits": 316
       },
       "diamondgatebridge.com": {
-        "pageLoads": 540,
+        "pageLoads": 560,
         "visits": 0
       },
       "www.google.com": {
-        "pageLoads": 60,
-        "visits": 60
+        "pageLoads": 70,
+        "visits": 70
       }
     }
   }

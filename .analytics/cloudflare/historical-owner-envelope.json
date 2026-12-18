@@ -1,9 +1,9 @@
 {
   "schema": "DGB_HISTORICAL_OWNER_ENVELOPE_V1",
-  "generatedAt": "2026-12-18T12:28:43Z",
+  "generatedAt": "2026-12-18T13:25:30Z",
   "window": {
-    "start": "2026-09-19T12:28:43Z",
-    "end": "2026-12-18T12:28:43Z"
+    "start": "2026-09-19T13:25:30Z",
+    "end": "2026-12-18T13:25:30Z"
   },
   "knownOwnerFootprint": {
     "country": "US",
@@ -17,12 +17,12 @@
   },
   "interpretation": "Upper bound only: traffic outside this intersection is definitely not from the three known owner devices; traffic inside remains owner-compatible, not owner-proven.",
   "candidate": {
-    "pageLoads": 816,
-    "visits": 356,
+    "pageLoads": 996,
+    "visits": 366,
     "byDevice": {
       "tablet": {
-        "pageLoads": 816,
-        "visits": 356
+        "pageLoads": 996,
+        "visits": 366
       }
     },
     "byPath": {
@@ -31,11 +31,11 @@
         "visits": 0
       },
       "/": {
-        "pageLoads": 100,
-        "visits": 70
+        "pageLoads": 90,
+        "visits": 80
       },
       "/products/": {
-        "pageLoads": 40,
+        "pageLoads": 30,
         "visits": 10
       },
       "/products/archcoin/receivable/": {
@@ -47,7 +47,7 @@
         "visits": 0
       },
       "/showroom/globe/h-earth/": {
-        "pageLoads": 50,
+        "pageLoads": 130,
         "visits": 10
       },
       "/products/on-your-side-ai/native-chat/": {
@@ -63,7 +63,7 @@
         "visits": 0
       },
       "/products/education/": {
-        "pageLoads": 150,
+        "pageLoads": 260,
         "visits": 70
       },
       "/products/archcoin/allocation/": {
@@ -71,16 +71,12 @@
         "visits": 0
       },
       "/analytics-owner-device/": {
-        "pageLoads": 10,
-        "visits": 10
+        "pageLoads": 30,
+        "visits": 30
       },
-      "/products/archcoin/": {
+      "/meet-sean-mansfield/": {
         "pageLoads": 10,
-        "visits": 10
-      },
-      "/campaigns/consider-the-energy/secret-of-life-edition/": {
-        "pageLoads": 10,
-        "visits": 10
+        "visits": 0
       },
       "/campaigns/consider-the-energy/": {
         "pageLoads": 10,
@@ -117,12 +113,12 @@
     },
     "byReferer": {
       "diamondgatebridge.com": {
-        "pageLoads": 460,
+        "pageLoads": 630,
         "visits": 0
       },
       "www.google.com": {
-        "pageLoads": 60,
-        "visits": 60
+        "pageLoads": 70,
+        "visits": 70
       },
       "(none)": {
         "pageLoads": 296,

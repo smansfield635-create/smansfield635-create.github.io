@@ -1,9 +1,9 @@
 {
   "schema": "DGB_PUBLIC_ANALYTICS_V1",
-  "generatedAt": "2026-12-18T12:28:43Z",
+  "generatedAt": "2026-12-18T13:25:30Z",
   "window30d": {
-    "start": "2026-11-18T12:28:43Z",
-    "end": "2026-12-18T12:28:43Z"
+    "start": "2026-11-18T13:25:30Z",
+    "end": "2026-12-18T13:25:30Z"
   },
   "daily": [
     {
@@ -44,11 +44,11 @@
     },
     {
       "date": "2026-11-28",
-      "pageLoads": 60
+      "pageLoads": 40
     },
     {
       "date": "2026-11-29",
-      "pageLoads": 60
+      "pageLoads": 90
     },
     {
       "date": "2026-11-30",
@@ -56,15 +56,15 @@
     },
     {
       "date": "2026-12-01",
-      "pageLoads": 30
+      "pageLoads": 20
     },
     {
       "date": "2026-12-02",
-      "pageLoads": 40
+      "pageLoads": 60
     },
     {
       "date": "2026-12-03",
-      "pageLoads": 10
+      "pageLoads": 50
     },
     {
       "date": "2026-12-04",
@@ -72,7 +72,7 @@
     },
     {
       "date": "2026-12-05",
-      "pageLoads": 40
+      "pageLoads": 20
     },
     {
       "date": "2026-12-06",
@@ -92,7 +92,7 @@
     },
     {
       "date": "2026-12-10",
-      "pageLoads": 29
+      "pageLoads": 28
     },
     {
       "date": "2026-12-11",
@@ -124,7 +124,7 @@
     },
     {
       "date": "2026-12-18",
-      "pageLoads": 14
+      "pageLoads": 15
     }
   ],
   "summary": {
@@ -135,8 +135,8 @@
   "referrers": [
     {
       "host": "(none)",
-      "pageLoads": 1082,
-      "visits": 1082
+      "pageLoads": 1042,
+      "visits": 1042
     },
     {
       "host": "diamondgatebridge.com",
@@ -167,8 +167,8 @@
   "topPages": [
     {
       "path": "/analytics/",
-      "pageLoads": 780,
-      "visits": 780
+      "pageLoads": 730,
+      "visits": 730
     },
     {
       "path": "/products/education/leaf-home-bath/",
@@ -191,14 +191,14 @@
       "visits": 1
     },
     {
-      "path": "/nine-summits/universe/",
+      "path": "/explore/",
       "pageLoads": 22,
       "visits": 22
     },
     {
-      "path": "/explore/",
-      "pageLoads": 22,
-      "visits": 22
+      "path": "/nine-summits/universe/",
+      "pageLoads": 12,
+      "visits": 12
     },
     {
       "path": "/laws/",

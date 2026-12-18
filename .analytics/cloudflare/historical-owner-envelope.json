@@ -1,9 +1,9 @@
 {
   "schema": "DGB_HISTORICAL_OWNER_ENVELOPE_V1",
-  "generatedAt": "2026-12-18T21:24:02Z",
+  "generatedAt": "2026-12-18T22:23:52Z",
   "window": {
-    "start": "2026-09-19T21:24:02Z",
-    "end": "2026-12-18T21:24:02Z"
+    "start": "2026-09-19T22:23:52Z",
+    "end": "2026-12-18T22:23:52Z"
   },
   "knownOwnerFootprint": {
     "country": "US",
@@ -17,12 +17,12 @@
   },
   "interpretation": "Upper bound only: traffic outside this intersection is definitely not from the three known owner devices; traffic inside remains owner-compatible, not owner-proven.",
   "candidate": {
-    "pageLoads": 906,
-    "visits": 396,
+    "pageLoads": 846,
+    "visits": 356,
     "byDevice": {
       "tablet": {
-        "pageLoads": 906,
-        "visits": 396
+        "pageLoads": 846,
+        "visits": 356
       }
     },
     "byPath": {
@@ -35,12 +35,8 @@
         "visits": 0
       },
       "/": {
-        "pageLoads": 100,
+        "pageLoads": 90,
         "visits": 80
-      },
-      "/products/on-your-side-ai/": {
-        "pageLoads": 20,
-        "visits": 0
       },
       "/products/": {
         "pageLoads": 20,
@@ -57,6 +53,10 @@
       "/showroom/globe/audralia/": {
         "pageLoads": 30,
         "visits": 10
+      },
+      "/products/on-your-side-ai/": {
+        "pageLoads": 10,
+        "visits": 0
       },
       "/products/education/": {
         "pageLoads": 260,
@@ -75,12 +75,12 @@
         "visits": 0
       },
       "/home/": {
-        "pageLoads": 20,
-        "visits": 20
+        "pageLoads": 10,
+        "visits": 10
       },
       "/governance-bridge/": {
-        "pageLoads": 180,
-        "visits": 150
+        "pageLoads": 150,
+        "visits": 120
       },
       "/governance-bridge/governance/": {
         "pageLoads": 20,
@@ -105,20 +105,16 @@
     },
     "byReferer": {
       "diamondgatebridge.com": {
-        "pageLoads": 510,
+        "pageLoads": 490,
         "visits": 0
       },
       "www.google.com": {
-        "pageLoads": 80,
-        "visits": 80
+        "pageLoads": 70,
+        "visits": 70
       },
       "(none)": {
-        "pageLoads": 306,
-        "visits": 306
-      },
-      "com.google.android.googlequicksearchbox": {
-        "pageLoads": 10,
-        "visits": 10
+        "pageLoads": 286,
+        "visits": 286
       }
     }
   }

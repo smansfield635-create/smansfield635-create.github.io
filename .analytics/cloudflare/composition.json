@@ -1,9 +1,9 @@
 {
   "schema": "DGB_CLOUDFLARE_RUM_COMPOSITION_V2",
-  "generatedAt": "2026-12-18T21:24:02Z",
+  "generatedAt": "2026-12-18T22:23:52Z",
   "window": {
-    "start": "2026-11-18T21:24:02Z",
-    "end": "2026-12-18T21:24:02Z"
+    "start": "2026-11-18T22:23:52Z",
+    "end": "2026-12-18T22:23:52Z"
   },
   "dimensions": {
     "requestPath": [
@@ -213,18 +213,18 @@
     "countryName": [
       {
         "value": "US",
-        "pageLoads": 1004,
-        "visits": 953
+        "pageLoads": 1036,
+        "visits": 985
       },
       {
         "value": "CN",
-        "pageLoads": 50,
-        "visits": 48
+        "pageLoads": 56,
+        "visits": 54
       },
       {
         "value": "CA",
-        "pageLoads": 17,
-        "visits": 17
+        "pageLoads": 8,
+        "visits": 8
       },
       {
         "value": "BR",
@@ -233,6 +233,11 @@
       },
       {
         "value": "KH",
+        "pageLoads": 1,
+        "visits": 1
+      },
+      {
+        "value": "MX",
         "pageLoads": 1,
         "visits": 1
       }
@@ -336,8 +341,8 @@
     "bot": [
       {
         "value": "1",
-        "pageLoads": 794,
-        "visits": 774
+        "pageLoads": 804,
+        "visits": 784
       },
       {
         "value": "0",
@@ -348,8 +353,8 @@
     "navigationType": [
       {
         "value": "navigate",
-        "pageLoads": 1050,
-        "visits": 1027
+        "pageLoads": 1070,
+        "visits": 1047
       },
       {
         "value": "routing-apis",
@@ -365,8 +370,8 @@
     "deliveryType": [
       {
         "value": "unknown",
-        "pageLoads": 1072,
-        "visits": 1019
+        "pageLoads": 1101,
+        "visits": 1048
       },
       {
         "value": "cache",
@@ -377,15 +382,15 @@
     "requestHost": [
       {
         "value": "diamondgatebridge.com",
-        "pageLoads": 1045,
-        "visits": 1002
+        "pageLoads": 1105,
+        "visits": 1052
       }
     ],
     "siteTag": [
       {
         "value": "2599e14d0b404cc095e40d92300679b7",
-        "pageLoads": 1045,
-        "visits": 992
+        "pageLoads": 1105,
+        "visits": 1052
       }
     ]
   }

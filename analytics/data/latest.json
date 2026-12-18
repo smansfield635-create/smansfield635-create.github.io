@@ -1,9 +1,9 @@
 {
   "schema": "DGB_PUBLIC_ANALYTICS_V1",
-  "generatedAt": "2026-12-18T04:25:55Z",
+  "generatedAt": "2026-12-18T05:25:24Z",
   "window30d": {
-    "start": "2026-11-18T04:25:55Z",
-    "end": "2026-12-18T04:25:55Z"
+    "start": "2026-11-18T05:25:24Z",
+    "end": "2026-12-18T05:25:24Z"
   },
   "daily": [
     {
@@ -44,7 +44,7 @@
     },
     {
       "date": "2026-11-28",
-      "pageLoads": 30
+      "pageLoads": 40
     },
     {
       "date": "2026-11-29",
@@ -92,7 +92,7 @@
     },
     {
       "date": "2026-12-10",
-      "pageLoads": 40
+      "pageLoads": 39
     },
     {
       "date": "2026-12-11",
@@ -124,7 +124,7 @@
     },
     {
       "date": "2026-12-18",
-      "pageLoads": 5
+      "pageLoads": 6
     }
   ],
   "summary": {
@@ -135,18 +135,18 @@
   "referrers": [
     {
       "host": "(none)",
-      "pageLoads": 1063,
-      "visits": 1063
+      "pageLoads": 1003,
+      "visits": 1003
     },
     {
       "host": "diamondgatebridge.com",
-      "pageLoads": 43,
+      "pageLoads": 53,
       "visits": 0
     },
     {
       "host": "bing.com",
-      "pageLoads": 20,
-      "visits": 20
+      "pageLoads": 10,
+      "visits": 10
     },
     {
       "host": "www.google.com",
@@ -167,13 +167,13 @@
   "topPages": [
     {
       "path": "/analytics/",
-      "pageLoads": 700,
-      "visits": 700
+      "pageLoads": 740,
+      "visits": 740
     },
     {
       "path": "/products/education/leaf-home-bath/",
-      "pageLoads": 106,
-      "visits": 106
+      "pageLoads": 96,
+      "visits": 96
     },
     {
       "path": "/nine-summits/generosity-harvest/",
@@ -181,19 +181,14 @@
       "visits": 70
     },
     {
-      "path": "/showroom/globe/h-earth/",
-      "pageLoads": 41,
-      "visits": 11
-    },
-    {
       "path": "/",
       "pageLoads": 41,
       "visits": 41
     },
     {
-      "path": "/research/testimonials/",
-      "pageLoads": 30,
-      "visits": 30
+      "path": "/showroom/globe/h-earth/",
+      "pageLoads": 31,
+      "visits": 1
     },
     {
       "path": "/explore/",
@@ -201,9 +196,14 @@
       "visits": 22
     },
     {
-      "path": "/graphics-engine/sculpt-lab/",
-      "pageLoads": 20,
-      "visits": 20
+      "path": "/nine-summits/universe/",
+      "pageLoads": 12,
+      "visits": 12
+    },
+    {
+      "path": "/laws/",
+      "pageLoads": 11,
+      "visits": 11
     }
   ],
   "ownerMeasurement": {

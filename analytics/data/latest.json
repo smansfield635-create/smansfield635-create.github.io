@@ -1,9 +1,9 @@
 {
   "schema": "DGB_PUBLIC_ANALYTICS_V1",
-  "generatedAt": "2026-12-18T15:25:12Z",
+  "generatedAt": "2026-12-18T16:25:11Z",
   "window30d": {
-    "start": "2026-11-18T15:25:12Z",
-    "end": "2026-12-18T15:25:12Z"
+    "start": "2026-11-18T16:25:11Z",
+    "end": "2026-12-18T16:25:11Z"
   },
   "daily": [
     {
@@ -24,11 +24,11 @@
     },
     {
       "date": "2026-11-23",
-      "pageLoads": 40
+      "pageLoads": 30
     },
     {
       "date": "2026-11-24",
-      "pageLoads": 10
+      "pageLoads": 30
     },
     {
       "date": "2026-11-25",
@@ -36,11 +36,11 @@
     },
     {
       "date": "2026-11-26",
-      "pageLoads": 20
+      "pageLoads": 40
     },
     {
       "date": "2026-11-27",
-      "pageLoads": 30
+      "pageLoads": 10
     },
     {
       "date": "2026-11-28",
@@ -88,11 +88,11 @@
     },
     {
       "date": "2026-12-09",
-      "pageLoads": 10
+      "pageLoads": 20
     },
     {
       "date": "2026-12-10",
-      "pageLoads": 56
+      "pageLoads": 25
     },
     {
       "date": "2026-12-11",
@@ -124,7 +124,7 @@
     },
     {
       "date": "2026-12-18",
-      "pageLoads": 17
+      "pageLoads": 18
     }
   ],
   "summary": {
@@ -135,8 +135,8 @@
   "referrers": [
     {
       "host": "(none)",
-      "pageLoads": 1042,
-      "visits": 1042
+      "pageLoads": 1032,
+      "visits": 1032
     },
     {
       "host": "diamondgatebridge.com",
@@ -167,8 +167,8 @@
   "topPages": [
     {
       "path": "/analytics/",
-      "pageLoads": 700,
-      "visits": 700
+      "pageLoads": 720,
+      "visits": 720
     },
     {
       "path": "/products/education/leaf-home-bath/",
@@ -191,19 +191,19 @@
       "visits": 1
     },
     {
-      "path": "/research/testimonials/",
-      "pageLoads": 30,
-      "visits": 30
-    },
-    {
       "path": "/explore/",
       "pageLoads": 22,
       "visits": 22
     },
     {
-      "path": "/graphics-engine/sculpt-lab/**",
-      "pageLoads": 20,
-      "visits": 20
+      "path": "/nine-summits/universe/",
+      "pageLoads": 12,
+      "visits": 12
+    },
+    {
+      "path": "/laws/",
+      "pageLoads": 11,
+      "visits": 11
     }
   ],
   "ownerMeasurement": {

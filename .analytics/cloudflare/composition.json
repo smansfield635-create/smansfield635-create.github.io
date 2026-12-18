@@ -1,16 +1,16 @@
 {
   "schema": "DGB_CLOUDFLARE_RUM_COMPOSITION_V2",
-  "generatedAt": "2026-12-18T15:25:12Z",
+  "generatedAt": "2026-12-18T16:25:11Z",
   "window": {
-    "start": "2026-11-18T15:25:12Z",
-    "end": "2026-12-18T15:25:12Z"
+    "start": "2026-11-18T16:25:11Z",
+    "end": "2026-12-18T16:25:11Z"
   },
   "dimensions": {
     "requestPath": [
       {
         "value": "/analytics/",
-        "pageLoads": 700,
-        "visits": 700
+        "pageLoads": 720,
+        "visits": 720
       },
       {
         "value": "/products/education/leaf-home-bath/",
@@ -33,24 +33,9 @@
         "visits": 1
       },
       {
-        "value": "/research/testimonials/",
-        "pageLoads": 30,
-        "visits": 30
-      },
-      {
         "value": "/explore/",
         "pageLoads": 22,
         "visits": 22
-      },
-      {
-        "value": "/graphics-engine/sculpt-lab/**",
-        "pageLoads": 20,
-        "visits": 20
-      },
-      {
-        "value": "/graphics-engine/sculpt-lab/",
-        "pageLoads": 20,
-        "visits": 20
       },
       {
         "value": "/nine-summits/universe/",
@@ -63,7 +48,22 @@
         "visits": 11
       },
       {
+        "value": "/research/industry-context/",
+        "pageLoads": 10,
+        "visits": 10
+      },
+      {
         "value": "/governance-bridge/governance/",
+        "pageLoads": 10,
+        "visits": 10
+      },
+      {
+        "value": "/graphics-engine/sculpt-lab/**",
+        "pageLoads": 10,
+        "visits": 10
+      },
+      {
+        "value": "/graphics-engine/sculpt-lab/",
         "pageLoads": 10,
         "visits": 10
       },
@@ -181,8 +181,8 @@
     "refererHost": [
       {
         "value": "(none)",
-        "pageLoads": 1042,
-        "visits": 1042
+        "pageLoads": 1032,
+        "visits": 1032
       },
       {
         "value": "diamondgatebridge.com",
@@ -250,18 +250,18 @@
     "deviceType": [
       {
         "value": "desktop",
-        "pageLoads": 996,
-        "visits": 945
+        "pageLoads": 969,
+        "visits": 918
       },
       {
         "value": "mobile",
-        "pageLoads": 94,
-        "visits": 94
+        "pageLoads": 84,
+        "visits": 84
       },
       {
         "value": "tablet",
-        "pageLoads": 10,
-        "visits": 8
+        "pageLoads": 4,
+        "visits": 2
       }
     ],
     "userAgentBrowser": [

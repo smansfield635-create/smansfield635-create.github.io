@@ -1,9 +1,9 @@
 {
   "schema": "DGB_HISTORICAL_OWNER_ENVELOPE_V1",
-  "generatedAt": "2026-12-18T06:33:37Z",
+  "generatedAt": "2026-12-18T07:27:01Z",
   "window": {
-    "start": "2026-09-19T06:33:37Z",
-    "end": "2026-12-18T06:33:37Z"
+    "start": "2026-09-19T07:27:01Z",
+    "end": "2026-12-18T07:27:01Z"
   },
   "knownOwnerFootprint": {
     "country": "US",
@@ -17,12 +17,12 @@
   },
   "interpretation": "Upper bound only: traffic outside this intersection is definitely not from the three known owner devices; traffic inside remains owner-compatible, not owner-proven.",
   "candidate": {
-    "pageLoads": 916,
-    "visits": 376,
+    "pageLoads": 906,
+    "visits": 366,
     "byDevice": {
       "tablet": {
-        "pageLoads": 916,
-        "visits": 376
+        "pageLoads": 906,
+        "visits": 366
       }
     },
     "byPath": {
@@ -42,16 +42,16 @@
         "pageLoads": 50,
         "visits": 0
       },
-      "/products/on-your-side-ai/native-chat/": {
-        "pageLoads": 30,
-        "visits": 20
-      },
       "/evidence/": {
         "pageLoads": 10,
         "visits": 0
       },
       "/showroom/globe/h-earth/": {
         "pageLoads": 40,
+        "visits": 10
+      },
+      "/products/on-your-side-ai/native-chat/": {
+        "pageLoads": 20,
         "visits": 10
       },
       "/showroom/globe/audralia/": {
@@ -121,8 +121,8 @@
         "visits": 70
       },
       "(none)": {
-        "pageLoads": 306,
-        "visits": 306
+        "pageLoads": 296,
+        "visits": 296
       }
     }
   }

@@ -1,16 +1,16 @@
 {
   "schema": "DGB_CLOUDFLARE_RUM_COMPOSITION_V2",
-  "generatedAt": "2026-12-18T09:26:12Z",
+  "generatedAt": "2026-12-18T10:24:32Z",
   "window": {
-    "start": "2026-11-18T09:26:12Z",
-    "end": "2026-12-18T09:26:12Z"
+    "start": "2026-11-18T10:24:32Z",
+    "end": "2026-12-18T10:24:32Z"
   },
   "dimensions": {
     "requestPath": [
       {
         "value": "/analytics/",
-        "pageLoads": 690,
-        "visits": 690
+        "pageLoads": 730,
+        "visits": 730
       },
       {
         "value": "/products/education/leaf-home-bath/",
@@ -108,17 +108,17 @@
         "visits": 2
       },
       {
+        "value": "/preflight/chamber/**",
+        "pageLoads": 1,
+        "visits": 1
+      },
+      {
         "value": "/preflight/app/",
         "pageLoads": 1,
         "visits": 0
       },
       {
         "value": "/showroom/globe/audralia/disposition/",
-        "pageLoads": 1,
-        "visits": 1
-      },
-      {
-        "value": "/preflight/chamber/**",
         "pageLoads": 1,
         "visits": 1
       },

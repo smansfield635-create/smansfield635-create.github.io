@@ -1,9 +1,9 @@
 {
   "schema": "DGB_PUBLIC_ANALYTICS_V1",
-  "generatedAt": "2026-12-18T11:25:48Z",
+  "generatedAt": "2026-12-18T12:28:43Z",
   "window30d": {
-    "start": "2026-11-18T11:25:48Z",
-    "end": "2026-12-18T11:25:48Z"
+    "start": "2026-11-18T12:28:43Z",
+    "end": "2026-12-18T12:28:43Z"
   },
   "daily": [
     {
@@ -44,11 +44,11 @@
     },
     {
       "date": "2026-11-28",
-      "pageLoads": 40
+      "pageLoads": 60
     },
     {
       "date": "2026-11-29",
-      "pageLoads": 90
+      "pageLoads": 60
     },
     {
       "date": "2026-11-30",
@@ -56,15 +56,15 @@
     },
     {
       "date": "2026-12-01",
-      "pageLoads": 20
+      "pageLoads": 30
     },
     {
       "date": "2026-12-02",
-      "pageLoads": 60
+      "pageLoads": 40
     },
     {
       "date": "2026-12-03",
-      "pageLoads": 50
+      "pageLoads": 10
     },
     {
       "date": "2026-12-04",
@@ -72,7 +72,7 @@
     },
     {
       "date": "2026-12-05",
-      "pageLoads": 20
+      "pageLoads": 40
     },
     {
       "date": "2026-12-06",
@@ -92,7 +92,7 @@
     },
     {
       "date": "2026-12-10",
-      "pageLoads": 31
+      "pageLoads": 29
     },
     {
       "date": "2026-12-11",
@@ -124,19 +124,19 @@
     },
     {
       "date": "2026-12-18",
-      "pageLoads": 13
+      "pageLoads": 14
     }
   ],
   "summary": {
-    "pageLoads": 1111,
+    "pageLoads": 1110,
     "botPageLoads": 815,
-    "nonBotPageLoads": 296
+    "nonBotPageLoads": 295
   },
   "referrers": [
     {
       "host": "(none)",
-      "pageLoads": 1042,
-      "visits": 1042
+      "pageLoads": 1082,
+      "visits": 1082
     },
     {
       "host": "diamondgatebridge.com",
@@ -150,8 +150,8 @@
     },
     {
       "host": "www.google.com",
-      "pageLoads": 3,
-      "visits": 3
+      "pageLoads": 2,
+      "visits": 2
     },
     {
       "host": "m.baidu.com",
@@ -167,8 +167,8 @@
   "topPages": [
     {
       "path": "/analytics/",
-      "pageLoads": 730,
-      "visits": 730
+      "pageLoads": 780,
+      "visits": 780
     },
     {
       "path": "/products/education/leaf-home-bath/",
@@ -191,14 +191,14 @@
       "visits": 1
     },
     {
-      "path": "/explore/",
+      "path": "/nine-summits/universe/",
       "pageLoads": 22,
       "visits": 22
     },
     {
-      "path": "/nine-summits/universe/",
-      "pageLoads": 12,
-      "visits": 12
+      "path": "/explore/",
+      "pageLoads": 22,
+      "visits": 22
     },
     {
       "path": "/laws/",

@@ -1,9 +1,9 @@
 {
   "schema": "DGB_HISTORICAL_OWNER_ENVELOPE_V1",
-  "generatedAt": "2026-12-18T20:24:56Z",
+  "generatedAt": "2026-12-18T21:24:02Z",
   "window": {
-    "start": "2026-09-19T20:24:56Z",
-    "end": "2026-12-18T20:24:56Z"
+    "start": "2026-09-19T21:24:02Z",
+    "end": "2026-12-18T21:24:02Z"
   },
   "knownOwnerFootprint": {
     "country": "US",
@@ -17,12 +17,12 @@
   },
   "interpretation": "Upper bound only: traffic outside this intersection is definitely not from the three known owner devices; traffic inside remains owner-compatible, not owner-proven.",
   "candidate": {
-    "pageLoads": 856,
-    "visits": 356,
+    "pageLoads": 906,
+    "visits": 396,
     "byDevice": {
       "tablet": {
-        "pageLoads": 856,
-        "visits": 356
+        "pageLoads": 906,
+        "visits": 396
       }
     },
     "byPath": {
@@ -35,7 +35,7 @@
         "visits": 0
       },
       "/": {
-        "pageLoads": 90,
+        "pageLoads": 100,
         "visits": 80
       },
       "/products/on-your-side-ai/": {
@@ -75,12 +75,12 @@
         "visits": 0
       },
       "/home/": {
-        "pageLoads": 10,
-        "visits": 10
+        "pageLoads": 20,
+        "visits": 20
       },
       "/governance-bridge/": {
-        "pageLoads": 150,
-        "visits": 120
+        "pageLoads": 180,
+        "visits": 150
       },
       "/governance-bridge/governance/": {
         "pageLoads": 20,
@@ -105,16 +105,20 @@
     },
     "byReferer": {
       "diamondgatebridge.com": {
-        "pageLoads": 500,
+        "pageLoads": 510,
         "visits": 0
       },
       "www.google.com": {
-        "pageLoads": 70,
-        "visits": 70
+        "pageLoads": 80,
+        "visits": 80
       },
       "(none)": {
-        "pageLoads": 286,
-        "visits": 286
+        "pageLoads": 306,
+        "visits": 306
+      },
+      "com.google.android.googlequicksearchbox": {
+        "pageLoads": 10,
+        "visits": 10
       }
     }
   }

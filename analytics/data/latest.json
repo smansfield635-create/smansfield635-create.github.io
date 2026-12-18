@@ -1,9 +1,9 @@
 {
   "schema": "DGB_PUBLIC_ANALYTICS_V1",
-  "generatedAt": "2026-12-18T14:26:11Z",
+  "generatedAt": "2026-12-18T15:25:12Z",
   "window30d": {
-    "start": "2026-11-18T14:26:11Z",
-    "end": "2026-12-18T14:26:11Z"
+    "start": "2026-11-18T15:25:12Z",
+    "end": "2026-12-18T15:25:12Z"
   },
   "daily": [
     {
@@ -24,11 +24,11 @@
     },
     {
       "date": "2026-11-23",
-      "pageLoads": 30
+      "pageLoads": 40
     },
     {
       "date": "2026-11-24",
-      "pageLoads": 30
+      "pageLoads": 10
     },
     {
       "date": "2026-11-25",
@@ -36,11 +36,11 @@
     },
     {
       "date": "2026-11-26",
-      "pageLoads": 40
+      "pageLoads": 20
     },
     {
       "date": "2026-11-27",
-      "pageLoads": 10
+      "pageLoads": 30
     },
     {
       "date": "2026-11-28",
@@ -88,11 +88,11 @@
     },
     {
       "date": "2026-12-09",
-      "pageLoads": 20
+      "pageLoads": 10
     },
     {
       "date": "2026-12-10",
-      "pageLoads": 27
+      "pageLoads": 56
     },
     {
       "date": "2026-12-11",
@@ -124,12 +124,12 @@
     },
     {
       "date": "2026-12-18",
-      "pageLoads": 16
+      "pageLoads": 17
     }
   ],
   "summary": {
-    "pageLoads": 1110,
-    "botPageLoads": 815,
+    "pageLoads": 1100,
+    "botPageLoads": 805,
     "nonBotPageLoads": 295
   },
   "referrers": [
@@ -167,8 +167,8 @@
   "topPages": [
     {
       "path": "/analytics/",
-      "pageLoads": 730,
-      "visits": 730
+      "pageLoads": 700,
+      "visits": 700
     },
     {
       "path": "/products/education/leaf-home-bath/",
@@ -191,19 +191,19 @@
       "visits": 1
     },
     {
+      "path": "/research/testimonials/",
+      "pageLoads": 30,
+      "visits": 30
+    },
+    {
       "path": "/explore/",
       "pageLoads": 22,
       "visits": 22
     },
     {
-      "path": "/nine-summits/universe/",
-      "pageLoads": 12,
-      "visits": 12
-    },
-    {
-      "path": "/laws/",
-      "pageLoads": 11,
-      "visits": 11
+      "path": "/graphics-engine/sculpt-lab/**",
+      "pageLoads": 20,
+      "visits": 20
     }
   ],
   "ownerMeasurement": {

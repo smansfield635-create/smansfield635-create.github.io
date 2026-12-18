@@ -1,9 +1,9 @@
 {
   "schema": "DGB_HISTORICAL_OWNER_ENVELOPE_V1",
-  "generatedAt": "2026-12-18T14:26:11Z",
+  "generatedAt": "2026-12-18T15:25:12Z",
   "window": {
-    "start": "2026-09-19T14:26:11Z",
-    "end": "2026-12-18T14:26:11Z"
+    "start": "2026-09-19T15:25:12Z",
+    "end": "2026-12-18T15:25:12Z"
   },
   "knownOwnerFootprint": {
     "country": "US",
@@ -58,13 +58,13 @@
         "pageLoads": 30,
         "visits": 10
       },
-      "/products/archcoin/contract/": {
-        "pageLoads": 40,
-        "visits": 0
-      },
       "/products/education/": {
         "pageLoads": 260,
         "visits": 70
+      },
+      "/products/archcoin/contract/": {
+        "pageLoads": 40,
+        "visits": 0
       },
       "/products/archcoin/allocation/": {
         "pageLoads": 10,

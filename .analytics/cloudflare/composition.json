@@ -1,9 +1,9 @@
 {
   "schema": "DGB_CLOUDFLARE_RUM_COMPOSITION_V2",
-  "generatedAt": "2026-12-18T10:24:32Z",
+  "generatedAt": "2026-12-18T11:25:48Z",
   "window": {
-    "start": "2026-11-18T10:24:32Z",
-    "end": "2026-12-18T10:24:32Z"
+    "start": "2026-11-18T11:25:48Z",
+    "end": "2026-12-18T11:25:48Z"
   },
   "dimensions": {
     "requestPath": [
@@ -83,14 +83,14 @@
         "visits": 2
       },
       {
-        "value": "/door/canonical-object.html",
-        "pageLoads": 2,
-        "visits": 0
-      },
-      {
         "value": "/evidence/",
         "pageLoads": 2,
         "visits": 2
+      },
+      {
+        "value": "/door/canonical-object.html",
+        "pageLoads": 2,
+        "visits": 0
       },
       {
         "value": "/products/archcoin/",

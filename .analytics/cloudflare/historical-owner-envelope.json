@@ -1,9 +1,9 @@
 {
   "schema": "DGB_HISTORICAL_OWNER_ENVELOPE_V1",
-  "generatedAt": "2026-12-18T13:25:30Z",
+  "generatedAt": "2026-12-18T14:26:11Z",
   "window": {
-    "start": "2026-09-19T13:25:30Z",
-    "end": "2026-12-18T13:25:30Z"
+    "start": "2026-09-19T14:26:11Z",
+    "end": "2026-12-18T14:26:11Z"
   },
   "knownOwnerFootprint": {
     "country": "US",
@@ -17,11 +17,11 @@
   },
   "interpretation": "Upper bound only: traffic outside this intersection is definitely not from the three known owner devices; traffic inside remains owner-compatible, not owner-proven.",
   "candidate": {
-    "pageLoads": 996,
+    "pageLoads": 906,
     "visits": 366,
     "byDevice": {
       "tablet": {
-        "pageLoads": 996,
+        "pageLoads": 906,
         "visits": 366
       }
     },
@@ -47,7 +47,7 @@
         "visits": 0
       },
       "/showroom/globe/h-earth/": {
-        "pageLoads": 130,
+        "pageLoads": 40,
         "visits": 10
       },
       "/products/on-your-side-ai/native-chat/": {
@@ -113,7 +113,7 @@
     },
     "byReferer": {
       "diamondgatebridge.com": {
-        "pageLoads": 630,
+        "pageLoads": 540,
         "visits": 0
       },
       "www.google.com": {

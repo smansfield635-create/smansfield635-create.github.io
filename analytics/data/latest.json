@@ -1,9 +1,9 @@
 {
   "schema": "DGB_PUBLIC_ANALYTICS_V1",
-  "generatedAt": "2026-12-19T05:26:15Z",
+  "generatedAt": "2026-12-19T06:30:07Z",
   "window30d": {
-    "start": "2026-11-19T05:26:15Z",
-    "end": "2026-12-19T05:26:15Z"
+    "start": "2026-11-19T06:30:07Z",
+    "end": "2026-12-19T06:30:07Z"
   },
   "daily": [
     {
@@ -76,11 +76,11 @@
     },
     {
       "date": "2026-12-07",
-      "pageLoads": 10
+      "pageLoads": 0
     },
     {
       "date": "2026-12-08",
-      "pageLoads": 20
+      "pageLoads": 10
     },
     {
       "date": "2026-12-09",
@@ -92,7 +92,7 @@
     },
     {
       "date": "2026-12-11",
-      "pageLoads": 88
+      "pageLoads": 97
     },
     {
       "date": "2026-12-12",
@@ -124,19 +124,19 @@
     },
     {
       "date": "2026-12-19",
-      "pageLoads": 5
+      "pageLoads": 6
     }
   ],
   "summary": {
-    "pageLoads": 1081,
-    "botPageLoads": 792,
+    "pageLoads": 1091,
+    "botPageLoads": 802,
     "nonBotPageLoads": 289
   },
   "referrers": [
     {
       "host": "(none)",
-      "pageLoads": 1023,
-      "visits": 1023
+      "pageLoads": 1033,
+      "visits": 1033
     },
     {
       "host": "diamondgatebridge.com",
@@ -167,8 +167,8 @@
   "topPages": [
     {
       "path": "/analytics/",
-      "pageLoads": 709,
-      "visits": 709
+      "pageLoads": 719,
+      "visits": 719
     },
     {
       "path": "/nine-summits/generosity-harvest/",

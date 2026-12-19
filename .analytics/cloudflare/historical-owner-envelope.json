@@ -1,9 +1,9 @@
 {
   "schema": "DGB_HISTORICAL_OWNER_ENVELOPE_V1",
-  "generatedAt": "2026-12-19T01:26:07Z",
+  "generatedAt": "2026-12-19T02:26:40Z",
   "window": {
-    "start": "2026-09-20T01:26:07Z",
-    "end": "2026-12-19T01:26:07Z"
+    "start": "2026-09-20T02:26:40Z",
+    "end": "2026-12-19T02:26:40Z"
   },
   "knownOwnerFootprint": {
     "country": "US",
@@ -17,12 +17,12 @@
   },
   "interpretation": "Upper bound only: traffic outside this intersection is definitely not from the three known owner devices; traffic inside remains owner-compatible, not owner-proven.",
   "candidate": {
-    "pageLoads": 816,
-    "visits": 336,
+    "pageLoads": 796,
+    "visits": 326,
     "byDevice": {
       "tablet": {
-        "pageLoads": 816,
-        "visits": 336
+        "pageLoads": 796,
+        "visits": 326
       }
     },
     "byPath": {
@@ -35,7 +35,7 @@
         "visits": 0
       },
       "/products/": {
-        "pageLoads": 20,
+        "pageLoads": 10,
         "visits": 10
       },
       "/products/archcoin/allocation/": {
@@ -44,10 +44,6 @@
       },
       "/showroom/globe/h-earth/": {
         "pageLoads": 40,
-        "visits": 10
-      },
-      "/showroom/globe/audralia/": {
-        "pageLoads": 30,
         "visits": 10
       },
       "/products/education/": {
@@ -62,12 +58,16 @@
         "pageLoads": 70,
         "visits": 60
       },
+      "/meet-sean-mansfield/": {
+        "pageLoads": 10,
+        "visits": 0
+      },
       "/campaigns/consider-the-energy/": {
         "pageLoads": 10,
         "visits": 0
       },
-      "/meet-sean-mansfield/": {
-        "pageLoads": 10,
+      "/showroom/globe/audralia/": {
+        "pageLoads": 20,
         "visits": 0
       },
       "/home/": {
@@ -101,12 +101,12 @@
     },
     "byReferer": {
       "diamondgatebridge.com": {
-        "pageLoads": 480,
+        "pageLoads": 470,
         "visits": 0
       },
       "(none)": {
-        "pageLoads": 286,
-        "visits": 286
+        "pageLoads": 276,
+        "visits": 276
       },
       "www.google.com": {
         "pageLoads": 50,

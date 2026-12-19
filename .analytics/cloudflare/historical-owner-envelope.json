@@ -1,9 +1,9 @@
 {
   "schema": "DGB_HISTORICAL_OWNER_ENVELOPE_V1",
-  "generatedAt": "2026-12-19T03:26:10Z",
+  "generatedAt": "2026-12-19T04:25:13Z",
   "window": {
-    "start": "2026-09-20T03:26:10Z",
-    "end": "2026-12-19T03:26:10Z"
+    "start": "2026-09-20T04:25:13Z",
+    "end": "2026-12-19T04:25:13Z"
   },
   "knownOwnerFootprint": {
     "country": "US",
@@ -17,11 +17,11 @@
   },
   "interpretation": "Upper bound only: traffic outside this intersection is definitely not from the three known owner devices; traffic inside remains owner-compatible, not owner-proven.",
   "candidate": {
-    "pageLoads": 786,
+    "pageLoads": 776,
     "visits": 316,
     "byDevice": {
       "tablet": {
-        "pageLoads": 786,
+        "pageLoads": 776,
         "visits": 316
       }
     },
@@ -41,10 +41,6 @@
       "/products/archcoin/allocation/": {
         "pageLoads": 10,
         "visits": 0
-      },
-      "/showroom/globe/h-earth/": {
-        "pageLoads": 40,
-        "visits": 10
       },
       "/analytics-owner-device/": {
         "pageLoads": 30,
@@ -86,6 +82,10 @@
         "pageLoads": 10,
         "visits": 10
       },
+      "/showroom/globe/h-earth/": {
+        "pageLoads": 30,
+        "visits": 10
+      },
       "/about-this-underdog/": {
         "pageLoads": 10,
         "visits": 0
@@ -97,7 +97,7 @@
     },
     "byReferer": {
       "diamondgatebridge.com": {
-        "pageLoads": 470,
+        "pageLoads": 460,
         "visits": 0
       },
       "(none)": {

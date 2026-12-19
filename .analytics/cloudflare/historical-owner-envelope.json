@@ -1,9 +1,9 @@
 {
   "schema": "DGB_HISTORICAL_OWNER_ENVELOPE_V1",
-  "generatedAt": "2026-12-19T22:24:38Z",
+  "generatedAt": "2026-12-19T23:24:03Z",
   "window": {
-    "start": "2026-09-20T22:24:38Z",
-    "end": "2026-12-19T22:24:38Z"
+    "start": "2026-09-20T23:24:03Z",
+    "end": "2026-12-19T23:24:03Z"
   },
   "knownOwnerFootprint": {
     "country": "US",
@@ -34,13 +34,13 @@
         "pageLoads": 30,
         "visits": 30
       },
-      "/campaigns/consider-the-energy/": {
-        "pageLoads": 10,
-        "visits": 0
-      },
       "/": {
         "pageLoads": 70,
         "visits": 60
+      },
+      "/campaigns/consider-the-energy/": {
+        "pageLoads": 10,
+        "visits": 0
       },
       "/meet-sean-mansfield/": {
         "pageLoads": 10,

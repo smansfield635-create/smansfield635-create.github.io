@@ -1,9 +1,9 @@
 {
   "schema": "DGB_HISTORICAL_OWNER_ENVELOPE_V1",
-  "generatedAt": "2026-12-19T16:24:50Z",
+  "generatedAt": "2026-12-19T17:23:48Z",
   "window": {
-    "start": "2026-09-20T16:24:50Z",
-    "end": "2026-12-19T16:24:50Z"
+    "start": "2026-09-20T17:23:48Z",
+    "end": "2026-12-19T17:23:48Z"
   },
   "knownOwnerFootprint": {
     "country": "US",
@@ -17,12 +17,12 @@
   },
   "interpretation": "Upper bound only: traffic outside this intersection is definitely not from the three known owner devices; traffic inside remains owner-compatible, not owner-proven.",
   "candidate": {
-    "pageLoads": 756,
-    "visits": 316,
+    "pageLoads": 730,
+    "visits": 310,
     "byDevice": {
       "tablet": {
-        "pageLoads": 756,
-        "visits": 316
+        "pageLoads": 730,
+        "visits": 310
       }
     },
     "byPath": {
@@ -30,21 +30,17 @@
         "pageLoads": 260,
         "visits": 70
       },
+      "/analytics-owner-device/": {
+        "pageLoads": 30,
+        "visits": 30
+      },
       "/products/archcoin/contract/": {
-        "pageLoads": 40,
+        "pageLoads": 30,
         "visits": 0
       },
       "/products/archcoin/receivable/": {
         "pageLoads": 30,
         "visits": 0
-      },
-      "/products/archcoin/allocation/": {
-        "pageLoads": 10,
-        "visits": 0
-      },
-      "/analytics-owner-device/": {
-        "pageLoads": 30,
-        "visits": 30
       },
       "/": {
         "pageLoads": 70,
@@ -89,20 +85,16 @@
       "/about-this-underdog/": {
         "pageLoads": 10,
         "visits": 0
-      },
-      "/products/education/leaf-home-bath/": {
-        "pageLoads": 6,
-        "visits": 6
       }
     },
     "byReferer": {
       "diamondgatebridge.com": {
-        "pageLoads": 440,
+        "pageLoads": 420,
         "visits": 0
       },
       "(none)": {
-        "pageLoads": 266,
-        "visits": 266
+        "pageLoads": 260,
+        "visits": 260
       },
       "www.google.com": {
         "pageLoads": 50,

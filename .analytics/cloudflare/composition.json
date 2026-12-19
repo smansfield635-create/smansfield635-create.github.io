@@ -1,9 +1,9 @@
 {
   "schema": "DGB_CLOUDFLARE_RUM_COMPOSITION_V2",
-  "generatedAt": "2026-12-19T06:30:07Z",
+  "generatedAt": "2026-12-19T07:25:48Z",
   "window": {
-    "start": "2026-11-19T06:30:07Z",
-    "end": "2026-12-19T06:30:07Z"
+    "start": "2026-11-19T07:25:48Z",
+    "end": "2026-12-19T07:25:48Z"
   },
   "dimensions": {
     "requestPath": [
@@ -213,8 +213,8 @@
     "countryName": [
       {
         "value": "US",
-        "pageLoads": 1002,
-        "visits": 961
+        "pageLoads": 1022,
+        "visits": 981
       },
       {
         "value": "CN",
@@ -245,13 +245,13 @@
     "deviceType": [
       {
         "value": "desktop",
-        "pageLoads": 980,
-        "visits": 939
+        "pageLoads": 960,
+        "visits": 919
       },
       {
         "value": "mobile",
-        "pageLoads": 131,
-        "visits": 131
+        "pageLoads": 101,
+        "visits": 101
       },
       {
         "value": "tablet",
@@ -262,13 +262,13 @@
     "userAgentBrowser": [
       {
         "value": "ChromeHeadless",
-        "pageLoads": 812,
-        "visits": 792
+        "pageLoads": 822,
+        "visits": 802
       },
       {
         "value": "Chrome",
-        "pageLoads": 131,
-        "visits": 121
+        "pageLoads": 141,
+        "visits": 131
       },
       {
         "value": "MobileSafari",
@@ -309,8 +309,8 @@
     "userAgentOS": [
       {
         "value": "Linux",
-        "pageLoads": 860,
-        "visits": 840
+        "pageLoads": 880,
+        "visits": 870
       },
       {
         "value": "Windows",
@@ -318,14 +318,14 @@
         "visits": 97
       },
       {
-        "value": "iOS",
-        "pageLoads": 50,
-        "visits": 50
-      },
-      {
         "value": "Android",
         "pageLoads": 45,
         "visits": 45
+      },
+      {
+        "value": "iOS",
+        "pageLoads": 30,
+        "visits": 30
       },
       {
         "value": "Unknown",

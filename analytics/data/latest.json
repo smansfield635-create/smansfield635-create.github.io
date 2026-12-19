@@ -1,9 +1,9 @@
 {
   "schema": "DGB_PUBLIC_ANALYTICS_V1",
-  "generatedAt": "2026-12-19T14:24:15Z",
+  "generatedAt": "2026-12-19T15:23:41Z",
   "window30d": {
-    "start": "2026-11-19T14:24:15Z",
-    "end": "2026-12-19T14:24:15Z"
+    "start": "2026-11-19T15:23:41Z",
+    "end": "2026-12-19T15:23:41Z"
   },
   "daily": [
     {
@@ -24,11 +24,11 @@
     },
     {
       "date": "2026-11-24",
-      "pageLoads": 30
+      "pageLoads": 20
     },
     {
       "date": "2026-11-25",
-      "pageLoads": 40
+      "pageLoads": 10
     },
     {
       "date": "2026-11-26",
@@ -36,11 +36,11 @@
     },
     {
       "date": "2026-11-27",
-      "pageLoads": 10
+      "pageLoads": 0
     },
     {
       "date": "2026-11-28",
-      "pageLoads": 40
+      "pageLoads": 50
     },
     {
       "date": "2026-11-29",
@@ -56,11 +56,11 @@
     },
     {
       "date": "2026-12-02",
-      "pageLoads": 60
+      "pageLoads": 50
     },
     {
       "date": "2026-12-03",
-      "pageLoads": 50
+      "pageLoads": 40
     },
     {
       "date": "2026-12-04",
@@ -72,11 +72,11 @@
     },
     {
       "date": "2026-12-06",
-      "pageLoads": 20
+      "pageLoads": 30
     },
     {
       "date": "2026-12-07",
-      "pageLoads": 10
+      "pageLoads": 0
     },
     {
       "date": "2026-12-08",
@@ -84,15 +84,15 @@
     },
     {
       "date": "2026-12-09",
-      "pageLoads": 20
+      "pageLoads": 10
     },
     {
       "date": "2026-12-10",
-      "pageLoads": 40
+      "pageLoads": 50
     },
     {
       "date": "2026-12-11",
-      "pageLoads": 98
+      "pageLoads": 97
     },
     {
       "date": "2026-12-12",
@@ -124,13 +124,13 @@
     },
     {
       "date": "2026-12-19",
-      "pageLoads": 14
+      "pageLoads": 15
     }
   ],
   "summary": {
-    "pageLoads": 1090,
-    "botPageLoads": 802,
-    "nonBotPageLoads": 288
+    "pageLoads": 1050,
+    "botPageLoads": 782,
+    "nonBotPageLoads": 268
   },
   "referrers": [
     {
@@ -167,13 +167,8 @@
   "topPages": [
     {
       "path": "/analytics/",
-      "pageLoads": 719,
-      "visits": 719
-    },
-    {
-      "path": "/nine-summits/generosity-harvest/",
-      "pageLoads": 90,
-      "visits": 70
+      "pageLoads": 699,
+      "visits": 699
     },
     {
       "path": "/products/education/leaf-home-bath/",
@@ -181,9 +176,19 @@
       "visits": 89
     },
     {
+      "path": "/nine-summits/generosity-harvest/",
+      "pageLoads": 80,
+      "visits": 70
+    },
+    {
       "path": "/",
-      "pageLoads": 49,
-      "visits": 49
+      "pageLoads": 39,
+      "visits": 39
+    },
+    {
+      "path": "/nine-summits/universe/",
+      "pageLoads": 32,
+      "visits": 32
     },
     {
       "path": "/explore/",
@@ -194,11 +199,6 @@
       "path": "/showroom/globe/h-earth/",
       "pageLoads": 21,
       "visits": 1
-    },
-    {
-      "path": "/nine-summits/universe/",
-      "pageLoads": 12,
-      "visits": 12
     },
     {
       "path": "/laws/",

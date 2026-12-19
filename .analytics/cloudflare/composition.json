@@ -1,9 +1,9 @@
 {
   "schema": "DGB_CLOUDFLARE_RUM_COMPOSITION_V2",
-  "generatedAt": "2026-12-19T07:25:48Z",
+  "generatedAt": "2026-12-19T08:25:03Z",
   "window": {
-    "start": "2026-11-19T07:25:48Z",
-    "end": "2026-12-19T07:25:48Z"
+    "start": "2026-11-19T08:25:03Z",
+    "end": "2026-12-19T08:25:03Z"
   },
   "dimensions": {
     "requestPath": [
@@ -13,14 +13,14 @@
         "visits": 719
       },
       {
+        "value": "/products/education/leaf-home-bath/",
+        "pageLoads": 109,
+        "visits": 109
+      },
+      {
         "value": "/nine-summits/generosity-harvest/",
         "pageLoads": 90,
         "visits": 70
-      },
-      {
-        "value": "/products/education/leaf-home-bath/",
-        "pageLoads": 89,
-        "visits": 89
       },
       {
         "value": "/",
@@ -181,8 +181,8 @@
     "refererHost": [
       {
         "value": "(none)",
-        "pageLoads": 1033,
-        "visits": 1033
+        "pageLoads": 1014,
+        "visits": 1014
       },
       {
         "value": "diamondgatebridge.com",
@@ -213,8 +213,8 @@
     "countryName": [
       {
         "value": "US",
-        "pageLoads": 1022,
-        "visits": 981
+        "pageLoads": 1012,
+        "visits": 971
       },
       {
         "value": "CN",
@@ -245,8 +245,8 @@
     "deviceType": [
       {
         "value": "desktop",
-        "pageLoads": 960,
-        "visits": 919
+        "pageLoads": 980,
+        "visits": 939
       },
       {
         "value": "mobile",
@@ -262,13 +262,13 @@
     "userAgentBrowser": [
       {
         "value": "ChromeHeadless",
-        "pageLoads": 822,
-        "visits": 802
+        "pageLoads": 792,
+        "visits": 772
       },
       {
         "value": "Chrome",
-        "pageLoads": 141,
-        "visits": 131
+        "pageLoads": 131,
+        "visits": 121
       },
       {
         "value": "MobileSafari",
@@ -309,8 +309,8 @@
     "userAgentOS": [
       {
         "value": "Linux",
-        "pageLoads": 880,
-        "visits": 870
+        "pageLoads": 860,
+        "visits": 840
       },
       {
         "value": "Windows",
@@ -318,14 +318,14 @@
         "visits": 97
       },
       {
+        "value": "iOS",
+        "pageLoads": 50,
+        "visits": 50
+      },
+      {
         "value": "Android",
         "pageLoads": 45,
         "visits": 45
-      },
-      {
-        "value": "iOS",
-        "pageLoads": 30,
-        "visits": 30
       },
       {
         "value": "Unknown",

@@ -1,9 +1,9 @@
 {
   "schema": "DGB_PUBLIC_ANALYTICS_V1",
-  "generatedAt": "2026-12-19T02:26:40Z",
+  "generatedAt": "2026-12-19T03:26:10Z",
   "window30d": {
-    "start": "2026-11-19T02:26:40Z",
-    "end": "2026-12-19T02:26:40Z"
+    "start": "2026-11-19T03:26:10Z",
+    "end": "2026-12-19T03:26:10Z"
   },
   "daily": [
     {
@@ -32,19 +32,19 @@
     },
     {
       "date": "2026-11-26",
-      "pageLoads": 40
-    },
-    {
-      "date": "2026-11-27",
       "pageLoads": 10
     },
     {
+      "date": "2026-11-27",
+      "pageLoads": 20
+    },
+    {
       "date": "2026-11-28",
-      "pageLoads": 40
+      "pageLoads": 70
     },
     {
       "date": "2026-11-29",
-      "pageLoads": 90
+      "pageLoads": 70
     },
     {
       "date": "2026-11-30",
@@ -64,7 +64,7 @@
     },
     {
       "date": "2026-12-04",
-      "pageLoads": 30
+      "pageLoads": 40
     },
     {
       "date": "2026-12-05",
@@ -76,11 +76,11 @@
     },
     {
       "date": "2026-12-07",
-      "pageLoads": 10
+      "pageLoads": 0
     },
     {
       "date": "2026-12-08",
-      "pageLoads": 20
+      "pageLoads": 30
     },
     {
       "date": "2026-12-09",
@@ -92,7 +92,7 @@
     },
     {
       "date": "2026-12-11",
-      "pageLoads": 99
+      "pageLoads": 92
     },
     {
       "date": "2026-12-12",
@@ -124,19 +124,19 @@
     },
     {
       "date": "2026-12-19",
-      "pageLoads": 2
+      "pageLoads": 3
     }
   ],
   "summary": {
-    "pageLoads": 1089,
-    "botPageLoads": 794,
-    "nonBotPageLoads": 295
+    "pageLoads": 1083,
+    "botPageLoads": 792,
+    "nonBotPageLoads": 291
   },
   "referrers": [
     {
       "host": "(none)",
-      "pageLoads": 1031,
-      "visits": 1031
+      "pageLoads": 1075,
+      "visits": 1075
     },
     {
       "host": "diamondgatebridge.com",
@@ -167,13 +167,13 @@
   "topPages": [
     {
       "path": "/analytics/",
-      "pageLoads": 709,
-      "visits": 709
+      "pageLoads": 609,
+      "visits": 609
     },
     {
       "path": "/products/education/leaf-home-bath/",
-      "pageLoads": 97,
-      "visits": 97
+      "pageLoads": 91,
+      "visits": 91
     },
     {
       "path": "/nine-summits/generosity-harvest/",
@@ -182,8 +182,8 @@
     },
     {
       "path": "/",
-      "pageLoads": 49,
-      "visits": 49
+      "pageLoads": 39,
+      "visits": 39
     },
     {
       "path": "/explore/",
@@ -201,9 +201,9 @@
       "visits": 12
     },
     {
-      "path": "/laws/",
-      "pageLoads": 11,
-      "visits": 11
+      "path": "/research/industry-context/",
+      "pageLoads": 10,
+      "visits": 10
     }
   ],
   "ownerMeasurement": {

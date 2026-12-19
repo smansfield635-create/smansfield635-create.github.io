@@ -1,16 +1,16 @@
 {
   "schema": "DGB_CLOUDFLARE_RUM_COMPOSITION_V2",
-  "generatedAt": "2026-12-19T10:23:40Z",
+  "generatedAt": "2026-12-19T11:24:45Z",
   "window": {
-    "start": "2026-11-19T10:23:40Z",
-    "end": "2026-12-19T10:23:40Z"
+    "start": "2026-11-19T11:24:45Z",
+    "end": "2026-12-19T11:24:45Z"
   },
   "dimensions": {
     "requestPath": [
       {
         "value": "/analytics/",
-        "pageLoads": 729,
-        "visits": 729
+        "pageLoads": 719,
+        "visits": 719
       },
       {
         "value": "/nine-summits/generosity-harvest/",
@@ -78,14 +78,14 @@
         "visits": 5
       },
       {
-        "value": "/door/canonical-object.html",
-        "pageLoads": 2,
-        "visits": 0
-      },
-      {
         "value": "/evidence/",
         "pageLoads": 2,
         "visits": 2
+      },
+      {
+        "value": "/door/canonical-object.html",
+        "pageLoads": 2,
+        "visits": 0
       },
       {
         "value": "/products/archcoin/",
@@ -176,8 +176,8 @@
     "refererHost": [
       {
         "value": "(none)",
-        "pageLoads": 973,
-        "visits": 973
+        "pageLoads": 1032,
+        "visits": 1032
       },
       {
         "value": "diamondgatebridge.com",
@@ -257,8 +257,8 @@
     "userAgentBrowser": [
       {
         "value": "ChromeHeadless",
-        "pageLoads": 792,
-        "visits": 772
+        "pageLoads": 802,
+        "visits": 782
       },
       {
         "value": "Chrome",
@@ -348,7 +348,7 @@
     "navigationType": [
       {
         "value": "navigate",
-        "pageLoads": 1055,
+        "pageLoads": 1065,
         "visits": 1042
       },
       {
@@ -365,8 +365,8 @@
     "deliveryType": [
       {
         "value": "unknown",
-        "pageLoads": 1076,
-        "visits": 1033
+        "pageLoads": 1086,
+        "visits": 1043
       },
       {
         "value": "cache",
@@ -377,7 +377,7 @@
     "requestHost": [
       {
         "value": "diamondgatebridge.com",
-        "pageLoads": 1080,
+        "pageLoads": 1090,
         "visits": 1047
       }
     ],

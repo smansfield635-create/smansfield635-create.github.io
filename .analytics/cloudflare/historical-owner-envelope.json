@@ -1,9 +1,9 @@
 {
   "schema": "DGB_HISTORICAL_OWNER_ENVELOPE_V1",
-  "generatedAt": "2026-12-19T21:23:59Z",
+  "generatedAt": "2026-12-19T22:24:38Z",
   "window": {
-    "start": "2026-09-20T21:23:59Z",
-    "end": "2026-12-19T21:23:59Z"
+    "start": "2026-09-20T22:24:38Z",
+    "end": "2026-12-19T22:24:38Z"
   },
   "knownOwnerFootprint": {
     "country": "US",
@@ -70,13 +70,13 @@
         "pageLoads": 10,
         "visits": 10
       },
-      "/about-this-underdog/": {
-        "pageLoads": 10,
-        "visits": 0
-      },
       "/showroom/globe/h-earth/": {
         "pageLoads": 30,
         "visits": 10
+      },
+      "/about-this-underdog/": {
+        "pageLoads": 10,
+        "visits": 0
       }
     },
     "byReferer": {

@@ -1,9 +1,9 @@
 {
   "schema": "DGB_CLOUDFLARE_RUM_COMPOSITION_V2",
-  "generatedAt": "2026-12-19T21:23:59Z",
+  "generatedAt": "2026-12-19T22:24:38Z",
   "window": {
-    "start": "2026-11-19T21:23:59Z",
-    "end": "2026-12-19T21:23:59Z"
+    "start": "2026-11-19T22:24:38Z",
+    "end": "2026-12-19T22:24:38Z"
   },
   "dimensions": {
     "requestPath": [
@@ -19,8 +19,8 @@
       },
       {
         "value": "/products/education/leaf-home-bath/",
-        "pageLoads": 61,
-        "visits": 61
+        "pageLoads": 60,
+        "visits": 60
       },
       {
         "value": "/",
@@ -88,6 +88,11 @@
         "visits": 2
       },
       {
+        "value": "/products/education/leaf-home-bath/index.html",
+        "pageLoads": 2,
+        "visits": 2
+      },
+      {
         "value": "/campaigns/consider-the-energy/secret-of-life-edition/",
         "pageLoads": 2,
         "visits": 2
@@ -124,11 +129,6 @@
       },
       {
         "value": "/evidence/agentic-frontier/",
-        "pageLoads": 1,
-        "visits": 1
-      },
-      {
-        "value": "/products/education/leaf-home-bath/index.html",
         "pageLoads": 1,
         "visits": 1
       },
@@ -230,13 +230,13 @@
     "deviceType": [
       {
         "value": "desktop",
-        "pageLoads": 962,
-        "visits": 921
+        "pageLoads": 963,
+        "visits": 922
       },
       {
         "value": "mobile",
-        "pageLoads": 88,
-        "visits": 88
+        "pageLoads": 87,
+        "visits": 87
       },
       {
         "value": "tablet",
@@ -247,8 +247,8 @@
     "userAgentBrowser": [
       {
         "value": "ChromeHeadless",
-        "pageLoads": 796,
-        "visits": 776
+        "pageLoads": 795,
+        "visits": 775
       },
       {
         "value": "Chrome",
@@ -267,13 +267,13 @@
       },
       {
         "value": "ChromeMobile",
-        "pageLoads": 27,
-        "visits": 27
+        "pageLoads": 26,
+        "visits": 26
       },
       {
         "value": "Firefox",
-        "pageLoads": 22,
-        "visits": 22
+        "pageLoads": 24,
+        "visits": 24
       },
       {
         "value": "Unknown",
@@ -294,13 +294,13 @@
     "userAgentOS": [
       {
         "value": "Linux",
-        "pageLoads": 853,
-        "visits": 833
+        "pageLoads": 852,
+        "visits": 832
       },
       {
         "value": "Windows",
-        "pageLoads": 108,
-        "visits": 88
+        "pageLoads": 110,
+        "visits": 90
       },
       {
         "value": "iOS",
@@ -309,8 +309,8 @@
       },
       {
         "value": "Android",
-        "pageLoads": 28,
-        "visits": 28
+        "pageLoads": 27,
+        "visits": 27
       },
       {
         "value": "Unknown",
@@ -321,13 +321,13 @@
     "bot": [
       {
         "value": "1",
-        "pageLoads": 796,
-        "visits": 776
+        "pageLoads": 795,
+        "visits": 775
       },
       {
         "value": "0",
-        "pageLoads": 258,
-        "visits": 235
+        "pageLoads": 259,
+        "visits": 236
       }
     ],
     "navigationType": [

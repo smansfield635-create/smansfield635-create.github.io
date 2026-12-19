@@ -1,9 +1,9 @@
 {
   "schema": "DGB_HISTORICAL_OWNER_ENVELOPE_V1",
-  "generatedAt": "2026-12-19T04:25:13Z",
+  "generatedAt": "2026-12-19T05:26:15Z",
   "window": {
-    "start": "2026-09-20T04:25:13Z",
-    "end": "2026-12-19T04:25:13Z"
+    "start": "2026-09-20T05:26:15Z",
+    "end": "2026-12-19T05:26:15Z"
   },
   "knownOwnerFootprint": {
     "country": "US",
@@ -17,21 +17,21 @@
   },
   "interpretation": "Upper bound only: traffic outside this intersection is definitely not from the three known owner devices; traffic inside remains owner-compatible, not owner-proven.",
   "candidate": {
-    "pageLoads": 776,
+    "pageLoads": 756,
     "visits": 316,
     "byDevice": {
       "tablet": {
-        "pageLoads": 776,
+        "pageLoads": 756,
         "visits": 316
       }
     },
     "byPath": {
-      "/products/archcoin/receivable/": {
-        "pageLoads": 50,
-        "visits": 0
-      },
       "/products/archcoin/contract/": {
         "pageLoads": 40,
+        "visits": 0
+      },
+      "/products/archcoin/receivable/": {
+        "pageLoads": 30,
         "visits": 0
       },
       "/products/education/": {
@@ -97,7 +97,7 @@
     },
     "byReferer": {
       "diamondgatebridge.com": {
-        "pageLoads": 460,
+        "pageLoads": 440,
         "visits": 0
       },
       "(none)": {

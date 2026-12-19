@@ -1,9 +1,9 @@
 {
   "schema": "DGB_CLOUDFLARE_RUM_COMPOSITION_V2",
-  "generatedAt": "2026-12-19T08:25:03Z",
+  "generatedAt": "2026-12-19T09:25:11Z",
   "window": {
-    "start": "2026-11-19T08:25:03Z",
-    "end": "2026-12-19T08:25:03Z"
+    "start": "2026-11-19T09:25:11Z",
+    "end": "2026-12-19T09:25:11Z"
   },
   "dimensions": {
     "requestPath": [
@@ -13,14 +13,14 @@
         "visits": 719
       },
       {
-        "value": "/products/education/leaf-home-bath/",
-        "pageLoads": 109,
-        "visits": 109
-      },
-      {
         "value": "/nine-summits/generosity-harvest/",
         "pageLoads": 90,
         "visits": 70
+      },
+      {
+        "value": "/products/education/leaf-home-bath/",
+        "pageLoads": 89,
+        "visits": 89
       },
       {
         "value": "/",
@@ -148,17 +148,17 @@
         "visits": 1
       },
       {
+        "value": "/showroom/h-earth",
+        "pageLoads": 1,
+        "visits": 1
+      },
+      {
         "value": "/products/education/",
         "pageLoads": 1,
         "visits": 1
       },
       {
         "value": "/campaigns/consider-the-energy/jen-leney/",
-        "pageLoads": 1,
-        "visits": 1
-      },
-      {
-        "value": "/showroom/h-earth",
         "pageLoads": 1,
         "visits": 1
       },
@@ -181,8 +181,8 @@
     "refererHost": [
       {
         "value": "(none)",
-        "pageLoads": 1014,
-        "visits": 1014
+        "pageLoads": 1033,
+        "visits": 1033
       },
       {
         "value": "diamondgatebridge.com",
@@ -213,8 +213,8 @@
     "countryName": [
       {
         "value": "US",
-        "pageLoads": 1012,
-        "visits": 971
+        "pageLoads": 1022,
+        "visits": 981
       },
       {
         "value": "CN",
@@ -262,8 +262,8 @@
     "userAgentBrowser": [
       {
         "value": "ChromeHeadless",
-        "pageLoads": 792,
-        "visits": 772
+        "pageLoads": 802,
+        "visits": 782
       },
       {
         "value": "Chrome",
@@ -389,8 +389,8 @@
     "siteTag": [
       {
         "value": "2599e14d0b404cc095e40d92300679b7",
-        "pageLoads": 1091,
-        "visits": 1048
+        "pageLoads": 1031,
+        "visits": 988
       }
     ]
   }

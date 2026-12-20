@@ -1,9 +1,9 @@
 {
   "schema": "DGB_CLOUDFLARE_RUM_COMPOSITION_V2",
-  "generatedAt": "2026-12-20T03:26:08Z",
+  "generatedAt": "2026-12-20T04:25:52Z",
   "window": {
-    "start": "2026-11-20T03:26:08Z",
-    "end": "2026-12-20T03:26:08Z"
+    "start": "2026-11-20T04:25:52Z",
+    "end": "2026-12-20T04:25:52Z"
   },
   "dimensions": {
     "requestPath": [
@@ -83,12 +83,12 @@
         "visits": 0
       },
       {
-        "value": "/products/archcoin/",
+        "value": "/products/education/leaf-home-bath/index.html",
         "pageLoads": 2,
         "visits": 2
       },
       {
-        "value": "/products/education/leaf-home-bath/index.html",
+        "value": "/products/archcoin/",
         "pageLoads": 2,
         "visits": 2
       },
@@ -103,14 +103,14 @@
         "visits": 2
       },
       {
-        "value": "/preflight/chamber/**",
-        "pageLoads": 1,
-        "visits": 1
-      },
-      {
         "value": "/preflight/app/",
         "pageLoads": 1,
         "visits": 0
+      },
+      {
+        "value": "/preflight/chamber/**",
+        "pageLoads": 1,
+        "visits": 1
       },
       {
         "value": "/showroom/globe/audralia/disposition/",

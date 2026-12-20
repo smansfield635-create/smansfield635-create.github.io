@@ -1,9 +1,9 @@
 {
   "schema": "DGB_PUBLIC_ANALYTICS_V1",
-  "generatedAt": "2026-12-20T13:27:56Z",
+  "generatedAt": "2026-12-20T14:26:23Z",
   "window30d": {
-    "start": "2026-11-20T13:27:56Z",
-    "end": "2026-12-20T13:27:56Z"
+    "start": "2026-11-20T14:26:23Z",
+    "end": "2026-12-20T14:26:23Z"
   },
   "daily": [
     {
@@ -24,23 +24,23 @@
     },
     {
       "date": "2026-11-25",
-      "pageLoads": 20
+      "pageLoads": 40
     },
     {
       "date": "2026-11-26",
-      "pageLoads": 20
+      "pageLoads": 40
     },
     {
       "date": "2026-11-27",
-      "pageLoads": 0
+      "pageLoads": 10
     },
     {
       "date": "2026-11-28",
-      "pageLoads": 60
+      "pageLoads": 40
     },
     {
       "date": "2026-11-29",
-      "pageLoads": 60
+      "pageLoads": 90
     },
     {
       "date": "2026-11-30",
@@ -92,7 +92,7 @@
     },
     {
       "date": "2026-12-12",
-      "pageLoads": 41
+      "pageLoads": 40
     },
     {
       "date": "2026-12-13",
@@ -108,11 +108,11 @@
     },
     {
       "date": "2026-12-16",
-      "pageLoads": 28
+      "pageLoads": 36
     },
     {
       "date": "2026-12-17",
-      "pageLoads": 32
+      "pageLoads": 34
     },
     {
       "date": "2026-12-18",
@@ -124,13 +124,13 @@
     },
     {
       "date": "2026-12-20",
-      "pageLoads": 16
+      "pageLoads": 17
     }
   ],
   "summary": {
     "pageLoads": 1055,
-    "botPageLoads": 807,
-    "nonBotPageLoads": 248
+    "botPageLoads": 787,
+    "nonBotPageLoads": 268
   },
   "referrers": [
     {
@@ -140,7 +140,7 @@
     },
     {
       "host": "diamondgatebridge.com",
-      "pageLoads": 33,
+      "pageLoads": 43,
       "visits": 0
     },
     {
@@ -162,8 +162,8 @@
   "topPages": [
     {
       "path": "/analytics/",
-      "pageLoads": 701,
-      "visits": 701
+      "pageLoads": 720,
+      "visits": 720
     },
     {
       "path": "/nine-summits/generosity-harvest/",
@@ -171,14 +171,14 @@
       "visits": 70
     },
     {
-      "path": "/",
-      "pageLoads": 57,
-      "visits": 57
+      "path": "/products/education/leaf-home-bath/",
+      "pageLoads": 61,
+      "visits": 61
     },
     {
-      "path": "/products/education/leaf-home-bath/",
-      "pageLoads": 51,
-      "visits": 51
+      "path": "/",
+      "pageLoads": 47,
+      "visits": 47
     },
     {
       "path": "/explore/",

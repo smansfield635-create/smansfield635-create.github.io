@@ -1,9 +1,9 @@
 {
   "schema": "DGB_HISTORICAL_OWNER_ENVELOPE_V1",
-  "generatedAt": "2026-12-20T00:40:55Z",
+  "generatedAt": "2026-12-20T01:24:02Z",
   "window": {
-    "start": "2026-09-21T00:40:55Z",
-    "end": "2026-12-20T00:40:55Z"
+    "start": "2026-09-21T01:24:02Z",
+    "end": "2026-12-20T01:24:02Z"
   },
   "knownOwnerFootprint": {
     "country": "US",
@@ -17,17 +17,17 @@
   },
   "interpretation": "Upper bound only: traffic outside this intersection is definitely not from the three known owner devices; traffic inside remains owner-compatible, not owner-proven.",
   "candidate": {
-    "pageLoads": 670,
+    "pageLoads": 660,
     "visits": 310,
     "byDevice": {
       "tablet": {
-        "pageLoads": 670,
+        "pageLoads": 660,
         "visits": 310
       }
     },
     "byPath": {
       "/products/education/": {
-        "pageLoads": 260,
+        "pageLoads": 250,
         "visits": 70
       },
       "/analytics-owner-device/": {
@@ -42,12 +42,12 @@
         "pageLoads": 10,
         "visits": 0
       },
-      "/meet-sean-mansfield/": {
-        "pageLoads": 10,
-        "visits": 0
-      },
       "/showroom/globe/audralia/": {
         "pageLoads": 20,
+        "visits": 0
+      },
+      "/meet-sean-mansfield/": {
+        "pageLoads": 10,
         "visits": 0
       },
       "/home/": {
@@ -81,7 +81,7 @@
     },
     "byReferer": {
       "diamondgatebridge.com": {
-        "pageLoads": 360,
+        "pageLoads": 350,
         "visits": 0
       },
       "(none)": {

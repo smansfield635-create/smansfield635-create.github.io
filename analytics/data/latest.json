@@ -1,9 +1,9 @@
 {
   "schema": "DGB_PUBLIC_ANALYTICS_V1",
-  "generatedAt": "2026-12-20T12:26:34Z",
+  "generatedAt": "2026-12-20T13:27:56Z",
   "window30d": {
-    "start": "2026-11-20T12:26:34Z",
-    "end": "2026-12-20T12:26:34Z"
+    "start": "2026-11-20T13:27:56Z",
+    "end": "2026-12-20T13:27:56Z"
   },
   "daily": [
     {
@@ -24,23 +24,23 @@
     },
     {
       "date": "2026-11-25",
-      "pageLoads": 40
+      "pageLoads": 20
     },
     {
       "date": "2026-11-26",
-      "pageLoads": 40
+      "pageLoads": 20
     },
     {
       "date": "2026-11-27",
-      "pageLoads": 10
+      "pageLoads": 0
     },
     {
       "date": "2026-11-28",
-      "pageLoads": 40
+      "pageLoads": 60
     },
     {
       "date": "2026-11-29",
-      "pageLoads": 90
+      "pageLoads": 60
     },
     {
       "date": "2026-11-30",
@@ -92,7 +92,7 @@
     },
     {
       "date": "2026-12-12",
-      "pageLoads": 32
+      "pageLoads": 41
     },
     {
       "date": "2026-12-13",
@@ -124,13 +124,13 @@
     },
     {
       "date": "2026-12-20",
-      "pageLoads": 15
+      "pageLoads": 16
     }
   ],
   "summary": {
     "pageLoads": 1055,
-    "botPageLoads": 787,
-    "nonBotPageLoads": 268
+    "botPageLoads": 807,
+    "nonBotPageLoads": 248
   },
   "referrers": [
     {
@@ -140,7 +140,7 @@
     },
     {
       "host": "diamondgatebridge.com",
-      "pageLoads": 43,
+      "pageLoads": 33,
       "visits": 0
     },
     {
@@ -162,8 +162,8 @@
   "topPages": [
     {
       "path": "/analytics/",
-      "pageLoads": 720,
-      "visits": 720
+      "pageLoads": 701,
+      "visits": 701
     },
     {
       "path": "/nine-summits/generosity-harvest/",
@@ -171,14 +171,14 @@
       "visits": 70
     },
     {
-      "path": "/products/education/leaf-home-bath/",
-      "pageLoads": 61,
-      "visits": 61
+      "path": "/",
+      "pageLoads": 57,
+      "visits": 57
     },
     {
-      "path": "/",
-      "pageLoads": 47,
-      "visits": 47
+      "path": "/products/education/leaf-home-bath/",
+      "pageLoads": 51,
+      "visits": 51
     },
     {
       "path": "/explore/",

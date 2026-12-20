@@ -1,9 +1,9 @@
 {
   "schema": "DGB_PUBLIC_ANALYTICS_V1",
-  "generatedAt": "2026-12-20T15:26:50Z",
+  "generatedAt": "2026-12-20T16:28:59Z",
   "window30d": {
-    "start": "2026-11-20T15:26:50Z",
-    "end": "2026-12-20T15:26:50Z"
+    "start": "2026-11-20T16:28:59Z",
+    "end": "2026-12-20T16:28:59Z"
   },
   "daily": [
     {
@@ -16,19 +16,19 @@
     },
     {
       "date": "2026-11-23",
-      "pageLoads": 40
-    },
-    {
-      "date": "2026-11-24",
-      "pageLoads": 10
-    },
-    {
-      "date": "2026-11-25",
       "pageLoads": 30
     },
     {
+      "date": "2026-11-24",
+      "pageLoads": 30
+    },
+    {
+      "date": "2026-11-25",
+      "pageLoads": 40
+    },
+    {
       "date": "2026-11-26",
-      "pageLoads": 20
+      "pageLoads": 40
     },
     {
       "date": "2026-11-27",
@@ -92,11 +92,11 @@
     },
     {
       "date": "2026-12-12",
-      "pageLoads": 39
+      "pageLoads": 38
     },
     {
       "date": "2026-12-13",
-      "pageLoads": 30
+      "pageLoads": 39
     },
     {
       "date": "2026-12-14",
@@ -124,7 +124,7 @@
     },
     {
       "date": "2026-12-20",
-      "pageLoads": 18
+      "pageLoads": 19
     }
   ],
   "summary": {
@@ -135,8 +135,8 @@
   "referrers": [
     {
       "host": "(none)",
-      "pageLoads": 1010,
-      "visits": 1010
+      "pageLoads": 999,
+      "visits": 999
     },
     {
       "host": "diamondgatebridge.com",
@@ -162,13 +162,13 @@
   "topPages": [
     {
       "path": "/analytics/",
-      "pageLoads": 700,
-      "visits": 700
+      "pageLoads": 720,
+      "visits": 720
     },
     {
       "path": "/nine-summits/generosity-harvest/",
-      "pageLoads": 70,
-      "visits": 60
+      "pageLoads": 90,
+      "visits": 70
     },
     {
       "path": "/products/education/leaf-home-bath/",
@@ -181,11 +181,6 @@
       "visits": 47
     },
     {
-      "path": "/nine-summits/universe/",
-      "pageLoads": 22,
-      "visits": 22
-    },
-    {
       "path": "/explore/",
       "pageLoads": 22,
       "visits": 22
@@ -194,6 +189,11 @@
       "path": "/showroom/globe/h-earth/",
       "pageLoads": 20,
       "visits": 0
+    },
+    {
+      "path": "/nine-summits/universe/",
+      "pageLoads": 12,
+      "visits": 12
     },
     {
       "path": "/research/industry-context/",

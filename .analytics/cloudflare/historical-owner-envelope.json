@@ -1,9 +1,9 @@
 {
   "schema": "DGB_HISTORICAL_OWNER_ENVELOPE_V1",
-  "generatedAt": "2026-12-20T01:24:02Z",
+  "generatedAt": "2026-12-20T02:25:47Z",
   "window": {
-    "start": "2026-09-21T01:24:02Z",
-    "end": "2026-12-20T01:24:02Z"
+    "start": "2026-09-21T02:25:47Z",
+    "end": "2026-12-20T02:25:47Z"
   },
   "knownOwnerFootprint": {
     "country": "US",
@@ -38,16 +38,16 @@
         "pageLoads": 70,
         "visits": 60
       },
+      "/meet-sean-mansfield/": {
+        "pageLoads": 10,
+        "visits": 0
+      },
       "/campaigns/consider-the-energy/": {
         "pageLoads": 10,
         "visits": 0
       },
       "/showroom/globe/audralia/": {
         "pageLoads": 20,
-        "visits": 0
-      },
-      "/meet-sean-mansfield/": {
-        "pageLoads": 10,
         "visits": 0
       },
       "/home/": {

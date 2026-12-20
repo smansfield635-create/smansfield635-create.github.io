@@ -1,9 +1,9 @@
 {
   "schema": "DGB_CLOUDFLARE_RUM_COMPOSITION_V2",
-  "generatedAt": "2026-12-20T09:25:04Z",
+  "generatedAt": "2026-12-20T10:24:35Z",
   "window": {
-    "start": "2026-11-20T09:25:04Z",
-    "end": "2026-12-20T09:25:04Z"
+    "start": "2026-11-20T10:24:35Z",
+    "end": "2026-12-20T10:24:35Z"
   },
   "dimensions": {
     "requestPath": [
@@ -108,17 +108,17 @@
         "visits": 2
       },
       {
+        "value": "/preflight/chamber/**",
+        "pageLoads": 1,
+        "visits": 1
+      },
+      {
         "value": "/preflight/app/",
         "pageLoads": 1,
         "visits": 0
       },
       {
         "value": "/showroom/globe/audralia/disposition/",
-        "pageLoads": 1,
-        "visits": 1
-      },
-      {
-        "value": "/preflight/chamber/**",
         "pageLoads": 1,
         "visits": 1
       },
@@ -345,22 +345,22 @@
     "deliveryType": [
       {
         "value": "unknown",
-        "pageLoads": 1117,
-        "visits": 1074
+        "pageLoads": 1057,
+        "visits": 1014
       }
     ],
     "requestHost": [
       {
         "value": "diamondgatebridge.com",
-        "pageLoads": 1077,
-        "visits": 1034
+        "pageLoads": 1057,
+        "visits": 1014
       }
     ],
     "siteTag": [
       {
         "value": "2599e14d0b404cc095e40d92300679b7",
-        "pageLoads": 997,
-        "visits": 954
+        "pageLoads": 1057,
+        "visits": 1014
       }
     ]
   }

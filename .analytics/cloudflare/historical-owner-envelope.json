@@ -1,9 +1,9 @@
 {
   "schema": "DGB_HISTORICAL_OWNER_ENVELOPE_V1",
-  "generatedAt": "2026-12-20T09:25:04Z",
+  "generatedAt": "2026-12-20T10:24:35Z",
   "window": {
-    "start": "2026-09-21T09:25:04Z",
-    "end": "2026-12-20T09:25:04Z"
+    "start": "2026-09-21T10:24:35Z",
+    "end": "2026-12-20T10:24:35Z"
   },
   "knownOwnerFootprint": {
     "country": "US",
@@ -17,18 +17,18 @@
   },
   "interpretation": "Upper bound only: traffic outside this intersection is definitely not from the three known owner devices; traffic inside remains owner-compatible, not owner-proven.",
   "candidate": {
-    "pageLoads": 680,
-    "visits": 320,
+    "pageLoads": 650,
+    "visits": 300,
     "byDevice": {
       "tablet": {
-        "pageLoads": 680,
-        "visits": 320
+        "pageLoads": 650,
+        "visits": 300
       }
     },
     "byPath": {
       "/products/education/": {
-        "pageLoads": 250,
-        "visits": 70
+        "pageLoads": 240,
+        "visits": 60
       },
       "/analytics-owner-device/": {
         "pageLoads": 30,
@@ -36,7 +36,7 @@
       },
       "/": {
         "pageLoads": 70,
-        "visits": 50
+        "visits": 60
       },
       "/meet-sean-mansfield/": {
         "pageLoads": 10,
@@ -51,12 +51,12 @@
         "visits": 0
       },
       "/home/": {
-        "pageLoads": 20,
-        "visits": 20
+        "pageLoads": 10,
+        "visits": 10
       },
       "/governance-bridge/": {
-        "pageLoads": 160,
-        "visits": 130
+        "pageLoads": 150,
+        "visits": 120
       },
       "/analytics/": {
         "pageLoads": 40,
@@ -81,20 +81,16 @@
     },
     "byReferer": {
       "diamondgatebridge.com": {
-        "pageLoads": 360,
+        "pageLoads": 350,
         "visits": 0
       },
       "(none)": {
-        "pageLoads": 260,
-        "visits": 260
+        "pageLoads": 250,
+        "visits": 250
       },
       "www.google.com": {
         "pageLoads": 50,
         "visits": 50
-      },
-      "com.google.android.googlequicksearchbox": {
-        "pageLoads": 10,
-        "visits": 10
       }
     }
   }

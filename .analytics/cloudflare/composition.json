@@ -1,9 +1,9 @@
 {
   "schema": "DGB_CLOUDFLARE_RUM_COMPOSITION_V2",
-  "generatedAt": "2026-12-20T19:25:47Z",
+  "generatedAt": "2026-12-20T20:27:30Z",
   "window": {
-    "start": "2026-11-20T19:25:47Z",
-    "end": "2026-12-20T19:25:47Z"
+    "start": "2026-11-20T20:27:30Z",
+    "end": "2026-12-20T20:27:30Z"
   },
   "dimensions": {
     "requestPath": [
@@ -143,6 +143,11 @@
         "visits": 1
       },
       {
+        "value": "/products/education/",
+        "pageLoads": 1,
+        "visits": 1
+      },
+      {
         "value": "/campaigns/consider-the-energy/jen-leney/",
         "pageLoads": 1,
         "visits": 1
@@ -154,11 +159,6 @@
       },
       {
         "value": "/showroom/h-earth",
-        "pageLoads": 1,
-        "visits": 1
-      },
-      {
-        "value": "/products/education/",
         "pageLoads": 1,
         "visits": 1
       },

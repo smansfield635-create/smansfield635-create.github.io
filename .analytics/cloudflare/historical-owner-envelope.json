@@ -1,9 +1,9 @@
 {
   "schema": "DGB_HISTORICAL_OWNER_ENVELOPE_V1",
-  "generatedAt": "2026-12-20T20:27:30Z",
+  "generatedAt": "2026-12-20T21:26:13Z",
   "window": {
-    "start": "2026-09-21T20:27:30Z",
-    "end": "2026-12-20T20:27:30Z"
+    "start": "2026-09-21T21:26:13Z",
+    "end": "2026-12-20T21:26:13Z"
   },
   "knownOwnerFootprint": {
     "country": "US",
@@ -17,18 +17,18 @@
   },
   "interpretation": "Upper bound only: traffic outside this intersection is definitely not from the three known owner devices; traffic inside remains owner-compatible, not owner-proven.",
   "candidate": {
-    "pageLoads": 430,
-    "visits": 220,
+    "pageLoads": 460,
+    "visits": 240,
     "byDevice": {
       "tablet": {
-        "pageLoads": 430,
-        "visits": 220
+        "pageLoads": 460,
+        "visits": 240
       }
     },
     "byPath": {
       "/products/education/": {
-        "pageLoads": 70,
-        "visits": 10
+        "pageLoads": 90,
+        "visits": 30
       },
       "/": {
         "pageLoads": 70,
@@ -39,7 +39,7 @@
         "visits": 0
       },
       "/showroom/globe/audralia/": {
-        "pageLoads": 10,
+        "pageLoads": 20,
         "visits": 0
       },
       "/home/": {
@@ -62,27 +62,27 @@
         "pageLoads": 10,
         "visits": 10
       },
-      "/about-this-underdog/": {
-        "pageLoads": 10,
-        "visits": 0
-      },
       "/showroom/globe/h-earth/": {
         "pageLoads": 30,
         "visits": 10
+      },
+      "/about-this-underdog/": {
+        "pageLoads": 10,
+        "visits": 0
       }
     },
     "byReferer": {
       "diamondgatebridge.com": {
-        "pageLoads": 210,
+        "pageLoads": 220,
         "visits": 0
       },
       "www.google.com": {
-        "pageLoads": 40,
-        "visits": 40
+        "pageLoads": 50,
+        "visits": 50
       },
       "(none)": {
-        "pageLoads": 180,
-        "visits": 180
+        "pageLoads": 190,
+        "visits": 190
       }
     }
   }

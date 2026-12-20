@@ -1,9 +1,9 @@
 {
   "schema": "DGB_PUBLIC_ANALYTICS_V1",
-  "generatedAt": "2026-12-20T22:25:21Z",
+  "generatedAt": "2026-12-20T23:25:19Z",
   "window30d": {
-    "start": "2026-11-20T22:25:21Z",
-    "end": "2026-12-20T22:25:21Z"
+    "start": "2026-11-20T23:25:19Z",
+    "end": "2026-12-20T23:25:19Z"
   },
   "daily": [
     {
@@ -92,7 +92,7 @@
     },
     {
       "date": "2026-12-12",
-      "pageLoads": 42
+      "pageLoads": 41
     },
     {
       "date": "2026-12-13",
@@ -124,7 +124,7 @@
     },
     {
       "date": "2026-12-20",
-      "pageLoads": 25
+      "pageLoads": 26
     }
   ],
   "summary": {
@@ -196,7 +196,7 @@
       "visits": 12
     },
     {
-      "path": "/governance-bridge/governance/",
+      "path": "/research/industry-context/",
       "pageLoads": 10,
       "visits": 10
     }

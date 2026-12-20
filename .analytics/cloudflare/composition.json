@@ -1,9 +1,9 @@
 {
   "schema": "DGB_CLOUDFLARE_RUM_COMPOSITION_V2",
-  "generatedAt": "2026-12-20T17:26:55Z",
+  "generatedAt": "2026-12-20T18:27:39Z",
   "window": {
-    "start": "2026-11-20T17:26:55Z",
-    "end": "2026-12-20T17:26:55Z"
+    "start": "2026-11-20T18:27:39Z",
+    "end": "2026-12-20T18:27:39Z"
   },
   "dimensions": {
     "requestPath": [
@@ -43,12 +43,12 @@
         "visits": 12
       },
       {
-        "value": "/research/industry-context/",
+        "value": "/governance-bridge/governance/",
         "pageLoads": 10,
         "visits": 10
       },
       {
-        "value": "/governance-bridge/governance/",
+        "value": "/research/industry-context/",
         "pageLoads": 10,
         "visits": 10
       },
@@ -176,8 +176,8 @@
     "refererHost": [
       {
         "value": "(none)",
-        "pageLoads": 999,
-        "visits": 999
+        "pageLoads": 1049,
+        "visits": 1049
       },
       {
         "value": "diamondgatebridge.com",
@@ -203,8 +203,8 @@
     "countryName": [
       {
         "value": "US",
-        "pageLoads": 994,
-        "visits": 953
+        "pageLoads": 984,
+        "visits": 943
       },
       {
         "value": "CN",
@@ -230,8 +230,8 @@
     "deviceType": [
       {
         "value": "desktop",
-        "pageLoads": 960,
-        "visits": 919
+        "pageLoads": 970,
+        "visits": 929
       },
       {
         "value": "mobile",

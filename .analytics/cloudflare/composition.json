@@ -1,21 +1,21 @@
 {
   "schema": "DGB_CLOUDFLARE_RUM_COMPOSITION_V2",
-  "generatedAt": "2026-12-20T14:26:23Z",
+  "generatedAt": "2026-12-20T15:26:50Z",
   "window": {
-    "start": "2026-11-20T14:26:23Z",
-    "end": "2026-12-20T14:26:23Z"
+    "start": "2026-11-20T15:26:50Z",
+    "end": "2026-12-20T15:26:50Z"
   },
   "dimensions": {
     "requestPath": [
       {
         "value": "/analytics/",
-        "pageLoads": 720,
-        "visits": 720
+        "pageLoads": 700,
+        "visits": 700
       },
       {
         "value": "/nine-summits/generosity-harvest/",
-        "pageLoads": 90,
-        "visits": 70
+        "pageLoads": 70,
+        "visits": 60
       },
       {
         "value": "/products/education/leaf-home-bath/",
@@ -28,6 +28,11 @@
         "visits": 47
       },
       {
+        "value": "/nine-summits/universe/",
+        "pageLoads": 22,
+        "visits": 22
+      },
+      {
         "value": "/explore/",
         "pageLoads": 22,
         "visits": 22
@@ -36,11 +41,6 @@
         "value": "/showroom/globe/h-earth/",
         "pageLoads": 20,
         "visits": 0
-      },
-      {
-        "value": "/nine-summits/universe/",
-        "pageLoads": 12,
-        "visits": 12
       },
       {
         "value": "/research/industry-context/",
@@ -123,6 +123,11 @@
         "visits": 1
       },
       {
+        "value": "/products/five-flags/",
+        "pageLoads": 1,
+        "visits": 1
+      },
+      {
         "value": "/campaigns/rob/",
         "pageLoads": 1,
         "visits": 1
@@ -139,11 +144,6 @@
       },
       {
         "value": "/products/education/leaf-home-bath/academy.html",
-        "pageLoads": 1,
-        "visits": 1
-      },
-      {
-        "value": "/products/five-flags/",
         "pageLoads": 1,
         "visits": 1
       },
@@ -176,8 +176,8 @@
     "refererHost": [
       {
         "value": "(none)",
-        "pageLoads": 999,
-        "visits": 999
+        "pageLoads": 1010,
+        "visits": 1010
       },
       {
         "value": "diamondgatebridge.com",
@@ -203,8 +203,8 @@
     "countryName": [
       {
         "value": "US",
-        "pageLoads": 994,
-        "visits": 953
+        "pageLoads": 1014,
+        "visits": 973
       },
       {
         "value": "CN",

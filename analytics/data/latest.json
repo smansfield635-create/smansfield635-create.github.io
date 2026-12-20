@@ -1,9 +1,9 @@
 {
   "schema": "DGB_PUBLIC_ANALYTICS_V1",
-  "generatedAt": "2026-12-20T08:25:58Z",
+  "generatedAt": "2026-12-20T09:25:04Z",
   "window30d": {
-    "start": "2026-11-20T08:25:58Z",
-    "end": "2026-12-20T08:25:58Z"
+    "start": "2026-11-20T09:25:04Z",
+    "end": "2026-12-20T09:25:04Z"
   },
   "daily": [
     {
@@ -92,7 +92,7 @@
     },
     {
       "date": "2026-12-12",
-      "pageLoads": 38
+      "pageLoads": 37
     },
     {
       "date": "2026-12-13",
@@ -124,7 +124,7 @@
     },
     {
       "date": "2026-12-20",
-      "pageLoads": 11
+      "pageLoads": 12
     }
   ],
   "summary": {
@@ -162,8 +162,8 @@
   "topPages": [
     {
       "path": "/analytics/",
-      "pageLoads": 730,
-      "visits": 730
+      "pageLoads": 720,
+      "visits": 720
     },
     {
       "path": "/nine-summits/generosity-harvest/",

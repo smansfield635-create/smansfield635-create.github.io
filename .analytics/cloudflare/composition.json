@@ -1,16 +1,16 @@
 {
   "schema": "DGB_CLOUDFLARE_RUM_COMPOSITION_V2",
-  "generatedAt": "2026-12-20T08:25:58Z",
+  "generatedAt": "2026-12-20T09:25:04Z",
   "window": {
-    "start": "2026-11-20T08:25:58Z",
-    "end": "2026-12-20T08:25:58Z"
+    "start": "2026-11-20T09:25:04Z",
+    "end": "2026-12-20T09:25:04Z"
   },
   "dimensions": {
     "requestPath": [
       {
         "value": "/analytics/",
-        "pageLoads": 730,
-        "visits": 730
+        "pageLoads": 720,
+        "visits": 720
       },
       {
         "value": "/nine-summits/generosity-harvest/",
@@ -148,17 +148,17 @@
         "visits": 1
       },
       {
+        "value": "/showroom/h-earth",
+        "pageLoads": 1,
+        "visits": 1
+      },
+      {
         "value": "/products/education/",
         "pageLoads": 1,
         "visits": 1
       },
       {
         "value": "/campaigns/consider-the-energy/jen-leney/",
-        "pageLoads": 1,
-        "visits": 1
-      },
-      {
-        "value": "/showroom/h-earth",
         "pageLoads": 1,
         "visits": 1
       },
@@ -203,8 +203,8 @@
     "countryName": [
       {
         "value": "US",
-        "pageLoads": 1014,
-        "visits": 973
+        "pageLoads": 994,
+        "visits": 953
       },
       {
         "value": "CN",
@@ -230,8 +230,8 @@
     "deviceType": [
       {
         "value": "desktop",
-        "pageLoads": 912,
-        "visits": 871
+        "pageLoads": 962,
+        "visits": 921
       },
       {
         "value": "mobile",
@@ -248,12 +248,17 @@
       {
         "value": "ChromeHeadless",
         "pageLoads": 787,
-        "visits": 777
+        "visits": 767
       },
       {
         "value": "Chrome",
-        "pageLoads": 127,
-        "visits": 117
+        "pageLoads": 117,
+        "visits": 107
+      },
+      {
+        "value": "MobileSafari",
+        "pageLoads": 46,
+        "visits": 46
       },
       {
         "value": "Edge",
@@ -261,9 +266,9 @@
         "visits": 23
       },
       {
-        "value": "MobileSafari",
-        "pageLoads": 26,
-        "visits": 26
+        "value": "Firefox",
+        "pageLoads": 24,
+        "visits": 24
       },
       {
         "value": "ChromeMobile",
@@ -274,11 +279,6 @@
         "value": "Unknown",
         "pageLoads": 16,
         "visits": 13
-      },
-      {
-        "value": "Firefox",
-        "pageLoads": 14,
-        "visits": 14
       },
       {
         "value": "ChromeMobileWebview",
@@ -299,8 +299,8 @@
       },
       {
         "value": "Windows",
-        "pageLoads": 108,
-        "visits": 88
+        "pageLoads": 118,
+        "visits": 98
       },
       {
         "value": "iOS",
@@ -345,22 +345,22 @@
     "deliveryType": [
       {
         "value": "unknown",
-        "pageLoads": 1067,
-        "visits": 1024
+        "pageLoads": 1117,
+        "visits": 1074
       }
     ],
     "requestHost": [
       {
         "value": "diamondgatebridge.com",
-        "pageLoads": 1067,
-        "visits": 1024
+        "pageLoads": 1077,
+        "visits": 1034
       }
     ],
     "siteTag": [
       {
         "value": "2599e14d0b404cc095e40d92300679b7",
-        "pageLoads": 1057,
-        "visits": 1014
+        "pageLoads": 997,
+        "visits": 954
       }
     ]
   }

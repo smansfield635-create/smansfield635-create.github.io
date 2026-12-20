@@ -1,9 +1,9 @@
 {
   "schema": "DGB_HISTORICAL_OWNER_ENVELOPE_V1",
-  "generatedAt": "2026-12-20T16:28:59Z",
+  "generatedAt": "2026-12-20T17:26:55Z",
   "window": {
-    "start": "2026-09-21T16:28:59Z",
-    "end": "2026-12-20T16:28:59Z"
+    "start": "2026-09-21T17:26:55Z",
+    "end": "2026-12-20T17:26:55Z"
   },
   "knownOwnerFootprint": {
     "country": "US",
@@ -17,22 +17,18 @@
   },
   "interpretation": "Upper bound only: traffic outside this intersection is definitely not from the three known owner devices; traffic inside remains owner-compatible, not owner-proven.",
   "candidate": {
-    "pageLoads": 520,
-    "visits": 280,
+    "pageLoads": 480,
+    "visits": 250,
     "byDevice": {
       "tablet": {
-        "pageLoads": 520,
-        "visits": 280
+        "pageLoads": 480,
+        "visits": 250
       }
     },
     "byPath": {
       "/products/education/": {
-        "pageLoads": 110,
+        "pageLoads": 100,
         "visits": 40
-      },
-      "/analytics-owner-device/": {
-        "pageLoads": 30,
-        "visits": 30
       },
       "/": {
         "pageLoads": 70,
@@ -81,16 +77,16 @@
     },
     "byReferer": {
       "diamondgatebridge.com": {
-        "pageLoads": 240,
-        "visits": 0
-      },
-      "(none)": {
         "pageLoads": 230,
-        "visits": 230
+        "visits": 0
       },
       "www.google.com": {
         "pageLoads": 50,
         "visits": 50
+      },
+      "(none)": {
+        "pageLoads": 200,
+        "visits": 200
       }
     }
   }

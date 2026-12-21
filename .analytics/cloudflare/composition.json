@@ -1,26 +1,26 @@
 {
   "schema": "DGB_CLOUDFLARE_RUM_COMPOSITION_V2",
-  "generatedAt": "2026-12-21T20:26:19Z",
+  "generatedAt": "2026-12-21T21:25:37Z",
   "window": {
-    "start": "2026-11-21T20:26:19Z",
-    "end": "2026-12-21T20:26:19Z"
+    "start": "2026-11-21T21:25:37Z",
+    "end": "2026-12-21T21:25:37Z"
   },
   "dimensions": {
     "requestPath": [
       {
         "value": "/analytics/",
-        "pageLoads": 670,
-        "visits": 670
+        "pageLoads": 730,
+        "visits": 730
       },
       {
         "value": "/nine-summits/generosity-harvest/",
         "pageLoads": 90,
-        "visits": 80
+        "visits": 70
       },
       {
         "value": "/products/education/leaf-home-bath/",
-        "pageLoads": 51,
-        "visits": 51
+        "pageLoads": 61,
+        "visits": 61
       },
       {
         "value": "/",
@@ -59,11 +59,6 @@
       },
       {
         "value": "/laws/",
-        "pageLoads": 10,
-        "visits": 10
-      },
-      {
-        "value": "/showroom/",
         "pageLoads": 10,
         "visits": 10
       },
@@ -166,21 +161,16 @@
     "refererHost": [
       {
         "value": "(none)",
-        "pageLoads": 1023,
-        "visits": 1023
+        "pageLoads": 1013,
+        "visits": 1013
       },
       {
         "value": "diamondgatebridge.com",
-        "pageLoads": 20,
+        "pageLoads": 30,
         "visits": 0
       },
       {
         "value": "bing.com",
-        "pageLoads": 10,
-        "visits": 10
-      },
-      {
-        "value": "m.baidu.com",
         "pageLoads": 10,
         "visits": 10
       },
@@ -193,18 +183,18 @@
     "countryName": [
       {
         "value": "US",
-        "pageLoads": 937,
-        "visits": 917
+        "pageLoads": 977,
+        "visits": 957
       },
       {
         "value": "CN",
         "pageLoads": 59,
-        "visits": 59
+        "visits": 49
       },
       {
         "value": "CA",
-        "pageLoads": 6,
-        "visits": 6
+        "pageLoads": 16,
+        "visits": 16
       },
       {
         "value": "KH",
@@ -220,13 +210,13 @@
     "deviceType": [
       {
         "value": "desktop",
-        "pageLoads": 913,
-        "visits": 903
+        "pageLoads": 953,
+        "visits": 933
       },
       {
         "value": "mobile",
-        "pageLoads": 81,
-        "visits": 81
+        "pageLoads": 91,
+        "visits": 91
       },
       {
         "value": "tablet",
@@ -237,23 +227,23 @@
     "userAgentBrowser": [
       {
         "value": "ChromeHeadless",
-        "pageLoads": 757,
-        "visits": 747
+        "pageLoads": 797,
+        "visits": 777
       },
       {
         "value": "Chrome",
-        "pageLoads": 141,
-        "visits": 141
-      },
-      {
-        "value": "Unknown",
-        "pageLoads": 31,
-        "visits": 31
+        "pageLoads": 111,
+        "visits": 111
       },
       {
         "value": "MobileSafari",
-        "pageLoads": 26,
-        "visits": 26
+        "pageLoads": 46,
+        "visits": 46
+      },
+      {
+        "value": "Firefox",
+        "pageLoads": 24,
+        "visits": 24
       },
       {
         "value": "ChromeMobile",
@@ -261,19 +251,19 @@
         "visits": 22
       },
       {
+        "value": "Unknown",
+        "pageLoads": 21,
+        "visits": 11
+      },
+      {
         "value": "Edge",
         "pageLoads": 21,
         "visits": 21
       },
       {
-        "value": "Firefox",
-        "pageLoads": 14,
-        "visits": 14
-      },
-      {
         "value": "ChromeMobileWebview",
-        "pageLoads": 1,
-        "visits": 1
+        "pageLoads": 11,
+        "visits": 11
       },
       {
         "value": "MobileSafariWebview",
@@ -284,8 +274,8 @@
     "userAgentOS": [
       {
         "value": "Linux",
-        "pageLoads": 785,
-        "visits": 755
+        "pageLoads": 855,
+        "visits": 835
       },
       {
         "value": "Windows",
@@ -311,8 +301,8 @@
     "bot": [
       {
         "value": "1",
-        "pageLoads": 707,
-        "visits": 697
+        "pageLoads": 797,
+        "visits": 777
       },
       {
         "value": "0",
@@ -323,8 +313,8 @@
     "navigationType": [
       {
         "value": "navigate",
-        "pageLoads": 1004,
-        "visits": 974
+        "pageLoads": 1054,
+        "visits": 1024
       }
     ],
     "deliveryType": [

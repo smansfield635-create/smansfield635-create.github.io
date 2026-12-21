@@ -1,9 +1,9 @@
 {
   "schema": "DGB_CLOUDFLARE_RUM_COMPOSITION_V2",
-  "generatedAt": "2026-12-21T01:29:21Z",
+  "generatedAt": "2026-12-21T02:28:57Z",
   "window": {
-    "start": "2026-11-21T01:29:21Z",
-    "end": "2026-12-21T01:29:21Z"
+    "start": "2026-11-21T02:28:57Z",
+    "end": "2026-12-21T02:28:57Z"
   },
   "dimensions": {
     "requestPath": [
@@ -203,18 +203,18 @@
     "countryName": [
       {
         "value": "US",
-        "pageLoads": 941,
-        "visits": 901
+        "pageLoads": 1004,
+        "visits": 963
       },
       {
         "value": "CN",
-        "pageLoads": 54,
-        "visits": 44
+        "pageLoads": 53,
+        "visits": 51
       },
       {
         "value": "CA",
-        "pageLoads": 12,
-        "visits": 12
+        "pageLoads": 6,
+        "visits": 6
       },
       {
         "value": "KH",
@@ -230,8 +230,8 @@
     "deviceType": [
       {
         "value": "desktop",
-        "pageLoads": 900,
-        "visits": 879
+        "pageLoads": 970,
+        "visits": 929
       },
       {
         "value": "mobile",
@@ -247,23 +247,28 @@
     "userAgentBrowser": [
       {
         "value": "ChromeHeadless",
-        "pageLoads": 767,
-        "visits": 747
+        "pageLoads": 797,
+        "visits": 777
       },
       {
         "value": "Chrome",
-        "pageLoads": 106,
-        "visits": 96
+        "pageLoads": 116,
+        "visits": 106
       },
       {
         "value": "MobileSafari",
-        "pageLoads": 36,
-        "visits": 36
+        "pageLoads": 46,
+        "visits": 46
       },
       {
         "value": "Edge",
         "pageLoads": 32,
         "visits": 22
+      },
+      {
+        "value": "Firefox",
+        "pageLoads": 24,
+        "visits": 24
       },
       {
         "value": "ChromeMobile",
@@ -274,11 +279,6 @@
         "value": "Unknown",
         "pageLoads": 16,
         "visits": 13
-      },
-      {
-        "value": "Firefox",
-        "pageLoads": 14,
-        "visits": 14
       },
       {
         "value": "ChromeMobileWebview",
@@ -333,8 +333,8 @@
     "navigationType": [
       {
         "value": "navigate",
-        "pageLoads": 1045,
-        "visits": 1022
+        "pageLoads": 985,
+        "visits": 962
       },
       {
         "value": "routing-apis",
@@ -345,15 +345,15 @@
     "deliveryType": [
       {
         "value": "unknown",
-        "pageLoads": 1065,
-        "visits": 1022
+        "pageLoads": 1081,
+        "visits": 1038
       }
     ],
     "requestHost": [
       {
         "value": "diamondgatebridge.com",
-        "pageLoads": 1065,
-        "visits": 1022
+        "pageLoads": 1025,
+        "visits": 982
       }
     ],
     "siteTag": [

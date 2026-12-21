@@ -1,9 +1,9 @@
 {
   "schema": "DGB_CLOUDFLARE_RUM_COMPOSITION_V2",
-  "generatedAt": "2026-12-21T03:29:03Z",
+  "generatedAt": "2026-12-21T04:28:33Z",
   "window": {
-    "start": "2026-11-21T03:29:03Z",
-    "end": "2026-12-21T03:29:03Z"
+    "start": "2026-11-21T04:28:33Z",
+    "end": "2026-12-21T04:28:33Z"
   },
   "dimensions": {
     "requestPath": [
@@ -83,12 +83,12 @@
         "visits": 0
       },
       {
-        "value": "/products/archcoin/",
+        "value": "/products/education/leaf-home-bath/index.html",
         "pageLoads": 2,
         "visits": 2
       },
       {
-        "value": "/products/education/leaf-home-bath/index.html",
+        "value": "/products/archcoin/",
         "pageLoads": 2,
         "visits": 2
       },
@@ -106,11 +106,6 @@
         "value": "/preflight/chamber/**",
         "pageLoads": 1,
         "visits": 1
-      },
-      {
-        "value": "/preflight/app/",
-        "pageLoads": 1,
-        "visits": 0
       },
       {
         "value": "/showroom/globe/audralia/disposition/",
@@ -181,7 +176,7 @@
       },
       {
         "value": "diamondgatebridge.com",
-        "pageLoads": 43,
+        "pageLoads": 42,
         "visits": 0
       },
       {
@@ -203,7 +198,7 @@
     "countryName": [
       {
         "value": "US",
-        "pageLoads": 1004,
+        "pageLoads": 1003,
         "visits": 963
       },
       {
@@ -230,7 +225,7 @@
     "deviceType": [
       {
         "value": "desktop",
-        "pageLoads": 970,
+        "pageLoads": 969,
         "visits": 929
       },
       {
@@ -277,7 +272,7 @@
       },
       {
         "value": "Unknown",
-        "pageLoads": 16,
+        "pageLoads": 15,
         "visits": 13
       },
       {
@@ -314,27 +309,27 @@
       },
       {
         "value": "Unknown",
-        "pageLoads": 16,
+        "pageLoads": 15,
         "visits": 13
       }
     ],
     "bot": [
       {
         "value": "1",
-        "pageLoads": 744,
-        "visits": 724
+        "pageLoads": 797,
+        "visits": 777
       },
       {
         "value": "0",
-        "pageLoads": 245,
-        "visits": 222
+        "pageLoads": 267,
+        "visits": 245
       }
     ],
     "navigationType": [
       {
         "value": "navigate",
-        "pageLoads": 945,
-        "visits": 932
+        "pageLoads": 1024,
+        "visits": 1012
       },
       {
         "value": "routing-apis",
@@ -345,22 +340,22 @@
     "deliveryType": [
       {
         "value": "unknown",
-        "pageLoads": 1065,
-        "visits": 1022
+        "pageLoads": 1004,
+        "visits": 962
       }
     ],
     "requestHost": [
       {
         "value": "diamondgatebridge.com",
-        "pageLoads": 1065,
-        "visits": 1022
+        "pageLoads": 1044,
+        "visits": 1002
       }
     ],
     "siteTag": [
       {
         "value": "2599e14d0b404cc095e40d92300679b7",
-        "pageLoads": 1065,
-        "visits": 1022
+        "pageLoads": 1044,
+        "visits": 1002
       }
     ]
   }

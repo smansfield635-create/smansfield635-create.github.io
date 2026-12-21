@@ -1,9 +1,9 @@
 {
   "schema": "DGB_HISTORICAL_OWNER_ENVELOPE_V1",
-  "generatedAt": "2026-12-21T04:28:33Z",
+  "generatedAt": "2026-12-21T05:28:28Z",
   "window": {
-    "start": "2026-09-22T04:28:33Z",
-    "end": "2026-12-21T04:28:33Z"
+    "start": "2026-09-22T05:28:28Z",
+    "end": "2026-12-21T05:28:28Z"
   },
   "knownOwnerFootprint": {
     "country": "US",
@@ -17,12 +17,12 @@
   },
   "interpretation": "Upper bound only: traffic outside this intersection is definitely not from the three known owner devices; traffic inside remains owner-compatible, not owner-proven.",
   "candidate": {
-    "pageLoads": 380,
-    "visits": 220,
+    "pageLoads": 460,
+    "visits": 310,
     "byDevice": {
       "tablet": {
-        "pageLoads": 380,
-        "visits": 220
+        "pageLoads": 460,
+        "visits": 310
       }
     },
     "byPath": {
@@ -31,8 +31,8 @@
         "visits": 0
       },
       "/": {
-        "pageLoads": 60,
-        "visits": 50
+        "pageLoads": 150,
+        "visits": 140
       },
       "/products/education/": {
         "pageLoads": 30,
@@ -61,15 +61,11 @@
       "/showroom/globe/h-earth/": {
         "pageLoads": 30,
         "visits": 10
-      },
-      "/about-this-underdog/": {
-        "pageLoads": 10,
-        "visits": 0
       }
     },
     "byReferer": {
       "diamondgatebridge.com": {
-        "pageLoads": 160,
+        "pageLoads": 150,
         "visits": 0
       },
       "www.google.com": {
@@ -77,8 +73,8 @@
         "visits": 40
       },
       "(none)": {
-        "pageLoads": 180,
-        "visits": 180
+        "pageLoads": 270,
+        "visits": 270
       }
     }
   }

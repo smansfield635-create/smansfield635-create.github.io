@@ -1,9 +1,9 @@
 {
   "schema": "DGB_CLOUDFLARE_RUM_COMPOSITION_V2",
-  "generatedAt": "2026-12-20T23:25:19Z",
+  "generatedAt": "2026-12-21T00:47:59Z",
   "window": {
-    "start": "2026-11-20T23:25:19Z",
-    "end": "2026-12-20T23:25:19Z"
+    "start": "2026-11-21T00:47:59Z",
+    "end": "2026-12-21T00:47:59Z"
   },
   "dimensions": {
     "requestPath": [
@@ -123,6 +123,11 @@
         "visits": 1
       },
       {
+        "value": "/products/education/leaf-home-bath/academy.html",
+        "pageLoads": 1,
+        "visits": 1
+      },
+      {
         "value": "/products/five-flags/",
         "pageLoads": 1,
         "visits": 1
@@ -149,11 +154,6 @@
       },
       {
         "value": "/campaigns/consider-the-energy/jen-leney/",
-        "pageLoads": 1,
-        "visits": 1
-      },
-      {
-        "value": "/products/education/leaf-home-bath/academy.html",
         "pageLoads": 1,
         "visits": 1
       },

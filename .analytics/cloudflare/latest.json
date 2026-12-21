@@ -1,9 +1,9 @@
 {
   "schema": "DGB_CLOUDFLARE_RUM_BRIDGE_V3",
-  "generatedAt": "2026-12-21T13:25:30Z",
+  "generatedAt": "2026-12-21T15:25:19Z",
   "window": {
-    "start": "2026-09-22T13:25:30Z",
-    "end": "2026-12-21T13:25:30Z"
+    "start": "2026-09-22T15:25:19Z",
+    "end": "2026-12-21T15:25:19Z"
   },
   "chunkDays": 1,
   "accounts": [
@@ -11,12 +11,6 @@
       "accountTag": "832a0c759fbdc46553494f572a0e534b",
       "chunks": 90,
       "pages": [
-        {
-          "count": 10,
-          "dimensions": {
-            "datetimeHour": "2026-09-22T15:00:00Z"
-          }
-        },
         {
           "count": 60,
           "dimensions": {
@@ -1836,18 +1830,6 @@
           }
         },
         {
-          "count": 10,
-          "dimensions": {
-            "datetimeHour": "2026-12-09T17:00:00Z"
-          }
-        },
-        {
-          "count": 10,
-          "dimensions": {
-            "datetimeHour": "2026-12-10T01:00:00Z"
-          }
-        },
-        {
           "count": 20,
           "dimensions": {
             "datetimeHour": "2026-12-10T20:00:00Z"
@@ -1929,18 +1911,6 @@
           "count": 10,
           "dimensions": {
             "datetimeHour": "2026-12-13T10:00:00Z"
-          }
-        },
-        {
-          "count": 1,
-          "dimensions": {
-            "datetimeHour": "2026-12-13T13:00:00Z"
-          }
-        },
-        {
-          "count": 10,
-          "dimensions": {
-            "datetimeHour": "2026-12-13T14:00:00Z"
           }
         },
         {
@@ -3063,6 +3033,12 @@
           "count": 1,
           "dimensions": {
             "datetimeHour": "2026-12-21T12:00:00Z"
+          }
+        },
+        {
+          "count": 1,
+          "dimensions": {
+            "datetimeHour": "2026-12-21T13:00:00Z"
           }
         }
       ]

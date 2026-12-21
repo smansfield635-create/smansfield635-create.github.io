@@ -1,9 +1,9 @@
 {
   "schema": "DGB_HISTORICAL_OWNER_ENVELOPE_V1",
-  "generatedAt": "2026-12-21T13:25:30Z",
+  "generatedAt": "2026-12-21T15:25:19Z",
   "window": {
-    "start": "2026-09-22T13:25:30Z",
-    "end": "2026-12-21T13:25:30Z"
+    "start": "2026-09-22T15:25:19Z",
+    "end": "2026-12-21T15:25:19Z"
   },
   "knownOwnerFootprint": {
     "country": "US",
@@ -17,22 +17,18 @@
   },
   "interpretation": "Upper bound only: traffic outside this intersection is definitely not from the three known owner devices; traffic inside remains owner-compatible, not owner-proven.",
   "candidate": {
-    "pageLoads": 380,
-    "visits": 220,
+    "pageLoads": 370,
+    "visits": 210,
     "byDevice": {
       "tablet": {
-        "pageLoads": 380,
-        "visits": 220
+        "pageLoads": 370,
+        "visits": 210
       }
     },
     "byPath": {
       "/showroom/globe/audralia/": {
         "pageLoads": 20,
         "visits": 0
-      },
-      "/": {
-        "pageLoads": 60,
-        "visits": 50
       },
       "/products/education/": {
         "pageLoads": 30,
@@ -41,6 +37,10 @@
       "/home/": {
         "pageLoads": 10,
         "visits": 10
+      },
+      "/": {
+        "pageLoads": 50,
+        "visits": 40
       },
       "/governance-bridge/": {
         "pageLoads": 150,
@@ -72,13 +72,13 @@
         "pageLoads": 160,
         "visits": 0
       },
-      "www.google.com": {
-        "pageLoads": 40,
-        "visits": 40
-      },
       "(none)": {
         "pageLoads": 180,
         "visits": 180
+      },
+      "www.google.com": {
+        "pageLoads": 30,
+        "visits": 30
       }
     }
   }

@@ -1,9 +1,9 @@
 {
   "schema": "DGB_CLOUDFLARE_RUM_COMPOSITION_V2",
-  "generatedAt": "2026-12-21T00:47:59Z",
+  "generatedAt": "2026-12-21T01:29:21Z",
   "window": {
-    "start": "2026-11-21T00:47:59Z",
-    "end": "2026-12-21T00:47:59Z"
+    "start": "2026-11-21T01:29:21Z",
+    "end": "2026-12-21T01:29:21Z"
   },
   "dimensions": {
     "requestPath": [
@@ -203,18 +203,18 @@
     "countryName": [
       {
         "value": "US",
-        "pageLoads": 1004,
-        "visits": 963
+        "pageLoads": 941,
+        "visits": 901
       },
       {
         "value": "CN",
-        "pageLoads": 53,
-        "visits": 51
+        "pageLoads": 54,
+        "visits": 44
       },
       {
         "value": "CA",
-        "pageLoads": 6,
-        "visits": 6
+        "pageLoads": 12,
+        "visits": 12
       },
       {
         "value": "KH",
@@ -230,8 +230,8 @@
     "deviceType": [
       {
         "value": "desktop",
-        "pageLoads": 970,
-        "visits": 929
+        "pageLoads": 900,
+        "visits": 879
       },
       {
         "value": "mobile",
@@ -247,28 +247,23 @@
     "userAgentBrowser": [
       {
         "value": "ChromeHeadless",
-        "pageLoads": 797,
-        "visits": 777
+        "pageLoads": 767,
+        "visits": 747
       },
       {
         "value": "Chrome",
-        "pageLoads": 116,
-        "visits": 106
+        "pageLoads": 106,
+        "visits": 96
       },
       {
         "value": "MobileSafari",
-        "pageLoads": 46,
-        "visits": 46
+        "pageLoads": 36,
+        "visits": 36
       },
       {
         "value": "Edge",
         "pageLoads": 32,
         "visits": 22
-      },
-      {
-        "value": "Firefox",
-        "pageLoads": 24,
-        "visits": 24
       },
       {
         "value": "ChromeMobile",
@@ -279,6 +274,11 @@
         "value": "Unknown",
         "pageLoads": 16,
         "visits": 13
+      },
+      {
+        "value": "Firefox",
+        "pageLoads": 14,
+        "visits": 14
       },
       {
         "value": "ChromeMobileWebview",

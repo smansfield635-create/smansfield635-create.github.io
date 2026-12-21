@@ -1,16 +1,16 @@
 {
   "schema": "DGB_CLOUDFLARE_RUM_COMPOSITION_V2",
-  "generatedAt": "2026-12-21T22:25:05Z",
+  "generatedAt": "2026-12-21T23:25:07Z",
   "window": {
-    "start": "2026-11-21T22:25:05Z",
-    "end": "2026-12-21T22:25:05Z"
+    "start": "2026-11-21T23:25:07Z",
+    "end": "2026-12-21T23:25:07Z"
   },
   "dimensions": {
     "requestPath": [
       {
         "value": "/analytics/",
-        "pageLoads": 703,
-        "visits": 703
+        "pageLoads": 730,
+        "visits": 730
       },
       {
         "value": "/nine-summits/generosity-harvest/",
@@ -24,8 +24,8 @@
       },
       {
         "value": "/",
-        "pageLoads": 45,
-        "visits": 45
+        "pageLoads": 47,
+        "visits": 47
       },
       {
         "value": "/explore/",
@@ -38,12 +38,12 @@
         "visits": 12
       },
       {
-        "value": "/governance-bridge/governance/",
+        "value": "/research/industry-context/",
         "pageLoads": 10,
         "visits": 10
       },
       {
-        "value": "/research/industry-context/",
+        "value": "/governance-bridge/governance/",
         "pageLoads": 10,
         "visits": 10
       },
@@ -68,14 +68,14 @@
         "visits": 0
       },
       {
+        "value": "/door/",
+        "pageLoads": 7,
+        "visits": 7
+      },
+      {
         "value": "/bath-remodeling-101/",
         "pageLoads": 5,
         "visits": 5
-      },
-      {
-        "value": "/door/",
-        "pageLoads": 4,
-        "visits": 4
       },
       {
         "value": "/products/archcoin/",
@@ -84,6 +84,11 @@
       },
       {
         "value": "/products/education/leaf-home-bath/index.html",
+        "pageLoads": 2,
+        "visits": 2
+      },
+      {
+        "value": "/campaigns/consider-the-energy/secret-of-life-edition/",
         "pageLoads": 2,
         "visits": 2
       },
@@ -156,8 +161,8 @@
     "refererHost": [
       {
         "value": "(none)",
-        "pageLoads": 933,
-        "visits": 933
+        "pageLoads": 1013,
+        "visits": 1013
       },
       {
         "value": "diamondgatebridge.com",

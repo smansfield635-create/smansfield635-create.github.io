@@ -1,9 +1,9 @@
 {
   "schema": "DGB_CLOUDFLARE_RUM_COMPOSITION_V2",
-  "generatedAt": "2026-12-21T12:30:01Z",
+  "generatedAt": "2026-12-21T13:25:30Z",
   "window": {
-    "start": "2026-11-21T12:30:01Z",
-    "end": "2026-12-21T12:30:01Z"
+    "start": "2026-11-21T13:25:30Z",
+    "end": "2026-12-21T13:25:30Z"
   },
   "dimensions": {
     "requestPath": [

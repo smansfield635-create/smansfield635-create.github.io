@@ -1,9 +1,9 @@
 {
   "schema": "DGB_CLOUDFLARE_RUM_COMPOSITION_V2",
-  "generatedAt": "2026-12-21T18:27:38Z",
+  "generatedAt": "2026-12-21T19:25:19Z",
   "window": {
-    "start": "2026-11-21T18:27:38Z",
-    "end": "2026-12-21T18:27:38Z"
+    "start": "2026-11-21T19:25:19Z",
+    "end": "2026-12-21T19:25:19Z"
   },
   "dimensions": {
     "requestPath": [
@@ -118,6 +118,11 @@
         "visits": 1
       },
       {
+        "value": "/campaigns/consider-the-energy/jen-leney/",
+        "pageLoads": 1,
+        "visits": 1
+      },
+      {
         "value": "/products/education/leaf-home-bath/academy.html",
         "pageLoads": 1,
         "visits": 1
@@ -129,11 +134,6 @@
       },
       {
         "value": "/products/education/",
-        "pageLoads": 1,
-        "visits": 1
-      },
-      {
-        "value": "/campaigns/consider-the-energy/jen-leney/",
         "pageLoads": 1,
         "visits": 1
       },
@@ -313,22 +313,22 @@
     "navigationType": [
       {
         "value": "navigate",
-        "pageLoads": 1112,
-        "visits": 1082
+        "pageLoads": 1053,
+        "visits": 1023
       }
     ],
     "deliveryType": [
       {
         "value": "unknown",
-        "pageLoads": 903,
-        "visits": 893
+        "pageLoads": 1053,
+        "visits": 1023
       }
     ],
     "requestHost": [
       {
         "value": "diamondgatebridge.com",
-        "pageLoads": 1147,
-        "visits": 1117
+        "pageLoads": 1053,
+        "visits": 1023
       }
     ],
     "siteTag": [

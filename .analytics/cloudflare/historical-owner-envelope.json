@@ -1,9 +1,9 @@
 {
   "schema": "DGB_HISTORICAL_OWNER_ENVELOPE_V1",
-  "generatedAt": "2026-12-21T18:27:38Z",
+  "generatedAt": "2026-12-21T19:25:19Z",
   "window": {
-    "start": "2026-09-22T18:27:38Z",
-    "end": "2026-12-21T18:27:38Z"
+    "start": "2026-09-22T19:25:19Z",
+    "end": "2026-12-21T19:25:19Z"
   },
   "knownOwnerFootprint": {
     "country": "US",
@@ -72,13 +72,13 @@
         "pageLoads": 140,
         "visits": 0
       },
-      "(none)": {
-        "pageLoads": 180,
-        "visits": 180
-      },
       "www.google.com": {
         "pageLoads": 30,
         "visits": 30
+      },
+      "(none)": {
+        "pageLoads": 180,
+        "visits": 180
       }
     }
   }

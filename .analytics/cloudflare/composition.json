@@ -1,16 +1,16 @@
 {
   "schema": "DGB_CLOUDFLARE_RUM_COMPOSITION_V2",
-  "generatedAt": "2026-12-22T17:25:29Z",
+  "generatedAt": "2026-12-22T18:28:27Z",
   "window": {
-    "start": "2026-11-22T17:25:29Z",
-    "end": "2026-12-22T17:25:29Z"
+    "start": "2026-11-22T18:28:27Z",
+    "end": "2026-12-22T18:28:27Z"
   },
   "dimensions": {
     "requestPath": [
       {
         "value": "/analytics/",
-        "pageLoads": 749,
-        "visits": 749
+        "pageLoads": 759,
+        "visits": 759
       },
       {
         "value": "/nine-summits/generosity-harvest/",
@@ -39,11 +39,6 @@
       },
       {
         "value": "/research/industry-context/",
-        "pageLoads": 10,
-        "visits": 10
-      },
-      {
-        "value": "/governance-bridge/governance/",
         "pageLoads": 10,
         "visits": 10
       },
@@ -168,8 +163,8 @@
     "countryName": [
       {
         "value": "US",
-        "pageLoads": 1004,
-        "visits": 984
+        "pageLoads": 1007,
+        "visits": 987
       },
       {
         "value": "CN",
@@ -195,13 +190,13 @@
     "deviceType": [
       {
         "value": "desktop",
-        "pageLoads": 976,
-        "visits": 956
+        "pageLoads": 836,
+        "visits": 816
       },
       {
         "value": "mobile",
-        "pageLoads": 98,
-        "visits": 98
+        "pageLoads": 78,
+        "visits": 78
       },
       {
         "value": "tablet",
@@ -286,27 +281,27 @@
     "bot": [
       {
         "value": "1",
-        "pageLoads": 817,
-        "visits": 797
+        "pageLoads": 827,
+        "visits": 807
       },
       {
         "value": "0",
-        "pageLoads": 267,
-        "visits": 257
+        "pageLoads": 287,
+        "visits": 277
       }
     ],
     "navigationType": [
       {
         "value": "navigate",
-        "pageLoads": 1084,
-        "visits": 1054
+        "pageLoads": 984,
+        "visits": 974
       }
     ],
     "deliveryType": [
       {
         "value": "unknown",
         "pageLoads": 1084,
-        "visits": 1054
+        "visits": 1064
       }
     ],
     "requestHost": [

@@ -1,9 +1,9 @@
 {
   "schema": "DGB_HISTORICAL_OWNER_ENVELOPE_V1",
-  "generatedAt": "2026-12-22T16:26:27Z",
+  "generatedAt": "2026-12-22T17:25:29Z",
   "window": {
-    "start": "2026-09-23T16:26:27Z",
-    "end": "2026-12-22T16:26:27Z"
+    "start": "2026-09-23T17:25:29Z",
+    "end": "2026-12-22T17:25:29Z"
   },
   "knownOwnerFootprint": {
     "country": "US",
@@ -17,26 +17,30 @@
   },
   "interpretation": "Upper bound only: traffic outside this intersection is definitely not from the three known owner devices; traffic inside remains owner-compatible, not owner-proven.",
   "candidate": {
-    "pageLoads": 480,
-    "visits": 350,
+    "pageLoads": 330,
+    "visits": 200,
     "byDevice": {
       "tablet": {
-        "pageLoads": 480,
-        "visits": 350
+        "pageLoads": 330,
+        "visits": 200
       }
     },
     "byPath": {
-      "/home/": {
-        "pageLoads": 100,
-        "visits": 100
-      },
       "/products/education/": {
-        "pageLoads": 100,
-        "visits": 100
+        "pageLoads": 10,
+        "visits": 10
+      },
+      "/home/": {
+        "pageLoads": 10,
+        "visits": 10
+      },
+      "/": {
+        "pageLoads": 50,
+        "visits": 40
       },
       "/governance-bridge/": {
-        "pageLoads": 140,
-        "visits": 110
+        "pageLoads": 150,
+        "visits": 120
       },
       "/analytics/": {
         "pageLoads": 40,
@@ -46,17 +50,13 @@
         "pageLoads": 20,
         "visits": 0
       },
-      "/": {
-        "pageLoads": 40,
-        "visits": 30
-      },
       "/prototypes/abc-roofing/": {
         "pageLoads": 10,
         "visits": 10
       },
       "/showroom/globe/h-earth/": {
-        "pageLoads": 20,
-        "visits": 0
+        "pageLoads": 30,
+        "visits": 10
       },
       "/about-this-underdog/": {
         "pageLoads": 10,
@@ -65,12 +65,12 @@
     },
     "byReferer": {
       "www.google.com": {
-        "pageLoads": 110,
-        "visits": 110
+        "pageLoads": 30,
+        "visits": 30
       },
       "(none)": {
-        "pageLoads": 240,
-        "visits": 240
+        "pageLoads": 170,
+        "visits": 170
       },
       "diamondgatebridge.com": {
         "pageLoads": 130,

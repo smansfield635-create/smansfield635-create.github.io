@@ -1,9 +1,9 @@
 {
   "schema": "DGB_HISTORICAL_OWNER_ENVELOPE_V1",
-  "generatedAt": "2026-12-22T21:24:25Z",
+  "generatedAt": "2026-12-22T22:25:10Z",
   "window": {
-    "start": "2026-09-23T21:24:25Z",
-    "end": "2026-12-22T21:24:25Z"
+    "start": "2026-09-23T22:25:10Z",
+    "end": "2026-12-22T22:25:10Z"
   },
   "knownOwnerFootprint": {
     "country": "US",
@@ -17,52 +17,48 @@
   },
   "interpretation": "Upper bound only: traffic outside this intersection is definitely not from the three known owner devices; traffic inside remains owner-compatible, not owner-proven.",
   "candidate": {
-    "pageLoads": 230,
-    "visits": 100,
+    "pageLoads": 300,
+    "visits": 170,
     "byDevice": {
       "tablet": {
-        "pageLoads": 230,
-        "visits": 100
+        "pageLoads": 300,
+        "visits": 170
       }
     },
     "byPath": {
       "/governance-bridge/": {
-        "pageLoads": 70,
-        "visits": 60
-      },
-      "/": {
-        "pageLoads": 50,
-        "visits": 30
+        "pageLoads": 150,
+        "visits": 120
       },
       "/governance-bridge/governance/": {
-        "pageLoads": 10,
+        "pageLoads": 20,
         "visits": 0
+      },
+      "/": {
+        "pageLoads": 40,
+        "visits": 30
       },
       "/analytics/": {
-        "pageLoads": 50,
-        "visits": 0
-      },
-      "/showroom/globe/h-earth/diagnostic/": {
-        "pageLoads": 10,
+        "pageLoads": 40,
         "visits": 0
       },
       "/prototypes/abc-roofing/": {
         "pageLoads": 10,
         "visits": 10
       },
+      "/showroom/globe/h-earth/": {
+        "pageLoads": 30,
+        "visits": 10
+      },
       "/about-this-underdog/": {
         "pageLoads": 10,
-        "visits": 0
-      },
-      "/showroom/globe/h-earth/": {
-        "pageLoads": 20,
         "visits": 0
       }
     },
     "byReferer": {
       "(none)": {
-        "pageLoads": 90,
-        "visits": 90
+        "pageLoads": 160,
+        "visits": 160
       },
       "diamondgatebridge.com": {
         "pageLoads": 130,

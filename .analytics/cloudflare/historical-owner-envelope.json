@@ -1,9 +1,9 @@
 {
   "schema": "DGB_HISTORICAL_OWNER_ENVELOPE_V1",
-  "generatedAt": "2026-12-22T00:40:19Z",
+  "generatedAt": "2026-12-22T01:26:32Z",
   "window": {
-    "start": "2026-09-23T00:40:19Z",
-    "end": "2026-12-22T00:40:19Z"
+    "start": "2026-09-23T01:26:32Z",
+    "end": "2026-12-22T01:26:32Z"
   },
   "knownOwnerFootprint": {
     "country": "US",
@@ -17,19 +17,15 @@
   },
   "interpretation": "Upper bound only: traffic outside this intersection is definitely not from the three known owner devices; traffic inside remains owner-compatible, not owner-proven.",
   "candidate": {
-    "pageLoads": 350,
+    "pageLoads": 340,
     "visits": 210,
     "byDevice": {
       "tablet": {
-        "pageLoads": 350,
+        "pageLoads": 340,
         "visits": 210
       }
     },
     "byPath": {
-      "/showroom/globe/audralia/": {
-        "pageLoads": 10,
-        "visits": 0
-      },
       "/products/education/": {
         "pageLoads": 20,
         "visits": 20
@@ -68,10 +64,6 @@
       }
     },
     "byReferer": {
-      "diamondgatebridge.com": {
-        "pageLoads": 140,
-        "visits": 0
-      },
       "www.google.com": {
         "pageLoads": 30,
         "visits": 30
@@ -79,6 +71,10 @@
       "(none)": {
         "pageLoads": 180,
         "visits": 180
+      },
+      "diamondgatebridge.com": {
+        "pageLoads": 130,
+        "visits": 0
       }
     }
   }

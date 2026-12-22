@@ -1,9 +1,9 @@
 {
   "schema": "DGB_HISTORICAL_OWNER_ENVELOPE_V1",
-  "generatedAt": "2026-12-22T20:26:20Z",
+  "generatedAt": "2026-12-22T21:24:25Z",
   "window": {
-    "start": "2026-09-23T20:26:20Z",
-    "end": "2026-12-22T20:26:20Z"
+    "start": "2026-09-23T21:24:25Z",
+    "end": "2026-12-22T21:24:25Z"
   },
   "knownOwnerFootprint": {
     "country": "US",
@@ -17,29 +17,33 @@
   },
   "interpretation": "Upper bound only: traffic outside this intersection is definitely not from the three known owner devices; traffic inside remains owner-compatible, not owner-proven.",
   "candidate": {
-    "pageLoads": 250,
-    "visits": 180,
+    "pageLoads": 230,
+    "visits": 100,
     "byDevice": {
       "tablet": {
-        "pageLoads": 250,
-        "visits": 180
+        "pageLoads": 230,
+        "visits": 100
       }
     },
     "byPath": {
-      "/home/": {
-        "pageLoads": 10,
-        "visits": 10
+      "/governance-bridge/": {
+        "pageLoads": 70,
+        "visits": 60
       },
       "/": {
-        "pageLoads": 30,
+        "pageLoads": 50,
         "visits": 30
       },
-      "/governance-bridge/": {
-        "pageLoads": 150,
-        "visits": 120
-      },
       "/governance-bridge/governance/": {
-        "pageLoads": 20,
+        "pageLoads": 10,
+        "visits": 0
+      },
+      "/analytics/": {
+        "pageLoads": 50,
+        "visits": 0
+      },
+      "/showroom/globe/h-earth/diagnostic/": {
+        "pageLoads": 10,
         "visits": 0
       },
       "/prototypes/abc-roofing/": {
@@ -52,21 +56,21 @@
       },
       "/showroom/globe/h-earth/": {
         "pageLoads": 20,
-        "visits": 10
+        "visits": 0
       }
     },
     "byReferer": {
+      "(none)": {
+        "pageLoads": 90,
+        "visits": 90
+      },
+      "diamondgatebridge.com": {
+        "pageLoads": 130,
+        "visits": 0
+      },
       "www.google.com": {
         "pageLoads": 10,
         "visits": 10
-      },
-      "(none)": {
-        "pageLoads": 170,
-        "visits": 170
-      },
-      "diamondgatebridge.com": {
-        "pageLoads": 70,
-        "visits": 0
       }
     }
   }

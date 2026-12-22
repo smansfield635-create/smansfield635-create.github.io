@@ -1,16 +1,16 @@
 {
   "schema": "DGB_CLOUDFLARE_RUM_COMPOSITION_V2",
-  "generatedAt": "2026-12-22T20:26:20Z",
+  "generatedAt": "2026-12-22T21:24:25Z",
   "window": {
-    "start": "2026-11-22T20:26:20Z",
-    "end": "2026-12-22T20:26:20Z"
+    "start": "2026-11-22T21:24:25Z",
+    "end": "2026-12-22T21:24:25Z"
   },
   "dimensions": {
     "requestPath": [
       {
         "value": "/analytics/",
-        "pageLoads": 739,
-        "visits": 739
+        "pageLoads": 759,
+        "visits": 759
       },
       {
         "value": "/nine-summits/generosity-harvest/",
@@ -158,8 +158,8 @@
     "countryName": [
       {
         "value": "US",
-        "pageLoads": 1004,
-        "visits": 984
+        "pageLoads": 1005,
+        "visits": 985
       },
       {
         "value": "CN",
@@ -168,8 +168,8 @@
       },
       {
         "value": "CA",
-        "pageLoads": 15,
-        "visits": 15
+        "pageLoads": 14,
+        "visits": 14
       },
       {
         "value": "KH",
@@ -185,13 +185,13 @@
     "deviceType": [
       {
         "value": "desktop",
-        "pageLoads": 985,
-        "visits": 965
+        "pageLoads": 975,
+        "visits": 955
       },
       {
         "value": "mobile",
-        "pageLoads": 108,
-        "visits": 108
+        "pageLoads": 98,
+        "visits": 98
       },
       {
         "value": "tablet",

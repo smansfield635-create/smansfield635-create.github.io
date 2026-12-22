@@ -1,16 +1,16 @@
 {
   "schema": "DGB_CLOUDFLARE_RUM_COMPOSITION_V2",
-  "generatedAt": "2026-12-22T07:25:29Z",
+  "generatedAt": "2026-12-22T08:28:44Z",
   "window": {
-    "start": "2026-11-22T07:25:29Z",
-    "end": "2026-12-22T07:25:29Z"
+    "start": "2026-11-22T08:28:44Z",
+    "end": "2026-12-22T08:28:44Z"
   },
   "dimensions": {
     "requestPath": [
       {
         "value": "/analytics/",
-        "pageLoads": 689,
-        "visits": 689
+        "pageLoads": 729,
+        "visits": 729
       },
       {
         "value": "/nine-summits/generosity-harvest/",
@@ -19,8 +19,8 @@
       },
       {
         "value": "/products/education/leaf-home-bath/",
-        "pageLoads": 56,
-        "visits": 56
+        "pageLoads": 66,
+        "visits": 66
       },
       {
         "value": "/",
@@ -66,6 +66,11 @@
         "value": "/door/canonical-object.html",
         "pageLoads": 10,
         "visits": 0
+      },
+      {
+        "value": "/campaigns/wave/",
+        "pageLoads": 10,
+        "visits": 10
       },
       {
         "value": "/door/",
@@ -133,12 +138,12 @@
         "visits": 1
       },
       {
-        "value": "/laws/test/",
+        "value": "/laws/categories/flow/",
         "pageLoads": 1,
         "visits": 1
       },
       {
-        "value": "/laws/categories/flow/",
+        "value": "/laws/test/",
         "pageLoads": 1,
         "visits": 1
       }
@@ -286,13 +291,13 @@
     "bot": [
       {
         "value": "1",
-        "pageLoads": 797,
-        "visits": 777
+        "pageLoads": 764,
+        "visits": 744
       },
       {
         "value": "0",
-        "pageLoads": 267,
-        "visits": 257
+        "pageLoads": 265,
+        "visits": 255
       }
     ],
     "navigationType": [
@@ -305,8 +310,8 @@
     "deliveryType": [
       {
         "value": "unknown",
-        "pageLoads": 1064,
-        "visits": 1034
+        "pageLoads": 1874,
+        "visits": 1844
       }
     ],
     "requestHost": [

@@ -1,9 +1,9 @@
 {
   "schema": "DGB_CLOUDFLARE_RUM_COMPOSITION_V2",
-  "generatedAt": "2026-12-23T18:27:17Z",
+  "generatedAt": "2026-12-23T19:25:38Z",
   "window": {
-    "start": "2026-11-23T18:27:17Z",
-    "end": "2026-12-23T18:27:17Z"
+    "start": "2026-11-23T19:25:38Z",
+    "end": "2026-12-23T19:25:38Z"
   },
   "dimensions": {
     "requestPath": [
@@ -24,8 +24,8 @@
       },
       {
         "value": "/",
-        "pageLoads": 47,
-        "visits": 47
+        "pageLoads": 49,
+        "visits": 49
       },
       {
         "value": "/explore/",
@@ -68,11 +68,6 @@
         "visits": 2
       },
       {
-        "value": "/campaigns/consider-the-energy/jen-leney/",
-        "pageLoads": 1,
-        "visits": 1
-      },
-      {
         "value": "/meet-sean-mansfield/",
         "pageLoads": 1,
         "visits": 1
@@ -106,8 +101,8 @@
     "refererHost": [
       {
         "value": "(none)",
-        "pageLoads": 1027,
-        "visits": 1027
+        "pageLoads": 1028,
+        "visits": 1028
       },
       {
         "value": "diamondgatebridge.com",
@@ -123,13 +118,13 @@
     "countryName": [
       {
         "value": "US",
-        "pageLoads": 985,
-        "visits": 965
+        "pageLoads": 987,
+        "visits": 967
       },
       {
         "value": "CN",
-        "pageLoads": 59,
-        "visits": 49
+        "pageLoads": 58,
+        "visits": 48
       },
       {
         "value": "CA",
@@ -145,8 +140,8 @@
     "deviceType": [
       {
         "value": "desktop",
-        "pageLoads": 951,
-        "visits": 931
+        "pageLoads": 952,
+        "visits": 932
       },
       {
         "value": "mobile",
@@ -167,8 +162,8 @@
       },
       {
         "value": "Chrome",
-        "pageLoads": 89,
-        "visits": 89
+        "pageLoads": 90,
+        "visits": 90
       },
       {
         "value": "MobileSafari",
@@ -214,8 +209,8 @@
       },
       {
         "value": "Windows",
-        "pageLoads": 84,
-        "visits": 84
+        "pageLoads": 85,
+        "visits": 85
       },
       {
         "value": "iOS",
@@ -241,36 +236,36 @@
       },
       {
         "value": "0",
-        "pageLoads": 239,
-        "visits": 229
+        "pageLoads": 240,
+        "visits": 230
       }
     ],
     "navigationType": [
       {
         "value": "navigate",
-        "pageLoads": 1058,
-        "visits": 1028
+        "pageLoads": 1059,
+        "visits": 1029
       }
     ],
     "deliveryType": [
       {
         "value": "unknown",
-        "pageLoads": 863,
-        "visits": 833
+        "pageLoads": 1059,
+        "visits": 1029
       }
     ],
     "requestHost": [
       {
         "value": "diamondgatebridge.com",
-        "pageLoads": 1023,
-        "visits": 993
+        "pageLoads": 1059,
+        "visits": 1029
       }
     ],
     "siteTag": [
       {
         "value": "2599e14d0b404cc095e40d92300679b7",
-        "pageLoads": 1058,
-        "visits": 1028
+        "pageLoads": 1059,
+        "visits": 1029
       }
     ]
   }

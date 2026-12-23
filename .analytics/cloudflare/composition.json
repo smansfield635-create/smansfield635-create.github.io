@@ -1,16 +1,16 @@
 {
   "schema": "DGB_CLOUDFLARE_RUM_COMPOSITION_V2",
-  "generatedAt": "2026-12-23T06:34:38Z",
+  "generatedAt": "2026-12-23T07:26:38Z",
   "window": {
-    "start": "2026-11-23T06:34:38Z",
-    "end": "2026-12-23T06:34:38Z"
+    "start": "2026-11-23T07:26:38Z",
+    "end": "2026-12-23T07:26:38Z"
   },
   "dimensions": {
     "requestPath": [
       {
         "value": "/analytics/",
-        "pageLoads": 669,
-        "visits": 669
+        "pageLoads": 739,
+        "visits": 739
       },
       {
         "value": "/nine-summits/generosity-harvest/",
@@ -19,13 +19,13 @@
       },
       {
         "value": "/products/education/leaf-home-bath/",
-        "pageLoads": 71,
-        "visits": 71
+        "pageLoads": 81,
+        "visits": 81
       },
       {
         "value": "/",
-        "pageLoads": 37,
-        "visits": 37
+        "pageLoads": 47,
+        "visits": 47
       },
       {
         "value": "/explore/",
@@ -38,6 +38,11 @@
         "visits": 10
       },
       {
+        "value": "/laws/",
+        "pageLoads": 10,
+        "visits": 10
+      },
+      {
         "value": "/nine-summits/universe/",
         "pageLoads": 10,
         "visits": 10
@@ -46,16 +51,6 @@
         "value": "/door/canonical-object.html",
         "pageLoads": 10,
         "visits": 0
-      },
-      {
-        "value": "/campaigns/rob/",
-        "pageLoads": 10,
-        "visits": 10
-      },
-      {
-        "value": "/evidence/agentic-frontier/",
-        "pageLoads": 10,
-        "visits": 10
       },
       {
         "value": "/campaigns/wave/",
@@ -116,12 +111,12 @@
     "refererHost": [
       {
         "value": "(none)",
-        "pageLoads": 1048,
-        "visits": 1048
+        "pageLoads": 1008,
+        "visits": 1008
       },
       {
         "value": "diamondgatebridge.com",
-        "pageLoads": 20,
+        "pageLoads": 30,
         "visits": 0
       },
       {

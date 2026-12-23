@@ -1,9 +1,9 @@
 {
   "schema": "DGB_PUBLIC_ANALYTICS_V1",
-  "generatedAt": "2026-12-23T03:27:36Z",
+  "generatedAt": "2026-12-23T04:27:52Z",
   "window30d": {
-    "start": "2026-11-23T03:27:36Z",
-    "end": "2026-12-23T03:27:36Z"
+    "start": "2026-11-23T04:27:52Z",
+    "end": "2026-12-23T04:27:52Z"
   },
   "daily": [
     {
@@ -92,7 +92,7 @@
     },
     {
       "date": "2026-12-15",
-      "pageLoads": 48
+      "pageLoads": 43
     },
     {
       "date": "2026-12-16",
@@ -124,19 +124,19 @@
     },
     {
       "date": "2026-12-23",
-      "pageLoads": 3
+      "pageLoads": 4
     }
   ],
   "summary": {
-    "pageLoads": 1013,
-    "botPageLoads": 731,
-    "nonBotPageLoads": 282
+    "pageLoads": 1049,
+    "botPageLoads": 799,
+    "nonBotPageLoads": 250
   },
   "referrers": [
     {
       "host": "(none)",
-      "pageLoads": 1022,
-      "visits": 1022
+      "pageLoads": 1008,
+      "visits": 1008
     },
     {
       "host": "diamondgatebridge.com",
@@ -157,8 +157,8 @@
   "topPages": [
     {
       "path": "/analytics/",
-      "pageLoads": 749,
-      "visits": 749
+      "pageLoads": 739,
+      "visits": 739
     },
     {
       "path": "/nine-summits/generosity-harvest/",
@@ -167,8 +167,8 @@
     },
     {
       "path": "/products/education/leaf-home-bath/",
-      "pageLoads": 83,
-      "visits": 83
+      "pageLoads": 81,
+      "visits": 81
     },
     {
       "path": "/",
@@ -181,17 +181,17 @@
       "visits": 22
     },
     {
-      "path": "/graphics-engine/sculpt-lab/**",
-      "pageLoads": 10,
-      "visits": 10
-    },
-    {
       "path": "/graphics-engine/sculpt-lab/",
       "pageLoads": 10,
       "visits": 10
     },
     {
       "path": "/laws/",
+      "pageLoads": 10,
+      "visits": 10
+    },
+    {
+      "path": "/nine-summits/universe/",
       "pageLoads": 10,
       "visits": 10
     }

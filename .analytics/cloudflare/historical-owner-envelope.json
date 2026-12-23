@@ -1,9 +1,9 @@
 {
   "schema": "DGB_HISTORICAL_OWNER_ENVELOPE_V1",
-  "generatedAt": "2026-12-23T03:27:36Z",
+  "generatedAt": "2026-12-23T04:27:52Z",
   "window": {
-    "start": "2026-09-24T03:27:36Z",
-    "end": "2026-12-23T03:27:36Z"
+    "start": "2026-09-24T04:27:52Z",
+    "end": "2026-12-23T04:27:52Z"
   },
   "knownOwnerFootprint": {
     "country": "US",
@@ -17,12 +17,12 @@
   },
   "interpretation": "Upper bound only: traffic outside this intersection is definitely not from the three known owner devices; traffic inside remains owner-compatible, not owner-proven.",
   "candidate": {
-    "pageLoads": 330,
-    "visits": 180,
+    "pageLoads": 300,
+    "visits": 170,
     "byDevice": {
       "tablet": {
-        "pageLoads": 330,
-        "visits": 180
+        "pageLoads": 300,
+        "visits": 170
       }
     },
     "byPath": {
@@ -39,26 +39,34 @@
         "visits": 0
       },
       "/": {
-        "pageLoads": 70,
-        "visits": 50
+        "pageLoads": 40,
+        "visits": 30
+      },
+      "/prototypes/abc-roofing/": {
+        "pageLoads": 10,
+        "visits": 10
       },
       "/showroom/globe/h-earth/": {
-        "pageLoads": 50,
+        "pageLoads": 30,
         "visits": 10
+      },
+      "/about-this-underdog/": {
+        "pageLoads": 10,
+        "visits": 0
       }
     },
     "byReferer": {
       "(none)": {
-        "pageLoads": 150,
-        "visits": 150
+        "pageLoads": 160,
+        "visits": 160
       },
       "diamondgatebridge.com": {
-        "pageLoads": 150,
+        "pageLoads": 130,
         "visits": 0
       },
       "www.google.com": {
-        "pageLoads": 30,
-        "visits": 30
+        "pageLoads": 10,
+        "visits": 10
       }
     }
   }

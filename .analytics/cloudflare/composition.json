@@ -1,9 +1,9 @@
 {
   "schema": "DGB_CLOUDFLARE_RUM_COMPOSITION_V2",
-  "generatedAt": "2026-12-23T20:25:42Z",
+  "generatedAt": "2026-12-23T21:25:19Z",
   "window": {
-    "start": "2026-11-23T20:25:42Z",
-    "end": "2026-12-23T20:25:42Z"
+    "start": "2026-11-23T21:25:19Z",
+    "end": "2026-12-23T21:25:19Z"
   },
   "dimensions": {
     "requestPath": [
@@ -101,8 +101,8 @@
     "refererHost": [
       {
         "value": "(none)",
-        "pageLoads": 1020,
-        "visits": 1020
+        "pageLoads": 1028,
+        "visits": 1028
       },
       {
         "value": "diamondgatebridge.com",

@@ -1,9 +1,9 @@
 {
   "schema": "DGB_PUBLIC_ANALYTICS_V1",
-  "generatedAt": "2026-12-23T00:42:39Z",
+  "generatedAt": "2026-12-23T01:23:59Z",
   "window30d": {
-    "start": "2026-11-23T00:42:39Z",
-    "end": "2026-12-23T00:42:39Z"
+    "start": "2026-11-23T01:23:59Z",
+    "end": "2026-12-23T01:23:59Z"
   },
   "daily": [
     {
@@ -32,11 +32,11 @@
     },
     {
       "date": "2026-11-30",
-      "pageLoads": 70
+      "pageLoads": 50
     },
     {
       "date": "2026-12-01",
-      "pageLoads": 20
+      "pageLoads": 30
     },
     {
       "date": "2026-12-02",
@@ -92,7 +92,7 @@
     },
     {
       "date": "2026-12-15",
-      "pageLoads": 37
+      "pageLoads": 34
     },
     {
       "date": "2026-12-16",
@@ -124,19 +124,19 @@
     },
     {
       "date": "2026-12-23",
-      "pageLoads": 0
+      "pageLoads": 1
     }
   ],
   "summary": {
-    "pageLoads": 1059,
-    "botPageLoads": 794,
-    "nonBotPageLoads": 265
+    "pageLoads": 1057,
+    "botPageLoads": 773,
+    "nonBotPageLoads": 284
   },
   "referrers": [
     {
       "host": "(none)",
-      "pageLoads": 1018,
-      "visits": 1018
+      "pageLoads": 1016,
+      "visits": 1016
     },
     {
       "host": "diamondgatebridge.com",
@@ -157,23 +157,23 @@
   "topPages": [
     {
       "path": "/analytics/",
-      "pageLoads": 749,
-      "visits": 749
+      "pageLoads": 719,
+      "visits": 719
     },
     {
       "path": "/nine-summits/generosity-harvest/",
       "pageLoads": 90,
-      "visits": 70
+      "visits": 80
     },
     {
       "path": "/products/education/leaf-home-bath/",
-      "pageLoads": 66,
-      "visits": 66
+      "pageLoads": 65,
+      "visits": 65
     },
     {
       "path": "/",
-      "pageLoads": 47,
-      "visits": 47
+      "pageLoads": 27,
+      "visits": 27
     },
     {
       "path": "/explore/",
@@ -182,8 +182,8 @@
     },
     {
       "path": "/nine-summits/universe/",
-      "pageLoads": 12,
-      "visits": 12
+      "pageLoads": 11,
+      "visits": 11
     },
     {
       "path": "/graphics-engine/sculpt-lab/**",

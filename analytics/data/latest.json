@@ -1,9 +1,9 @@
 {
   "schema": "DGB_PUBLIC_ANALYTICS_V1",
-  "generatedAt": "2026-12-23T04:27:52Z",
+  "generatedAt": "2026-12-23T05:26:10Z",
   "window30d": {
-    "start": "2026-11-23T04:27:52Z",
-    "end": "2026-12-23T04:27:52Z"
+    "start": "2026-11-23T05:26:10Z",
+    "end": "2026-12-23T05:26:10Z"
   },
   "daily": [
     {
@@ -12,11 +12,11 @@
     },
     {
       "date": "2026-11-25",
-      "pageLoads": 40
+      "pageLoads": 0
     },
     {
       "date": "2026-11-26",
-      "pageLoads": 40
+      "pageLoads": 30
     },
     {
       "date": "2026-11-27",
@@ -44,11 +44,11 @@
     },
     {
       "date": "2026-12-03",
-      "pageLoads": 50
+      "pageLoads": 10
     },
     {
       "date": "2026-12-04",
-      "pageLoads": 30
+      "pageLoads": 20
     },
     {
       "date": "2026-12-05",
@@ -76,7 +76,7 @@
     },
     {
       "date": "2026-12-11",
-      "pageLoads": 50
+      "pageLoads": 40
     },
     {
       "date": "2026-12-12",
@@ -92,7 +92,7 @@
     },
     {
       "date": "2026-12-15",
-      "pageLoads": 43
+      "pageLoads": 42
     },
     {
       "date": "2026-12-16",
@@ -124,7 +124,7 @@
     },
     {
       "date": "2026-12-23",
-      "pageLoads": 4
+      "pageLoads": 5
     }
   ],
   "summary": {
@@ -157,8 +157,8 @@
   "topPages": [
     {
       "path": "/analytics/",
-      "pageLoads": 739,
-      "visits": 739
+      "pageLoads": 699,
+      "visits": 699
     },
     {
       "path": "/nine-summits/generosity-harvest/",
@@ -191,9 +191,9 @@
       "visits": 10
     },
     {
-      "path": "/nine-summits/universe/",
+      "path": "/door/canonical-object.html",
       "pageLoads": 10,
-      "visits": 10
+      "visits": 0
     }
   ],
   "ownerMeasurement": {

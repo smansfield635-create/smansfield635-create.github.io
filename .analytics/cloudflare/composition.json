@@ -1,16 +1,16 @@
 {
   "schema": "DGB_CLOUDFLARE_RUM_COMPOSITION_V2",
-  "generatedAt": "2026-12-23T15:24:26Z",
+  "generatedAt": "2026-12-23T16:26:25Z",
   "window": {
-    "start": "2026-11-23T15:24:26Z",
-    "end": "2026-12-23T15:24:26Z"
+    "start": "2026-11-23T16:26:25Z",
+    "end": "2026-12-23T16:26:25Z"
   },
   "dimensions": {
     "requestPath": [
       {
         "value": "/analytics/",
-        "pageLoads": 749,
-        "visits": 749
+        "pageLoads": 745,
+        "visits": 745
       },
       {
         "value": "/nine-summits/generosity-harvest/",
@@ -24,8 +24,8 @@
       },
       {
         "value": "/",
-        "pageLoads": 47,
-        "visits": 47
+        "pageLoads": 46,
+        "visits": 46
       },
       {
         "value": "/explore/",
@@ -58,17 +58,12 @@
         "visits": 9
       },
       {
-        "value": "/campaigns/consider-the-energy/secret-of-life-edition/",
-        "pageLoads": 2,
-        "visits": 2
-      },
-      {
         "value": "/products/archcoin/payable/",
         "pageLoads": 2,
         "visits": 2
       },
       {
-        "value": "/campaigns/consider-the-energy/jen-leney/",
+        "value": "/campaigns/consider-the-energy/secret-of-life-edition/",
         "pageLoads": 1,
         "visits": 1
       },
@@ -250,22 +245,22 @@
     "deliveryType": [
       {
         "value": "unknown",
-        "pageLoads": 1047,
-        "visits": 1017
+        "pageLoads": 996,
+        "visits": 966
       }
     ],
     "requestHost": [
       {
         "value": "diamondgatebridge.com",
-        "pageLoads": 1047,
-        "visits": 1017
+        "pageLoads": 875,
+        "visits": 845
       }
     ],
     "siteTag": [
       {
         "value": "2599e14d0b404cc095e40d92300679b7",
-        "pageLoads": 1047,
-        "visits": 1017
+        "pageLoads": 1007,
+        "visits": 977
       }
     ]
   }

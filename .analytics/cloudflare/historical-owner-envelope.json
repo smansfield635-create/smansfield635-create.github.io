@@ -1,9 +1,9 @@
 {
   "schema": "DGB_HISTORICAL_OWNER_ENVELOPE_V1",
-  "generatedAt": "2026-12-23T21:25:19Z",
+  "generatedAt": "2026-12-23T22:24:20Z",
   "window": {
-    "start": "2026-09-24T21:25:19Z",
-    "end": "2026-12-23T21:25:19Z"
+    "start": "2026-09-24T22:24:20Z",
+    "end": "2026-12-23T22:24:20Z"
   },
   "knownOwnerFootprint": {
     "country": "US",
@@ -34,13 +34,13 @@
         "pageLoads": 20,
         "visits": 0
       },
-      "/analytics/": {
-        "pageLoads": 40,
-        "visits": 0
-      },
       "/": {
         "pageLoads": 40,
         "visits": 30
+      },
+      "/analytics/": {
+        "pageLoads": 40,
+        "visits": 0
       },
       "/prototypes/abc-roofing/": {
         "pageLoads": 10,

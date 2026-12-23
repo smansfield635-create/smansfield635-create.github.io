@@ -1,9 +1,9 @@
 {
   "schema": "DGB_OWNER_HEARTBEAT_QUALIFICATION_V1",
-  "generatedAt": "2026-12-23T02:28:27Z",
+  "generatedAt": "2026-12-23T03:27:36Z",
   "window": {
-    "start": "2026-12-22T20:28:27Z",
-    "end": "2026-12-23T02:28:27Z"
+    "start": "2026-12-22T21:27:36Z",
+    "end": "2026-12-23T03:27:36Z"
   },
   "expected": [
     "/analytics-owner-device/heartbeat/s26/",

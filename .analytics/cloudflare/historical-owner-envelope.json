@@ -1,9 +1,9 @@
 {
   "schema": "DGB_HISTORICAL_OWNER_ENVELOPE_V1",
-  "generatedAt": "2026-12-23T02:28:27Z",
+  "generatedAt": "2026-12-23T03:27:36Z",
   "window": {
-    "start": "2026-09-24T02:28:27Z",
-    "end": "2026-12-23T02:28:27Z"
+    "start": "2026-09-24T03:27:36Z",
+    "end": "2026-12-23T03:27:36Z"
   },
   "knownOwnerFootprint": {
     "country": "US",
@@ -17,12 +17,12 @@
   },
   "interpretation": "Upper bound only: traffic outside this intersection is definitely not from the three known owner devices; traffic inside remains owner-compatible, not owner-proven.",
   "candidate": {
-    "pageLoads": 300,
-    "visits": 170,
+    "pageLoads": 330,
+    "visits": 180,
     "byDevice": {
       "tablet": {
-        "pageLoads": 300,
-        "visits": 170
+        "pageLoads": 330,
+        "visits": 180
       }
     },
     "byPath": {
@@ -30,43 +30,35 @@
         "pageLoads": 150,
         "visits": 120
       },
-      "/governance-bridge/governance/": {
-        "pageLoads": 20,
-        "visits": 0
-      },
       "/analytics/": {
         "pageLoads": 40,
         "visits": 0
       },
-      "/": {
-        "pageLoads": 40,
-        "visits": 30
+      "/governance-bridge/governance/": {
+        "pageLoads": 20,
+        "visits": 0
       },
-      "/prototypes/abc-roofing/": {
-        "pageLoads": 10,
-        "visits": 10
+      "/": {
+        "pageLoads": 70,
+        "visits": 50
       },
       "/showroom/globe/h-earth/": {
-        "pageLoads": 30,
+        "pageLoads": 50,
         "visits": 10
-      },
-      "/about-this-underdog/": {
-        "pageLoads": 10,
-        "visits": 0
       }
     },
     "byReferer": {
       "(none)": {
-        "pageLoads": 160,
-        "visits": 160
+        "pageLoads": 150,
+        "visits": 150
       },
       "diamondgatebridge.com": {
-        "pageLoads": 130,
+        "pageLoads": 150,
         "visits": 0
       },
       "www.google.com": {
-        "pageLoads": 10,
-        "visits": 10
+        "pageLoads": 30,
+        "visits": 30
       }
     }
   }

@@ -1,9 +1,9 @@
 {
   "schema": "DGB_PUBLIC_ANALYTICS_V1",
-  "generatedAt": "2026-12-24T16:26:20Z",
+  "generatedAt": "2026-12-24T17:25:04Z",
   "window30d": {
-    "start": "2026-11-24T16:26:20Z",
-    "end": "2026-12-24T16:26:20Z"
+    "start": "2026-11-24T17:25:04Z",
+    "end": "2026-12-24T17:25:04Z"
   },
   "daily": [
     {
@@ -16,7 +16,7 @@
     },
     {
       "date": "2026-11-27",
-      "pageLoads": 10
+      "pageLoads": 20
     },
     {
       "date": "2026-11-28",
@@ -80,7 +80,7 @@
     },
     {
       "date": "2026-12-13",
-      "pageLoads": 40
+      "pageLoads": 30
     },
     {
       "date": "2026-12-14",
@@ -92,7 +92,7 @@
     },
     {
       "date": "2026-12-16",
-      "pageLoads": 20
+      "pageLoads": 19
     },
     {
       "date": "2026-12-17",
@@ -124,24 +124,29 @@
     },
     {
       "date": "2026-12-24",
-      "pageLoads": 18
+      "pageLoads": 19
     }
   ],
   "summary": {
-    "pageLoads": 1049,
-    "botPageLoads": 809,
-    "nonBotPageLoads": 240
+    "pageLoads": 1029,
+    "botPageLoads": 829,
+    "nonBotPageLoads": 200
   },
   "referrers": [
     {
       "host": "(none)",
-      "pageLoads": 1017,
-      "visits": 1017
+      "pageLoads": 1007,
+      "visits": 1007
     },
     {
       "host": "diamondgatebridge.com",
       "pageLoads": 31,
       "visits": 0
+    },
+    {
+      "host": "l.instagram.com",
+      "pageLoads": 10,
+      "visits": 10
     },
     {
       "host": "www.google.com",
@@ -152,8 +157,8 @@
   "topPages": [
     {
       "path": "/analytics/",
-      "pageLoads": 749,
-      "visits": 749
+      "pageLoads": 779,
+      "visits": 779
     },
     {
       "path": "/nine-summits/generosity-harvest/",
@@ -162,8 +167,8 @@
     },
     {
       "path": "/products/education/leaf-home-bath/",
-      "pageLoads": 81,
-      "visits": 81
+      "pageLoads": 71,
+      "visits": 71
     },
     {
       "path": "/",
@@ -176,17 +181,17 @@
       "visits": 21
     },
     {
+      "path": "/nine-summits/universe/",
+      "pageLoads": 20,
+      "visits": 20
+    },
+    {
       "path": "/door/canonical-object.html",
       "pageLoads": 11,
       "visits": 0
     },
     {
       "path": "/laws/",
-      "pageLoads": 10,
-      "visits": 10
-    },
-    {
-      "path": "/nine-summits/universe/",
       "pageLoads": 10,
       "visits": 10
     }

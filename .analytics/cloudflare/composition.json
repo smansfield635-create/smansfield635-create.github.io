@@ -1,16 +1,16 @@
 {
   "schema": "DGB_CLOUDFLARE_RUM_COMPOSITION_V2",
-  "generatedAt": "2026-12-24T16:26:20Z",
+  "generatedAt": "2026-12-24T17:25:04Z",
   "window": {
-    "start": "2026-11-24T16:26:20Z",
-    "end": "2026-12-24T16:26:20Z"
+    "start": "2026-11-24T17:25:04Z",
+    "end": "2026-12-24T17:25:04Z"
   },
   "dimensions": {
     "requestPath": [
       {
         "value": "/analytics/",
-        "pageLoads": 749,
-        "visits": 749
+        "pageLoads": 779,
+        "visits": 779
       },
       {
         "value": "/nine-summits/generosity-harvest/",
@@ -19,8 +19,8 @@
       },
       {
         "value": "/products/education/leaf-home-bath/",
-        "pageLoads": 81,
-        "visits": 81
+        "pageLoads": 71,
+        "visits": 71
       },
       {
         "value": "/",
@@ -33,6 +33,11 @@
         "visits": 21
       },
       {
+        "value": "/nine-summits/universe/",
+        "pageLoads": 20,
+        "visits": 20
+      },
+      {
         "value": "/door/canonical-object.html",
         "pageLoads": 11,
         "visits": 0
@@ -43,7 +48,17 @@
         "visits": 10
       },
       {
-        "value": "/nine-summits/universe/",
+        "value": "/products/five-flags/",
+        "pageLoads": 10,
+        "visits": 10
+      },
+      {
+        "value": "/campaigns/rob/",
+        "pageLoads": 10,
+        "visits": 10
+      },
+      {
+        "value": "/evidence/agentic-frontier/",
         "pageLoads": 10,
         "visits": 10
       },
@@ -63,12 +78,12 @@
         "visits": 2
       },
       {
-        "value": "/campaigns/consider-the-energy/secret-of-life-edition/",
+        "value": "/meet-sean-mansfield/",
         "pageLoads": 1,
         "visits": 1
       },
       {
-        "value": "/meet-sean-mansfield/",
+        "value": "/campaigns/consider-the-energy/secret-of-life-edition/",
         "pageLoads": 1,
         "visits": 1
       },
@@ -93,12 +108,12 @@
         "visits": 1
       },
       {
-        "value": "/laws/categories/reality/evidence.html",
+        "value": "/showroom/globe/",
         "pageLoads": 1,
         "visits": 1
       },
       {
-        "value": "/showroom/globe/",
+        "value": "/laws/categories/reality/evidence.html",
         "pageLoads": 1,
         "visits": 1
       }
@@ -106,13 +121,18 @@
     "refererHost": [
       {
         "value": "(none)",
-        "pageLoads": 1017,
-        "visits": 1017
+        "pageLoads": 1007,
+        "visits": 1007
       },
       {
         "value": "diamondgatebridge.com",
         "pageLoads": 31,
         "visits": 0
+      },
+      {
+        "value": "l.instagram.com",
+        "pageLoads": 10,
+        "visits": 10
       },
       {
         "value": "www.google.com",
@@ -123,13 +143,13 @@
     "countryName": [
       {
         "value": "US",
-        "pageLoads": 977,
-        "visits": 956
+        "pageLoads": 907,
+        "visits": 886
       },
       {
         "value": "CN",
-        "pageLoads": 57,
-        "visits": 47
+        "pageLoads": 67,
+        "visits": 57
       },
       {
         "value": "CA",
@@ -150,13 +170,13 @@
     "deviceType": [
       {
         "value": "desktop",
-        "pageLoads": 943,
-        "visits": 922
+        "pageLoads": 923,
+        "visits": 902
       },
       {
         "value": "mobile",
-        "pageLoads": 96,
-        "visits": 96
+        "pageLoads": 86,
+        "visits": 86
       },
       {
         "value": "tablet",
@@ -167,28 +187,28 @@
     "userAgentBrowser": [
       {
         "value": "ChromeHeadless",
-        "pageLoads": 809,
-        "visits": 789
-      },
-      {
-        "value": "Chrome",
-        "pageLoads": 90,
-        "visits": 90
-      },
-      {
-        "value": "MobileSafari",
-        "pageLoads": 46,
-        "visits": 46
+        "pageLoads": 849,
+        "visits": 839
       },
       {
         "value": "ChromeMobile",
-        "pageLoads": 30,
-        "visits": 30
+        "pageLoads": 60,
+        "visits": 60
+      },
+      {
+        "value": "Chrome",
+        "pageLoads": 50,
+        "visits": 50
+      },
+      {
+        "value": "MobileSafari",
+        "pageLoads": 36,
+        "visits": 36
       },
       {
         "value": "Firefox",
-        "pageLoads": 22,
-        "visits": 22
+        "pageLoads": 32,
+        "visits": 32
       },
       {
         "value": "Unknown",
@@ -197,8 +217,8 @@
       },
       {
         "value": "Edge",
-        "pageLoads": 21,
-        "visits": 21
+        "pageLoads": 11,
+        "visits": 11
       },
       {
         "value": "ChromeMobileWebview",
@@ -209,54 +229,54 @@
     "userAgentOS": [
       {
         "value": "Linux",
-        "pageLoads": 857,
-        "visits": 837
+        "pageLoads": 907,
+        "visits": 887
       },
       {
         "value": "Windows",
-        "pageLoads": 85,
-        "visits": 85
-      },
-      {
-        "value": "iOS",
-        "pageLoads": 56,
-        "visits": 56
+        "pageLoads": 65,
+        "visits": 65
       },
       {
         "value": "Android",
-        "pageLoads": 30,
-        "visits": 30
+        "pageLoads": 60,
+        "visits": 60
+      },
+      {
+        "value": "iOS",
+        "pageLoads": 46,
+        "visits": 46
       },
       {
         "value": "Unknown",
-        "pageLoads": 21,
-        "visits": 10
+        "pageLoads": 31,
+        "visits": 20
       }
     ],
     "bot": [
       {
         "value": "1",
-        "pageLoads": 809,
-        "visits": 789
+        "pageLoads": 829,
+        "visits": 819
       },
       {
         "value": "0",
-        "pageLoads": 240,
-        "visits": 229
+        "pageLoads": 200,
+        "visits": 189
       }
     ],
     "navigationType": [
       {
         "value": "navigate",
-        "pageLoads": 1049,
-        "visits": 1018
+        "pageLoads": 1089,
+        "visits": 1058
       }
     ],
     "deliveryType": [
       {
         "value": "unknown",
-        "pageLoads": 1049,
-        "visits": 1018
+        "pageLoads": 1009,
+        "visits": 978
       }
     ],
     "requestHost": [
@@ -269,8 +289,8 @@
     "siteTag": [
       {
         "value": "2599e14d0b404cc095e40d92300679b7",
-        "pageLoads": 1049,
-        "visits": 1018
+        "pageLoads": 1069,
+        "visits": 1038
       }
     ]
   }

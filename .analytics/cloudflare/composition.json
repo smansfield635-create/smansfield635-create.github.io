@@ -1,16 +1,16 @@
 {
   "schema": "DGB_CLOUDFLARE_RUM_COMPOSITION_V2",
-  "generatedAt": "2026-12-24T21:25:00Z",
+  "generatedAt": "2026-12-24T22:25:03Z",
   "window": {
-    "start": "2026-11-24T21:25:00Z",
-    "end": "2026-12-24T21:25:00Z"
+    "start": "2026-11-24T22:25:03Z",
+    "end": "2026-12-24T22:25:03Z"
   },
   "dimensions": {
     "requestPath": [
       {
         "value": "/analytics/",
-        "pageLoads": 749,
-        "visits": 749
+        "pageLoads": 750,
+        "visits": 750
       },
       {
         "value": "/nine-summits/generosity-harvest/",
@@ -68,11 +68,6 @@
         "visits": 1
       },
       {
-        "value": "/campaigns/consider-the-energy/secret-of-life-edition/",
-        "pageLoads": 1,
-        "visits": 1
-      },
-      {
         "value": "/products/archcoin/allocation/",
         "pageLoads": 1,
         "visits": 1
@@ -123,13 +118,13 @@
     "countryName": [
       {
         "value": "US",
-        "pageLoads": 977,
-        "visits": 956
+        "pageLoads": 978,
+        "visits": 957
       },
       {
         "value": "CN",
-        "pageLoads": 57,
-        "visits": 47
+        "pageLoads": 56,
+        "visits": 46
       },
       {
         "value": "CA",
@@ -162,13 +157,13 @@
     "userAgentBrowser": [
       {
         "value": "ChromeHeadless",
-        "pageLoads": 809,
-        "visits": 789
+        "pageLoads": 810,
+        "visits": 790
       },
       {
         "value": "Chrome",
-        "pageLoads": 90,
-        "visits": 90
+        "pageLoads": 89,
+        "visits": 89
       },
       {
         "value": "MobileSafari",
@@ -204,13 +199,13 @@
     "userAgentOS": [
       {
         "value": "Linux",
-        "pageLoads": 857,
-        "visits": 837
+        "pageLoads": 858,
+        "visits": 838
       },
       {
         "value": "Windows",
-        "pageLoads": 85,
-        "visits": 85
+        "pageLoads": 84,
+        "visits": 84
       },
       {
         "value": "iOS",
@@ -231,13 +226,13 @@
     "bot": [
       {
         "value": "1",
-        "pageLoads": 809,
-        "visits": 789
+        "pageLoads": 810,
+        "visits": 790
       },
       {
         "value": "0",
-        "pageLoads": 239,
-        "visits": 228
+        "pageLoads": 238,
+        "visits": 227
       }
     ],
     "navigationType": [

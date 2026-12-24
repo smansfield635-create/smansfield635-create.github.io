@@ -1,9 +1,9 @@
 {
   "schema": "DGB_HISTORICAL_OWNER_ENVELOPE_V1",
-  "generatedAt": "2026-12-24T21:25:00Z",
+  "generatedAt": "2026-12-24T22:25:03Z",
   "window": {
-    "start": "2026-09-25T21:25:00Z",
-    "end": "2026-12-24T21:25:00Z"
+    "start": "2026-09-25T22:25:03Z",
+    "end": "2026-12-24T22:25:03Z"
   },
   "knownOwnerFootprint": {
     "country": "US",
@@ -17,22 +17,18 @@
   },
   "interpretation": "Upper bound only: traffic outside this intersection is definitely not from the three known owner devices; traffic inside remains owner-compatible, not owner-proven.",
   "candidate": {
-    "pageLoads": 140,
+    "pageLoads": 120,
     "visits": 60,
     "byDevice": {
       "tablet": {
-        "pageLoads": 140,
+        "pageLoads": 120,
         "visits": 60
       }
     },
     "byPath": {
       "/analytics/": {
-        "pageLoads": 40,
+        "pageLoads": 30,
         "visits": 0
-      },
-      "/": {
-        "pageLoads": 40,
-        "visits": 30
       },
       "/governance-bridge/": {
         "pageLoads": 10,
@@ -46,6 +42,10 @@
         "pageLoads": 30,
         "visits": 10
       },
+      "/": {
+        "pageLoads": 30,
+        "visits": 30
+      },
       "/about-this-underdog/": {
         "pageLoads": 10,
         "visits": 0
@@ -53,7 +53,7 @@
     },
     "byReferer": {
       "diamondgatebridge.com": {
-        "pageLoads": 80,
+        "pageLoads": 60,
         "visits": 0
       },
       "(none)": {

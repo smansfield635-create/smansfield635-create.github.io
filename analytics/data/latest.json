@@ -1,9 +1,9 @@
 {
   "schema": "DGB_PUBLIC_ANALYTICS_V1",
-  "generatedAt": "2026-12-24T13:25:23Z",
+  "generatedAt": "2026-12-24T14:24:10Z",
   "window30d": {
-    "start": "2026-11-24T13:25:23Z",
-    "end": "2026-12-24T13:25:23Z"
+    "start": "2026-11-24T14:24:10Z",
+    "end": "2026-12-24T14:24:10Z"
   },
   "daily": [
     {
@@ -80,11 +80,11 @@
     },
     {
       "date": "2026-12-13",
-      "pageLoads": 40
+      "pageLoads": 70
     },
     {
       "date": "2026-12-14",
-      "pageLoads": 60
+      "pageLoads": 50
     },
     {
       "date": "2026-12-15",
@@ -92,7 +92,7 @@
     },
     {
       "date": "2026-12-16",
-      "pageLoads": 13
+      "pageLoads": 12
     },
     {
       "date": "2026-12-17",
@@ -124,7 +124,7 @@
     },
     {
       "date": "2026-12-24",
-      "pageLoads": 15
+      "pageLoads": 16
     }
   ],
   "summary": {
@@ -152,18 +152,18 @@
   "topPages": [
     {
       "path": "/analytics/",
-      "pageLoads": 739,
-      "visits": 739
-    },
-    {
-      "path": "/nine-summits/generosity-harvest/",
-      "pageLoads": 90,
-      "visits": 70
+      "pageLoads": 689,
+      "visits": 689
     },
     {
       "path": "/products/education/leaf-home-bath/",
       "pageLoads": 81,
       "visits": 81
+    },
+    {
+      "path": "/nine-summits/generosity-harvest/",
+      "pageLoads": 60,
+      "visits": 40
     },
     {
       "path": "/",

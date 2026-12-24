@@ -1,26 +1,26 @@
 {
   "schema": "DGB_CLOUDFLARE_RUM_COMPOSITION_V2",
-  "generatedAt": "2026-12-24T13:25:23Z",
+  "generatedAt": "2026-12-24T14:24:10Z",
   "window": {
-    "start": "2026-11-24T13:25:23Z",
-    "end": "2026-12-24T13:25:23Z"
+    "start": "2026-11-24T14:24:10Z",
+    "end": "2026-12-24T14:24:10Z"
   },
   "dimensions": {
     "requestPath": [
       {
         "value": "/analytics/",
-        "pageLoads": 739,
-        "visits": 739
-      },
-      {
-        "value": "/nine-summits/generosity-harvest/",
-        "pageLoads": 90,
-        "visits": 70
+        "pageLoads": 689,
+        "visits": 689
       },
       {
         "value": "/products/education/leaf-home-bath/",
         "pageLoads": 81,
         "visits": 81
+      },
+      {
+        "value": "/nine-summits/generosity-harvest/",
+        "pageLoads": 60,
+        "visits": 40
       },
       {
         "value": "/",
@@ -123,7 +123,7 @@
     "countryName": [
       {
         "value": "US",
-        "pageLoads": 967,
+        "pageLoads": 957,
         "visits": 946
       },
       {

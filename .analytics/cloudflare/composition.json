@@ -1,26 +1,26 @@
 {
   "schema": "DGB_CLOUDFLARE_RUM_COMPOSITION_V2",
-  "generatedAt": "2026-12-24T08:28:36Z",
+  "generatedAt": "2026-12-24T09:25:34Z",
   "window": {
-    "start": "2026-11-24T08:28:36Z",
-    "end": "2026-12-24T08:28:36Z"
+    "start": "2026-11-24T09:25:34Z",
+    "end": "2026-12-24T09:25:34Z"
   },
   "dimensions": {
     "requestPath": [
       {
         "value": "/analytics/",
-        "pageLoads": 749,
-        "visits": 749
+        "pageLoads": 659,
+        "visits": 659
       },
       {
         "value": "/nine-summits/generosity-harvest/",
-        "pageLoads": 90,
-        "visits": 70
+        "pageLoads": 100,
+        "visits": 80
       },
       {
         "value": "/products/education/leaf-home-bath/",
-        "pageLoads": 81,
-        "visits": 81
+        "pageLoads": 91,
+        "visits": 91
       },
       {
         "value": "/",
@@ -33,9 +33,9 @@
         "visits": 21
       },
       {
-        "value": "/door/canonical-object.html",
+        "value": "/campaigns/consider-the-energy/secret-of-life-edition/",
         "pageLoads": 11,
-        "visits": 0
+        "visits": 11
       },
       {
         "value": "/laws/",
@@ -43,12 +43,22 @@
         "visits": 10
       },
       {
-        "value": "/nine-summits/universe/",
+        "value": "/evidence/",
         "pageLoads": 10,
         "visits": 10
       },
       {
         "value": "/campaigns/wave/",
+        "pageLoads": 10,
+        "visits": 10
+      },
+      {
+        "value": "/products/five-flags/",
+        "pageLoads": 10,
+        "visits": 10
+      },
+      {
+        "value": "/bath-remodeling-101/",
         "pageLoads": 10,
         "visits": 10
       },
@@ -61,11 +71,6 @@
         "value": "/products/archcoin/payable/",
         "pageLoads": 2,
         "visits": 2
-      },
-      {
-        "value": "/campaigns/consider-the-energy/secret-of-life-edition/",
-        "pageLoads": 1,
-        "visits": 1
       },
       {
         "value": "/meet-sean-mansfield/",
@@ -96,18 +101,28 @@
         "value": "/showroom/globe/",
         "pageLoads": 1,
         "visits": 1
+      },
+      {
+        "value": "/door/canonical-object.html",
+        "pageLoads": 1,
+        "visits": 0
       }
     ],
     "refererHost": [
       {
         "value": "(none)",
-        "pageLoads": 1016,
-        "visits": 1016
+        "pageLoads": 966,
+        "visits": 966
       },
       {
         "value": "diamondgatebridge.com",
-        "pageLoads": 31,
+        "pageLoads": 21,
         "visits": 0
+      },
+      {
+        "value": "l.instagram.com",
+        "pageLoads": 10,
+        "visits": 10
       },
       {
         "value": "www.google.com",
@@ -157,13 +172,13 @@
     "userAgentBrowser": [
       {
         "value": "ChromeHeadless",
-        "pageLoads": 872,
-        "visits": 852
+        "pageLoads": 809,
+        "visits": 789
       },
       {
         "value": "Chrome",
-        "pageLoads": 84,
-        "visits": 84
+        "pageLoads": 89,
+        "visits": 89
       },
       {
         "value": "MobileSafari",
@@ -172,8 +187,13 @@
       },
       {
         "value": "ChromeMobile",
-        "pageLoads": 40,
-        "visits": 40
+        "pageLoads": 30,
+        "visits": 30
+      },
+      {
+        "value": "Firefox",
+        "pageLoads": 22,
+        "visits": 22
       },
       {
         "value": "Unknown",
@@ -186,11 +206,6 @@
         "visits": 21
       },
       {
-        "value": "Firefox",
-        "pageLoads": 20,
-        "visits": 20
-      },
-      {
         "value": "ChromeMobileWebview",
         "pageLoads": 10,
         "visits": 10
@@ -199,8 +214,8 @@
     "userAgentOS": [
       {
         "value": "Linux",
-        "pageLoads": 767,
-        "visits": 747
+        "pageLoads": 857,
+        "visits": 837
       },
       {
         "value": "Windows",
@@ -209,8 +224,8 @@
       },
       {
         "value": "iOS",
-        "pageLoads": 36,
-        "visits": 36
+        "pageLoads": 56,
+        "visits": 56
       },
       {
         "value": "Android",

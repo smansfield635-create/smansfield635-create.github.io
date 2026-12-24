@@ -1,9 +1,9 @@
 {
   "schema": "DGB_HISTORICAL_OWNER_ENVELOPE_V1",
-  "generatedAt": "2026-12-24T18:27:26Z",
+  "generatedAt": "2026-12-24T19:24:44Z",
   "window": {
-    "start": "2026-09-25T18:27:26Z",
-    "end": "2026-12-24T18:27:26Z"
+    "start": "2026-09-25T19:24:44Z",
+    "end": "2026-12-24T19:24:44Z"
   },
   "knownOwnerFootprint": {
     "country": "US",
@@ -17,11 +17,11 @@
   },
   "interpretation": "Upper bound only: traffic outside this intersection is definitely not from the three known owner devices; traffic inside remains owner-compatible, not owner-proven.",
   "candidate": {
-    "pageLoads": 170,
+    "pageLoads": 140,
     "visits": 60,
     "byDevice": {
       "tablet": {
-        "pageLoads": 170,
+        "pageLoads": 140,
         "visits": 60
       }
     },
@@ -30,17 +30,13 @@
         "pageLoads": 40,
         "visits": 0
       },
-      "/governance-bridge/": {
-        "pageLoads": 30,
-        "visits": 10
-      },
       "/": {
         "pageLoads": 40,
         "visits": 30
       },
-      "/governance-bridge/governance/": {
+      "/governance-bridge/": {
         "pageLoads": 10,
-        "visits": 0
+        "visits": 10
       },
       "/prototypes/abc-roofing/": {
         "pageLoads": 10,
@@ -57,7 +53,7 @@
     },
     "byReferer": {
       "diamondgatebridge.com": {
-        "pageLoads": 110,
+        "pageLoads": 80,
         "visits": 0
       },
       "(none)": {

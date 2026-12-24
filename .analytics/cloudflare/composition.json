@@ -1,16 +1,16 @@
 {
   "schema": "DGB_CLOUDFLARE_RUM_COMPOSITION_V2",
-  "generatedAt": "2026-12-24T15:26:20Z",
+  "generatedAt": "2026-12-24T16:26:20Z",
   "window": {
-    "start": "2026-11-24T15:26:20Z",
-    "end": "2026-12-24T15:26:20Z"
+    "start": "2026-11-24T16:26:20Z",
+    "end": "2026-12-24T16:26:20Z"
   },
   "dimensions": {
     "requestPath": [
       {
         "value": "/analytics/",
-        "pageLoads": 769,
-        "visits": 769
+        "pageLoads": 749,
+        "visits": 749
       },
       {
         "value": "/nine-summits/generosity-harvest/",
@@ -33,17 +33,17 @@
         "visits": 21
       },
       {
-        "value": "/nine-summits/universe/",
-        "pageLoads": 20,
-        "visits": 20
-      },
-      {
         "value": "/door/canonical-object.html",
         "pageLoads": 11,
         "visits": 0
       },
       {
         "value": "/laws/",
+        "pageLoads": 10,
+        "visits": 10
+      },
+      {
+        "value": "/nine-summits/universe/",
         "pageLoads": 10,
         "visits": 10
       },
@@ -209,8 +209,8 @@
     "userAgentOS": [
       {
         "value": "Linux",
-        "pageLoads": 867,
-        "visits": 847
+        "pageLoads": 857,
+        "visits": 837
       },
       {
         "value": "Windows",
@@ -236,20 +236,20 @@
     "bot": [
       {
         "value": "1",
-        "pageLoads": 829,
-        "visits": 809
+        "pageLoads": 809,
+        "visits": 789
       },
       {
         "value": "0",
-        "pageLoads": 250,
-        "visits": 239
+        "pageLoads": 240,
+        "visits": 229
       }
     ],
     "navigationType": [
       {
         "value": "navigate",
-        "pageLoads": 989,
-        "visits": 958
+        "pageLoads": 1049,
+        "visits": 1018
       }
     ],
     "deliveryType": [

@@ -1,9 +1,9 @@
 {
   "schema": "DGB_PUBLIC_ANALYTICS_V1",
-  "generatedAt": "2026-12-24T15:26:20Z",
+  "generatedAt": "2026-12-24T16:26:20Z",
   "window30d": {
-    "start": "2026-11-24T15:26:20Z",
-    "end": "2026-12-24T15:26:20Z"
+    "start": "2026-11-24T16:26:20Z",
+    "end": "2026-12-24T16:26:20Z"
   },
   "daily": [
     {
@@ -40,11 +40,11 @@
     },
     {
       "date": "2026-12-03",
-      "pageLoads": 30
+      "pageLoads": 50
     },
     {
       "date": "2026-12-04",
-      "pageLoads": 20
+      "pageLoads": 30
     },
     {
       "date": "2026-12-05",
@@ -92,7 +92,7 @@
     },
     {
       "date": "2026-12-16",
-      "pageLoads": 21
+      "pageLoads": 20
     },
     {
       "date": "2026-12-17",
@@ -124,13 +124,13 @@
     },
     {
       "date": "2026-12-24",
-      "pageLoads": 17
+      "pageLoads": 18
     }
   ],
   "summary": {
-    "pageLoads": 1079,
-    "botPageLoads": 829,
-    "nonBotPageLoads": 250
+    "pageLoads": 1049,
+    "botPageLoads": 809,
+    "nonBotPageLoads": 240
   },
   "referrers": [
     {
@@ -152,8 +152,8 @@
   "topPages": [
     {
       "path": "/analytics/",
-      "pageLoads": 769,
-      "visits": 769
+      "pageLoads": 749,
+      "visits": 749
     },
     {
       "path": "/nine-summits/generosity-harvest/",
@@ -176,17 +176,17 @@
       "visits": 21
     },
     {
-      "path": "/nine-summits/universe/",
-      "pageLoads": 20,
-      "visits": 20
-    },
-    {
       "path": "/door/canonical-object.html",
       "pageLoads": 11,
       "visits": 0
     },
     {
       "path": "/laws/",
+      "pageLoads": 10,
+      "visits": 10
+    },
+    {
+      "path": "/nine-summits/universe/",
       "pageLoads": 10,
       "visits": 10
     }

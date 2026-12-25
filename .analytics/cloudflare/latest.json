@@ -1,9 +1,9 @@
 {
   "schema": "DGB_CLOUDFLARE_RUM_BRIDGE_V3",
-  "generatedAt": "2026-12-25T19:24:50Z",
+  "generatedAt": "2026-12-25T20:24:59Z",
   "window": {
-    "start": "2026-09-26T19:24:50Z",
-    "end": "2026-12-25T19:24:50Z"
+    "start": "2026-09-26T20:24:59Z",
+    "end": "2026-12-25T20:24:59Z"
   },
   "chunkDays": 1,
   "accounts": [
@@ -1400,6 +1400,36 @@
         {
           "count": 10,
           "dimensions": {
+            "datetimeHour": "2026-11-25T22:00:00Z"
+          }
+        },
+        {
+          "count": 10,
+          "dimensions": {
+            "datetimeHour": "2026-11-26T02:00:00Z"
+          }
+        },
+        {
+          "count": 10,
+          "dimensions": {
+            "datetimeHour": "2026-11-26T07:00:00Z"
+          }
+        },
+        {
+          "count": 10,
+          "dimensions": {
+            "datetimeHour": "2026-11-26T15:00:00Z"
+          }
+        },
+        {
+          "count": 10,
+          "dimensions": {
+            "datetimeHour": "2026-11-26T16:00:00Z"
+          }
+        },
+        {
+          "count": 10,
+          "dimensions": {
             "datetimeHour": "2026-11-27T15:00:00Z"
           }
         },
@@ -1494,63 +1524,51 @@
           }
         },
         {
-          "count": 10,
-          "dimensions": {
-            "datetimeHour": "2026-11-30T20:00:00Z"
-          }
-        },
-        {
-          "count": 10,
+          "count": 20,
           "dimensions": {
             "datetimeHour": "2026-11-30T21:00:00Z"
           }
         },
         {
-          "count": 10,
-          "dimensions": {
-            "datetimeHour": "2026-11-30T22:00:00Z"
-          }
-        },
-        {
-          "count": 10,
-          "dimensions": {
-            "datetimeHour": "2026-12-01T00:00:00Z"
-          }
-        },
-        {
           "count": 20,
           "dimensions": {
-            "datetimeHour": "2026-12-01T01:00:00Z"
+            "datetimeHour": "2026-11-30T23:00:00Z"
           }
         },
         {
           "count": 10,
           "dimensions": {
-            "datetimeHour": "2026-12-01T04:00:00Z"
+            "datetimeHour": "2026-12-01T21:00:00Z"
           }
         },
         {
           "count": 10,
           "dimensions": {
-            "datetimeHour": "2026-12-01T15:00:00Z"
+            "datetimeHour": "2026-12-01T22:00:00Z"
           }
         },
         {
           "count": 10,
           "dimensions": {
-            "datetimeHour": "2026-12-01T16:00:00Z"
+            "datetimeHour": "2026-12-02T05:00:00Z"
           }
         },
         {
           "count": 10,
           "dimensions": {
-            "datetimeHour": "2026-12-01T18:00:00Z"
+            "datetimeHour": "2026-12-02T07:00:00Z"
           }
         },
         {
           "count": 10,
           "dimensions": {
-            "datetimeHour": "2026-12-02T03:00:00Z"
+            "datetimeHour": "2026-12-02T08:00:00Z"
+          }
+        },
+        {
+          "count": 10,
+          "dimensions": {
+            "datetimeHour": "2026-12-02T14:00:00Z"
           }
         },
         {
@@ -1622,19 +1640,13 @@
         {
           "count": 10,
           "dimensions": {
-            "datetimeHour": "2026-12-05T23:00:00Z"
+            "datetimeHour": "2026-12-06T04:00:00Z"
           }
         },
         {
           "count": 10,
           "dimensions": {
-            "datetimeHour": "2026-12-06T05:00:00Z"
-          }
-        },
-        {
-          "count": 10,
-          "dimensions": {
-            "datetimeHour": "2026-12-06T13:00:00Z"
+            "datetimeHour": "2026-12-06T06:00:00Z"
           }
         },
         {
@@ -1712,13 +1724,7 @@
         {
           "count": 10,
           "dimensions": {
-            "datetimeHour": "2026-12-11T20:00:00Z"
-          }
-        },
-        {
-          "count": 10,
-          "dimensions": {
-            "datetimeHour": "2026-12-11T23:00:00Z"
+            "datetimeHour": "2026-12-11T19:00:00Z"
           }
         },
         {
@@ -1730,13 +1736,19 @@
         {
           "count": 10,
           "dimensions": {
-            "datetimeHour": "2026-12-12T02:00:00Z"
+            "datetimeHour": "2026-12-12T01:00:00Z"
           }
         },
         {
           "count": 10,
           "dimensions": {
-            "datetimeHour": "2026-12-12T11:00:00Z"
+            "datetimeHour": "2026-12-12T12:00:00Z"
+          }
+        },
+        {
+          "count": 10,
+          "dimensions": {
+            "datetimeHour": "2026-12-12T18:00:00Z"
           }
         },
         {
@@ -1766,23 +1778,11 @@
         {
           "count": 10,
           "dimensions": {
-            "datetimeHour": "2026-12-13T20:00:00Z"
+            "datetimeHour": "2026-12-14T03:00:00Z"
           }
         },
         {
           "count": 10,
-          "dimensions": {
-            "datetimeHour": "2026-12-13T21:00:00Z"
-          }
-        },
-        {
-          "count": 10,
-          "dimensions": {
-            "datetimeHour": "2026-12-13T22:00:00Z"
-          }
-        },
-        {
-          "count": 30,
           "dimensions": {
             "datetimeHour": "2026-12-14T05:00:00Z"
           }
@@ -1790,7 +1790,25 @@
         {
           "count": 10,
           "dimensions": {
-            "datetimeHour": "2026-12-14T14:00:00Z"
+            "datetimeHour": "2026-12-14T06:00:00Z"
+          }
+        },
+        {
+          "count": 10,
+          "dimensions": {
+            "datetimeHour": "2026-12-14T08:00:00Z"
+          }
+        },
+        {
+          "count": 10,
+          "dimensions": {
+            "datetimeHour": "2026-12-14T15:00:00Z"
+          }
+        },
+        {
+          "count": 10,
+          "dimensions": {
+            "datetimeHour": "2026-12-14T17:00:00Z"
           }
         },
         {
@@ -1845,12 +1863,6 @@
           "count": 10,
           "dimensions": {
             "datetimeHour": "2026-12-17T15:00:00Z"
-          }
-        },
-        {
-          "count": 1,
-          "dimensions": {
-            "datetimeHour": "2026-12-17T19:00:00Z"
           }
         },
         {
@@ -2979,6 +2991,12 @@
           "count": 1,
           "dimensions": {
             "datetimeHour": "2026-12-25T18:00:00Z"
+          }
+        },
+        {
+          "count": 1,
+          "dimensions": {
+            "datetimeHour": "2026-12-25T19:00:00Z"
           }
         }
       ]

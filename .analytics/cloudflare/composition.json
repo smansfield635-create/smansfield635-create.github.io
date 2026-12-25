@@ -1,16 +1,16 @@
 {
   "schema": "DGB_CLOUDFLARE_RUM_COMPOSITION_V2",
-  "generatedAt": "2026-12-25T01:24:48Z",
+  "generatedAt": "2026-12-25T02:28:48Z",
   "window": {
-    "start": "2026-11-25T01:24:48Z",
-    "end": "2026-12-25T01:24:48Z"
+    "start": "2026-11-25T02:28:48Z",
+    "end": "2026-12-25T02:28:48Z"
   },
   "dimensions": {
     "requestPath": [
       {
         "value": "/analytics/",
-        "pageLoads": 690,
-        "visits": 690
+        "pageLoads": 750,
+        "visits": 750
       },
       {
         "value": "/nine-summits/generosity-harvest/",
@@ -19,8 +19,8 @@
       },
       {
         "value": "/products/education/leaf-home-bath/",
-        "pageLoads": 61,
-        "visits": 61
+        "pageLoads": 81,
+        "visits": 81
       },
       {
         "value": "/",
@@ -44,26 +44,6 @@
       },
       {
         "value": "/nine-summits/universe/",
-        "pageLoads": 10,
-        "visits": 10
-      },
-      {
-        "value": "/products/five-flags/",
-        "pageLoads": 10,
-        "visits": 10
-      },
-      {
-        "value": "/campaigns/rob/",
-        "pageLoads": 10,
-        "visits": 10
-      },
-      {
-        "value": "/bath-remodeling-101/",
-        "pageLoads": 10,
-        "visits": 10
-      },
-      {
-        "value": "/evidence/agentic-frontier/",
         "pageLoads": 10,
         "visits": 10
       },
@@ -138,8 +118,8 @@
     "countryName": [
       {
         "value": "US",
-        "pageLoads": 968,
-        "visits": 947
+        "pageLoads": 978,
+        "visits": 957
       },
       {
         "value": "CN",
@@ -177,18 +157,23 @@
     "userAgentBrowser": [
       {
         "value": "ChromeHeadless",
-        "pageLoads": 770,
-        "visits": 750
+        "pageLoads": 669,
+        "visits": 649
       },
       {
         "value": "Chrome",
-        "pageLoads": 78,
-        "visits": 78
+        "pageLoads": 79,
+        "visits": 79
       },
       {
         "value": "MobileSafari",
         "pageLoads": 45,
         "visits": 45
+      },
+      {
+        "value": "ChromeMobile",
+        "pageLoads": 30,
+        "visits": 30
       },
       {
         "value": "Firefox",
@@ -201,14 +186,9 @@
         "visits": 21
       },
       {
-        "value": "ChromeMobile",
-        "pageLoads": 20,
-        "visits": 20
-      },
-      {
         "value": "Unknown",
-        "pageLoads": 12,
-        "visits": 1
+        "pageLoads": 10,
+        "visits": 10
       },
       {
         "value": "ChromeMobileWebview",
@@ -219,35 +199,35 @@
     "userAgentOS": [
       {
         "value": "Linux",
-        "pageLoads": 897,
-        "visits": 887
+        "pageLoads": 743,
+        "visits": 733
       },
       {
         "value": "Windows",
-        "pageLoads": 84,
-        "visits": 84
+        "pageLoads": 69,
+        "visits": 69
       },
       {
         "value": "iOS",
-        "pageLoads": 45,
-        "visits": 45
+        "pageLoads": 41,
+        "visits": 41
       },
       {
         "value": "Android",
-        "pageLoads": 30,
-        "visits": 30
+        "pageLoads": 20,
+        "visits": 20
       },
       {
         "value": "Unknown",
-        "pageLoads": 22,
+        "pageLoads": 12,
         "visits": 11
       }
     ],
     "bot": [
       {
         "value": "1",
-        "pageLoads": 820,
-        "visits": 800
+        "pageLoads": 810,
+        "visits": 790
       },
       {
         "value": "0",
@@ -265,8 +245,8 @@
     "deliveryType": [
       {
         "value": "unknown",
-        "pageLoads": 1068,
-        "visits": 1037
+        "pageLoads": 1048,
+        "visits": 1017
       }
     ],
     "requestHost": [
@@ -279,8 +259,8 @@
     "siteTag": [
       {
         "value": "2599e14d0b404cc095e40d92300679b7",
-        "pageLoads": 1088,
-        "visits": 1057
+        "pageLoads": 1048,
+        "visits": 1017
       }
     ]
   }

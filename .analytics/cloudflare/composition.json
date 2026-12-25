@@ -1,9 +1,9 @@
 {
   "schema": "DGB_CLOUDFLARE_RUM_COMPOSITION_V2",
-  "generatedAt": "2026-12-25T11:24:26Z",
+  "generatedAt": "2026-12-25T12:28:48Z",
   "window": {
-    "start": "2026-11-25T11:24:26Z",
-    "end": "2026-12-25T11:24:26Z"
+    "start": "2026-11-25T12:28:48Z",
+    "end": "2026-12-25T12:28:48Z"
   },
   "dimensions": {
     "requestPath": [
@@ -172,13 +172,13 @@
     "userAgentBrowser": [
       {
         "value": "ChromeHeadless",
-        "pageLoads": 770,
-        "visits": 750
+        "pageLoads": 569,
+        "visits": 549
       },
       {
         "value": "Chrome",
-        "pageLoads": 80,
-        "visits": 80
+        "pageLoads": 163,
+        "visits": 163
       },
       {
         "value": "MobileSafari",
@@ -186,51 +186,14 @@
         "visits": 34
       },
       {
-        "value": "Edge",
-        "pageLoads": 30,
-        "visits": 30
-      },
-      {
-        "value": "Unknown",
+        "value": "Firefox",
         "pageLoads": 22,
-        "visits": 11
+        "visits": 22
       },
       {
-        "value": "ChromeMobile",
+        "value": "Edge",
         "pageLoads": 20,
         "visits": 20
-      },
-      {
-        "value": "Firefox",
-        "pageLoads": 12,
-        "visits": 12
-      },
-      {
-        "value": "ChromeMobileWebview",
-        "pageLoads": 10,
-        "visits": 10
-      }
-    ],
-    "userAgentOS": [
-      {
-        "value": "Linux",
-        "pageLoads": 807,
-        "visits": 787
-      },
-      {
-        "value": "Windows",
-        "pageLoads": 85,
-        "visits": 85
-      },
-      {
-        "value": "iOS",
-        "pageLoads": 44,
-        "visits": 44
-      },
-      {
-        "value": "Android",
-        "pageLoads": 30,
-        "visits": 30
       },
       {
         "value": "Unknown",
@@ -238,30 +201,57 @@
         "visits": 1
       }
     ],
+    "userAgentOS": [
+      {
+        "value": "Linux",
+        "pageLoads": 1883,
+        "visits": 1873
+      },
+      {
+        "value": "Windows",
+        "pageLoads": 71,
+        "visits": 71
+      },
+      {
+        "value": "Android",
+        "pageLoads": 30,
+        "visits": 30
+      },
+      {
+        "value": "iOS",
+        "pageLoads": 24,
+        "visits": 24
+      },
+      {
+        "value": "Unknown",
+        "pageLoads": 11,
+        "visits": 1
+      }
+    ],
     "bot": [
       {
         "value": "1",
-        "pageLoads": 760,
-        "visits": 740
+        "pageLoads": 1710,
+        "visits": 1700
       },
       {
         "value": "0",
-        "pageLoads": 238,
-        "visits": 227
+        "pageLoads": 218,
+        "visits": 207
       }
     ],
     "navigationType": [
       {
         "value": "navigate",
-        "pageLoads": 1008,
-        "visits": 987
+        "pageLoads": 1048,
+        "visits": 1017
       }
     ],
     "deliveryType": [
       {
         "value": "unknown",
-        "pageLoads": 1078,
-        "visits": 1047
+        "pageLoads": 1048,
+        "visits": 1017
       }
     ],
     "requestHost": [

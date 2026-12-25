@@ -1,9 +1,9 @@
 {
   "schema": "DGB_CLOUDFLARE_RUM_COMPOSITION_V2",
-  "generatedAt": "2026-12-25T02:28:48Z",
+  "generatedAt": "2026-12-25T03:28:11Z",
   "window": {
-    "start": "2026-11-25T02:28:48Z",
-    "end": "2026-12-25T02:28:48Z"
+    "start": "2026-11-25T03:28:11Z",
+    "end": "2026-12-25T03:28:11Z"
   },
   "dimensions": {
     "requestPath": [
@@ -24,8 +24,8 @@
       },
       {
         "value": "/",
-        "pageLoads": 48,
-        "visits": 48
+        "pageLoads": 47,
+        "visits": 47
       },
       {
         "value": "/explore/",
@@ -93,6 +93,11 @@
         "visits": 1
       },
       {
+        "value": "/frontier/energy/battery-coherence-study/",
+        "pageLoads": 1,
+        "visits": 1
+      },
+      {
         "value": "/laws/categories/reality/evidence.html",
         "pageLoads": 1,
         "visits": 1
@@ -123,8 +128,8 @@
       },
       {
         "value": "CN",
-        "pageLoads": 56,
-        "visits": 46
+        "pageLoads": 55,
+        "visits": 45
       },
       {
         "value": "CA",
@@ -135,18 +140,23 @@
         "value": "SG",
         "pageLoads": 1,
         "visits": 1
+      },
+      {
+        "value": "BR",
+        "pageLoads": 1,
+        "visits": 1
       }
     ],
     "deviceType": [
       {
         "value": "desktop",
-        "pageLoads": 943,
-        "visits": 922
+        "pageLoads": 944,
+        "visits": 923
       },
       {
         "value": "mobile",
-        "pageLoads": 95,
-        "visits": 95
+        "pageLoads": 94,
+        "visits": 94
       },
       {
         "value": "tablet",
@@ -157,23 +167,28 @@
     "userAgentBrowser": [
       {
         "value": "ChromeHeadless",
-        "pageLoads": 669,
-        "visits": 649
+        "pageLoads": 810,
+        "visits": 790
       },
       {
         "value": "Chrome",
-        "pageLoads": 79,
-        "visits": 79
+        "pageLoads": 89,
+        "visits": 89
       },
       {
         "value": "MobileSafari",
-        "pageLoads": 45,
-        "visits": 45
+        "pageLoads": 44,
+        "visits": 44
       },
       {
         "value": "ChromeMobile",
         "pageLoads": 30,
         "visits": 30
+      },
+      {
+        "value": "Unknown",
+        "pageLoads": 22,
+        "visits": 11
       },
       {
         "value": "Firefox",
@@ -186,11 +201,6 @@
         "visits": 21
       },
       {
-        "value": "Unknown",
-        "pageLoads": 10,
-        "visits": 10
-      },
-      {
         "value": "ChromeMobileWebview",
         "pageLoads": 10,
         "visits": 10
@@ -199,27 +209,27 @@
     "userAgentOS": [
       {
         "value": "Linux",
-        "pageLoads": 743,
-        "visits": 733
+        "pageLoads": 857,
+        "visits": 837
       },
       {
         "value": "Windows",
-        "pageLoads": 69,
-        "visits": 69
+        "pageLoads": 85,
+        "visits": 85
       },
       {
         "value": "iOS",
-        "pageLoads": 41,
-        "visits": 41
+        "pageLoads": 54,
+        "visits": 54
       },
       {
         "value": "Android",
-        "pageLoads": 20,
-        "visits": 20
+        "pageLoads": 30,
+        "visits": 30
       },
       {
         "value": "Unknown",
-        "pageLoads": 12,
+        "pageLoads": 22,
         "visits": 11
       }
     ],
@@ -238,22 +248,22 @@
     "navigationType": [
       {
         "value": "navigate",
-        "pageLoads": 1048,
-        "visits": 1017
+        "pageLoads": 950,
+        "visits": 919
       }
     ],
     "deliveryType": [
       {
         "value": "unknown",
-        "pageLoads": 1048,
-        "visits": 1017
+        "pageLoads": 706,
+        "visits": 695
       }
     ],
     "requestHost": [
       {
         "value": "diamondgatebridge.com",
-        "pageLoads": 1048,
-        "visits": 1017
+        "pageLoads": 916,
+        "visits": 895
       }
     ],
     "siteTag": [

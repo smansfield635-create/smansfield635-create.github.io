@@ -1,9 +1,9 @@
 {
   "schema": "DGB_PUBLIC_ANALYTICS_V1",
-  "generatedAt": "2026-12-25T04:27:46Z",
+  "generatedAt": "2026-12-25T05:25:21Z",
   "window30d": {
-    "start": "2026-11-25T04:27:46Z",
-    "end": "2026-12-25T04:27:46Z"
+    "start": "2026-11-25T05:25:21Z",
+    "end": "2026-12-25T05:25:21Z"
   },
   "daily": [
     {
@@ -24,23 +24,23 @@
     },
     {
       "date": "2026-11-30",
-      "pageLoads": 70
-    },
-    {
-      "date": "2026-12-01",
-      "pageLoads": 20
-    },
-    {
-      "date": "2026-12-02",
-      "pageLoads": 60
-    },
-    {
-      "date": "2026-12-03",
       "pageLoads": 50
     },
     {
+      "date": "2026-12-01",
+      "pageLoads": 60
+    },
+    {
+      "date": "2026-12-02",
+      "pageLoads": 10
+    },
+    {
+      "date": "2026-12-03",
+      "pageLoads": 70
+    },
+    {
       "date": "2026-12-04",
-      "pageLoads": 30
+      "pageLoads": 40
     },
     {
       "date": "2026-12-05",
@@ -48,7 +48,7 @@
     },
     {
       "date": "2026-12-06",
-      "pageLoads": 20
+      "pageLoads": 40
     },
     {
       "date": "2026-12-07",
@@ -80,7 +80,7 @@
     },
     {
       "date": "2026-12-14",
-      "pageLoads": 60
+      "pageLoads": 70
     },
     {
       "date": "2026-12-15",
@@ -92,7 +92,7 @@
     },
     {
       "date": "2026-12-17",
-      "pageLoads": 27
+      "pageLoads": 25
     },
     {
       "date": "2026-12-18",
@@ -124,19 +124,19 @@
     },
     {
       "date": "2026-12-25",
-      "pageLoads": 8
+      "pageLoads": 9
     }
   ],
   "summary": {
-    "pageLoads": 1050,
+    "pageLoads": 1049,
     "botPageLoads": 810,
-    "nonBotPageLoads": 240
+    "nonBotPageLoads": 239
   },
   "referrers": [
     {
       "host": "(none)",
-      "pageLoads": 1018,
-      "visits": 1018
+      "pageLoads": 987,
+      "visits": 987
     },
     {
       "host": "diamondgatebridge.com",
@@ -152,8 +152,13 @@
   "topPages": [
     {
       "path": "/analytics/",
-      "pageLoads": 750,
-      "visits": 750
+      "pageLoads": 680,
+      "visits": 680
+    },
+    {
+      "path": "/products/education/leaf-home-bath/",
+      "pageLoads": 91,
+      "visits": 91
     },
     {
       "path": "/nine-summits/generosity-harvest/",
@@ -161,14 +166,9 @@
       "visits": 70
     },
     {
-      "path": "/products/education/leaf-home-bath/",
-      "pageLoads": 81,
-      "visits": 81
-    },
-    {
       "path": "/",
-      "pageLoads": 47,
-      "visits": 47
+      "pageLoads": 37,
+      "visits": 37
     },
     {
       "path": "/explore/",
@@ -181,12 +181,12 @@
       "visits": 0
     },
     {
-      "path": "/laws/",
+      "path": "/nine-summits/universe/",
       "pageLoads": 10,
       "visits": 10
     },
     {
-      "path": "/nine-summits/universe/",
+      "path": "/campaigns/wave/",
       "pageLoads": 10,
       "visits": 10
     }

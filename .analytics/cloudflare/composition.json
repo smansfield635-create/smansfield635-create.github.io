@@ -1,16 +1,21 @@
 {
   "schema": "DGB_CLOUDFLARE_RUM_COMPOSITION_V2",
-  "generatedAt": "2026-12-25T04:27:46Z",
+  "generatedAt": "2026-12-25T05:25:21Z",
   "window": {
-    "start": "2026-11-25T04:27:46Z",
-    "end": "2026-12-25T04:27:46Z"
+    "start": "2026-11-25T05:25:21Z",
+    "end": "2026-12-25T05:25:21Z"
   },
   "dimensions": {
     "requestPath": [
       {
         "value": "/analytics/",
-        "pageLoads": 750,
-        "visits": 750
+        "pageLoads": 680,
+        "visits": 680
+      },
+      {
+        "value": "/products/education/leaf-home-bath/",
+        "pageLoads": 91,
+        "visits": 91
       },
       {
         "value": "/nine-summits/generosity-harvest/",
@@ -18,14 +23,9 @@
         "visits": 70
       },
       {
-        "value": "/products/education/leaf-home-bath/",
-        "pageLoads": 81,
-        "visits": 81
-      },
-      {
         "value": "/",
-        "pageLoads": 47,
-        "visits": 47
+        "pageLoads": 37,
+        "visits": 37
       },
       {
         "value": "/explore/",
@@ -36,11 +36,6 @@
         "value": "/door/canonical-object.html",
         "pageLoads": 11,
         "visits": 0
-      },
-      {
-        "value": "/laws/",
-        "pageLoads": 10,
-        "visits": 10
       },
       {
         "value": "/nine-summits/universe/",
@@ -59,8 +54,8 @@
       },
       {
         "value": "/products/archcoin/payable/",
-        "pageLoads": 2,
-        "visits": 2
+        "pageLoads": 1,
+        "visits": 1
       },
       {
         "value": "/meet-sean-mansfield/",
@@ -78,12 +73,12 @@
         "visits": 1
       },
       {
-        "value": "/laws/categories/flow/",
+        "value": "/laws/test/",
         "pageLoads": 1,
         "visits": 1
       },
       {
-        "value": "/laws/test/",
+        "value": "/laws/categories/flow/",
         "pageLoads": 1,
         "visits": 1
       },
@@ -116,8 +111,8 @@
     "refererHost": [
       {
         "value": "(none)",
-        "pageLoads": 1018,
-        "visits": 1018
+        "pageLoads": 987,
+        "visits": 987
       },
       {
         "value": "diamondgatebridge.com",
@@ -133,13 +128,13 @@
     "countryName": [
       {
         "value": "US",
-        "pageLoads": 979,
-        "visits": 958
+        "pageLoads": 969,
+        "visits": 948
       },
       {
         "value": "CN",
-        "pageLoads": 55,
-        "visits": 45
+        "pageLoads": 54,
+        "visits": 44
       },
       {
         "value": "CA",
@@ -160,13 +155,13 @@
     "deviceType": [
       {
         "value": "desktop",
-        "pageLoads": 946,
-        "visits": 925
+        "pageLoads": 965,
+        "visits": 944
       },
       {
         "value": "mobile",
-        "pageLoads": 94,
-        "visits": 94
+        "pageLoads": 74,
+        "visits": 74
       },
       {
         "value": "tablet",
@@ -182,8 +177,8 @@
       },
       {
         "value": "Chrome",
-        "pageLoads": 91,
-        "visits": 91
+        "pageLoads": 110,
+        "visits": 110
       },
       {
         "value": "MobileSafari",
@@ -224,8 +219,8 @@
       },
       {
         "value": "Windows",
-        "pageLoads": 87,
-        "visits": 87
+        "pageLoads": 86,
+        "visits": 86
       },
       {
         "value": "iOS",
@@ -251,36 +246,36 @@
       },
       {
         "value": "0",
-        "pageLoads": 240,
-        "visits": 229
+        "pageLoads": 239,
+        "visits": 228
       }
     ],
     "navigationType": [
       {
         "value": "navigate",
-        "pageLoads": 1050,
-        "visits": 1019
+        "pageLoads": 1049,
+        "visits": 1018
       }
     ],
     "deliveryType": [
       {
         "value": "unknown",
-        "pageLoads": 1050,
-        "visits": 1019
+        "pageLoads": 1049,
+        "visits": 1018
       }
     ],
     "requestHost": [
       {
         "value": "diamondgatebridge.com",
-        "pageLoads": 1050,
-        "visits": 1019
+        "pageLoads": 1049,
+        "visits": 1018
       }
     ],
     "siteTag": [
       {
         "value": "2599e14d0b404cc095e40d92300679b7",
-        "pageLoads": 1050,
-        "visits": 1019
+        "pageLoads": 1049,
+        "visits": 1018
       }
     ]
   }

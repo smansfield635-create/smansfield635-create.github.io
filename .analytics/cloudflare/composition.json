@@ -1,9 +1,9 @@
 {
   "schema": "DGB_CLOUDFLARE_RUM_COMPOSITION_V2",
-  "generatedAt": "2026-12-25T23:24:03Z",
+  "generatedAt": "2026-12-26T00:41:48Z",
   "window": {
-    "start": "2026-11-25T23:24:03Z",
-    "end": "2026-12-25T23:24:03Z"
+    "start": "2026-11-26T00:41:48Z",
+    "end": "2026-12-26T00:41:48Z"
   },
   "dimensions": {
     "requestPath": [
@@ -33,11 +33,6 @@
         "visits": 30
       },
       {
-        "value": "/door/",
-        "pageLoads": 18,
-        "visits": 18
-      },
-      {
         "value": "/door/canonical-object.html",
         "pageLoads": 11,
         "visits": 0
@@ -53,9 +48,9 @@
         "visits": 10
       },
       {
-        "value": "/campaigns/consider-the-energy/secret-of-life-edition/",
-        "pageLoads": 10,
-        "visits": 10
+        "value": "/door/",
+        "pageLoads": 8,
+        "visits": 8
       },
       {
         "value": "/showroom/",

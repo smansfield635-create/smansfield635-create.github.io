@@ -1,15 +1,11 @@
 {
   "schema": "DGB_PUBLIC_ANALYTICS_V1",
-  "generatedAt": "2026-12-25T23:24:03Z",
+  "generatedAt": "2026-12-26T00:41:48Z",
   "window30d": {
-    "start": "2026-11-25T23:24:03Z",
-    "end": "2026-12-25T23:24:03Z"
+    "start": "2026-11-26T00:41:48Z",
+    "end": "2026-12-26T00:41:48Z"
   },
   "daily": [
-    {
-      "date": "2026-11-26",
-      "pageLoads": 40
-    },
     {
       "date": "2026-11-27",
       "pageLoads": 10
@@ -44,11 +40,11 @@
     },
     {
       "date": "2026-12-05",
-      "pageLoads": 30
+      "pageLoads": 20
     },
     {
       "date": "2026-12-06",
-      "pageLoads": 30
+      "pageLoads": 20
     },
     {
       "date": "2026-12-07",
@@ -92,7 +88,7 @@
     },
     {
       "date": "2026-12-17",
-      "pageLoads": 31
+      "pageLoads": 30
     },
     {
       "date": "2026-12-18",
@@ -124,7 +120,11 @@
     },
     {
       "date": "2026-12-25",
-      "pageLoads": 30
+      "pageLoads": 31
+    },
+    {
+      "date": "2026-12-26",
+      "pageLoads": 0
     }
   ],
   "summary": {
@@ -171,17 +171,17 @@
       "visits": 30
     },
     {
-      "path": "/door/",
-      "pageLoads": 18,
-      "visits": 18
-    },
-    {
       "path": "/door/canonical-object.html",
       "pageLoads": 11,
       "visits": 0
     },
     {
       "path": "/nine-summits/universe/",
+      "pageLoads": 10,
+      "visits": 10
+    },
+    {
+      "path": "/campaigns/wave/",
       "pageLoads": 10,
       "visits": 10
     }

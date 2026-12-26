@@ -1,9 +1,9 @@
 {
   "schema": "DGB_CLOUDFLARE_RUM_COMPOSITION_V2",
-  "generatedAt": "2026-12-26T19:24:30Z",
+  "generatedAt": "2026-12-26T20:25:18Z",
   "window": {
-    "start": "2026-11-26T19:24:30Z",
-    "end": "2026-12-26T19:24:30Z"
+    "start": "2026-11-26T20:25:18Z",
+    "end": "2026-12-26T20:25:18Z"
   },
   "dimensions": {
     "requestPath": [
@@ -106,8 +106,8 @@
     "refererHost": [
       {
         "value": "(none)",
-        "pageLoads": 976,
-        "visits": 976
+        "pageLoads": 1046,
+        "visits": 1046
       },
       {
         "value": "diamondgatebridge.com",
@@ -118,18 +118,18 @@
     "countryName": [
       {
         "value": "US",
-        "pageLoads": 945,
-        "visits": 924
+        "pageLoads": 925,
+        "visits": 904
       },
       {
         "value": "CN",
         "pageLoads": 36,
-        "visits": 26
+        "visits": 36
       },
       {
         "value": "CA",
-        "pageLoads": 22,
-        "visits": 22
+        "pageLoads": 12,
+        "visits": 12
       },
       {
         "value": "SG",
@@ -151,12 +151,12 @@
       {
         "value": "desktop",
         "pageLoads": 917,
-        "visits": 896
+        "visits": 886
       },
       {
         "value": "mobile",
-        "pageLoads": 80,
-        "visits": 80
+        "pageLoads": 70,
+        "visits": 70
       },
       {
         "value": "tablet",
@@ -209,8 +209,8 @@
     "userAgentOS": [
       {
         "value": "Linux",
-        "pageLoads": 817,
-        "visits": 797
+        "pageLoads": 827,
+        "visits": 807
       },
       {
         "value": "Windows",
@@ -236,27 +236,27 @@
     "bot": [
       {
         "value": "1",
-        "pageLoads": 770,
-        "visits": 750
+        "pageLoads": 730,
+        "visits": 720
       },
       {
         "value": "0",
         "pageLoads": 237,
-        "visits": 226
+        "visits": 236
       }
     ],
     "navigationType": [
       {
         "value": "navigate",
-        "pageLoads": 1007,
-        "visits": 976
+        "pageLoads": 1067,
+        "visits": 1036
       }
     ],
     "deliveryType": [
       {
         "value": "unknown",
-        "pageLoads": 1007,
-        "visits": 976
+        "pageLoads": 1017,
+        "visits": 986
       }
     ],
     "requestHost": [

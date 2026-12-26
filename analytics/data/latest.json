@@ -1,9 +1,9 @@
 {
   "schema": "DGB_PUBLIC_ANALYTICS_V1",
-  "generatedAt": "2026-12-26T06:31:38Z",
+  "generatedAt": "2026-12-26T07:24:49Z",
   "window30d": {
-    "start": "2026-11-26T06:31:38Z",
-    "end": "2026-12-26T06:31:38Z"
+    "start": "2026-11-26T07:24:49Z",
+    "end": "2026-12-26T07:24:49Z"
   },
   "daily": [
     {
@@ -88,11 +88,11 @@
     },
     {
       "date": "2026-12-17",
-      "pageLoads": 20
+      "pageLoads": 30
     },
     {
       "date": "2026-12-18",
-      "pageLoads": 28
+      "pageLoads": 27
     },
     {
       "date": "2026-12-19",
@@ -124,29 +124,24 @@
     },
     {
       "date": "2026-12-26",
-      "pageLoads": 8
+      "pageLoads": 9
     }
   ],
   "summary": {
-    "pageLoads": 1057,
-    "botPageLoads": 809,
-    "nonBotPageLoads": 248
+    "pageLoads": 1037,
+    "botPageLoads": 799,
+    "nonBotPageLoads": 238
   },
   "referrers": [
     {
       "host": "(none)",
-      "pageLoads": 976,
-      "visits": 976
+      "pageLoads": 1006,
+      "visits": 1006
     },
     {
       "host": "diamondgatebridge.com",
-      "pageLoads": 21,
+      "pageLoads": 31,
       "visits": 0
-    },
-    {
-      "host": "l.instagram.com",
-      "pageLoads": 10,
-      "visits": 10
     }
   ],
   "topPages": [
@@ -156,14 +151,14 @@
       "visits": 739
     },
     {
-      "path": "/products/education/leaf-home-bath/",
-      "pageLoads": 91,
-      "visits": 91
-    },
-    {
       "path": "/nine-summits/generosity-harvest/",
       "pageLoads": 90,
       "visits": 70
+    },
+    {
+      "path": "/products/education/leaf-home-bath/",
+      "pageLoads": 81,
+      "visits": 81
     },
     {
       "path": "/",

@@ -1,9 +1,9 @@
 {
   "schema": "DGB_CLOUDFLARE_RUM_COMPOSITION_V2",
-  "generatedAt": "2026-12-26T09:24:34Z",
+  "generatedAt": "2026-12-26T10:24:58Z",
   "window": {
-    "start": "2026-11-26T09:24:34Z",
-    "end": "2026-12-26T09:24:34Z"
+    "start": "2026-11-26T10:24:58Z",
+    "end": "2026-12-26T10:24:58Z"
   },
   "dimensions": {
     "requestPath": [
@@ -73,6 +73,11 @@
         "visits": 1
       },
       {
+        "value": "/laws/categories/reality/evidence.html",
+        "pageLoads": 1,
+        "visits": 1
+      },
+      {
         "value": "/showroom/globe/",
         "pageLoads": 1,
         "visits": 1
@@ -84,11 +89,6 @@
       },
       {
         "value": "/laws/categories/structure/constraints.html",
-        "pageLoads": 1,
-        "visits": 1
-      },
-      {
-        "value": "/laws/categories/reality/evidence.html",
         "pageLoads": 1,
         "visits": 1
       },

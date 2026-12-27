@@ -1,9 +1,9 @@
 {
   "schema": "DGB_CLOUDFLARE_RUM_COMPOSITION_V2",
-  "generatedAt": "2026-12-27T16:25:09Z",
+  "generatedAt": "2026-12-27T17:23:37Z",
   "window": {
-    "start": "2026-11-27T16:25:09Z",
-    "end": "2026-12-27T16:25:09Z"
+    "start": "2026-11-27T17:23:37Z",
+    "end": "2026-12-27T17:23:37Z"
   },
   "dimensions": {
     "requestPath": [
@@ -73,12 +73,12 @@
         "visits": 1
       },
       {
-        "value": "/laws/categories/reality/evidence.html",
+        "value": "/showroom/globe/",
         "pageLoads": 1,
         "visits": 1
       },
       {
-        "value": "/showroom/globe/",
+        "value": "/laws/categories/reality/evidence.html",
         "pageLoads": 1,
         "visits": 1
       },
@@ -258,29 +258,29 @@
     "navigationType": [
       {
         "value": "navigate",
-        "pageLoads": 1008,
+        "pageLoads": 998,
         "visits": 977
       }
     ],
     "deliveryType": [
       {
         "value": "unknown",
-        "pageLoads": 1008,
-        "visits": 977
+        "pageLoads": 1028,
+        "visits": 997
       }
     ],
     "requestHost": [
       {
         "value": "diamondgatebridge.com",
-        "pageLoads": 1008,
-        "visits": 977
+        "pageLoads": 998,
+        "visits": 967
       }
     ],
     "siteTag": [
       {
         "value": "2599e14d0b404cc095e40d92300679b7",
-        "pageLoads": 1008,
-        "visits": 977
+        "pageLoads": 988,
+        "visits": 957
       }
     ]
   }

@@ -1,9 +1,9 @@
 {
   "schema": "DGB_CLOUDFLARE_RUM_COMPOSITION_V2",
-  "generatedAt": "2026-12-27T00:43:45Z",
+  "generatedAt": "2026-12-27T01:25:59Z",
   "window": {
-    "start": "2026-11-27T00:43:45Z",
-    "end": "2026-12-27T00:43:45Z"
+    "start": "2026-11-27T01:25:59Z",
+    "end": "2026-12-27T01:25:59Z"
   },
   "dimensions": {
     "requestPath": [
@@ -13,14 +13,14 @@
         "visits": 710
       },
       {
+        "value": "/nine-summits/generosity-harvest/",
+        "pageLoads": 90,
+        "visits": 70
+      },
+      {
         "value": "/products/education/leaf-home-bath/",
         "pageLoads": 81,
         "visits": 81
-      },
-      {
-        "value": "/nine-summits/generosity-harvest/",
-        "pageLoads": 70,
-        "visits": 50
       },
       {
         "value": "/",
@@ -34,8 +34,8 @@
       },
       {
         "value": "/nine-summits/universe/",
-        "pageLoads": 21,
-        "visits": 21
+        "pageLoads": 11,
+        "visits": 11
       },
       {
         "value": "/door/canonical-object.html",
@@ -209,8 +209,8 @@
     "userAgentOS": [
       {
         "value": "Linux",
-        "pageLoads": 847,
-        "visits": 827
+        "pageLoads": 817,
+        "visits": 797
       },
       {
         "value": "Windows",
@@ -224,8 +224,8 @@
       },
       {
         "value": "Android",
-        "pageLoads": 50,
-        "visits": 50
+        "pageLoads": 30,
+        "visits": 30
       },
       {
         "value": "Unknown",
@@ -236,20 +236,20 @@
     "bot": [
       {
         "value": "1",
-        "pageLoads": 780,
-        "visits": 760
+        "pageLoads": 770,
+        "visits": 750
       },
       {
         "value": "0",
-        "pageLoads": 257,
-        "visits": 246
+        "pageLoads": 237,
+        "visits": 226
       }
     ],
     "navigationType": [
       {
         "value": "navigate",
-        "pageLoads": 997,
-        "visits": 966
+        "pageLoads": 1007,
+        "visits": 976
       }
     ],
     "deliveryType": [
@@ -262,8 +262,8 @@
     "requestHost": [
       {
         "value": "diamondgatebridge.com",
-        "pageLoads": 1017,
-        "visits": 986
+        "pageLoads": 1007,
+        "visits": 976
       }
     ],
     "siteTag": [

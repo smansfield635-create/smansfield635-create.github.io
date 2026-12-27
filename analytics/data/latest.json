@@ -1,15 +1,11 @@
 {
   "schema": "DGB_PUBLIC_ANALYTICS_V1",
-  "generatedAt": "2026-12-26T23:23:52Z",
+  "generatedAt": "2026-12-27T00:43:45Z",
   "window30d": {
-    "start": "2026-11-26T23:23:52Z",
-    "end": "2026-12-26T23:23:52Z"
+    "start": "2026-11-27T00:43:45Z",
+    "end": "2026-12-27T00:43:45Z"
   },
   "daily": [
-    {
-      "date": "2026-11-27",
-      "pageLoads": 10
-    },
     {
       "date": "2026-11-28",
       "pageLoads": 40
@@ -24,7 +20,7 @@
     },
     {
       "date": "2026-12-01",
-      "pageLoads": 20
+      "pageLoads": 60
     },
     {
       "date": "2026-12-02",
@@ -40,11 +36,11 @@
     },
     {
       "date": "2026-12-05",
-      "pageLoads": 30
+      "pageLoads": 20
     },
     {
       "date": "2026-12-06",
-      "pageLoads": 30
+      "pageLoads": 20
     },
     {
       "date": "2026-12-07",
@@ -92,7 +88,7 @@
     },
     {
       "date": "2026-12-18",
-      "pageLoads": 11
+      "pageLoads": 10
     },
     {
       "date": "2026-12-19",
@@ -124,13 +120,17 @@
     },
     {
       "date": "2026-12-26",
-      "pageLoads": 25
+      "pageLoads": 26
+    },
+    {
+      "date": "2026-12-27",
+      "pageLoads": 0
     }
   ],
   "summary": {
-    "pageLoads": 1007,
-    "botPageLoads": 770,
-    "nonBotPageLoads": 237
+    "pageLoads": 1037,
+    "botPageLoads": 780,
+    "nonBotPageLoads": 257
   },
   "referrers": [
     {
@@ -147,13 +147,8 @@
   "topPages": [
     {
       "path": "/analytics/",
-      "pageLoads": 720,
-      "visits": 720
-    },
-    {
-      "path": "/nine-summits/generosity-harvest/",
-      "pageLoads": 90,
-      "visits": 70
+      "pageLoads": 710,
+      "visits": 710
     },
     {
       "path": "/products/education/leaf-home-bath/",
@@ -161,19 +156,24 @@
       "visits": 81
     },
     {
+      "path": "/nine-summits/generosity-harvest/",
+      "pageLoads": 70,
+      "visits": 50
+    },
+    {
       "path": "/",
-      "pageLoads": 33,
-      "visits": 33
+      "pageLoads": 43,
+      "visits": 43
     },
     {
       "path": "/explore/",
-      "pageLoads": 20,
-      "visits": 20
+      "pageLoads": 30,
+      "visits": 30
     },
     {
       "path": "/nine-summits/universe/",
-      "pageLoads": 11,
-      "visits": 11
+      "pageLoads": 21,
+      "visits": 21
     },
     {
       "path": "/door/canonical-object.html",

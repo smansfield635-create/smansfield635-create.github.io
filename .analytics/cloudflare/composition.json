@@ -1,9 +1,9 @@
 {
   "schema": "DGB_CLOUDFLARE_RUM_COMPOSITION_V2",
-  "generatedAt": "2026-12-27T02:27:46Z",
+  "generatedAt": "2026-12-27T03:29:00Z",
   "window": {
-    "start": "2026-11-27T02:27:46Z",
-    "end": "2026-12-27T02:27:46Z"
+    "start": "2026-11-27T03:29:00Z",
+    "end": "2026-12-27T03:29:00Z"
   },
   "dimensions": {
     "requestPath": [
@@ -78,12 +78,12 @@
         "visits": 1
       },
       {
-        "value": "/laws/categories/reality/evidence.html",
+        "value": "/frontier/energy/battery-coherence-study/",
         "pageLoads": 1,
         "visits": 1
       },
       {
-        "value": "/frontier/energy/battery-coherence-study/",
+        "value": "/laws/categories/reality/evidence.html",
         "pageLoads": 1,
         "visits": 1
       },
@@ -106,25 +106,20 @@
     "refererHost": [
       {
         "value": "(none)",
-        "pageLoads": 986,
-        "visits": 986
+        "pageLoads": 976,
+        "visits": 976
       },
       {
         "value": "diamondgatebridge.com",
-        "pageLoads": 21,
+        "pageLoads": 31,
         "visits": 0
-      },
-      {
-        "value": "m.baidu.com",
-        "pageLoads": 10,
-        "visits": 10
       }
     ],
     "countryName": [
       {
         "value": "US",
-        "pageLoads": 945,
-        "visits": 924
+        "pageLoads": 1065,
+        "visits": 1044
       },
       {
         "value": "CN",
@@ -214,13 +209,13 @@
     "userAgentOS": [
       {
         "value": "Linux",
-        "pageLoads": 817,
-        "visits": 797
+        "pageLoads": 793,
+        "visits": 773
       },
       {
         "value": "Windows",
-        "pageLoads": 98,
-        "visits": 98
+        "pageLoads": 95,
+        "visits": 95
       },
       {
         "value": "iOS",
@@ -241,20 +236,20 @@
     "bot": [
       {
         "value": "1",
-        "pageLoads": 770,
-        "visits": 750
+        "pageLoads": 666,
+        "visits": 646
       },
       {
         "value": "0",
-        "pageLoads": 237,
-        "visits": 226
+        "pageLoads": 214,
+        "visits": 203
       }
     ],
     "navigationType": [
       {
         "value": "navigate",
-        "pageLoads": 1007,
-        "visits": 976
+        "pageLoads": 1137,
+        "visits": 1106
       }
     ],
     "deliveryType": [

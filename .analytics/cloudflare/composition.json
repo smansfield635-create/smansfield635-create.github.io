@@ -1,16 +1,16 @@
 {
   "schema": "DGB_CLOUDFLARE_RUM_COMPOSITION_V2",
-  "generatedAt": "2026-12-28T00:44:54Z",
+  "generatedAt": "2026-12-28T01:25:49Z",
   "window": {
-    "start": "2026-11-28T00:44:54Z",
-    "end": "2026-12-28T00:44:54Z"
+    "start": "2026-11-28T01:25:49Z",
+    "end": "2026-12-28T01:25:49Z"
   },
   "dimensions": {
     "requestPath": [
       {
         "value": "/analytics/",
-        "pageLoads": 720,
-        "visits": 720
+        "pageLoads": 730,
+        "visits": 730
       },
       {
         "value": "/nine-summits/generosity-harvest/",
@@ -106,8 +106,8 @@
     "refererHost": [
       {
         "value": "(none)",
-        "pageLoads": 985,
-        "visits": 985
+        "pageLoads": 965,
+        "visits": 965
       },
       {
         "value": "diamondgatebridge.com",
@@ -118,8 +118,8 @@
     "countryName": [
       {
         "value": "US",
-        "pageLoads": 953,
-        "visits": 932
+        "pageLoads": 923,
+        "visits": 902
       },
       {
         "value": "CN",
@@ -260,8 +260,8 @@
     "deliveryType": [
       {
         "value": "unknown",
-        "pageLoads": 1006,
-        "visits": 975
+        "pageLoads": 1016,
+        "visits": 985
       }
     ],
     "requestHost": [

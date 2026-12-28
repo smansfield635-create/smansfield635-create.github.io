@@ -1,9 +1,9 @@
 {
   "schema": "DGB_CLOUDFLARE_RUM_COMPOSITION_V2",
-  "generatedAt": "2026-12-28T02:28:47Z",
+  "generatedAt": "2026-12-28T03:30:22Z",
   "window": {
-    "start": "2026-11-28T02:28:47Z",
-    "end": "2026-12-28T02:28:47Z"
+    "start": "2026-11-28T03:30:22Z",
+    "end": "2026-12-28T03:30:22Z"
   },
   "dimensions": {
     "requestPath": [
@@ -73,12 +73,12 @@
         "visits": 1
       },
       {
-        "value": "/laws/categories/reality/evidence.html",
+        "value": "/frontier/energy/battery-coherence-study/",
         "pageLoads": 1,
         "visits": 1
       },
       {
-        "value": "/frontier/energy/battery-coherence-study/",
+        "value": "/laws/categories/reality/evidence.html",
         "pageLoads": 1,
         "visits": 1
       },
@@ -214,8 +214,8 @@
     "userAgentOS": [
       {
         "value": "Linux",
-        "pageLoads": 771,
-        "visits": 751
+        "pageLoads": 827,
+        "visits": 807
       },
       {
         "value": "Windows",
@@ -241,20 +241,20 @@
     "bot": [
       {
         "value": "1",
-        "pageLoads": 705,
-        "visits": 685
+        "pageLoads": 780,
+        "visits": 760
       },
       {
         "value": "0",
-        "pageLoads": 227,
-        "visits": 217
+        "pageLoads": 236,
+        "visits": 225
       }
     ],
     "navigationType": [
       {
         "value": "navigate",
         "pageLoads": 1016,
-        "visits": 995
+        "visits": 985
       }
     ],
     "deliveryType": [
@@ -274,8 +274,8 @@
     "siteTag": [
       {
         "value": "2599e14d0b404cc095e40d92300679b7",
-        "pageLoads": 1036,
-        "visits": 1005
+        "pageLoads": 1016,
+        "visits": 985
       }
     ]
   }

@@ -1,18 +1,18 @@
 {
   "schema": "DGB_PUBLIC_ANALYTICS_V1",
-  "generatedAt": "2026-12-28T16:26:26Z",
+  "generatedAt": "2026-12-28T17:24:51Z",
   "window30d": {
-    "start": "2026-11-28T16:26:26Z",
-    "end": "2026-12-28T16:26:26Z"
+    "start": "2026-11-28T17:24:51Z",
+    "end": "2026-12-28T17:24:51Z"
   },
   "daily": [
     {
       "date": "2026-11-29",
-      "pageLoads": 90
+      "pageLoads": 80
     },
     {
       "date": "2026-11-30",
-      "pageLoads": 70
+      "pageLoads": 60
     },
     {
       "date": "2026-12-01",
@@ -28,11 +28,11 @@
     },
     {
       "date": "2026-12-04",
-      "pageLoads": 30
+      "pageLoads": 110
     },
     {
       "date": "2026-12-05",
-      "pageLoads": 20
+      "pageLoads": 10
     },
     {
       "date": "2026-12-06",
@@ -60,11 +60,11 @@
     },
     {
       "date": "2026-12-12",
-      "pageLoads": 40
+      "pageLoads": 30
     },
     {
       "date": "2026-12-13",
-      "pageLoads": 40
+      "pageLoads": 10
     },
     {
       "date": "2026-12-14",
@@ -92,7 +92,7 @@
     },
     {
       "date": "2026-12-20",
-      "pageLoads": 18
+      "pageLoads": 17
     },
     {
       "date": "2026-12-21",
@@ -128,20 +128,25 @@
     }
   ],
   "summary": {
-    "pageLoads": 1019,
-    "botPageLoads": 769,
-    "nonBotPageLoads": 250
+    "pageLoads": 928,
+    "botPageLoads": 718,
+    "nonBotPageLoads": 210
   },
   "referrers": [
     {
       "host": "(none)",
-      "pageLoads": 996,
-      "visits": 996
+      "pageLoads": 945,
+      "visits": 945
     },
     {
       "host": "diamondgatebridge.com",
       "pageLoads": 21,
       "visits": 0
+    },
+    {
+      "host": "l.instagram.com",
+      "pageLoads": 10,
+      "visits": 10
     },
     {
       "host": "www.facebook.com",
@@ -152,13 +157,8 @@
   "topPages": [
     {
       "path": "/analytics/",
-      "pageLoads": 719,
-      "visits": 719
-    },
-    {
-      "path": "/nine-summits/generosity-harvest/",
-      "pageLoads": 80,
-      "visits": 70
+      "pageLoads": 718,
+      "visits": 718
     },
     {
       "path": "/products/education/leaf-home-bath/",
@@ -166,14 +166,24 @@
       "visits": 80
     },
     {
+      "path": "/nine-summits/generosity-harvest/",
+      "pageLoads": 70,
+      "visits": 60
+    },
+    {
       "path": "/",
-      "pageLoads": 38,
-      "visits": 38
+      "pageLoads": 28,
+      "visits": 28
     },
     {
       "path": "/explore/",
-      "pageLoads": 32,
-      "visits": 32
+      "pageLoads": 22,
+      "visits": 22
+    },
+    {
+      "path": "/door/",
+      "pageLoads": 15,
+      "visits": 15
     },
     {
       "path": "/campaigns/wave/",
@@ -184,11 +194,6 @@
       "path": "/nine-summits/universe/",
       "pageLoads": 11,
       "visits": 11
-    },
-    {
-      "path": "/door/canonical-object.html",
-      "pageLoads": 11,
-      "visits": 0
     }
   ],
   "ownerMeasurement": {

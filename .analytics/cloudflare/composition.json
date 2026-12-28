@@ -1,9 +1,9 @@
 {
   "schema": "DGB_CLOUDFLARE_RUM_COMPOSITION_V2",
-  "generatedAt": "2026-12-28T09:28:44Z",
+  "generatedAt": "2026-12-28T10:25:18Z",
   "window": {
-    "start": "2026-11-28T09:28:44Z",
-    "end": "2026-12-28T09:28:44Z"
+    "start": "2026-11-28T10:25:18Z",
+    "end": "2026-12-28T10:25:18Z"
   },
   "dimensions": {
     "requestPath": [
@@ -78,6 +78,11 @@
         "visits": 1
       },
       {
+        "value": "/laws/categories/reality/evidence.html",
+        "pageLoads": 1,
+        "visits": 1
+      },
+      {
         "value": "/showroom/globe/",
         "pageLoads": 1,
         "visits": 1
@@ -89,11 +94,6 @@
       },
       {
         "value": "/laws/categories/structure/constraints.html",
-        "pageLoads": 1,
-        "visits": 1
-      },
-      {
-        "value": "/laws/categories/reality/evidence.html",
         "pageLoads": 1,
         "visits": 1
       },
@@ -254,18 +254,18 @@
     "userAgentOS": [
       {
         "value": "Linux",
-        "pageLoads": 679,
-        "visits": 659
+        "pageLoads": 824,
+        "visits": 804
       },
       {
         "value": "Windows",
-        "pageLoads": 63,
-        "visits": 63
+        "pageLoads": 99,
+        "visits": 99
       },
       {
         "value": "iOS",
-        "pageLoads": 40,
-        "visits": 40
+        "pageLoads": 50,
+        "visits": 50
       },
       {
         "value": "Android",
@@ -274,8 +274,8 @@
       },
       {
         "value": "Unknown",
-        "pageLoads": 22,
-        "visits": 11
+        "pageLoads": 23,
+        "visits": 12
       },
       {
         "value": "MacOSX",

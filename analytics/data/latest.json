@@ -1,18 +1,18 @@
 {
   "schema": "DGB_PUBLIC_ANALYTICS_V1",
-  "generatedAt": "2026-12-28T15:25:46Z",
+  "generatedAt": "2026-12-28T16:26:26Z",
   "window30d": {
-    "start": "2026-11-28T15:25:46Z",
-    "end": "2026-12-28T15:25:46Z"
+    "start": "2026-11-28T16:26:26Z",
+    "end": "2026-12-28T16:26:26Z"
   },
   "daily": [
     {
       "date": "2026-11-29",
-      "pageLoads": 80
+      "pageLoads": 90
     },
     {
       "date": "2026-11-30",
-      "pageLoads": 60
+      "pageLoads": 70
     },
     {
       "date": "2026-12-01",
@@ -24,7 +24,7 @@
     },
     {
       "date": "2026-12-03",
-      "pageLoads": 40
+      "pageLoads": 50
     },
     {
       "date": "2026-12-04",
@@ -72,7 +72,7 @@
     },
     {
       "date": "2026-12-15",
-      "pageLoads": 30
+      "pageLoads": 40
     },
     {
       "date": "2026-12-16",
@@ -92,7 +92,7 @@
     },
     {
       "date": "2026-12-20",
-      "pageLoads": 19
+      "pageLoads": 18
     },
     {
       "date": "2026-12-21",
@@ -124,13 +124,13 @@
     },
     {
       "date": "2026-12-28",
-      "pageLoads": 31
+      "pageLoads": 42
     }
   ],
   "summary": {
-    "pageLoads": 929,
-    "botPageLoads": 710,
-    "nonBotPageLoads": 219
+    "pageLoads": 1019,
+    "botPageLoads": 769,
+    "nonBotPageLoads": 250
   },
   "referrers": [
     {
@@ -140,13 +140,8 @@
     },
     {
       "host": "diamondgatebridge.com",
-      "pageLoads": 31,
+      "pageLoads": 21,
       "visits": 0
-    },
-    {
-      "host": "l.instagram.com",
-      "pageLoads": 10,
-      "visits": 10
     },
     {
       "host": "www.facebook.com",
@@ -157,12 +152,12 @@
   "topPages": [
     {
       "path": "/analytics/",
-      "pageLoads": 736,
-      "visits": 736
+      "pageLoads": 719,
+      "visits": 719
     },
     {
       "path": "/nine-summits/generosity-harvest/",
-      "pageLoads": 90,
+      "pageLoads": 80,
       "visits": 70
     },
     {
@@ -172,28 +167,28 @@
     },
     {
       "path": "/",
-      "pageLoads": 37,
-      "visits": 37
+      "pageLoads": 38,
+      "visits": 38
     },
     {
       "path": "/explore/",
-      "pageLoads": 31,
-      "visits": 31
+      "pageLoads": 32,
+      "visits": 32
+    },
+    {
+      "path": "/campaigns/wave/",
+      "pageLoads": 12,
+      "visits": 12
     },
     {
       "path": "/nine-summits/universe/",
-      "pageLoads": 21,
-      "visits": 21
+      "pageLoads": 11,
+      "visits": 11
     },
     {
       "path": "/door/canonical-object.html",
       "pageLoads": 11,
       "visits": 0
-    },
-    {
-      "path": "/campaigns/wave/",
-      "pageLoads": 11,
-      "visits": 11
     }
   ],
   "ownerMeasurement": {

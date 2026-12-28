@@ -1,9 +1,9 @@
 {
   "schema": "DGB_CLOUDFLARE_RUM_BRIDGE_V3",
-  "generatedAt": "2026-12-28T22:25:40Z",
+  "generatedAt": "2026-12-28T23:25:12Z",
   "window": {
-    "start": "2026-09-29T22:25:40Z",
-    "end": "2026-12-28T22:25:40Z"
+    "start": "2026-09-29T23:25:12Z",
+    "end": "2026-12-28T23:25:12Z"
   },
   "chunkDays": 1,
   "accounts": [
@@ -11,12 +11,6 @@
       "accountTag": "832a0c759fbdc46553494f572a0e534b",
       "chunks": 90,
       "pages": [
-        {
-          "count": 10,
-          "dimensions": {
-            "datetimeHour": "2026-09-29T23:00:00Z"
-          }
-        },
         {
           "count": 10,
           "dimensions": {
@@ -873,6 +867,36 @@
           "count": 10,
           "dimensions": {
             "datetimeHour": "2026-11-03T17:00:00Z"
+          }
+        },
+        {
+          "count": 10,
+          "dimensions": {
+            "datetimeHour": "2026-11-04T00:00:00Z"
+          }
+        },
+        {
+          "count": 10,
+          "dimensions": {
+            "datetimeHour": "2026-11-04T03:00:00Z"
+          }
+        },
+        {
+          "count": 10,
+          "dimensions": {
+            "datetimeHour": "2026-11-04T14:00:00Z"
+          }
+        },
+        {
+          "count": 10,
+          "dimensions": {
+            "datetimeHour": "2026-11-04T15:00:00Z"
+          }
+        },
+        {
+          "count": 10,
+          "dimensions": {
+            "datetimeHour": "2026-11-04T20:00:00Z"
           }
         },
         {
@@ -1821,12 +1845,6 @@
           "count": 10,
           "dimensions": {
             "datetimeHour": "2026-12-20T18:00:00Z"
-          }
-        },
-        {
-          "count": 1,
-          "dimensions": {
-            "datetimeHour": "2026-12-20T22:00:00Z"
           }
         },
         {
@@ -2955,6 +2973,12 @@
           "count": 1,
           "dimensions": {
             "datetimeHour": "2026-12-28T21:00:00Z"
+          }
+        },
+        {
+          "count": 1,
+          "dimensions": {
+            "datetimeHour": "2026-12-28T22:00:00Z"
           }
         }
       ]

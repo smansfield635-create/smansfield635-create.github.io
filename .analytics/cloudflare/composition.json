@@ -1,9 +1,9 @@
 {
   "schema": "DGB_CLOUDFLARE_RUM_COMPOSITION_V2",
-  "generatedAt": "2026-12-28T23:25:12Z",
+  "generatedAt": "2026-12-29T00:49:31Z",
   "window": {
-    "start": "2026-11-28T23:25:12Z",
-    "end": "2026-12-28T23:25:12Z"
+    "start": "2026-11-29T00:49:31Z",
+    "end": "2026-12-29T00:49:31Z"
   },
   "dimensions": {
     "requestPath": [
@@ -286,8 +286,8 @@
     "bot": [
       {
         "value": "1",
-        "pageLoads": 778,
-        "visits": 768
+        "pageLoads": 768,
+        "visits": 758
       },
       {
         "value": "0",
@@ -298,15 +298,15 @@
     "navigationType": [
       {
         "value": "navigate",
-        "pageLoads": 1018,
-        "visits": 997
+        "pageLoads": 1008,
+        "visits": 987
       }
     ],
     "deliveryType": [
       {
         "value": "unknown",
-        "pageLoads": 1018,
-        "visits": 997
+        "pageLoads": 1008,
+        "visits": 987
       }
     ],
     "requestHost": [
@@ -319,8 +319,8 @@
     "siteTag": [
       {
         "value": "2599e14d0b404cc095e40d92300679b7",
-        "pageLoads": 1018,
-        "visits": 997
+        "pageLoads": 1008,
+        "visits": 987
       }
     ]
   }

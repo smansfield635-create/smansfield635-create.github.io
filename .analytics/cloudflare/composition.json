@@ -1,21 +1,21 @@
 {
   "schema": "DGB_CLOUDFLARE_RUM_COMPOSITION_V2",
-  "generatedAt": "2026-12-30T03:28:40Z",
+  "generatedAt": "2026-12-30T04:27:44Z",
   "window": {
-    "start": "2026-11-30T03:28:40Z",
-    "end": "2026-12-30T03:28:40Z"
+    "start": "2026-11-30T04:27:44Z",
+    "end": "2026-12-30T04:27:44Z"
   },
   "dimensions": {
     "requestPath": [
       {
         "value": "/analytics/",
-        "pageLoads": 716,
-        "visits": 716
+        "pageLoads": 696,
+        "visits": 696
       },
       {
         "value": "/products/education/leaf-home-bath/",
-        "pageLoads": 80,
-        "visits": 80
+        "pageLoads": 70,
+        "visits": 70
       },
       {
         "value": "/",
@@ -33,6 +33,11 @@
         "visits": 30
       },
       {
+        "value": "/products/five-flags/",
+        "pageLoads": 12,
+        "visits": 12
+      },
+      {
         "value": "/campaigns/wave/",
         "pageLoads": 12,
         "visits": 12
@@ -41,6 +46,21 @@
         "value": "/door/canonical-object.html",
         "pageLoads": 11,
         "visits": 0
+      },
+      {
+        "value": "/campaigns/rob/",
+        "pageLoads": 10,
+        "visits": 10
+      },
+      {
+        "value": "/bath-remodeling-101/",
+        "pageLoads": 10,
+        "visits": 10
+      },
+      {
+        "value": "/evidence/agentic-frontier/",
+        "pageLoads": 10,
+        "visits": 10
       },
       {
         "value": "/showroom/",
@@ -59,11 +79,6 @@
       },
       {
         "value": "/door/",
-        "pageLoads": 2,
-        "visits": 2
-      },
-      {
-        "value": "/products/five-flags/",
         "pageLoads": 2,
         "visits": 2
       },
@@ -98,12 +113,12 @@
         "visits": 1
       },
       {
-        "value": "/laws/categories/reality/evidence.html",
+        "value": "/laws/categories/structure/constraints.html",
         "pageLoads": 1,
         "visits": 1
       },
       {
-        "value": "/laws/categories/structure/constraints.html",
+        "value": "/laws/categories/reality/evidence.html",
         "pageLoads": 1,
         "visits": 1
       },
@@ -148,18 +163,18 @@
     "countryName": [
       {
         "value": "US",
-        "pageLoads": 855,
-        "visits": 854
+        "pageLoads": 815,
+        "visits": 814
       },
       {
         "value": "CN",
-        "pageLoads": 61,
-        "visits": 51
+        "pageLoads": 71,
+        "visits": 71
       },
       {
         "value": "CA",
-        "pageLoads": 30,
-        "visits": 30
+        "pageLoads": 20,
+        "visits": 20
       },
       {
         "value": "SG",
@@ -185,13 +200,13 @@
     "deviceType": [
       {
         "value": "desktop",
-        "pageLoads": 881,
-        "visits": 880
+        "pageLoads": 891,
+        "visits": 890
       },
       {
         "value": "mobile",
-        "pageLoads": 60,
-        "visits": 60
+        "pageLoads": 90,
+        "visits": 90
       },
       {
         "value": "tablet",
@@ -202,13 +217,13 @@
     "userAgentBrowser": [
       {
         "value": "ChromeHeadless",
-        "pageLoads": 629,
-        "visits": 629
+        "pageLoads": 776,
+        "visits": 776
       },
       {
         "value": "Chrome",
-        "pageLoads": 63,
-        "visits": 63
+        "pageLoads": 81,
+        "visits": 81
       },
       {
         "value": "Unknown",
@@ -227,8 +242,8 @@
       },
       {
         "value": "ChromeMobile",
-        "pageLoads": 10,
-        "visits": 10
+        "pageLoads": 20,
+        "visits": 20
       },
       {
         "value": "ChromeMobileWebview",
@@ -244,28 +259,28 @@
     "userAgentOS": [
       {
         "value": "Linux",
-        "pageLoads": 658,
-        "visits": 658
+        "pageLoads": 758,
+        "visits": 758
       },
       {
         "value": "Windows",
-        "pageLoads": 66,
-        "visits": 66
+        "pageLoads": 116,
+        "visits": 116
+      },
+      {
+        "value": "Android",
+        "pageLoads": 40,
+        "visits": 40
       },
       {
         "value": "Unknown",
-        "pageLoads": 24,
+        "pageLoads": 34,
         "visits": 23
       },
       {
         "value": "iOS",
-        "pageLoads": 20,
-        "visits": 20
-      },
-      {
-        "value": "Android",
-        "pageLoads": 20,
-        "visits": 20
+        "pageLoads": 30,
+        "visits": 30
       },
       {
         "value": "MacOSX",
@@ -276,8 +291,8 @@
     "bot": [
       {
         "value": "1",
-        "pageLoads": 736,
-        "visits": 736
+        "pageLoads": 746,
+        "visits": 746
       },
       {
         "value": "0",
@@ -288,8 +303,8 @@
     "navigationType": [
       {
         "value": "navigate",
-        "pageLoads": 951,
-        "visits": 940
+        "pageLoads": 921,
+        "visits": 910
       }
     ],
     "deliveryType": [
@@ -302,15 +317,15 @@
     "requestHost": [
       {
         "value": "diamondgatebridge.com",
-        "pageLoads": 951,
-        "visits": 940
+        "pageLoads": 962,
+        "visits": 951
       }
     ],
     "siteTag": [
       {
         "value": "2599e14d0b404cc095e40d92300679b7",
-        "pageLoads": 951,
-        "visits": 940
+        "pageLoads": 1081,
+        "visits": 1070
       }
     ]
   }

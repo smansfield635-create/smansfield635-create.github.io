@@ -1,9 +1,9 @@
 {
   "schema": "DGB_CLOUDFLARE_RUM_COMPOSITION_V2",
-  "generatedAt": "2026-12-29T23:24:22Z",
+  "generatedAt": "2026-12-30T00:41:34Z",
   "window": {
-    "start": "2026-11-29T23:24:22Z",
-    "end": "2026-12-29T23:24:22Z"
+    "start": "2026-11-30T00:41:34Z",
+    "end": "2026-12-30T00:41:34Z"
   },
   "dimensions": {
     "requestPath": [
@@ -148,18 +148,18 @@
     "countryName": [
       {
         "value": "US",
-        "pageLoads": 855,
-        "visits": 854
+        "pageLoads": 845,
+        "visits": 844
       },
       {
         "value": "CN",
         "pageLoads": 61,
-        "visits": 61
+        "visits": 51
       },
       {
         "value": "CA",
-        "pageLoads": 20,
-        "visits": 20
+        "pageLoads": 30,
+        "visits": 30
       },
       {
         "value": "SG",
@@ -185,13 +185,13 @@
     "deviceType": [
       {
         "value": "desktop",
-        "pageLoads": 861,
-        "visits": 860
+        "pageLoads": 871,
+        "visits": 870
       },
       {
         "value": "mobile",
-        "pageLoads": 70,
-        "visits": 70
+        "pageLoads": 60,
+        "visits": 60
       },
       {
         "value": "tablet",
@@ -249,8 +249,8 @@
       },
       {
         "value": "Windows",
-        "pageLoads": 86,
-        "visits": 86
+        "pageLoads": 96,
+        "visits": 96
       },
       {
         "value": "Unknown",
@@ -258,14 +258,14 @@
         "visits": 23
       },
       {
-        "value": "Android",
+        "value": "iOS",
         "pageLoads": 30,
         "visits": 30
       },
       {
-        "value": "iOS",
-        "pageLoads": 20,
-        "visits": 20
+        "value": "Android",
+        "pageLoads": 30,
+        "visits": 30
       },
       {
         "value": "MacOSX",
@@ -276,27 +276,27 @@
     "bot": [
       {
         "value": "1",
-        "pageLoads": 726,
-        "visits": 726
+        "pageLoads": 706,
+        "visits": 706
       },
       {
         "value": "0",
-        "pageLoads": 215,
-        "visits": 204
+        "pageLoads": 195,
+        "visits": 184
       }
     ],
     "navigationType": [
       {
         "value": "navigate",
-        "pageLoads": 941,
-        "visits": 930
+        "pageLoads": 951,
+        "visits": 940
       }
     ],
     "deliveryType": [
       {
         "value": "unknown",
-        "pageLoads": 941,
-        "visits": 930
+        "pageLoads": 951,
+        "visits": 940
       }
     ],
     "requestHost": [

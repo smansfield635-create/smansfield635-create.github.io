@@ -1,16 +1,16 @@
 {
   "schema": "DGB_CLOUDFLARE_RUM_COMPOSITION_V2",
-  "generatedAt": "2026-12-30T20:25:37Z",
+  "generatedAt": "2026-12-30T21:25:38Z",
   "window": {
-    "start": "2026-11-30T20:25:37Z",
-    "end": "2026-12-30T20:25:37Z"
+    "start": "2026-11-30T21:25:38Z",
+    "end": "2026-12-30T21:25:38Z"
   },
   "dimensions": {
     "requestPath": [
       {
         "value": "/analytics/",
-        "pageLoads": 635,
-        "visits": 635
+        "pageLoads": 695,
+        "visits": 695
       },
       {
         "value": "/products/education/leaf-home-bath/",
@@ -28,19 +28,19 @@
         "visits": 32
       },
       {
-        "value": "/nine-summits/generosity-harvest/",
-        "pageLoads": 30,
-        "visits": 30
-      },
-      {
         "value": "/campaigns/wave/",
         "pageLoads": 12,
         "visits": 12
       },
       {
-        "value": "/evidence/",
+        "value": "/door/canonical-object.html",
         "pageLoads": 11,
-        "visits": 11
+        "visits": 0
+      },
+      {
+        "value": "/nine-summits/generosity-harvest/",
+        "pageLoads": 10,
+        "visits": 10
       },
       {
         "value": "/showroom/",
@@ -93,11 +93,6 @@
         "visits": 1
       },
       {
-        "value": "/door/canonical-object.html",
-        "pageLoads": 1,
-        "visits": 0
-      },
-      {
         "value": "/frontier/energy/battery-coherence-study/",
         "pageLoads": 1,
         "visits": 1
@@ -109,6 +104,11 @@
       },
       {
         "value": "/laws/categories/flow/feedback/",
+        "pageLoads": 1,
+        "visits": 1
+      },
+      {
+        "value": "/evidence/",
         "pageLoads": 1,
         "visits": 1
       },
@@ -126,30 +126,25 @@
     "refererHost": [
       {
         "value": "(none)",
-        "pageLoads": 905,
-        "visits": 905
+        "pageLoads": 895,
+        "visits": 895
       },
       {
-        "value": "m.baidu.com",
-        "pageLoads": 10,
-        "visits": 10
+        "value": "diamondgatebridge.com",
+        "pageLoads": 11,
+        "visits": 0
       },
       {
         "value": "www.facebook.com",
         "pageLoads": 2,
         "visits": 2
-      },
-      {
-        "value": "diamondgatebridge.com",
-        "pageLoads": 1,
-        "visits": 0
       }
     ],
     "countryName": [
       {
         "value": "US",
-        "pageLoads": 832,
-        "visits": 831
+        "pageLoads": 812,
+        "visits": 811
       },
       {
         "value": "CN",
@@ -202,13 +197,13 @@
     "userAgentBrowser": [
       {
         "value": "ChromeHeadless",
-        "pageLoads": 735,
-        "visits": 735
+        "pageLoads": 715,
+        "visits": 715
       },
       {
         "value": "Chrome",
-        "pageLoads": 79,
-        "visits": 79
+        "pageLoads": 69,
+        "visits": 69
       },
       {
         "value": "Unknown",
@@ -216,14 +211,14 @@
         "visits": 23
       },
       {
-        "value": "Edge",
+        "value": "MobileSafari",
         "pageLoads": 30,
         "visits": 30
       },
       {
-        "value": "MobileSafari",
-        "pageLoads": 30,
-        "visits": 30
+        "value": "Edge",
+        "pageLoads": 20,
+        "visits": 20
       },
       {
         "value": "ChromeMobile",
@@ -244,13 +239,13 @@
     "userAgentOS": [
       {
         "value": "Linux",
-        "pageLoads": 755,
-        "visits": 755
+        "pageLoads": 735,
+        "visits": 735
       },
       {
         "value": "Windows",
-        "pageLoads": 86,
-        "visits": 86
+        "pageLoads": 76,
+        "visits": 76
       },
       {
         "value": "Unknown",
@@ -276,41 +271,41 @@
     "bot": [
       {
         "value": "1",
-        "pageLoads": 705,
-        "visits": 705
+        "pageLoads": 715,
+        "visits": 715
       },
       {
         "value": "0",
-        "pageLoads": 213,
-        "visits": 202
+        "pageLoads": 193,
+        "visits": 182
       }
     ],
     "navigationType": [
       {
         "value": "navigate",
-        "pageLoads": 898,
-        "visits": 887
+        "pageLoads": 908,
+        "visits": 897
       }
     ],
     "deliveryType": [
       {
         "value": "unknown",
-        "pageLoads": 988,
-        "visits": 977
+        "pageLoads": 908,
+        "visits": 897
       }
     ],
     "requestHost": [
       {
         "value": "diamondgatebridge.com",
-        "pageLoads": 1008,
-        "visits": 997
+        "pageLoads": 908,
+        "visits": 897
       }
     ],
     "siteTag": [
       {
         "value": "2599e14d0b404cc095e40d92300679b7",
-        "pageLoads": 938,
-        "visits": 937
+        "pageLoads": 908,
+        "visits": 897
       }
     ]
   }

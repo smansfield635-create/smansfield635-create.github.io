@@ -1,9 +1,9 @@
 {
   "schema": "DGB_CLOUDFLARE_RUM_COMPOSITION_V2",
-  "generatedAt": "2026-12-30T07:25:37Z",
+  "generatedAt": "2026-12-30T08:28:37Z",
   "window": {
-    "start": "2026-11-30T07:25:37Z",
-    "end": "2026-12-30T07:25:37Z"
+    "start": "2026-11-30T08:28:37Z",
+    "end": "2026-12-30T08:28:37Z"
   },
   "dimensions": {
     "requestPath": [
@@ -14,8 +14,8 @@
       },
       {
         "value": "/products/education/leaf-home-bath/",
-        "pageLoads": 80,
-        "visits": 80
+        "pageLoads": 70,
+        "visits": 70
       },
       {
         "value": "/",
@@ -38,9 +38,19 @@
         "visits": 12
       },
       {
+        "value": "/products/five-flags/",
+        "pageLoads": 12,
+        "visits": 12
+      },
+      {
         "value": "/door/canonical-object.html",
         "pageLoads": 11,
         "visits": 0
+      },
+      {
+        "value": "/bath-remodeling-101/",
+        "pageLoads": 10,
+        "visits": 10
       },
       {
         "value": "/showroom/",
@@ -59,11 +69,6 @@
       },
       {
         "value": "/door/",
-        "pageLoads": 2,
-        "visits": 2
-      },
-      {
-        "value": "/products/five-flags/",
         "pageLoads": 2,
         "visits": 2
       },
@@ -131,8 +136,8 @@
     "refererHost": [
       {
         "value": "(none)",
-        "pageLoads": 928,
-        "visits": 928
+        "pageLoads": 908,
+        "visits": 908
       },
       {
         "value": "diamondgatebridge.com",
@@ -148,13 +153,13 @@
     "countryName": [
       {
         "value": "US",
-        "pageLoads": 845,
-        "visits": 844
+        "pageLoads": 855,
+        "visits": 854
       },
       {
         "value": "CN",
-        "pageLoads": 61,
-        "visits": 51
+        "pageLoads": 81,
+        "visits": 71
       },
       {
         "value": "CA",
@@ -185,13 +190,13 @@
     "deviceType": [
       {
         "value": "desktop",
-        "pageLoads": 881,
-        "visits": 880
+        "pageLoads": 786,
+        "visits": 785
       },
       {
         "value": "mobile",
-        "pageLoads": 50,
-        "visits": 50
+        "pageLoads": 60,
+        "visits": 60
       },
       {
         "value": "tablet",
@@ -202,26 +207,21 @@
     "userAgentBrowser": [
       {
         "value": "ChromeHeadless",
-        "pageLoads": 726,
-        "visits": 726
+        "pageLoads": 618,
+        "visits": 618
       },
       {
         "value": "Chrome",
-        "pageLoads": 81,
-        "visits": 81
+        "pageLoads": 77,
+        "visits": 77
       },
       {
         "value": "Unknown",
-        "pageLoads": 34,
+        "pageLoads": 33,
         "visits": 23
       },
       {
         "value": "Edge",
-        "pageLoads": 30,
-        "visits": 30
-      },
-      {
-        "value": "MobileSafari",
         "pageLoads": 30,
         "visits": 30
       },
@@ -232,6 +232,11 @@
       },
       {
         "value": "ChromeMobileWebview",
+        "pageLoads": 10,
+        "visits": 10
+      },
+      {
+        "value": "MobileSafari",
         "pageLoads": 10,
         "visits": 10
       },

@@ -1,9 +1,9 @@
 {
   "schema": "DGB_PUBLIC_ANALYTICS_V1",
-  "generatedAt": "2026-12-31T04:27:47Z",
+  "generatedAt": "2026-12-31T05:25:28Z",
   "window30d": {
-    "start": "2026-12-01T04:27:47Z",
-    "end": "2026-12-31T04:27:47Z"
+    "start": "2026-12-01T05:25:28Z",
+    "end": "2026-12-31T05:25:28Z"
   },
   "daily": [
     {
@@ -92,7 +92,7 @@
     },
     {
       "date": "2026-12-23",
-      "pageLoads": 23
+      "pageLoads": 22
     },
     {
       "date": "2026-12-24",
@@ -124,13 +124,13 @@
     },
     {
       "date": "2026-12-31",
-      "pageLoads": 4
+      "pageLoads": 9
     }
   ],
   "summary": {
-    "pageLoads": 888,
+    "pageLoads": 892,
     "botPageLoads": 705,
-    "nonBotPageLoads": 183
+    "nonBotPageLoads": 187
   },
   "referrers": [
     {
@@ -145,8 +145,8 @@
     },
     {
       "host": "www.facebook.com",
-      "pageLoads": 2,
-      "visits": 2
+      "pageLoads": 6,
+      "visits": 6
     }
   ],
   "topPages": [
@@ -162,8 +162,8 @@
     },
     {
       "path": "/",
-      "pageLoads": 38,
-      "visits": 38
+      "pageLoads": 42,
+      "visits": 42
     },
     {
       "path": "/explore/",

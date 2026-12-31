@@ -1,21 +1,21 @@
 {
   "schema": "DGB_CLOUDFLARE_RUM_COMPOSITION_V2",
-  "generatedAt": "2026-12-31T06:35:33Z",
+  "generatedAt": "2026-12-31T07:26:05Z",
   "window": {
-    "start": "2026-12-01T06:35:33Z",
-    "end": "2026-12-31T06:35:33Z"
+    "start": "2026-12-01T07:26:05Z",
+    "end": "2026-12-31T07:26:05Z"
   },
   "dimensions": {
     "requestPath": [
       {
         "value": "/analytics/",
-        "pageLoads": 645,
-        "visits": 645
+        "pageLoads": 685,
+        "visits": 685
       },
       {
         "value": "/products/education/leaf-home-bath/",
-        "pageLoads": 90,
-        "visits": 90
+        "pageLoads": 80,
+        "visits": 80
       },
       {
         "value": "/",

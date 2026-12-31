@@ -1,9 +1,9 @@
 {
   "schema": "DGB_CLOUDFLARE_RUM_COMPOSITION_V2",
-  "generatedAt": "2026-12-31T02:28:57Z",
+  "generatedAt": "2026-12-31T03:28:34Z",
   "window": {
-    "start": "2026-12-01T02:28:57Z",
-    "end": "2026-12-31T02:28:57Z"
+    "start": "2026-12-01T03:28:34Z",
+    "end": "2026-12-31T03:28:34Z"
   },
   "dimensions": {
     "requestPath": [
@@ -83,12 +83,12 @@
         "visits": 1
       },
       {
-        "value": "/laws/categories/reality/evidence.html",
+        "value": "/frontier/energy/battery-coherence-study/",
         "pageLoads": 1,
         "visits": 1
       },
       {
-        "value": "/frontier/energy/battery-coherence-study/",
+        "value": "/laws/categories/reality/evidence.html",
         "pageLoads": 1,
         "visits": 1
       },
@@ -138,13 +138,13 @@
     "countryName": [
       {
         "value": "US",
-        "pageLoads": 747,
-        "visits": 747
+        "pageLoads": 792,
+        "visits": 791
       },
       {
         "value": "CN",
-        "pageLoads": 60,
-        "visits": 50
+        "pageLoads": 61,
+        "visits": 51
       },
       {
         "value": "CA",
@@ -153,8 +153,8 @@
       },
       {
         "value": "SG",
-        "pageLoads": 1,
-        "visits": 1
+        "pageLoads": 2,
+        "visits": 2
       },
       {
         "value": "BR",
@@ -175,13 +175,13 @@
     "deviceType": [
       {
         "value": "desktop",
-        "pageLoads": 828,
-        "visits": 827
+        "pageLoads": 818,
+        "visits": 817
       },
       {
         "value": "mobile",
-        "pageLoads": 50,
-        "visits": 50
+        "pageLoads": 60,
+        "visits": 60
       },
       {
         "value": "tablet",
@@ -192,18 +192,18 @@
     "userAgentBrowser": [
       {
         "value": "ChromeHeadless",
-        "pageLoads": 695,
-        "visits": 695
+        "pageLoads": 677,
+        "visits": 677
       },
       {
         "value": "Chrome",
-        "pageLoads": 59,
-        "visits": 59
+        "pageLoads": 53,
+        "visits": 53
       },
       {
         "value": "Unknown",
-        "pageLoads": 34,
-        "visits": 23
+        "pageLoads": 32,
+        "visits": 21
       },
       {
         "value": "MobileSafari",
@@ -234,45 +234,40 @@
     "userAgentOS": [
       {
         "value": "Linux",
-        "pageLoads": 725,
-        "visits": 725
+        "pageLoads": 618,
+        "visits": 618
       },
       {
         "value": "Windows",
-        "pageLoads": 66,
-        "visits": 66
-      },
-      {
-        "value": "Unknown",
-        "pageLoads": 34,
-        "visits": 23
+        "pageLoads": 43,
+        "visits": 43
       },
       {
         "value": "iOS",
-        "pageLoads": 30,
-        "visits": 30
+        "pageLoads": 20,
+        "visits": 20
       },
       {
         "value": "Android",
-        "pageLoads": 30,
-        "visits": 30
+        "pageLoads": 20,
+        "visits": 20
       },
       {
-        "value": "MacOSX",
-        "pageLoads": 3,
-        "visits": 3
+        "value": "Unknown",
+        "pageLoads": 12,
+        "visits": 1
       }
     ],
     "bot": [
       {
         "value": "1",
-        "pageLoads": 705,
-        "visits": 705
+        "pageLoads": 422,
+        "visits": 422
       },
       {
         "value": "0",
-        "pageLoads": 183,
-        "visits": 172
+        "pageLoads": 292,
+        "visits": 281
       }
     ],
     "navigationType": [
@@ -299,8 +294,8 @@
     "siteTag": [
       {
         "value": "2599e14d0b404cc095e40d92300679b7",
-        "pageLoads": 888,
-        "visits": 877
+        "pageLoads": 878,
+        "visits": 867
       }
     ]
   }

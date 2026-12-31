@@ -1,26 +1,26 @@
 {
   "schema": "DGB_CLOUDFLARE_RUM_COMPOSITION_V2",
-  "generatedAt": "2026-12-31T19:24:19Z",
+  "generatedAt": "2026-12-31T20:25:56Z",
   "window": {
-    "start": "2026-12-01T19:24:19Z",
-    "end": "2026-12-31T19:24:19Z"
+    "start": "2026-12-01T20:25:56Z",
+    "end": "2026-12-31T20:25:56Z"
   },
   "dimensions": {
     "requestPath": [
       {
         "value": "/analytics/",
-        "pageLoads": 681,
-        "visits": 681
+        "pageLoads": 705,
+        "visits": 705
       },
       {
         "value": "/products/education/leaf-home-bath/",
-        "pageLoads": 70,
-        "visits": 70
+        "pageLoads": 80,
+        "visits": 80
       },
       {
         "value": "/",
-        "pageLoads": 49,
-        "visits": 49
+        "pageLoads": 40,
+        "visits": 40
       },
       {
         "value": "/explore/",
@@ -83,6 +83,26 @@
         "visits": 1
       },
       {
+        "value": "/frontier/energy/battery-coherence-study/",
+        "pageLoads": 1,
+        "visits": 1
+      },
+      {
+        "value": "/laws/categories/structure/constraints.html",
+        "pageLoads": 1,
+        "visits": 1
+      },
+      {
+        "value": "/laws/categories/flow/feedback/",
+        "pageLoads": 1,
+        "visits": 1
+      },
+      {
+        "value": "/evidence/",
+        "pageLoads": 1,
+        "visits": 1
+      },
+      {
         "value": "/nine-summits/universe/",
         "pageLoads": 1,
         "visits": 1
@@ -96,8 +116,8 @@
     "refererHost": [
       {
         "value": "(none)",
-        "pageLoads": 892,
-        "visits": 892
+        "pageLoads": 872,
+        "visits": 872
       },
       {
         "value": "diamondgatebridge.com",

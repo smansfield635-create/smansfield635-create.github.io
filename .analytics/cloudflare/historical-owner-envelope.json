@@ -1,9 +1,9 @@
 {
   "schema": "DGB_HISTORICAL_OWNER_ENVELOPE_V1",
-  "generatedAt": "2026-12-31T21:24:01Z",
+  "generatedAt": "2026-12-31T22:25:08Z",
   "window": {
-    "start": "2026-10-02T21:24:01Z",
-    "end": "2026-12-31T21:24:01Z"
+    "start": "2026-10-02T22:25:08Z",
+    "end": "2026-12-31T22:25:08Z"
   },
   "knownOwnerFootprint": {
     "country": "US",
@@ -26,6 +26,10 @@
       }
     },
     "byPath": {
+      "/showroom/globe/h-earth/": {
+        "pageLoads": 30,
+        "visits": 10
+      },
       "/": {
         "pageLoads": 30,
         "visits": 30
@@ -33,20 +37,16 @@
       "/about-this-underdog/": {
         "pageLoads": 10,
         "visits": 0
-      },
-      "/showroom/globe/h-earth/": {
-        "pageLoads": 30,
-        "visits": 10
       }
     },
     "byReferer": {
-      "(none)": {
-        "pageLoads": 30,
-        "visits": 30
-      },
       "diamondgatebridge.com": {
         "pageLoads": 30,
         "visits": 0
+      },
+      "(none)": {
+        "pageLoads": 30,
+        "visits": 30
       },
       "www.google.com": {
         "pageLoads": 10,

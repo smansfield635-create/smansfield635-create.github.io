@@ -1,9 +1,9 @@
 {
   "schema": "DGB_PUBLIC_ANALYTICS_V1",
-  "generatedAt": "2026-12-31T05:25:28Z",
+  "generatedAt": "2026-12-31T06:35:33Z",
   "window30d": {
-    "start": "2026-12-01T05:25:28Z",
-    "end": "2026-12-31T05:25:28Z"
+    "start": "2026-12-01T06:35:33Z",
+    "end": "2026-12-31T06:35:33Z"
   },
   "daily": [
     {
@@ -76,7 +76,7 @@
     },
     {
       "date": "2026-12-19",
-      "pageLoads": 20
+      "pageLoads": 50
     },
     {
       "date": "2026-12-20",
@@ -92,7 +92,7 @@
     },
     {
       "date": "2026-12-23",
-      "pageLoads": 22
+      "pageLoads": 21
     },
     {
       "date": "2026-12-24",
@@ -124,7 +124,7 @@
     },
     {
       "date": "2026-12-31",
-      "pageLoads": 9
+      "pageLoads": 10
     }
   ],
   "summary": {
@@ -152,13 +152,13 @@
   "topPages": [
     {
       "path": "/analytics/",
-      "pageLoads": 685,
-      "visits": 685
+      "pageLoads": 645,
+      "visits": 645
     },
     {
       "path": "/products/education/leaf-home-bath/",
-      "pageLoads": 80,
-      "visits": 80
+      "pageLoads": 90,
+      "visits": 90
     },
     {
       "path": "/",

@@ -1,21 +1,21 @@
 {
   "schema": "DGB_CLOUDFLARE_RUM_COMPOSITION_V2",
-  "generatedAt": "2026-12-31T05:25:28Z",
+  "generatedAt": "2026-12-31T06:35:33Z",
   "window": {
-    "start": "2026-12-01T05:25:28Z",
-    "end": "2026-12-31T05:25:28Z"
+    "start": "2026-12-01T06:35:33Z",
+    "end": "2026-12-31T06:35:33Z"
   },
   "dimensions": {
     "requestPath": [
       {
         "value": "/analytics/",
-        "pageLoads": 685,
-        "visits": 685
+        "pageLoads": 645,
+        "visits": 645
       },
       {
         "value": "/products/education/leaf-home-bath/",
-        "pageLoads": 80,
-        "visits": 80
+        "pageLoads": 90,
+        "visits": 90
       },
       {
         "value": "/",
@@ -103,12 +103,12 @@
         "visits": 1
       },
       {
-        "value": "/evidence/",
+        "value": "/nine-summits/universe/",
         "pageLoads": 1,
         "visits": 1
       },
       {
-        "value": "/nine-summits/universe/",
+        "value": "/evidence/",
         "pageLoads": 1,
         "visits": 1
       },
@@ -239,13 +239,18 @@
     "userAgentOS": [
       {
         "value": "Linux",
-        "pageLoads": 675,
-        "visits": 675
+        "pageLoads": 725,
+        "visits": 725
       },
       {
         "value": "Windows",
-        "pageLoads": 56,
-        "visits": 56
+        "pageLoads": 66,
+        "visits": 66
+      },
+      {
+        "value": "iOS",
+        "pageLoads": 34,
+        "visits": 34
       },
       {
         "value": "Unknown",
@@ -256,11 +261,6 @@
         "value": "Android",
         "pageLoads": 30,
         "visits": 30
-      },
-      {
-        "value": "iOS",
-        "pageLoads": 24,
-        "visits": 24
       },
       {
         "value": "MacOSX",

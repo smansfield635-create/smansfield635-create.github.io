@@ -1,9 +1,9 @@
 {
   "schema": "DGB_PUBLIC_ANALYTICS_V1",
-  "generatedAt": "2026-12-31T15:25:27Z",
+  "generatedAt": "2026-12-31T16:27:13Z",
   "window30d": {
-    "start": "2026-12-01T15:25:27Z",
-    "end": "2026-12-31T15:25:27Z"
+    "start": "2026-12-01T16:27:13Z",
+    "end": "2026-12-31T16:27:13Z"
   },
   "daily": [
     {
@@ -36,11 +36,11 @@
     },
     {
       "date": "2026-12-09",
-      "pageLoads": 20
+      "pageLoads": 10
     },
     {
       "date": "2026-12-10",
-      "pageLoads": 40
+      "pageLoads": 30
     },
     {
       "date": "2026-12-11",
@@ -68,7 +68,7 @@
     },
     {
       "date": "2026-12-17",
-      "pageLoads": 40
+      "pageLoads": 30
     },
     {
       "date": "2026-12-18",
@@ -92,7 +92,7 @@
     },
     {
       "date": "2026-12-23",
-      "pageLoads": 22
+      "pageLoads": 21
     },
     {
       "date": "2026-12-24",
@@ -124,56 +124,46 @@
     },
     {
       "date": "2026-12-31",
-      "pageLoads": 19
+      "pageLoads": 20
     }
   ],
   "summary": {
-    "pageLoads": 852,
-    "botPageLoads": 675,
-    "nonBotPageLoads": 177
+    "pageLoads": 872,
+    "botPageLoads": 665,
+    "nonBotPageLoads": 207
   },
   "referrers": [
     {
       "host": "(none)",
-      "pageLoads": 855,
-      "visits": 855
+      "pageLoads": 835,
+      "visits": 835
     },
     {
-      "host": "l.instagram.com",
-      "pageLoads": 10,
-      "visits": 10
-    },
-    {
-      "host": "m.baidu.com",
-      "pageLoads": 10,
-      "visits": 10
+      "host": "diamondgatebridge.com",
+      "pageLoads": 11,
+      "visits": 0
     },
     {
       "host": "www.facebook.com",
       "pageLoads": 6,
       "visits": 6
-    },
-    {
-      "host": "diamondgatebridge.com",
-      "pageLoads": 1,
-      "visits": 0
     }
   ],
   "topPages": [
     {
       "path": "/analytics/",
-      "pageLoads": 705,
-      "visits": 705
+      "pageLoads": 695,
+      "visits": 695
     },
     {
       "path": "/products/education/leaf-home-bath/",
-      "pageLoads": 80,
-      "visits": 80
+      "pageLoads": 100,
+      "visits": 100
     },
     {
       "path": "/",
-      "pageLoads": 52,
-      "visits": 52
+      "pageLoads": 42,
+      "visits": 42
     },
     {
       "path": "/explore/",
@@ -191,14 +181,14 @@
       "visits": 0
     },
     {
-      "path": "/bath-remodeling-101/",
-      "pageLoads": 10,
-      "visits": 10
+      "path": "/showroom/",
+      "pageLoads": 6,
+      "visits": 6
     },
     {
-      "path": "/campaigns/consider-the-energy/secret-of-life-edition/",
-      "pageLoads": 10,
-      "visits": 10
+      "path": "/laws/categories/flow/handoffs/",
+      "pageLoads": 3,
+      "visits": 3
     }
   ],
   "ownerMeasurement": {

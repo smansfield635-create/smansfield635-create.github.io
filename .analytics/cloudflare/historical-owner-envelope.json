@@ -1,9 +1,9 @@
 {
   "schema": "DGB_HISTORICAL_OWNER_ENVELOPE_V1",
-  "generatedAt": "2027-01-01T01:24:59Z",
+  "generatedAt": "2027-01-01T02:28:51Z",
   "window": {
-    "start": "2026-10-03T01:24:59Z",
-    "end": "2027-01-01T01:24:59Z"
+    "start": "2026-10-03T02:28:51Z",
+    "end": "2027-01-01T02:28:51Z"
   },
   "knownOwnerFootprint": {
     "country": "US",

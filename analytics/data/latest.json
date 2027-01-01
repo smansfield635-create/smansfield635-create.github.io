@@ -1,9 +1,9 @@
 {
   "schema": "DGB_PUBLIC_ANALYTICS_V1",
-  "generatedAt": "2027-01-01T14:25:16Z",
+  "generatedAt": "2027-01-01T15:25:18Z",
   "window30d": {
-    "start": "2026-12-02T14:25:16Z",
-    "end": "2027-01-01T14:25:16Z"
+    "start": "2026-12-02T15:25:18Z",
+    "end": "2027-01-01T15:25:18Z"
   },
   "daily": [
     {
@@ -28,7 +28,7 @@
     },
     {
       "date": "2026-12-08",
-      "pageLoads": 20
+      "pageLoads": 30
     },
     {
       "date": "2026-12-09",
@@ -60,11 +60,11 @@
     },
     {
       "date": "2026-12-16",
-      "pageLoads": 20
+      "pageLoads": 40
     },
     {
       "date": "2026-12-17",
-      "pageLoads": 30
+      "pageLoads": 20
     },
     {
       "date": "2026-12-18",
@@ -72,7 +72,7 @@
     },
     {
       "date": "2026-12-19",
-      "pageLoads": 20
+      "pageLoads": 40
     },
     {
       "date": "2026-12-20",
@@ -92,7 +92,7 @@
     },
     {
       "date": "2026-12-24",
-      "pageLoads": 30
+      "pageLoads": 29
     },
     {
       "date": "2026-12-25",
@@ -124,19 +124,24 @@
     },
     {
       "date": "2027-01-01",
-      "pageLoads": 15
+      "pageLoads": 16
     }
   ],
   "summary": {
-    "pageLoads": 898,
-    "botPageLoads": 715,
-    "nonBotPageLoads": 183
+    "pageLoads": 958,
+    "botPageLoads": 725,
+    "nonBotPageLoads": 233
   },
   "referrers": [
     {
       "host": "(none)",
-      "pageLoads": 882,
-      "visits": 882
+      "pageLoads": 872,
+      "visits": 872
+    },
+    {
+      "host": "l.instagram.com",
+      "pageLoads": 10,
+      "visits": 10
     },
     {
       "host": "diamondgatebridge.com",
@@ -152,8 +157,8 @@
   "topPages": [
     {
       "path": "/analytics/",
-      "pageLoads": 695,
-      "visits": 695
+      "pageLoads": 685,
+      "visits": 685
     },
     {
       "path": "/products/education/leaf-home-bath/",
@@ -167,8 +172,8 @@
     },
     {
       "path": "/explore/",
-      "pageLoads": 32,
-      "visits": 32
+      "pageLoads": 22,
+      "visits": 22
     },
     {
       "path": "/campaigns/wave/",
@@ -176,19 +181,19 @@
       "visits": 12
     },
     {
+      "path": "/products/archcoin/payable/",
+      "pageLoads": 11,
+      "visits": 11
+    },
+    {
       "path": "/door/canonical-object.html",
       "pageLoads": 10,
       "visits": 0
     },
     {
-      "path": "/showroom/",
-      "pageLoads": 6,
-      "visits": 6
-    },
-    {
-      "path": "/laws/categories/flow/handoffs/",
-      "pageLoads": 3,
-      "visits": 3
+      "path": "/door/",
+      "pageLoads": 10,
+      "visits": 10
     }
   ],
   "ownerMeasurement": {

@@ -1,9 +1,9 @@
 {
   "schema": "DGB_PUBLIC_ANALYTICS_V1",
-  "generatedAt": "2027-01-01T02:28:51Z",
+  "generatedAt": "2027-01-01T03:30:35Z",
   "window30d": {
-    "start": "2026-12-02T02:28:51Z",
-    "end": "2027-01-01T02:28:51Z"
+    "start": "2026-12-02T03:30:35Z",
+    "end": "2027-01-01T03:30:35Z"
   },
   "daily": [
     {
@@ -92,7 +92,7 @@
     },
     {
       "date": "2026-12-24",
-      "pageLoads": 24
+      "pageLoads": 23
     },
     {
       "date": "2026-12-25",
@@ -124,13 +124,13 @@
     },
     {
       "date": "2027-01-01",
-      "pageLoads": 2
+      "pageLoads": 3
     }
   ],
   "summary": {
-    "pageLoads": 539,
-    "botPageLoads": 435,
-    "nonBotPageLoads": 104
+    "pageLoads": 909,
+    "botPageLoads": 725,
+    "nonBotPageLoads": 184
   },
   "referrers": [
     {
@@ -152,23 +152,28 @@
   "topPages": [
     {
       "path": "/analytics/",
-      "pageLoads": 705,
-      "visits": 705
+      "pageLoads": 685,
+      "visits": 685
     },
     {
       "path": "/products/education/leaf-home-bath/",
-      "pageLoads": 80,
-      "visits": 80
+      "pageLoads": 60,
+      "visits": 60
     },
     {
       "path": "/",
-      "pageLoads": 40,
-      "visits": 40
+      "pageLoads": 50,
+      "visits": 50
     },
     {
       "path": "/explore/",
       "pageLoads": 32,
       "visits": 32
+    },
+    {
+      "path": "/showroom/",
+      "pageLoads": 16,
+      "visits": 16
     },
     {
       "path": "/campaigns/wave/",
@@ -179,11 +184,6 @@
       "path": "/door/canonical-object.html",
       "pageLoads": 11,
       "visits": 0
-    },
-    {
-      "path": "/showroom/",
-      "pageLoads": 6,
-      "visits": 6
     },
     {
       "path": "/laws/categories/flow/handoffs/",

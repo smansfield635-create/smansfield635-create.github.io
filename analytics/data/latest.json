@@ -1,9 +1,9 @@
 {
   "schema": "DGB_PUBLIC_ANALYTICS_V1",
-  "generatedAt": "2027-01-01T15:25:18Z",
+  "generatedAt": "2027-01-01T16:25:34Z",
   "window30d": {
-    "start": "2026-12-02T15:25:18Z",
-    "end": "2027-01-01T15:25:18Z"
+    "start": "2026-12-02T16:25:34Z",
+    "end": "2027-01-01T16:25:34Z"
   },
   "daily": [
     {
@@ -28,7 +28,7 @@
     },
     {
       "date": "2026-12-08",
-      "pageLoads": 30
+      "pageLoads": 20
     },
     {
       "date": "2026-12-09",
@@ -60,11 +60,11 @@
     },
     {
       "date": "2026-12-16",
-      "pageLoads": 40
+      "pageLoads": 20
     },
     {
       "date": "2026-12-17",
-      "pageLoads": 20
+      "pageLoads": 30
     },
     {
       "date": "2026-12-18",
@@ -72,7 +72,7 @@
     },
     {
       "date": "2026-12-19",
-      "pageLoads": 40
+      "pageLoads": 20
     },
     {
       "date": "2026-12-20",
@@ -92,7 +92,7 @@
     },
     {
       "date": "2026-12-24",
-      "pageLoads": 29
+      "pageLoads": 28
     },
     {
       "date": "2026-12-25",
@@ -124,24 +124,19 @@
     },
     {
       "date": "2027-01-01",
-      "pageLoads": 16
+      "pageLoads": 17
     }
   ],
   "summary": {
-    "pageLoads": 958,
-    "botPageLoads": 725,
-    "nonBotPageLoads": 233
+    "pageLoads": 888,
+    "botPageLoads": 705,
+    "nonBotPageLoads": 183
   },
   "referrers": [
     {
       "host": "(none)",
       "pageLoads": 872,
       "visits": 872
-    },
-    {
-      "host": "l.instagram.com",
-      "pageLoads": 10,
-      "visits": 10
     },
     {
       "host": "diamondgatebridge.com",
@@ -172,8 +167,8 @@
     },
     {
       "path": "/explore/",
-      "pageLoads": 22,
-      "visits": 22
+      "pageLoads": 32,
+      "visits": 32
     },
     {
       "path": "/campaigns/wave/",
@@ -181,19 +176,19 @@
       "visits": 12
     },
     {
-      "path": "/products/archcoin/payable/",
-      "pageLoads": 11,
-      "visits": 11
-    },
-    {
       "path": "/door/canonical-object.html",
       "pageLoads": 10,
       "visits": 0
     },
     {
-      "path": "/door/",
-      "pageLoads": 10,
-      "visits": 10
+      "path": "/showroom/",
+      "pageLoads": 6,
+      "visits": 6
+    },
+    {
+      "path": "/laws/categories/flow/handoffs/",
+      "pageLoads": 3,
+      "visits": 3
     }
   ],
   "ownerMeasurement": {

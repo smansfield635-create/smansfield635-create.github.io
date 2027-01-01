@@ -1,9 +1,9 @@
 {
   "schema": "DGB_PUBLIC_ANALYTICS_V1",
-  "generatedAt": "2027-01-01T16:25:34Z",
+  "generatedAt": "2027-01-01T17:25:14Z",
   "window30d": {
-    "start": "2026-12-02T16:25:34Z",
-    "end": "2027-01-01T16:25:34Z"
+    "start": "2026-12-02T17:25:14Z",
+    "end": "2027-01-01T17:25:14Z"
   },
   "daily": [
     {
@@ -52,11 +52,11 @@
     },
     {
       "date": "2026-12-14",
-      "pageLoads": 60
+      "pageLoads": 70
     },
     {
       "date": "2026-12-15",
-      "pageLoads": 40
+      "pageLoads": 30
     },
     {
       "date": "2026-12-16",
@@ -76,7 +76,7 @@
     },
     {
       "date": "2026-12-20",
-      "pageLoads": 20
+      "pageLoads": 10
     },
     {
       "date": "2026-12-21",
@@ -92,7 +92,7 @@
     },
     {
       "date": "2026-12-24",
-      "pageLoads": 28
+      "pageLoads": 27
     },
     {
       "date": "2026-12-25",
@@ -124,13 +124,13 @@
     },
     {
       "date": "2027-01-01",
-      "pageLoads": 17
+      "pageLoads": 18
     }
   ],
   "summary": {
     "pageLoads": 888,
-    "botPageLoads": 705,
-    "nonBotPageLoads": 183
+    "botPageLoads": 725,
+    "nonBotPageLoads": 163
   },
   "referrers": [
     {
@@ -139,9 +139,9 @@
       "visits": 872
     },
     {
-      "host": "diamondgatebridge.com",
+      "host": "m.baidu.com",
       "pageLoads": 10,
-      "visits": 0
+      "visits": 10
     },
     {
       "host": "www.facebook.com",
@@ -152,23 +152,28 @@
   "topPages": [
     {
       "path": "/analytics/",
-      "pageLoads": 685,
-      "visits": 685
+      "pageLoads": 595,
+      "visits": 595
     },
     {
       "path": "/products/education/leaf-home-bath/",
-      "pageLoads": 80,
-      "visits": 80
+      "pageLoads": 70,
+      "visits": 70
     },
     {
       "path": "/",
-      "pageLoads": 41,
-      "visits": 41
+      "pageLoads": 31,
+      "visits": 31
     },
     {
       "path": "/explore/",
-      "pageLoads": 32,
-      "visits": 32
+      "pageLoads": 22,
+      "visits": 22
+    },
+    {
+      "path": "/products/five-flags/",
+      "pageLoads": 12,
+      "visits": 12
     },
     {
       "path": "/campaigns/wave/",
@@ -181,14 +186,9 @@
       "visits": 0
     },
     {
-      "path": "/showroom/",
-      "pageLoads": 6,
-      "visits": 6
-    },
-    {
-      "path": "/laws/categories/flow/handoffs/",
-      "pageLoads": 3,
-      "visits": 3
+      "path": "/campaigns/rob/",
+      "pageLoads": 10,
+      "visits": 10
     }
   ],
   "ownerMeasurement": {

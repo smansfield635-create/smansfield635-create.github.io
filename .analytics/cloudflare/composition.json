@@ -1,31 +1,36 @@
 {
   "schema": "DGB_CLOUDFLARE_RUM_COMPOSITION_V2",
-  "generatedAt": "2027-01-01T16:25:34Z",
+  "generatedAt": "2027-01-01T17:25:14Z",
   "window": {
-    "start": "2026-12-02T16:25:34Z",
-    "end": "2027-01-01T16:25:34Z"
+    "start": "2026-12-02T17:25:14Z",
+    "end": "2027-01-01T17:25:14Z"
   },
   "dimensions": {
     "requestPath": [
       {
         "value": "/analytics/",
-        "pageLoads": 685,
-        "visits": 685
+        "pageLoads": 595,
+        "visits": 595
       },
       {
         "value": "/products/education/leaf-home-bath/",
-        "pageLoads": 80,
-        "visits": 80
+        "pageLoads": 70,
+        "visits": 70
       },
       {
         "value": "/",
-        "pageLoads": 41,
-        "visits": 41
+        "pageLoads": 31,
+        "visits": 31
       },
       {
         "value": "/explore/",
-        "pageLoads": 32,
-        "visits": 32
+        "pageLoads": 22,
+        "visits": 22
+      },
+      {
+        "value": "/products/five-flags/",
+        "pageLoads": 12,
+        "visits": 12
       },
       {
         "value": "/campaigns/wave/",
@@ -36,6 +41,16 @@
         "value": "/door/canonical-object.html",
         "pageLoads": 10,
         "visits": 0
+      },
+      {
+        "value": "/campaigns/rob/",
+        "pageLoads": 10,
+        "visits": 10
+      },
+      {
+        "value": "/evidence/agentic-frontier/",
+        "pageLoads": 10,
+        "visits": 10
       },
       {
         "value": "/showroom/",
@@ -51,11 +66,6 @@
         "value": "/coherence-diagnostic/",
         "pageLoads": 3,
         "visits": 3
-      },
-      {
-        "value": "/products/five-flags/",
-        "pageLoads": 2,
-        "visits": 2
       },
       {
         "value": "/products/",
@@ -115,9 +125,9 @@
         "visits": 872
       },
       {
-        "value": "diamondgatebridge.com",
+        "value": "m.baidu.com",
         "pageLoads": 10,
-        "visits": 0
+        "visits": 10
       },
       {
         "value": "www.facebook.com",
@@ -128,18 +138,18 @@
     "countryName": [
       {
         "value": "US",
-        "pageLoads": 794,
-        "visits": 794
+        "pageLoads": 824,
+        "visits": 824
       },
       {
         "value": "CN",
-        "pageLoads": 60,
-        "visits": 50
+        "pageLoads": 70,
+        "visits": 60
       },
       {
         "value": "CA",
-        "pageLoads": 30,
-        "visits": 30
+        "pageLoads": 10,
+        "visits": 10
       },
       {
         "value": "SG",
@@ -165,13 +175,13 @@
     "deviceType": [
       {
         "value": "desktop",
-        "pageLoads": 793,
-        "visits": 793
+        "pageLoads": 863,
+        "visits": 863
       },
       {
         "value": "mobile",
-        "pageLoads": 65,
-        "visits": 65
+        "pageLoads": 55,
+        "visits": 55
       },
       {
         "value": "tablet",
@@ -182,13 +192,13 @@
     "userAgentBrowser": [
       {
         "value": "ChromeHeadless",
-        "pageLoads": 705,
-        "visits": 705
+        "pageLoads": 715,
+        "visits": 715
       },
       {
         "value": "Chrome",
-        "pageLoads": 55,
-        "visits": 55
+        "pageLoads": 65,
+        "visits": 65
       },
       {
         "value": "Unknown",
@@ -229,13 +239,18 @@
     "userAgentOS": [
       {
         "value": "Linux",
-        "pageLoads": 725,
-        "visits": 725
+        "pageLoads": 715,
+        "visits": 715
       },
       {
         "value": "Windows",
-        "pageLoads": 62,
-        "visits": 62
+        "pageLoads": 92,
+        "visits": 92
+      },
+      {
+        "value": "Android",
+        "pageLoads": 40,
+        "visits": 40
       },
       {
         "value": "iOS",
@@ -248,11 +263,6 @@
         "visits": 23
       },
       {
-        "value": "Android",
-        "pageLoads": 30,
-        "visits": 30
-      },
-      {
         "value": "MacOSX",
         "pageLoads": 3,
         "visits": 3
@@ -261,13 +271,13 @@
     "bot": [
       {
         "value": "1",
-        "pageLoads": 705,
-        "visits": 705
+        "pageLoads": 725,
+        "visits": 725
       },
       {
         "value": "0",
-        "pageLoads": 183,
-        "visits": 173
+        "pageLoads": 163,
+        "visits": 153
       }
     ],
     "navigationType": [
@@ -281,7 +291,7 @@
       {
         "value": "unknown",
         "pageLoads": 888,
-        "visits": 878
+        "visits": 888
       }
     ],
     "requestHost": [
@@ -294,8 +304,8 @@
     "siteTag": [
       {
         "value": "2599e14d0b404cc095e40d92300679b7",
-        "pageLoads": 888,
-        "visits": 878
+        "pageLoads": 878,
+        "visits": 868
       }
     ]
   }

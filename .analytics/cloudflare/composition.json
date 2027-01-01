@@ -1,21 +1,21 @@
 {
   "schema": "DGB_CLOUDFLARE_RUM_COMPOSITION_V2",
-  "generatedAt": "2027-01-01T10:25:09Z",
+  "generatedAt": "2027-01-01T11:24:31Z",
   "window": {
-    "start": "2026-12-02T10:25:09Z",
-    "end": "2027-01-01T10:25:09Z"
+    "start": "2026-12-02T11:24:31Z",
+    "end": "2027-01-01T11:24:31Z"
   },
   "dimensions": {
     "requestPath": [
       {
         "value": "/analytics/",
-        "pageLoads": 685,
-        "visits": 685
+        "pageLoads": 675,
+        "visits": 675
       },
       {
         "value": "/products/education/leaf-home-bath/",
-        "pageLoads": 80,
-        "visits": 80
+        "pageLoads": 100,
+        "visits": 100
       },
       {
         "value": "/",
@@ -28,6 +28,11 @@
         "visits": 32
       },
       {
+        "value": "/showroom/",
+        "pageLoads": 16,
+        "visits": 16
+      },
+      {
         "value": "/campaigns/wave/",
         "pageLoads": 12,
         "visits": 12
@@ -36,11 +41,6 @@
         "value": "/door/canonical-object.html",
         "pageLoads": 10,
         "visits": 0
-      },
-      {
-        "value": "/showroom/",
-        "pageLoads": 6,
-        "visits": 6
       },
       {
         "value": "/laws/categories/flow/handoffs/",
@@ -111,8 +111,8 @@
     "refererHost": [
       {
         "value": "(none)",
-        "pageLoads": 871,
-        "visits": 871
+        "pageLoads": 901,
+        "visits": 901
       },
       {
         "value": "diamondgatebridge.com",
@@ -229,8 +229,8 @@
     "userAgentOS": [
       {
         "value": "Linux",
-        "pageLoads": 725,
-        "visits": 725
+        "pageLoads": 685,
+        "visits": 685
       },
       {
         "value": "Windows",
@@ -243,14 +243,14 @@
         "visits": 34
       },
       {
-        "value": "Unknown",
-        "pageLoads": 33,
-        "visits": 23
-      },
-      {
         "value": "Android",
         "pageLoads": 30,
         "visits": 30
+      },
+      {
+        "value": "Unknown",
+        "pageLoads": 23,
+        "visits": 23
       },
       {
         "value": "MacOSX",

@@ -1,9 +1,9 @@
 {
   "schema": "DGB_CLOUDFLARE_RUM_COMPOSITION_V2",
-  "generatedAt": "2027-01-01T07:26:22Z",
+  "generatedAt": "2027-01-01T08:27:44Z",
   "window": {
-    "start": "2026-12-02T07:26:22Z",
-    "end": "2027-01-01T07:26:22Z"
+    "start": "2026-12-02T08:27:44Z",
+    "end": "2027-01-01T08:27:44Z"
   },
   "dimensions": {
     "requestPath": [
@@ -34,7 +34,7 @@
       },
       {
         "value": "/door/canonical-object.html",
-        "pageLoads": 11,
+        "pageLoads": 10,
         "visits": 0
       },
       {
@@ -121,7 +121,7 @@
       },
       {
         "value": "diamondgatebridge.com",
-        "pageLoads": 11,
+        "pageLoads": 10,
         "visits": 0
       },
       {
@@ -133,7 +133,7 @@
     "countryName": [
       {
         "value": "US",
-        "pageLoads": 804,
+        "pageLoads": 803,
         "visits": 803
       },
       {
@@ -170,7 +170,7 @@
     "deviceType": [
       {
         "value": "desktop",
-        "pageLoads": 825,
+        "pageLoads": 824,
         "visits": 824
       },
       {
@@ -197,7 +197,7 @@
       },
       {
         "value": "Unknown",
-        "pageLoads": 34,
+        "pageLoads": 33,
         "visits": 23
       },
       {
@@ -249,7 +249,7 @@
       },
       {
         "value": "Unknown",
-        "pageLoads": 34,
+        "pageLoads": 33,
         "visits": 23
       },
       {
@@ -271,35 +271,35 @@
       },
       {
         "value": "0",
-        "pageLoads": 184,
+        "pageLoads": 183,
         "visits": 173
       }
     ],
     "navigationType": [
       {
         "value": "navigate",
-        "pageLoads": 899,
+        "pageLoads": 898,
         "visits": 888
       }
     ],
     "deliveryType": [
       {
         "value": "unknown",
-        "pageLoads": 899,
+        "pageLoads": 898,
         "visits": 888
       }
     ],
     "requestHost": [
       {
         "value": "diamondgatebridge.com",
-        "pageLoads": 899,
+        "pageLoads": 898,
         "visits": 888
       }
     ],
     "siteTag": [
       {
         "value": "2599e14d0b404cc095e40d92300679b7",
-        "pageLoads": 899,
+        "pageLoads": 898,
         "visits": 888
       }
     ]

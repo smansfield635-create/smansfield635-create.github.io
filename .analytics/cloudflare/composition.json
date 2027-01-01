@@ -1,36 +1,31 @@
 {
   "schema": "DGB_CLOUDFLARE_RUM_COMPOSITION_V2",
-  "generatedAt": "2027-01-01T03:30:35Z",
+  "generatedAt": "2027-01-01T04:27:27Z",
   "window": {
-    "start": "2026-12-02T03:30:35Z",
-    "end": "2027-01-01T03:30:35Z"
+    "start": "2026-12-02T04:27:27Z",
+    "end": "2027-01-01T04:27:27Z"
   },
   "dimensions": {
     "requestPath": [
       {
         "value": "/analytics/",
-        "pageLoads": 685,
-        "visits": 685
+        "pageLoads": 705,
+        "visits": 705
       },
       {
         "value": "/products/education/leaf-home-bath/",
-        "pageLoads": 60,
-        "visits": 60
+        "pageLoads": 80,
+        "visits": 80
       },
       {
         "value": "/",
-        "pageLoads": 50,
-        "visits": 50
+        "pageLoads": 40,
+        "visits": 40
       },
       {
         "value": "/explore/",
         "pageLoads": 32,
         "visits": 32
-      },
-      {
-        "value": "/showroom/",
-        "pageLoads": 16,
-        "visits": 16
       },
       {
         "value": "/campaigns/wave/",
@@ -41,6 +36,11 @@
         "value": "/door/canonical-object.html",
         "pageLoads": 11,
         "visits": 0
+      },
+      {
+        "value": "/showroom/",
+        "pageLoads": 6,
+        "visits": 6
       },
       {
         "value": "/laws/categories/flow/handoffs/",
@@ -83,12 +83,12 @@
         "visits": 1
       },
       {
-        "value": "/laws/categories/reality/evidence.html",
+        "value": "/laws/categories/structure/constraints.html",
         "pageLoads": 1,
         "visits": 1
       },
       {
-        "value": "/laws/categories/structure/constraints.html",
+        "value": "/laws/categories/reality/evidence.html",
         "pageLoads": 1,
         "visits": 1
       },
@@ -292,15 +292,15 @@
     "requestHost": [
       {
         "value": "diamondgatebridge.com",
-        "pageLoads": 869,
-        "visits": 858
+        "pageLoads": 909,
+        "visits": 898
       }
     ],
     "siteTag": [
       {
         "value": "2599e14d0b404cc095e40d92300679b7",
-        "pageLoads": 919,
-        "visits": 918
+        "pageLoads": 909,
+        "visits": 898
       }
     ]
   }
